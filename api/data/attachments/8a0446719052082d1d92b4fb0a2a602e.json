@@ -1,0 +1,63 @@
+{
+  "id": "afdfb4a2-9962-45e3-89d5-c009ee3f9d6b",
+  "at": "2026-12-04T18:03:30",
+  "role": "observer",
+  "method": "POST",
+  "host": "im",
+  "path": "/msg/pull_msg_by_seq",
+  "request": {
+    "userID": "ouvux8il9lkk69",
+    "seqRanges": [
+      {
+        "conversationID": "si_BotSpaceAssistant_ouvux8il9lkk69",
+        "begin": 3673,
+        "end": 3673,
+        "num": 1
+      }
+    ],
+    "order": 1
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "msgs": {
+        "si_BotSpaceAssistant_ouvux8il9lkk69": {
+          "Msgs": [
+            {
+              "sendID": "BotSpaceAssistant",
+              "recvID": "ouvux8il9lkk69",
+              "clientMsgID": "968a59748eb9615c2eb7a5fc2f509184",
+              "serverMsgID": "5f356531b87f10abcf97f226756cc16b",
+              "senderNickname": "任务空间助手",
+              "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+              "sessionType": 1,
+              "msgFrom": 200,
+              "contentType": 127,
+              "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aWw5bGtrNjlcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGlsOWxrazY5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGlsOWxrazY5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzQ2NzUzMjJ9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzQ2NzUzMjIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpbDlsa2s2OVwiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+              "seq": 3673,
+              "sendTime": 1796374990576,
+              "createTime": 1796374990576,
+              "options": {
+                "conversationUpdate": true,
+                "history": true,
+                "isNotNotification": true,
+                "isSendMsg": true,
+                "notPrivate": false,
+                "offlinePush": true,
+                "persistent": true,
+                "reactionFromCache": false,
+                "senderConversationUpdate": false,
+                "senderSync": true,
+                "unreadCount": true
+              },
+              "attachedInfo": "{\"isReadV2\":false}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

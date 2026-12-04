@@ -1,0 +1,1818 @@
+[
+  {
+    "id": "3f800f00-fdde-4a04-b4c8-324a255ce592",
+    "at": "2026-12-04T18:02:52",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/space/get_space_member_list",
+    "request": {
+      "spaceID": "1214529508",
+      "pagination": {
+        "pageNumber": 1,
+        "showNumber": 100
+      }
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 5,
+        "members": [
+          {
+            "spaceID": "1214529508",
+            "userID": "ouvux8ih7lwuyy",
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "roleLevel": 100,
+            "joinTime": 1796200659341,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          },
+          {
+            "spaceID": "1214529508",
+            "userID": "ouvglfbcbndhqu",
+            "userTag": 2,
+            "nickname": "CEO",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVToxkqel5q",
+            "roleLevel": 60,
+            "joinTime": 1796200659349,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          },
+          {
+            "spaceID": "1214529508",
+            "userID": "ouvgllrjy9w5yw",
+            "userTag": 2,
+            "nickname": "CFO",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVWS8ynljm6",
+            "roleLevel": 60,
+            "joinTime": 1796200659349,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          },
+          {
+            "spaceID": "1214529508",
+            "userID": "ouvux8ius3zcz7",
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "roleLevel": 20,
+            "joinTime": 1796200659349,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          },
+          {
+            "spaceID": "1214529508",
+            "userID": "ouvux8ivvd0nkr",
+            "nickname": "anrou5",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J2bdssvl",
+            "roleLevel": 20,
+            "joinTime": 1796200659349,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1da8b986-0413-4cc2-abb5-cc63a0f1c006",
+    "at": "2026-12-04T18:02:53",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/space/get_spaces_info",
+    "request": {
+      "spaceIDs": [
+        "1214529508"
+      ]
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "Spaces": [
+          {
+            "spaceID": "1214529508",
+            "spaceName": "OBS1202-173738-权限空间",
+            "createTime": 1796200659333,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "spaceType": 2,
+            "ownerID": "ouvglihnpuc2it",
+            "ownerName": "自动化一级部门",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "memberCount": 5,
+            "updateTime": 1796213271434
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "74eb94d7-f572-4937-9cb1-92e62eab53b8",
+    "at": "2026-12-04T18:02:53",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796372367837,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "7c2fc35e-e314-4e76-b75d-4bc8b70fc08c",
+    "at": "2026-12-04T18:02:54",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "4984f5bc-b683-4844-8775-b90c865aaecb",
+    "at": "2026-12-04T18:02:54",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "10668785-e87c-4229-8bba-6725ec738f4a",
+    "at": "2026-12-04T18:02:54",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796372367837,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "b16fb1b2-68c1-41eb-8c7e-08bb1cd18cab",
+    "at": "2026-12-04T18:02:55",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "d0855933-bf65-4d4b-85e1-945b88abd594",
+    "at": "2026-12-04T18:02:55",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796372367837,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "6911fc54-55f1-4c24-ba1c-61f554d1dba2",
+    "at": "2026-12-04T18:02:56",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/set_project_info_ex",
+    "request": {
+      "groupID": "2736789712",
+      "status": {
+        "value": 1
+      },
+      "startTime": {
+        "value": 1796371075322
+      },
+      "endTime": {
+        "value": 1796374675322
+      },
+      "managerUserIDs": {
+        "values": [
+          "ouvux8ius3zcz7"
+        ]
+      }
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "managerUserIDs": [
+            "ouvux8ius3zcz7"
+          ],
+          "startTime": 1796371075322,
+          "endTime": 1796374675322,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796374976002,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "creatorNickName": "anrou1",
+          "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+          "ownerName": "自动化一级部门",
+          "ownerID": "ouvglihnpuc2it",
+          "spaceName": "OBS1202-173738-权限空间",
+          "managers": [
+            {
+              "userID": "ouvux8ius3zcz7",
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "status": 3
+            }
+          ],
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ],
+          "joinUserIDs": [
+            "ouvux8ih7lwuyy"
+          ],
+          "isOverdue": true,
+          "spaceType": 2,
+          "companyName": "自动化测试公司",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "579463ad-e9b8-438c-931c-69015502d2ac",
+    "at": "2026-12-04T18:02:56",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "managerUserIDs": [
+            "ouvux8ius3zcz7"
+          ],
+          "startTime": 1796371075322,
+          "endTime": 1796374675322,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796374976002,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "e9176522-bf1c-4577-914c-76dbc50c48ee",
+    "at": "2026-12-04T18:02:57",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "managerUserIDs": [
+            "ouvux8ius3zcz7"
+          ],
+          "startTime": 1796371075322,
+          "endTime": 1796374675322,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796374976002,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "8a5c455e-9c7b-4fa5-ab9f-3d65ae9b515b",
+    "at": "2026-12-04T18:02:57",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "f5a0239f-e700-4f8c-9f68-9a457e20f8a4",
+    "at": "2026-12-04T18:02:57",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "aa7f2c0f-f57f-4ce9-8e42-1c313dbe8eda",
+    "at": "2026-12-04T18:02:58",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 12,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3672
+        }
+      }
+    }
+  },
+  {
+    "id": "329a5109-d644-4613-b974-c34b9117fde4",
+    "at": "2026-12-04T18:02:58",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1441609472": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2526
+        }
+      }
+    }
+  },
+  {
+    "id": "d439f83a-6da6-42a7-bf9d-e9992072ab37",
+    "at": "2026-12-04T18:02:59",
+    "role": "executor",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ius3zcz7"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1165674375": 4,
+          "sg_2066760372": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3348138702": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8ius3zcz7": 3188
+        }
+      }
+    }
+  },
+  {
+    "id": "850f6984-5ed5-40b5-ac70-b1131ae8e33f",
+    "at": "2026-12-04T18:02:59",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/check_overdue_projects",
+    "request": {},
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {}
+    }
+  },
+  {
+    "id": "a540925a-be17-47e7-a4ef-c7e798c28ae1",
+    "at": "2026-12-04T18:03:29",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 12,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3673
+        }
+      }
+    }
+  },
+  {
+    "id": "6b70cde4-00b0-4c97-ac85-cc62f9050872",
+    "at": "2026-12-04T18:03:30",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1441609472": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2527
+        }
+      }
+    }
+  },
+  {
+    "id": "390ab19b-037b-4858-b798-6a69159dd546",
+    "at": "2026-12-04T18:03:30",
+    "role": "executor",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ius3zcz7"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1165674375": 4,
+          "sg_2066760372": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3348138702": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8ius3zcz7": 3189
+        }
+      }
+    }
+  },
+  {
+    "id": "afdfb4a2-9962-45e3-89d5-c009ee3f9d6b",
+    "at": "2026-12-04T18:03:30",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8il9lkk69",
+          "begin": 3673,
+          "end": 3673,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8il9lkk69": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8il9lkk69",
+                "clientMsgID": "968a59748eb9615c2eb7a5fc2f509184",
+                "serverMsgID": "5f356531b87f10abcf97f226756cc16b",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aWw5bGtrNjlcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGlsOWxrazY5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGlsOWxrazY5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzQ2NzUzMjJ9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzQ2NzUzMjIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpbDlsa2s2OVwiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+                "seq": 3673,
+                "sendTime": 1796374990576,
+                "createTime": 1796374990576,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "16f80792-dad7-4f98-a447-b599be0090d9",
+    "at": "2026-12-04T18:03:31",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2527,
+          "end": 2527,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "6656851b0a47fab907512c732bea5ea3",
+                "serverMsgID": "b58bbfbb19c4c6cd62e82acdd2cc4ade",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aWg3bHd1eXlcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGloN2x3dXl5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGloN2x3dXl5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzQ2NzUzMjJ9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzQ2NzUzMjIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpaDdsd3V5eVwiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+                "seq": 2527,
+                "sendTime": 1796374990552,
+                "createTime": 1796374990552,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "93819df0-d2bc-4706-81b8-8f84bf3e5120",
+    "at": "2026-12-04T18:03:31",
+    "role": "executor",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ius3zcz7",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ius3zcz7",
+          "begin": 3189,
+          "end": 3189,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ius3zcz7": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ius3zcz7",
+                "clientMsgID": "1467448e0ce4c1b2b69f5e57448a6af7",
+                "serverMsgID": "65e81016f88e8c6f7dc383a8cea5ba34",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aXVzM3pjejdcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2Mzc0Njc1MzIyfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2Mzc0Njc1MzIyLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGl1czN6Y3o3XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGl1czN6Y3o3XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzQ2NzUzMjJ9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzQ2NzUzMjIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpdXMzemN6N1wiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+                "seq": 3189,
+                "sendTime": 1796374990564,
+                "createTime": 1796374990564,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "701a3c79-1282-4612-8615-6cbfa8202400",
+    "at": "2026-12-04T18:03:32",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "managerUserIDs": [
+            "ouvux8ius3zcz7"
+          ],
+          "startTime": 1796371075322,
+          "endTime": 1796374675322,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796374976002,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bb69c33c-f3f5-4bf8-a9ac-6fd8e83fe054",
+    "at": "2026-12-04T18:03:32",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/set_project_info_ex",
+    "request": {
+      "groupID": "2736789712",
+      "startTime": {
+        "value": 1796201762581
+      },
+      "endTime": {
+        "value": 1796375255295
+      },
+      "managerUserIDs": {
+        "values": []
+      }
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796375012552,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "creatorNickName": "anrou1",
+          "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+          "ownerName": "自动化一级部门",
+          "ownerID": "ouvglihnpuc2it",
+          "spaceName": "OBS1202-173738-权限空间",
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ],
+          "joinUserIDs": [
+            "ouvux8ih7lwuyy"
+          ],
+          "spaceType": 2,
+          "companyName": "自动化测试公司",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "06c13217-bbe3-4163-a130-781cb1a75dcf",
+    "at": "2026-12-04T18:03:33",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796375012552,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "4c036da0-d0ed-46a5-bc2a-936c9c73c4d4",
+    "at": "2026-12-04T18:03:33",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1f2e9cf1-8474-425b-bb3c-7e8f0bc2a236",
+    "at": "2026-12-04T18:03:34",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "2de2ff34-de37-4857-96f9-66f8a22aa25f",
+    "at": "2026-12-04T18:03:34",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "b38c02f3-d2fb-4594-a4ef-076ca41f4cd6",
+    "at": "2026-12-04T18:03:35",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796375012552,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "9c2c6567-bd23-408d-8ff5-8279cb90af20",
+    "at": "2026-12-04T18:03:35",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796375012552,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "b025dc7c-c687-4c0e-aa51-e9f9da2355dd",
+    "at": "2026-12-04T18:03:36",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "e675c668-c6fc-426d-a03a-b12475e6b2d9",
+    "at": "2026-12-04T18:03:36",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796375012552,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "7dd44e00-4c8e-416c-82cb-fa6387f155e7",
+    "at": "2026-12-04T18:03:36",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  }
+]

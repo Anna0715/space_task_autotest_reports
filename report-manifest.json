@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-04T17:30:20+09:00",
+  "generated_at": "2026-12-04T18:05:37+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 240,
-        "skipped": 11,
-        "failed": 1
+        "passed": 241,
+        "skipped": 11
       },
       "cases": [
         {
@@ -2917,9 +2916,9 @@
         {
           "id": "NTF-019",
           "name": "项目逾期通知纯项目观察者",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-04T17:19:08+09:00",
+          "executed_at": "2026-12-04T18:03:31+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8690,21 +8689,6 @@
     }
   ],
   "strict_new_ui_contract": true,
-  "retained_token_attachments": [
-    {
-      "case_id": "NTF-019",
-      "file": "api/b775c34b78d8c090af51649c-attachment.txt",
-      "sha256": "a4cfe05bcd5019b9e129cf93689a95301d45b1328babdf5ca92253bf5f171a3f",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "NTF-019",
-      "file": "api/e8f6abfb0b08cf95b40a11c2-attachment.txt",
-      "sha256": "28c2a3cc123c414e6b4e691edf154614fa2bb114fc4f273ae065e982c77c4a03",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    }
-  ],
+  "retained_token_attachments": [],
   "report_media_policy": "E2E成功附截图，失败附问题截图和录屏；只有失败用例附录屏。API仅失败附媒体；本地原始证据保留。"
 }
