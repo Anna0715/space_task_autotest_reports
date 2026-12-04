@@ -1,0 +1,56 @@
+{
+  "id": "fb17c991-f70f-452f-9a8f-3cf8beb64127",
+  "at": "2026-12-03T13:05:46",
+  "role": "subject",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vchyhsimkmdd/comments?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to&page=1&page_size=100",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "anchor_found": false,
+      "anchor_root_comment_id": "",
+      "comments": [
+        {
+          "author": {
+            "company_id": "orvglfbb9yi5to",
+            "reg_user_id": "ruvglipxilktap",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvglipwh5wpi9",
+            "user_name": "Auto_Hod"
+          },
+          "blocks": [
+            {
+              "text": {
+                "text": "POBS1203-125455-相关任务评论"
+              }
+            }
+          ],
+          "comment_id": "cmtvchyjrgyhln6",
+          "company_id": "orvglfbb9yi5to",
+          "content": "[{\"text\": {\"text\": \"POBS1203-125455-相关任务评论\"}}]",
+          "created_at": "2026-12-03T03:55:08Z",
+          "entity_id": "task_vchyhsimkmdd",
+          "entity_type": "COMMENT_ENTITY_TYPE_TASK",
+          "is_deleted": false,
+          "is_placeholder": false,
+          "level": 1,
+          "link_urls": [],
+          "reactions": [],
+          "replies": [],
+          "source_type": 0,
+          "tenant_id": "T1120BFPA",
+          "updated_at": "2026-12-03T03:55:08Z"
+        }
+      ],
+      "page": 1,
+      "page_size": 100,
+      "total": 1
+    },
+    "message": "success"
+  }
+}

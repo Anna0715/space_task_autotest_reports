@@ -1,0 +1,34 @@
+{
+  "id": "b19f308d-abe4-4d36-99c0-b138d1591f76",
+  "at": "2026-12-04T12:31:59",
+  "role": "observer",
+  "method": "POST",
+  "host": "im",
+  "path": "/msg/newest_seq",
+  "request": {
+    "userID": "ouvux8il9lkk69"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "maxSeqs": {
+        "n_ouvux8il9lkk69_ouvux8il9lkk69": 8,
+        "sg_1211356330": 1,
+        "sg_2174015056": 1,
+        "sg_2373153637": 107,
+        "sg_2591493779": 107,
+        "sg_2964001950": 1,
+        "sg_3155268939": 1,
+        "sg_3484112775": 1,
+        "sg_3807707704": 6,
+        "sg_681119560": 1,
+        "sg_904236816": 1,
+        "sg_919786629": 1,
+        "si_BotSpaceAssistant_ouvux8il9lkk69": 3659
+      }
+    }
+  }
+}

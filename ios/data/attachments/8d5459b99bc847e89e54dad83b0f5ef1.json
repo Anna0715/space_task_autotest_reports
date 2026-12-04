@@ -1,0 +1,70 @@
+{
+  "id": "API-LST-SEARCH-017",
+  "type": "接口自动化",
+  "module": "普通任务完整标题搜索接口链路",
+  "name": "仅任务观察者的普通任务完整标题检索接口链路",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；anrou3仅为task_vcdpd6cgproo的任务观察者，非创建/执行/关注人或来源群成员；目标在默认全部列表可见。",
+  "account": "anrou3",
+  "dataset_ids": [
+    "FIXSET-ULST",
+    "task_vcdpd6cgproo"
+  ],
+  "steps": "真实调用普通任务基础列表并完整分页；本地按完整标题匹配目标ID；携带该ID真实调用tasks/query；无匹配标题与task_id IN [999]为空；清除ID筛选后默认列表仍返回。",
+  "expected": "基础列表包含完整标题及真实任务ID；完整标题唯一匹配task_vcdpd6cgproo；tasks/query按该ID返回唯一目标；无匹配时为空，清除筛选后目标仍可见。",
+  "status": "通过",
+  "actual": {
+    "task_id": "task_vcdpd6cgproo",
+    "full_title": "ULST1202-195349-普通主任务",
+    "pure_task_observer_roles": [
+      5
+    ],
+    "default_list_visible": true,
+    "basic_list_contains_full_title": true,
+    "matched_task_ids": [
+      "task_vcdpd6cgproo"
+    ],
+    "filtered_query_task_ids": [
+      "task_vcdpd6cgproo"
+    ],
+    "unmatched_query_total": 0,
+    "default_list_visible_after_clear": true,
+    "verification_method": "接口链路复测；标题在本地匹配基础列表，再真实请求task_id IN；客户端UI未重跑"
+  },
+  "executed_at": "2026-12-04T10:54:21+09:00",
+  "environment": "TEST",
+  "execution_space": "普通任务；不依附空间",
+  "current_state": "原UI搜索样本仅临时恢复任务观察者以执行接口链路，结束后已恢复原空观察者集合；接口结果与UI结果分开记录。",
+  "entry": "POST /api/oa/v1/collabbff/tasks/personal/general/basic/list → 本地完整标题匹配 → POST /api/oa/v1/collabbff/tasks/query",
+  "request_ids": [
+    "5a529c6d-9475-4256-a98b-cea1bae67e01",
+    "1b8f97bc-0a04-4764-b117-604d9cd0629f",
+    "afe57feb-ce75-48ca-a463-95395b2f479d",
+    "4e17f004-c2c8-4967-87ad-223b0f41bf4b",
+    "0320a369-1163-4c19-bf5a-009190070129"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "本条验证真实API基础数据和按ID查询，完整标题匹配在测试脚本本地完成；未执行客户端输入、缓存刷新、标题匹配实现或页面展示。对应UI-LST-017保留历史UI证据，UI本轮未验证。",
+  "lifecycle": "有效",
+  "source_notes": "来源：原观察者PRD及UI-LST-017完整标题搜索问题；用户2026-12-04要求重跑并补充“可以通过接口”。",
+  "project_names": [],
+  "task_names": [
+    "ULST1202-195349-普通主任务"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API数据与任务ID筛选规则",
+  "platform_origin": "explicit",
+  "platform_source": "用户2026-12-04允许接口复测",
+  "execution_platform": null,
+  "related_cases": [
+    {
+      "sheet_name": "项目任务新增观察者角色",
+      "type": "UI自动化",
+      "id": "UI-LST-017"
+    }
+  ],
+  "display_notes": "来源：原观察者PRD及UI-LST-017完整标题搜索问题；用户2026-12-04要求重跑并补充“可以通过接口”。\n本条验证真实API基础数据和按ID查询，完整标题匹配在测试脚本本地完成；未执行客户端输入、缓存刷新、标题匹配实现或页面展示。对应UI-LST-017保留历史UI证据，UI本轮未验证。\n适用端来源：用户2026-12-04允许接口复测；端=mac&ios；分类依据：客户端无关的API数据与任务ID筛选规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-04允许接口复测；端=mac&ios；分类依据：客户端无关的API数据与任务ID筛选规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "report_pending_platform": false
+}

@@ -1,0 +1,163 @@
+{
+  "id": "f4ccf994-e571-492f-a6a8-ead57e3af557",
+  "at": "2026-12-03T13:32:54",
+  "role": "subject",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/query",
+  "request": {
+    "query_scope": 5,
+    "tenant_id": "",
+    "company_id": "",
+    "space_id": "",
+    "project_id": "",
+    "chat_id": "",
+    "panel_scope": 0,
+    "userTenantInfos": [
+      {
+        "userId": "ouvux8iur1hlz2",
+        "tenantId": "T1120BFPA"
+      }
+    ],
+    "filterConditions": [],
+    "sortCondition": {},
+    "page": 24,
+    "page_size": 2
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "tasks": [
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1789460713000",
+          "create_time": "2026-09-15T08:25:13Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "matched_path_node_ids": [],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvfhdfgu550uw",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvgllrjy9w5yw",
+                "user_name": "CFO"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8joshfhsi",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j6qvzve7",
+                "user_name": "anrou12"
+              }
+            }
+          ],
+          "priority": 3,
+          "progress_child_count": 0,
+          "project_id": "pro_3504369423",
+          "project_name": "治理与安全整改 [AEFIX:QA-P-GOV-01:v1]",
+          "reminderTags": [],
+          "self_matched": false,
+          "source_type": 1,
+          "source_unit_name": "技术中心",
+          "space_id": "1737627372",
+          "start_time": null,
+          "status": 2,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vvh8monm0epv",
+          "task_tenant_id": "T1120BFPA",
+          "title": "群消息置顶体验优化与可用性收尾 [AEFIX:QA-T-PIN-01:v1]",
+          "updateTime": "1789608280000",
+          "update_time": "2026-09-17T01:24:40Z"
+        },
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1789460712000",
+          "create_time": "2026-09-15T08:25:12Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "matched_path_node_ids": [],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvfhdfgu550uw",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvgllrjy9w5yw",
+                "user_name": "CFO"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80uh8pkld",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80kegeez0",
+                "user_name": "anrou17"
+              }
+            }
+          ],
+          "priority": 2,
+          "progress_child_count": 0,
+          "project_id": "pro_3504369423",
+          "project_name": "治理与安全整改 [AEFIX:QA-P-GOV-01:v1]",
+          "reminderTags": [],
+          "self_matched": false,
+          "source_type": 1,
+          "source_unit_name": "技术中心",
+          "space_id": "1737627372",
+          "start_time": null,
+          "status": 2,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vvh8mz4vsosq",
+          "task_tenant_id": "T1120BFPA",
+          "title": "客户权限安全审计整改 [AEFIX:QA-T-SAFETY-01:v1]",
+          "updateTime": "1789469612000",
+          "update_time": "2026-09-15T10:53:32Z"
+        }
+      ],
+      "total": 58
+    },
+    "message": "success"
+  }
+}

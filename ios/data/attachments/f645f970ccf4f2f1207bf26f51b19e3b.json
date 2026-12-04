@@ -1,0 +1,72 @@
+{
+  "id": "58b7f622-9534-4293-88a6-c1d3a1365e44",
+  "at": "2026-12-03T19:04:31",
+  "role": "anrou3",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/comments/at-users",
+  "request": {
+    "tenant_id": "T1120BFPA",
+    "task_id": "task_vcj9luzkotfw"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "users": [
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvglipwh5wpi9",
+          "user_name": ""
+        },
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8j2ze0zkk",
+          "user_name": ""
+        },
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8ilajc38a",
+          "user_name": ""
+        },
+        {
+          "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX80z6rn7wh",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux80vw1hunq",
+          "user_name": "anrou16"
+        },
+        {
+          "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8JH43tmde",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8j5rzezjd",
+          "user_name": "anrou14"
+        },
+        {
+          "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8iur1hlz2",
+          "user_name": "anrou3"
+        },
+        {
+          "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8ius3zcz7",
+          "user_name": "anrou4"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

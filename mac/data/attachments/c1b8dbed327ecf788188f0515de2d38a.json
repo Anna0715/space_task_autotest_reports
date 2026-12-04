@@ -1,0 +1,63 @@
+{
+  "id": "b8aa5591-8f0f-483f-8277-648ce31edc64",
+  "at": "2026-12-02T18:07:30",
+  "role": "observer",
+  "method": "POST",
+  "host": "im",
+  "path": "/msg/pull_msg_by_seq",
+  "request": {
+    "userID": "ouvux8il9lkk69",
+    "seqRanges": [
+      {
+        "conversationID": "si_BotSpaceAssistant_ouvux8il9lkk69",
+        "begin": 3639,
+        "end": 3639,
+        "num": 1
+      }
+    ],
+    "order": 1
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "msgs": {
+        "si_BotSpaceAssistant_ouvux8il9lkk69": {
+          "Msgs": [
+            {
+              "sendID": "BotSpaceAssistant",
+              "recvID": "ouvux8il9lkk69",
+              "clientMsgID": "471f063356c25a0a26361d783bfe6614",
+              "serverMsgID": "2ada4acb71ef8fd2f7dd6c4d3dabc089",
+              "senderNickname": "任务空间助手",
+              "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+              "sessionType": 1,
+              "msgFrom": 200,
+              "contentType": 127,
+              "content": "<redacted>+l55yLIiwidmFsdWUiOjAsImp1bXBUbyI6ImloaXZlOi8vc3BhY2UvdGFzaz90eXBlPXNldE1hbmFnZXJcdTAwMjZwYXJhbWV0ZXJzPXtcInRlbmFudElkXCI6XCJUMTEyMEJGUEFcIixcInNwYWNlSWRcIjpcIjEyMTQ1Mjk1MDhcIixcInByb2plY3RJZFwiOlwicHJvXzEwNjk0NjA1NzVcIixcInByb2plY3ROYW1lXCI6XCJPQlMxMjAyLTE3MzczOC3op4Llr5/ogIXpobnnm65cIixcInRhc2tJZFwiOlwidGFza192Y2RvcWZwMXd3a29cIixcInVuaXRJZFwiOlwib3V2Z2xmYmJrdzh2aGxcIn0iLCJvcHRpb25zIjpb<redacted>/ogIXpobnnm65cIixcInRhc2tJZFwiOlwidGFza192Y2RvcWZwMXd3a29cIixcInVuaXRJZFwiOlwib3V2Z2xmYmJrdzh2aGxcIn0iLCJvcHRpb25zIjpb<redacted>/44K544Kv44Gu5ouF5b2T6ICF44Gr6L+95Yqg44GV44KM44G+44GX44GfIiwidGl0bGVDb2xvciI6IiIsInRpdGxlQmFja2dyb3VuZCI6ImJsdWUiLCJib2R5Ijpb<redacted>/jgrnjgq/vvJpPQlMxMjAyLTE3MzczOC1leGVjdXRvcl9jY19ub3RpZnlfZGVkdXAiLCJ2YWx1ZSI6MH0s<redacted>/ogIXpobnnm65cIixcInRhc2tJZFwiOlwidGFza192Y2RvcWZwMXd3a29cIixcInVuaXRJZFwiOlwib3V2Z2xmYmJrdzh2aGxcIn0iLCJvcHRpb25zIjpb<redacted>+a3u+WKoOS4uiDku7vliqHmiafooYzkuroiLCJ0aXRsZUNvbG9yIjoiIiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsImJvZHkiOlt7InR5cGUiOiJ0ZXh0IiwidGV4dCI6IuS7u+WKoe+8mk9CUzEyMDItMTczNzM4LWV4ZWN1dG9yX2NjX25vdGlmeV9kZWR1cCIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaTjeS9nOS6uu+8mnt7dXNlcjpvdXZ1eDhpaDdsd3V5eX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGloN2x3dXl5IiwidXNlck5hbWUiOiJhbnJvdTEifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaTjeS9nOaXtumXtO+8mnt7dGltZToxNzk2MjAyNDQ4NjEzfX0iLCJ2YWx1ZSI6MH0s<redacted>+iAhemhueebrlwiLFwidGFza0lkXCI6XCJ0YXNrX3ZjZG9xZnAxd3drb1wiLFwidW5pdElkXCI6XCJvdXZnbGZiYmt3OHZobFwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>==",
+              "seq": 3639,
+              "sendTime": 1796202448613,
+              "createTime": 1796202448613,
+              "options": {
+                "conversationUpdate": true,
+                "history": true,
+                "isNotNotification": true,
+                "isSendMsg": true,
+                "notPrivate": false,
+                "offlinePush": true,
+                "persistent": true,
+                "reactionFromCache": false,
+                "senderConversationUpdate": false,
+                "senderSync": true,
+                "unreadCount": true
+              },
+              "attachedInfo": "{\"isReadV2\":false}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

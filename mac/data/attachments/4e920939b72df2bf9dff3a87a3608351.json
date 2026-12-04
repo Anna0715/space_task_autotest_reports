@@ -1,0 +1,49 @@
+{
+  "id": "db3e01f9-f76b-421c-8f31-15760630fba9",
+  "at": "2026-12-03T20:59:43",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_project",
+  "request": {
+    "projectID": "pro_2023105822"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "projectInfo": {
+        "projectID": "pro_2023105822",
+        "spaceID": "2346768898",
+        "projectName": "PCF1203-142106-可见项目B-重复观察者",
+        "creatorUserID": "ouvglipwh5wpi9",
+        "groupID": "2023105822",
+        "createTime": 1796275269322,
+        "updateTime": 1796299182437,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to",
+        "projectTenantID": "T1120BFPA",
+        "ccUserIDs": [
+          "ouvux8iur1hlz2",
+          "ouvux8il9lkk69"
+        ],
+        "ccUsers": [
+          {
+            "userID": "ouvux8iur1hlz2",
+            "nickname": "anrou3",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+            "status": 3
+          },
+          {
+            "userID": "ouvux8il9lkk69",
+            "nickname": "anrou2",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+            "status": 3
+          }
+        ]
+      }
+    }
+  }
+}

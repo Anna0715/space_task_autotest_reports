@@ -1,0 +1,73 @@
+{
+  "id": "API-LST-018",
+  "type": "接口自动化",
+  "module": "仅观察者的列表可见性",
+  "name": "普通基础任务列表包含仅观察者任务",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；anrou3仅为两个普通任务的任务观察者(role=5)，不是创建人、执行人或关注人，非来源群成员；创建人、主体及任务成员均回读核验。",
+  "account": "anrou3",
+  "dataset_ids": [
+    "FIXSET-OLST",
+    "task_vcdosk14bzgi",
+    "task_vcdot0rhjsvc"
+  ],
+  "steps": "登录anrou3；核验纯观察者和默认列表可见；完整分页POST /tasks/personal/general/basic/list（page/pageSize），比较普通任务、群任务ID是否均返回。",
+  "expected": "basic/list也应返回可见观察者任务",
+  "status": "通过",
+  "actual": {
+    "returned": {
+      "personal_root": true,
+      "group_root": true
+    },
+    "basic_total": 6,
+    "basic_pages": 1,
+    "pure_task_observer_verified": true
+  },
+  "executed_at": "2026-12-04T10:52:28+09:00",
+  "environment": "TEST",
+  "execution_space": "普通任务或评论；不直接依附空间",
+  "current_state": "普通任务与群任务的原有观察者身份保留；本次仅为搜索样本临时增加观察者，结束已恢复；无关注变更。",
+  "entry": "POST /api/oa/v1/collabbff/tasks/personal/general/basic/list",
+  "request_ids": [
+    "dfef8e13-6431-4b9a-86a1-e9a39abb06fe",
+    "ad6788f0-d150-4a7d-a4bd-dfcfcfe19f8c",
+    "5edf7127-3d36-4f76-bd01-a597e23905b7",
+    "9e05a928-be6d-41f7-b1d9-bf1ab3ef9ca4",
+    "73d3b8c3-8c3b-4f90-9984-0f9757a5f0b0",
+    "37cdba9c-2c60-4a6b-a5ac-247a4812a4ce"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n来源：用户2026-12-04要求两条重跑，并允许通过接口执行。本次真实接口复测通过，旧失败保存在last_verdict_before_20261204和本轮before-registry.json。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]\n原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n来源：用户2026-12-04要求两条重跑，并允许通过接口执行。本次真实接口复测通过，旧失败保存在last_verdict_before_20261204和本轮before-registry.json。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [],
+  "task_names": [
+    "OLST1202-195227-personal_root",
+    "OLST1202-195227-group_root"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "last_verdict_before_20261204": {
+    "status": "失败",
+    "actual": "列表可见性不符 {\"personal_root\": false, \"group_root\": false}",
+    "executed_at": "2026-12-02T19:52:51+09:00",
+    "request_ids": [
+      "98f06f71-58b8-4624-add5-bf041301f2df"
+    ],
+    "evidence": [
+      "[本地证据]"
+    ],
+    "scripts": [
+      "[本地证据]"
+    ],
+    "precondition": "TEST/自动化测试公司；anrou3授权前看不到；非创建/执行/关注/空间或项目成员，仅新增任务role=5。",
+    "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件"
+  },
+  "report_pending_platform": false
+}

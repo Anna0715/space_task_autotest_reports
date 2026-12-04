@@ -1,0 +1,50 @@
+{
+  "id": "17d18ac4-48fb-44a8-ad27-7d3e323ea89e",
+  "at": "2026-12-04T12:49:57",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_project_member_list",
+  "request": {
+    "groupID": "2736789712",
+    "page": 1,
+    "pageSize": 100
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "total": 2,
+      "members": [
+        {
+          "groupID": "2736789712",
+          "userID": "ouvux8ih7lwuyy",
+          "roleLevel": 100,
+          "joinTime": 1796201388009,
+          "nickname": "anrou1",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+          "joinSource": 2,
+          "operatorUserID": "ouvux8ih7lwuyy",
+          "inviterUserID": "ouvux8ih7lwuyy",
+          "userTenantID": "T1120BFPA",
+          "userCompanyID": "orvglfbb9yi5to"
+        },
+        {
+          "groupID": "2736789712",
+          "userID": "ouvux8ius3zcz7",
+          "roleLevel": 20,
+          "joinTime": 1796201388009,
+          "nickname": "anrou4",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+          "joinSource": 2,
+          "operatorUserID": "ouvux8ih7lwuyy",
+          "inviterUserID": "ouvux8ih7lwuyy",
+          "userTenantID": "T1120BFPA",
+          "userCompanyID": "orvglfbb9yi5to"
+        }
+      ]
+    }
+  }
+}

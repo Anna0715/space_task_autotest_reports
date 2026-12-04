@@ -1,0 +1,22 @@
+{
+  "id": "cf3c786a-fe69-460e-a403-94d6b0747eb4",
+  "at": "2026-12-02T17:42:20",
+  "role": "outsider",
+  "method": "POST",
+  "host": "im",
+  "path": "/operation/get_operation_logs",
+  "request": {
+    "page": 0,
+    "pageSize": 100,
+    "entityType": "task",
+    "entityId": "task_vcdgv5z8hjzn",
+    "tenantId": "T1120BFPA",
+    "companyId": "orvglfbb9yi5to"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 1002,
+    "errMsg": "NoPermissionError",
+    "errDlt": "没有operation log 权限"
+  }
+}

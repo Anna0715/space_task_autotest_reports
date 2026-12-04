@@ -1,0 +1,41 @@
+{
+  "id": "9b5d5ef2-4acd-429e-9fc5-0f470ef17413",
+  "at": "2026-12-03T20:59:33",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_all_project_ccs",
+  "request": {
+    "filterConditions": [
+      {
+        "filterName": "project",
+        "condition": "IN",
+        "values": [
+          "pro_280470346"
+        ]
+      }
+    ],
+    "isFollow": false,
+    "projectName": ""
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "items": [
+        {
+          "userID": "ouvux8ilajc38a",
+          "nickname": "anrou6",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8Inzmppfm",
+          "createTime": 1788780886,
+          "status": 3,
+          "userTenantID": "T1120BFPA",
+          "userCompanyID": "orvglfbb9yi5to",
+          "ex": "{\"company_name\":\"\"}"
+        }
+      ]
+    }
+  }
+}

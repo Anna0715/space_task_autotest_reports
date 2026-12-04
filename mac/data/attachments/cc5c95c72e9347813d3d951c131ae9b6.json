@@ -1,0 +1,42 @@
+{
+  "id": "38d520fb-988b-44e9-910d-9b61f4131385",
+  "at": "2026-12-03T13:03:12",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_project",
+  "request": {
+    "projectID": "pro_2351658737"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "projectInfo": {
+        "projectID": "pro_2351658737",
+        "spaceID": "2346768898",
+        "projectName": "POBS1203-125455-项目观察者相关任务",
+        "creatorUserID": "ouvglipwh5wpi9",
+        "groupID": "2351658737",
+        "createTime": 1796270095654,
+        "updateTime": 1796270108445,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to",
+        "projectTenantID": "T1120BFPA",
+        "ccUserIDs": [
+          "ouvux8iur1hlz2"
+        ],
+        "ccUsers": [
+          {
+            "userID": "ouvux8iur1hlz2",
+            "nickname": "anrou3",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+            "status": 3
+          }
+        ]
+      }
+    }
+  }
+}

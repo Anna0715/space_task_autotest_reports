@@ -1,0 +1,51 @@
+{
+  "id": "a21a3fe2-0e2c-4279-a924-7737432c1541",
+  "at": "2026-12-03T13:03:14",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_project_member_list",
+  "request": {
+    "groupID": "2517207075",
+    "page": 1,
+    "pageSize": 100
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "total": 2,
+      "members": [
+        {
+          "groupID": "2517207075",
+          "userID": "ouvglipwh5wpi9",
+          "roleLevel": 100,
+          "joinTime": 1796270096229,
+          "nickname": "Auto_Hod",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+          "joinSource": 2,
+          "operatorUserID": "ouvglipwh5wpi9",
+          "inviterUserID": "ouvglipwh5wpi9",
+          "userTenantID": "T1120BFPA",
+          "userCompanyID": "orvglfbb9yi5to"
+        },
+        {
+          "groupID": "2517207075",
+          "userID": "ouvglith8aaa0g",
+          "roleLevel": 20,
+          "joinTime": 1796270096229,
+          "nickname": "自动化_Anna2",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VJYNxLjimsaq",
+          "joinSource": 2,
+          "operatorUserID": "ouvglipwh5wpi9",
+          "inviterUserID": "ouvglipwh5wpi9",
+          "userTenantID": "T1120BFPA",
+          "userCompanyID": "orvglfbb9yi5to",
+          "nicknamePinyin": "zdh zidonghua"
+        }
+      ]
+    }
+  }
+}

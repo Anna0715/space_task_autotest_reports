@@ -1,0 +1,163 @@
+{
+  "id": "a3935731-c582-4a68-a040-30b33b8eb9cd",
+  "at": "2026-12-03T13:32:54",
+  "role": "subject",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/query",
+  "request": {
+    "query_scope": 5,
+    "tenant_id": "",
+    "company_id": "",
+    "space_id": "",
+    "project_id": "",
+    "chat_id": "",
+    "panel_scope": 0,
+    "userTenantInfos": [
+      {
+        "userId": "ouvux8iur1hlz2",
+        "tenantId": "T1120BFPA"
+      }
+    ],
+    "filterConditions": [],
+    "sortCondition": {},
+    "page": 25,
+    "page_size": 2
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "tasks": [
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1789460711000",
+          "create_time": "2026-09-15T08:25:11Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "matched_path_node_ids": [],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvfhdfgu550uw",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvgllrjy9w5yw",
+                "user_name": "CFO"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j5xigezk",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iurzskq0",
+                "user_name": "anrou7"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_3155268939",
+          "project_name": "Alpha 客户门户 [AEFIX:P-A-ALPHA:v1]",
+          "reminderTags": [],
+          "self_matched": false,
+          "source_type": 1,
+          "source_unit_name": "技术中心",
+          "space_id": "1737627372",
+          "start_time": null,
+          "status": 2,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vvh8mkykuuzs",
+          "task_tenant_id": "T1120BFPA",
+          "title": "新鲜度校验任务 [AEFIX:T-A-FRESH-01:v1]",
+          "updateTime": "1789460711000",
+          "update_time": "2026-09-15T08:25:11Z"
+        },
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1789460710000",
+          "create_time": "2026-09-15T08:25:10Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "matched_path_node_ids": [],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvfhdfgu550uw",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvgllrjy9w5yw",
+                "user_name": "CFO"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80vmtksit",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80krpgwpq",
+                "user_name": "anrou20"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_1772166087",
+          "project_name": "Nova [AEFIX:P-A-NOVA-02:v1]",
+          "reminderTags": [],
+          "self_matched": false,
+          "source_type": 1,
+          "source_unit_name": "技术中心",
+          "space_id": "1737627372",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vvh8m624ntor",
+          "task_tenant_id": "T1120BFPA",
+          "title": "渠道方案 [AEFIX:T-A-009:v1]",
+          "updateTime": "1789460710000",
+          "update_time": "2026-09-15T08:25:10Z"
+        }
+      ],
+      "total": 58
+    },
+    "message": "success"
+  }
+}

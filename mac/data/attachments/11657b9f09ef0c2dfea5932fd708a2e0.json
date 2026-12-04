@@ -1,0 +1,43 @@
+{
+  "id": "PCMT-002",
+  "type": "接口自动化",
+  "module": "评论权限",
+  "name": "项目观察者不能删他人评论",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；独立OBS1202数据；账号与版本见数据页",
+  "account": "anrou1、anrou2",
+  "dataset_ids": [
+    "FIXSET-OBS",
+    "pro_2736789712"
+  ],
+  "steps": "项目观察者不能删他人评论",
+  "expected": "拒绝删除",
+  "status": "通过",
+  "actual": "{\"http\":200,\"code\":7,\"message\":\"[2001022] 只能删除自己的评论\"}",
+  "executed_at": "2026-12-02T17:56:30+09:00",
+  "environment": "TEST",
+  "execution_space": "公司空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "POST /api/oa/v1/collabbff/projects/pro_2736789712/comments\nDELETE /api/oa/v1/collabbff/comments/cmtvcdlexbejtov?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+  "request_ids": [
+    "433ea3a3-0296-4d4b-aafe-ee2d1c20bac1",
+    "45f242a1-0852-4ab8-abe6-55c8b9f329b7"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]\n原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "OBS1202-173738-新建带观察者"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "report_pending_platform": false
+}

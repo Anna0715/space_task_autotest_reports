@@ -1,0 +1,56 @@
+{
+  "id": "API-SUB-LST-003",
+  "type": "接口自动化",
+  "module": "仅子任务观察者返回列表",
+  "name": "仅二级子任务观察者：全部列表直接返回该子任务行",
+  "priority": "P0",
+  "precondition": "真实TEST；anrou3非创建人/执行人/关注人/项目成员/项目观察者；本批次授权前列表不可见；仅指定子任务role=5。",
+  "account": "anrou3",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-SLST",
+    "pro_593220346",
+    "task_vcdscdbamfnr",
+    "task_vcdscppwjjcb",
+    "task_vcdscykspecg",
+    "task_vcdsd8irsz7o",
+    "task_vcdsdadhtlmx",
+    "task_vcdsdi9ecxll"
+  ],
+  "steps": "仅二级子任务观察者：全部列表直接返回该子任务行",
+  "expected": "返回level=2子任务；不返回无权读取的父任务和兄弟",
+  "status": "通过",
+  "actual": "{\"visible\":{\"child\":true,\"root\":false,\"sibling\":false,\"middle\":false,\"grandchild\":false,\"grand_sibling\":false},\"top_rows\":[{\"task_id\":\"task_vcdscppwjjcb\",\"title\":\"SLST1202-200545-child\",\"level\":2,\"parent_task_id\":\"task_vcdscdbamfnr\"}],\"total\":49,\"request_ids\":[\"e5d37052-5872-4c51-9334-ff5162d1b35c\"]}",
+  "executed_at": "2026-12-02T20:05:53+09:00",
+  "environment": "TEST",
+  "execution_space": "公司空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "POST /api/oa/v1/collabbff/tasks/query",
+  "request_ids": [
+    "e5d37052-5872-4c51-9334-ff5162d1b35c"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]\n原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "OLST1202-195227-仅任务观察者列表"
+  ],
+  "task_names": [
+    "SLST1202-200545-root",
+    "SLST1202-200545-child",
+    "SLST1202-200545-sibling",
+    "SLST1202-200545-middle",
+    "SLST1202-200545-grand_sibling",
+    "SLST1202-200545-grandchild"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "report_pending_platform": false
+}

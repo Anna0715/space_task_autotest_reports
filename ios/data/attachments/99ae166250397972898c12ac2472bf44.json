@@ -1,0 +1,45 @@
+{
+  "id": "a513658b-aa22-4158-bce1-b51ed6dfe0cc",
+  "at": "2026-12-03T19:04:57",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_project",
+  "request": {
+    "projectID": "pro_4078899105"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "projectInfo": {
+        "projectID": "pro_4078899105",
+        "spaceID": "2346768898",
+        "projectName": "OAT1203-174606-dual",
+        "creatorUserID": "ouvglipwh5wpi9",
+        "managerUserIDs": [
+          "ouvux8ilajc38a"
+        ],
+        "groupID": "4078899105",
+        "createTime": 1796287576121,
+        "updateTime": 1796292297145,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to",
+        "projectTenantID": "T1120BFPA",
+        "ccUserIDs": [
+          "ouvux8il9lkk69"
+        ],
+        "ccUsers": [
+          {
+            "userID": "ouvux8il9lkk69",
+            "nickname": "anrou2",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+            "status": 3
+          }
+        ]
+      }
+    }
+  }
+}

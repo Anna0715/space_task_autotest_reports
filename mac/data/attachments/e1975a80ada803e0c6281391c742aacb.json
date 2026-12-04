@@ -1,0 +1,59 @@
+{
+  "id": "API-DEPT-LST-013",
+  "type": "接口自动化",
+  "module": "真实部门空间观察者列表",
+  "name": "部门空间：仅三级子任务为本人观察者",
+  "priority": "P0",
+  "precondition": "TEST；spaceType=2，ownerID为真实部门ouvglihnpuc2it；已回读空间和部门属性；anrou3非空间/项目成员，仅指定任务观察者。",
+  "account": "anrou3（观察者）/Auto_Hod（部门空间创建人）",
+  "dataset_ids": [
+    "2346768898",
+    "FIXSET-DOBS",
+    "pro_552437128",
+    "task_vce3wjymogst",
+    "task_vce3wuw1tbie",
+    "task_vce3x3h6ai7g",
+    "task_vce3xdb4gq1x",
+    "task_vce3xnckuajm"
+  ],
+  "steps": "部门空间：仅三级子任务为本人观察者",
+  "expected": "三级target仅role=5，两级祖先及兄弟无本人角色",
+  "status": "通过",
+  "actual": "{\"ancestor\":[],\"middle\":[],\"deep_target\":[5],\"deep_descendant\":[],\"deep_sibling\":[]}",
+  "executed_at": "2026-12-02T20:51:00+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "current_state": "以数据集最后核验状态为准",
+  "entry": "PATCH /api/oa/v1/collabbff/tasks/task_vce3x3h6ai7g\nGET /api/oa/v1/collabbff/tasks/task_vce3wjymogst?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\nGET /api/oa/v1/collabbff/tasks/task_vce3wuw1tbie?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\nGET /api/oa/v1/collabbff/tasks/task_vce3x3h6ai7g?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\nGET /api/oa/v1/collabbff/tasks/task_vce3xdb4gq1x?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\nGET /api/oa/v1/collabbff/tasks/task_vce3xnckuajm?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+  "request_ids": [
+    "9fa07cbe-be3a-4068-8c2f-95bc4ed23e5c",
+    "c8932cb3-45d9-407e-b719-9b029b158094",
+    "dffd126b-2bc1-4454-8f96-c771f10823a2",
+    "d480f99c-de99-4590-ba36-b026f814dd7f",
+    "ef07322d-1078-4214-a830-6d743f8e0963",
+    "28712897-51b3-4b26-8caa-35884adcd4a2"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "DOBS1202-205038-部门观察者列表"
+  ],
+  "task_names": [
+    "DOBS1202-205038-ancestor",
+    "DOBS1202-205038-middle",
+    "DOBS1202-205038-deep_target",
+    "DOBS1202-205038-deep_descendant",
+    "DOBS1202-205038-deep_sibling"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "report_pending_platform": false
+}

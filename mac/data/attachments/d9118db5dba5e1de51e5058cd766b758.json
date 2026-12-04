@@ -1,0 +1,2142 @@
+[
+  {
+    "id": "1b8cbfb7-c171-42e4-93db-0c9e5621187d",
+    "at": "2026-12-04T12:58:34",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796356710916,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "a090892f-ac52-460c-8f87-8f30f54accb9",
+    "at": "2026-12-04T12:58:34",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "226651e5-3bcb-48a7-9030-e13ad09e11c0",
+    "at": "2026-12-04T12:58:35",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796356710916,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "0d005eab-4d30-4657-ad65-8e76088f2891",
+    "at": "2026-12-04T12:58:35",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "991af32b-aa9c-48db-9322-2727c500f79b",
+    "at": "2026-12-04T12:58:36",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/projects/pro_2736789712/comments",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "project_id": "pro_2736789712",
+      "blocks": [
+        {
+          "text": {
+            "text": "NOBS1204-125624-NTF-024-client-OK"
+          }
+        }
+      ],
+      "content": "NOBS1204-125624-NTF-024-client-OK"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "comment": {
+          "author": {
+            "company_id": "orvglfbb9yi5to",
+            "reg_user_id": "ruvux8ihxd0cz6",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ih7lwuyy",
+            "user_name": ""
+          },
+          "blocks": [
+            {
+              "text": {
+                "text": "NOBS1204-125624-NTF-024-client-OK"
+              }
+            }
+          ],
+          "comment_id": "cmtvcnpiiscno5n",
+          "company_id": "orvglfbb9yi5to",
+          "content": "NOBS1204-125624-NTF-024-client-OK",
+          "created_at": "2026-12-04T03:58:36.220Z",
+          "entity_id": "pro_2736789712",
+          "entity_type": "COMMENT_ENTITY_TYPE_PROJECT",
+          "is_deleted": false,
+          "is_placeholder": false,
+          "level": 1,
+          "link_urls": [],
+          "reactions": [],
+          "replies": [],
+          "source_type": 0,
+          "tenant_id": "T1120BFPA",
+          "updated_at": "2026-12-04T03:58:36.220Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "6bfce376-c557-48c3-92e7-920e07a37a39",
+    "at": "2026-12-04T12:58:39",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "6e218abd-c84b-41b3-a4df-4b00cf983d48",
+    "at": "2026-12-04T12:58:40",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2523
+        }
+      }
+    }
+  },
+  {
+    "id": "8b674bfc-b8e8-4c6f-a3fd-1c39ea5f31f4",
+    "at": "2026-12-04T12:58:40",
+    "role": "observer",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/comments/reactions",
+    "request": {
+      "comment_id": "cmtvcnpiiscno5n",
+      "emoji": "[OK]"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "entity_id": "",
+        "entity_type": "",
+        "is_added": true,
+        "reaction": {
+          "count": 1,
+          "emoji": "[OK]",
+          "users": [
+            {
+              "company_id": "orvglfbb9yi5to",
+              "tenant_id": "T1120BFPA",
+              "user_id": "ouvux8il9lkk69",
+              "user_name": "anrou2"
+            }
+          ]
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "b56288ea-e196-433e-a663-815a8f8a211f",
+    "at": "2026-12-04T12:58:41",
+    "role": "observer",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/projects/pro_2736789712/comments?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to&page=1&page_size=100&anchor_comment_id=cmtvcnpiiscno5n",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "anchor_found": true,
+        "anchor_root_comment_id": "cmtvcnpiiscno5n",
+        "comments": [
+          {
+            "author": {
+              "company_id": "orvglfbb9yi5to",
+              "reg_user_id": "ruvux8ihxd0cz6",
+              "tenant_id": "T1120BFPA",
+              "user_id": "ouvux8ih7lwuyy",
+              "user_name": "anrou1"
+            },
+            "blocks": [
+              {
+                "text": {
+                  "text": "NOBS1204-125624-NTF-024-client-OK"
+                }
+              }
+            ],
+            "comment_id": "cmtvcnpiiscno5n",
+            "company_id": "orvglfbb9yi5to",
+            "content": "NOBS1204-125624-NTF-024-client-OK",
+            "created_at": "2026-12-04T03:58:36Z",
+            "entity_id": "pro_2736789712",
+            "entity_type": "COMMENT_ENTITY_TYPE_PROJECT",
+            "is_deleted": false,
+            "is_placeholder": false,
+            "level": 1,
+            "link_urls": [],
+            "reactions": [
+              {
+                "count": 1,
+                "emoji": "[OK]",
+                "users": [
+                  {
+                    "company_id": "orvglfbb9yi5to",
+                    "tenant_id": "T1120BFPA",
+                    "user_id": "ouvux8il9lkk69",
+                    "user_name": "anrou2"
+                  }
+                ]
+              }
+            ],
+            "replies": [],
+            "source_type": 0,
+            "tenant_id": "T1120BFPA",
+            "updated_at": "2026-12-04T03:58:36Z"
+          },
+          {
+            "author": {
+              "company_id": "orvglfbb9yi5to",
+              "reg_user_id": "ruvux8ihxd0cz6",
+              "tenant_id": "T1120BFPA",
+              "user_id": "ouvux8ih7lwuyy",
+              "user_name": "anrou1"
+            },
+            "blocks": [
+              {
+                "text": {
+                  "text": "不能被观察者删除的创建人评论"
+                }
+              }
+            ],
+            "comment_id": "cmtvcdlexbejtov",
+            "company_id": "orvglfbb9yi5to",
+            "content": "[{\"text\": {\"text\": \"不能被观察者删除的创建人评论\"}}]",
+            "created_at": "2026-12-02T08:56:30Z",
+            "entity_id": "pro_2736789712",
+            "entity_type": "COMMENT_ENTITY_TYPE_PROJECT",
+            "is_deleted": false,
+            "is_placeholder": false,
+            "level": 1,
+            "link_urls": [],
+            "reactions": [],
+            "replies": [],
+            "source_type": 0,
+            "tenant_id": "T1120BFPA",
+            "updated_at": "2026-12-02T08:56:30Z"
+          },
+          {
+            "author": {
+              "company_id": "orvglfbb9yi5to",
+              "reg_user_id": "ruvux8ihxd0cz6",
+              "tenant_id": "T1120BFPA",
+              "user_id": "ouvux8ih7lwuyy",
+              "user_name": "anrou1"
+            },
+            "blocks": [
+              {
+                "text": {
+                  "text": "项目观察者通知验证评论"
+                }
+              }
+            ],
+            "comment_id": "cmtvcdlcujpauoo",
+            "company_id": "orvglfbb9yi5to",
+            "content": "[{\"text\": {\"text\": \"项目观察者通知验证评论\"}}]",
+            "created_at": "2026-12-02T08:56:22Z",
+            "entity_id": "pro_2736789712",
+            "entity_type": "COMMENT_ENTITY_TYPE_PROJECT",
+            "is_deleted": false,
+            "is_placeholder": false,
+            "level": 1,
+            "link_urls": [],
+            "reactions": [
+              {
+                "count": 1,
+                "emoji": "[OK]",
+                "users": [
+                  {
+                    "company_id": "orvglfbb9yi5to",
+                    "tenant_id": "T1120BFPA",
+                    "user_id": "ouvux8ih7lwuyy",
+                    "user_name": "anrou1"
+                  }
+                ]
+              }
+            ],
+            "replies": [],
+            "source_type": 0,
+            "tenant_id": "T1120BFPA",
+            "updated_at": "2026-12-02T08:56:22Z"
+          }
+        ],
+        "page": 1,
+        "page_size": 100,
+        "total": 3
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "cd998cce-a46c-4670-8d6d-496fae62f732",
+    "at": "2026-12-04T12:58:41",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "169f0d36-22af-4743-8933-d57767d5796b",
+    "at": "2026-12-04T12:58:41",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "260f00f1-46c5-4093-8d4d-62a2b4a84e0d",
+    "at": "2026-12-04T12:58:42",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "5f5d86da-cf20-4709-bbf7-509b5859db26",
+    "at": "2026-12-04T12:58:47",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "9326d086-90e4-43ee-8fec-97d0ce89d1a6",
+    "at": "2026-12-04T12:58:47",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "63ac4213-06ed-47fc-b43b-2fa788df4641",
+    "at": "2026-12-04T12:58:48",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "a3910c56-6781-4a9a-9e30-2bb7d7fcaff3",
+    "at": "2026-12-04T12:58:53",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "a9f02ee6-cb6f-40d9-8cbc-b9c9eb27523d",
+    "at": "2026-12-04T12:58:53",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "f47f4f9b-6376-42fd-a261-6d4a3607afe7",
+    "at": "2026-12-04T12:58:54",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "6e06f407-33fa-4130-b2c5-c9c966360d99",
+    "at": "2026-12-04T12:58:59",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "05f7b438-ef1c-48f5-8753-0e00af652bcf",
+    "at": "2026-12-04T12:59:00",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "2c656262-0a74-4eea-85ca-9c4dc6bbf334",
+    "at": "2026-12-04T12:59:00",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "f027819e-d2fa-4bb8-b69a-53a10c0c46ab",
+    "at": "2026-12-04T12:59:05",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "c49d93f4-5860-455c-af64-dae0f7133418",
+    "at": "2026-12-04T12:59:06",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "fb392240-fa6b-4a1c-9131-d01668c2cbd2",
+    "at": "2026-12-04T12:59:06",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "a04df4e9-84c3-45cd-8f1e-546a7f56a705",
+    "at": "2026-12-04T12:59:11",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "fba44c74-4f2e-48d8-871c-38036bcccdba",
+    "at": "2026-12-04T12:59:12",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "54466c2c-ea78-466b-8398-cd90d6753475",
+    "at": "2026-12-04T12:59:12",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "578d001a-b423-4790-b70d-422e37ea82d4",
+    "at": "2026-12-04T12:59:18",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "6e3ec396-21aa-4504-bf87-b17358b8df17",
+    "at": "2026-12-04T12:59:18",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "9bdd17be-ef8d-481d-987b-8f9e2de96748",
+    "at": "2026-12-04T12:59:18",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "d087c3f3-a4a4-4600-838e-e941f05961a2",
+    "at": "2026-12-04T12:59:24",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "a536b7c5-8320-4c48-9f08-4b23fedbeef8",
+    "at": "2026-12-04T12:59:24",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "8b90d89c-c4e6-4be2-ba91-5b1ed1716fd0",
+    "at": "2026-12-04T12:59:25",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "92f4a3cb-3bb4-4dc7-9b8f-6ff1e25792b4",
+    "at": "2026-12-04T12:59:26",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 11,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2736789712": 1,
+          "sg_2964001950": 1,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_681119560": 1,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3668
+        }
+      }
+    }
+  },
+  {
+    "id": "9c0987cd-0acc-4371-9c27-d687374eb875",
+    "at": "2026-12-04T12:59:26",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "sg_1359778695": 1,
+          "sg_1545594753": 1,
+          "sg_2066760372": 1,
+          "sg_2166350633": 1,
+          "sg_2174015056": 1,
+          "sg_2294709262": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_2604909453": 1,
+          "sg_2736789712": 1,
+          "sg_280470346": 2,
+          "sg_2964001950": 1,
+          "sg_3348138702": 1,
+          "sg_3504369423": 1,
+          "sg_3937284032": 1,
+          "sg_681119560": 1,
+          "sg_756579732": 1,
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+        }
+      }
+    }
+  },
+  {
+    "id": "6ba2db7b-8ccb-42b1-8652-bf0d93b3d220",
+    "at": "2026-12-04T12:59:27",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/pull_msg_by_seq",
+    "request": {
+      "userID": "ouvux8ih7lwuyy",
+      "seqRanges": [
+        {
+          "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+          "begin": 2524,
+          "end": 2524,
+          "num": 1
+        }
+      ],
+      "order": 1
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "msgs": {
+          "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+            "Msgs": [
+              {
+                "sendID": "BotSpaceAssistant",
+                "recvID": "ouvux8ih7lwuyy",
+                "clientMsgID": "d6f5bc19447c19c8683cb1b579c367b5",
+                "serverMsgID": "1cd6995a4574f9fe7b9fa7c460f7bec0",
+                "senderNickname": "任务空间助手",
+                "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                "sessionType": 1,
+                "msgFrom": 200,
+                "contentType": 127,
+                "content": "<redacted>+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665Lq677yae3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi6K+E6K665pe26Ze077yae3t0aW1lOjE3OTYzNTY3MjA3MzV9fSIsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiLmn6XnnIsiLCJ2YWx1ZSI6MH1dfV0sImV4dHJhIjp7ImVuLVVTIjp7InRpdGxlIjoiYW5yb3UyIHJlYWN0ZWQgdG8gYSBwcm9qZWN0IGNvbW1lbnQgd2l0aCBhbiBlbW9qaSIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkNvbW1lbnRlZCBieToge3t1c2VyOm91dnV4OGlsOWxrazY5fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aWw5bGtrNjkiLCJ1c2VyTmFtZSI6ImFucm91MiJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiQ29tbWVudCB0aW1lOiB7e3RpbWU6MTc5NjM1NjcyMDczNX19IiwidmFsdWUiOjB9LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoiVmlldyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1wcm9qZWN0Q29tbWVudFx1MDAyNnBhcmFtZXRlcnM9e1widGVuYW50SWRcIjpcIlQxMTIwQkZQQVwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwicHJvamVjdElkXCI6XCJwcm9fMjczNjc4OTcxMlwiLFwicHJvamVjdE5hbWVcIjpcIk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhVwiLFwidGFza0lkXCI6XCJcIixcInVuaXRJZFwiOlwiXCIsXCJzcGFjZUJvdFR5cGVcIjpcInByb2plY3RcIixcImNvbW1lbnRJZFwiOlwiY210dmNucGlpc2NubzVuXCJ9Iiwib3B0aW9ucyI6W3sibGFiZWwiOiJWaWV3IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiJSZXZpZXcgbm93IiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJzdHlsZVZlcnNpb24iOjB9fSwiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X2NvbW1lbnRfcmVhY3QiLCJqYS1KUCI6<redacted>+ODreOCuOOCp+OCr+ODiOOBruOCs+ODoeODs+ODiOOBq+e1teaWh+Wtl+OBp+ODquOCouOCr+OCt+ODp+ODs+OBl+OBvuOBl+OBnyIsInRpdGxlQ29sb3IiOiIiLCJ0aXRsZUJhY2tncm91bmQiOiJibHVlIiwiYm9keSI6W3sidHlwZSI6InF1b3RlVGV4dCIsInRleHQiOiJOT0JTMTIwNC0xMjU2MjQtTlRGLTAyNC1jbGllbnQtT0siLCJ2YWx1ZSI6MH0s<redacted>+ODreOCuOOCp+OCr+ODiO+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+iAhe+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuOCs+ODoeODs+ODiOaKleeov+aXpeaZgu+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi6KGo56S6IiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLnlLPoq4vjgpLnorroqo0iLCJleHRyYSI6<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuS6uu+8mnt7dXNlcjpvdXZ1eDhpbDlsa2s2OX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGlsOWxrazY5IiwidXNlck5hbWUiOiJhbnJvdTIifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuivhOiuuuaXtumXtO+8mnt7dGltZToxNzk2MzU2NzIwNzM1fX0iLCJ2YWx1ZSI6MH0s<redacted>/ogIVcIixcInRhc2tJZFwiOlwiXCIsXCJ1bml0SWRcIjpcIlwiLFwic3BhY2VCb3RUeXBlXCI6XCJwcm9qZWN0XCIsXCJjb21tZW50SWRcIjpcImNtdHZjbnBpaXNjbm81blwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+E6K66IiwidGl0bGVCYWNrZ3JvdW5kIjoiYmx1ZSIsInRpdGxlQ29sb3IiOiIifQ==",
+                "seq": 2524,
+                "sendTime": 1796356720735,
+                "createTime": 1796356720735,
+                "options": {
+                  "conversationUpdate": true,
+                  "history": true,
+                  "isNotNotification": true,
+                  "isSendMsg": true,
+                  "notPrivate": false,
+                  "offlinePush": true,
+                  "persistent": true,
+                  "reactionFromCache": false,
+                  "senderConversationUpdate": false,
+                  "senderSync": true,
+                  "unreadCount": true
+                },
+                "attachedInfo": "{\"isReadV2\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "e7f6f8f2-3d8a-4ba7-b669-f5c07b5e1b7b",
+    "at": "2026-12-04T12:59:27",
+    "role": "creator",
+    "method": "DELETE",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/comments/cmtvcnpiiscno5n?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {},
+      "message": "success"
+    }
+  },
+  {
+    "id": "f3c8a72f-bd89-4146-af0c-eb36b99fd307",
+    "at": "2026-12-04T12:59:28",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796356767528,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "754d4738-7022-4fae-9378-039554f5de93",
+    "at": "2026-12-04T12:59:28",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9453c086-d3fb-4e0b-b1e9-e56f211513cc",
+    "at": "2026-12-04T12:59:28",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "7fa7fe94-3668-435f-9976-0f36d806f210",
+    "at": "2026-12-04T12:59:29",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "c08ba685-106a-42fe-9e71-8f3812a7c9a3",
+    "at": "2026-12-04T12:59:29",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796356767528,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "1a9b6289-7c4f-4ee5-a5d1-aea08b4b8fea",
+    "at": "2026-12-04T12:59:30",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2736789712"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2736789712",
+          "spaceID": "1214529508",
+          "projectName": "OBS1202-173738-新建带观察者",
+          "description": "部署后通知复核 1796202455.294925",
+          "status": 1,
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "startTime": 1796201762581,
+          "endTime": 1796375255295,
+          "groupID": "2736789712",
+          "createTime": 1796201388009,
+          "updateTime": 1796356767528,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "descriptionUpdateTime": 1796350364252,
+          "actualStartTime": 1796201763523,
+          "ccUserIDs": [
+            "ouvux8ih7lwuyy",
+            "ouvux8il9lkk69"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ih7lwuyy",
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8il9lkk69",
+              "nickname": "anrou2",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "4af523e1-fa2d-42a4-b91e-7df977c8d9a7",
+    "at": "2026-12-04T12:59:30",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2736789712",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796201388009,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2736789712",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796201388009,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  }
+]

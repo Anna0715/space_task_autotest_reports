@@ -1,0 +1,47 @@
+{
+  "id": "UI-LST-005",
+  "type": "UI自动化",
+  "module": "纯任务观察者全部列表补测",
+  "name": "保留已执行：仅为项目子任务观察者，列表返回本子任务",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；ULST1202-195349新建独立项目与普通来源群；项目复用公司空间1214529508（spaceType=1），非部门空间；anrou3不是创建人/执行人/关注人/空间成员/项目成员或管理员/项目观察者/来源群成员。身份回读见list-supplement/role-proof.json；本人列表身份请求头user-id=ouvux8iur1hlz2。",
+  "account": "anrou3",
+  "dataset_ids": [
+    "1214529508",
+    "ENV-IOS-IP16PLUS-1203",
+    "FIXSET-IOSOBS1204",
+    "pro_756579732",
+    "task_vcngrleewet1",
+    "task_vcnh17rffqcc"
+  ],
+  "steps": "首次独立样本CC准备后，空间项目全部→点击可读子任务行",
+  "expected": "缺少祖先权限不应导致可读子任务从列表缺失",
+  "status": "通过",
+  "actual": "anrou3 仅为 ChildOnlyObserver 子任务观察者，未获父任务或项目/空间角色；子任务在默认全部列表作为可读行出现，点击后正常展示子任务详情。",
+  "executed_at": "2026-12-04T12:34:18+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间（表单级检查按实际绑定）",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "iOS真实产品入口；实际过程见原始结果第48行及对应XML/截图",
+  "request_ids": [],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "无goto、reload、URL/hash赋值或taskId替换；列表查询由正常点击/输入/翻页发起。\n数据准备：隔离数据及首次探索性CC由真实API准备；正式基线先UI移除四项CC。正式主任务周期中，项目主任务由UI组织选人授予anrou3，普通主任务仅通过真实API更新CC；两项主任务最终均由UI移除。列表与搜索及点入全部只走产品UI。\n来源：用户2026-12-03适用端口径；用户2026-12-04真实iOS执行及批次维护口径；[本地证据]；Test Device iPhone 16 Plus；iOS 27.0；蜂巢 internal 2.0.0（2026120317442）；com.goldensun.iHive.internal；USB/Appium/WDA真机通道；本轮为真实iOS UI执行。实际执行脚本为本会话ios_ui.py、ios_flows.py；旧Mac脚本及媒体记录保留在原始历史文件。\n本轮iOS实际前置：TEST；租户T1120BFPA；自动化测试公司；实际账号anrou3；实际空间/项目/任务按本次dataset_ids、名称及真实XML绑定。断言发生时角色以原始实际结果和UI证据为准，数据表的当前回读角色不追溯改写断言时角色。 实际项目：IOSOBS1204-PureTask-Project；实际任务：IOSOBS1204-HiddenRoot、IOSOBS1204-ChildOnlyObserver；实际数据ID：1214529508、pro_756579732、task_vcngrleewet1、task_vcnh17rffqcc。\n原precondition保留为旧Mac场景历史描述；本次不沿用其UIOBS样本、旧公司空间类型或旧授权状态，不能据此声明原数据前置在iOS重现。\n数据当前状态：最终生成时只读回读，时间范围2026-12-04T14:19:42+09:00至2026-12-04T14:19:55+09:00，来源为批次generation_report.current_ios_state_readback及public_metadata_readbacks。此时cc可能已因撤权或后续恢复而变化；本例断言发生时角色仍以原始actual和UI证据为准，不使用准备时cc缓存判断当前授权。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；用户2026-12-02补充：仅作为任务或子任务观察者也应出现在任务列表；执行来源：[本地证据]\n无goto、reload、URL/hash赋值或taskId替换；列表查询由正常点击/输入/翻页发起。\n数据准备：隔离数据及首次探索性CC由真实API准备；正式基线先UI移除四项CC。正式主任务周期中，项目主任务由UI组织选人授予anrou3，普通主任务仅通过真实API更新CC；两项主任务最终均由UI移除。列表与搜索及点入全部只走产品UI。\n来源：用户2026-12-03适用端口径；用户2026-12-04真实iOS执行及批次维护口径；[本地证据]；Test Device iPhone 16 Plus；iOS 27.0；蜂巢 internal 2.0.0（2026120317442）；com.goldensun.iHive.internal；USB/Appium/WDA真机通道；本轮为真实iOS UI执行。实际执行脚本为本会话ios_ui.py、ios_flows.py；旧Mac脚本及媒体记录保留在原始历史文件。\n本轮iOS实际前置：TEST；租户T1120BFPA；自动化测试公司；实际账号anrou3；实际空间/项目/任务按本次dataset_ids、名称及真实XML绑定。断言发生时角色以原始实际结果和UI证据为准，数据表的当前回读角色不追溯改写断言时角色。 实际项目：IOSOBS1204-PureTask-Project；实际任务：IOSOBS1204-HiddenRoot、IOSOBS1204-ChildOnlyObserver；实际数据ID：1214529508、pro_756579732、task_vcngrleewet1、task_vcnh17rffqcc。\n原precondition保留为旧Mac场景历史描述；本次不沿用其UIOBS样本、旧公司空间类型或旧授权状态，不能据此声明原数据前置在iOS重现。\n数据当前状态：最终生成时只读回读，时间范围2026-12-04T14:19:42+09:00至2026-12-04T14:19:55+09:00，来源为批次generation_report.current_ios_state_readback及public_metadata_readbacks。此时cc可能已因撤权或后续恢复而变化；本例断言发生时角色仍以原始actual和UI证据为准，不使用准备时cc缓存判断当前授权。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：两端通用的UI业务规则；未据此验证iOS具体交互；端为适用范围，不代表两端已执行。最近UI实际执行端：ios。",
+  "project_names": [
+    "IOSOBS1204-PureTask-Project"
+  ],
+  "task_names": [
+    "IOSOBS1204-HiddenRoot",
+    "IOSOBS1204-ChildOnlyObserver"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "两端通用的UI业务规则；未据此验证iOS具体交互",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": "ios",
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：两端通用的UI业务规则；未据此验证iOS具体交互；端为适用范围，不代表两端已执行。最近UI实际执行端：ios。",
+  "report_pending_platform": false
+}

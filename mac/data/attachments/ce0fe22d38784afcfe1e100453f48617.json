@@ -1,0 +1,63 @@
+{
+  "id": "b889a398-6376-457e-8a0a-d4f37c983e12",
+  "at": "2026-12-02T18:07:27",
+  "role": "outsider",
+  "method": "POST",
+  "host": "im",
+  "path": "/msg/pull_msg_by_seq",
+  "request": {
+    "userID": "ouvux8iur1hlz2",
+    "seqRanges": [
+      {
+        "conversationID": "si_BotSpaceAssistant_ouvux8iur1hlz2",
+        "begin": 3305,
+        "end": 3305,
+        "num": 1
+      }
+    ],
+    "order": 1
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "msgs": {
+        "si_BotSpaceAssistant_ouvux8iur1hlz2": {
+          "Msgs": [
+            {
+              "sendID": "BotSpaceAssistant",
+              "recvID": "ouvux8iur1hlz2",
+              "clientMsgID": "2367d47e0ce6f589733b0d5eaacd339e",
+              "serverMsgID": "6cba390578584c2ce7812e86bfb20f2e",
+              "senderNickname": "任务空间助手",
+              "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+              "sessionType": 1,
+              "msgFrom": 200,
+              "contentType": 127,
+              "content": "<redacted>+a3u+WKoOS4uuS7u+WKoeinguWvn+iAhSIsInRpdGxlQmFja2dyb3VuZCI6ImJsdWUiLCJib2R5Ijpb<redacted>+8mnt7dXNlcjpvdXZ1eDhpaDdsd3V5eX19IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGloN2x3dXl5IiwidXNlck5hbWUiOiIifV19LHsidHlwZSI6ImJ1dHRvbiIsImxhYmVsIjoi5p+l55yL6K+m5oOFIiwianVtcFRvIjoiaWhpdmU6Ly9zcGFjZS90YXNrP3R5cGU9dGFza1x1MDAyNnBhcmFtZXRlcnM9e1wicHJvamVjdElkXCI6XCJwcm9fMTUxOTkzMjg1MlwiLFwic3BhY2VJZFwiOlwiMTIxNDUyOTUwOFwiLFwidGFza0lkXCI6XCJ0YXNrX3ZjZG51Nm9ocmdwcVwiLFwidGVuYW50SWRcIjpcIlQxMTIwQkZQQVwifSIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yL6K+m5oOFIn1dfV0sInN0YXR1cyI6MCwiZXh0cmEiOnsiZW50aXR5SWQiOiJ0YXNrX3ZjZG51Nm9ocmdwcSIsImVudGl0eVR5cGUiOiJ0YXNrX2NjX2FkZGVkIiwiZnJhbWVDb2xvciI6ImJsdWUiLCJzdHlsZVZlcnNpb24iOjF9fQ==",
+              "seq": 3305,
+              "sendTime": 1796202445580,
+              "createTime": 1796202445580,
+              "options": {
+                "conversationUpdate": true,
+                "history": true,
+                "isNotNotification": true,
+                "isSendMsg": true,
+                "notPrivate": false,
+                "offlinePush": true,
+                "persistent": true,
+                "reactionFromCache": false,
+                "senderConversationUpdate": false,
+                "senderSync": true,
+                "unreadCount": true
+              },
+              "attachedInfo": "{\"isReadV2\":false}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

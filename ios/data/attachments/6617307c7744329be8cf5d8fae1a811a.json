@@ -1,0 +1,51 @@
+{
+  "id": "TNT-003",
+  "type": "接口自动化",
+  "module": "通知",
+  "name": "任务评论通知观察者",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；独立OBS1202数据；账号与版本见数据页",
+  "account": "anrou1、anrou3",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "pro_1069460575",
+    "pro_1519932852",
+    "task_vcdnu6ohrgpq"
+  ],
+  "steps": "任务评论通知观察者",
+  "expected": "本任务匹配通知数=1",
+  "status": "通过",
+  "actual": "{\"role\":\"outsider\",\"project_id\":\"task_vcdnu6ohrgpq\",\"before\":3303,\"after\":3304,\"count\":1,\"titles\":[\"任务新增了一条评论\"],\"message_ids\":[\"ec6e8484415cfe1fa5348e52b983e0f0\"]}",
+  "executed_at": "2026-12-02T18:07:07+09:00",
+  "environment": "TEST",
+  "execution_space": "公司空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "POST /msg/newest_seq\nPOST /api/oa/v1/collabbff/tasks/task_vcdnu6ohrgpq/comments\nPOST /msg/pull_msg_by_seq",
+  "request_ids": [
+    "75d5f415-f254-4cb4-a99b-9d87e3da00d8",
+    "78a66e8c-3f13-430e-89cb-641ba30e7edc",
+    "512dd32d-e1dc-42c5-9c12-76d098ed920b",
+    "03410112-8075-4dda-a0d0-7c55a475c014"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第3页「通知」；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第3页「通知」；执行来源：[本地证据]\n原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "OBS1202-173738-观察者项目",
+    "OBS1202-173738-纯观察者权限隔离"
+  ],
+  "task_names": [
+    "OBS1202-173738-acl_child"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "report_pending_platform": false
+}

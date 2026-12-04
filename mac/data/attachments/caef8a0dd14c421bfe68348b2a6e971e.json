@@ -1,0 +1,124 @@
+{
+  "id": "7e0bbb80-8cec-48e7-b9f8-3fe91159b6c1",
+  "at": "2026-12-03T21:00:02",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/query",
+  "request": {
+    "query_scope": 5,
+    "tenant_id": "",
+    "company_id": "",
+    "space_id": "",
+    "project_id": "",
+    "chat_id": "",
+    "panel_scope": 0,
+    "userTenantInfos": [
+      {
+        "userId": "ouvglipwh5wpi9",
+        "tenantId": "T1120BFPA"
+      }
+    ],
+    "filterConditions": [
+      {
+        "filterName": "task_id",
+        "condition": "IN",
+        "values": [
+          "task_vcijzf3uclmi"
+        ]
+      }
+    ],
+    "sortCondition": {},
+    "page": 1,
+    "page_size": 100
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "tasks": [
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1796275273000",
+          "create_time": "2026-12-03T05:21:13Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "matched_path_node_ids": [
+            "task_vcijzf3uclmi"
+          ],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 1,
+          "project_id": "pro_280470346",
+          "project_name": "PCF1203-142106-不可见项目-独立观察者",
+          "reminderTags": [],
+          "self_matched": true,
+          "source_type": 1,
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vcijzf3uclmi",
+          "task_tenant_id": "T1120BFPA",
+          "title": "PCF1203-142106-仅任务观察者-名称脱敏对照",
+          "updateTime": "1796275581000",
+          "update_time": "2026-12-03T05:26:21Z"
+        }
+      ],
+      "total": 1
+    },
+    "message": "success"
+  }
+}

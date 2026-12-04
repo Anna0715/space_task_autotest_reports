@@ -1,0 +1,36 @@
+{
+  "id": "6cbd1c67-0e8d-4a28-800e-e2b330d1b900",
+  "at": "2026-12-04T12:57:44",
+  "role": "executor",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/comments/reactions",
+  "request": {
+    "comment_id": "cmtvcnptbmwpbdh",
+    "emoji": "[OK]"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "entity_id": "",
+      "entity_type": "",
+      "is_added": true,
+      "reaction": {
+        "count": 1,
+        "emoji": "[OK]",
+        "users": [
+          {
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ius3zcz7",
+            "user_name": "anrou4"
+          }
+        ]
+      }
+    },
+    "message": "success"
+  }
+}
