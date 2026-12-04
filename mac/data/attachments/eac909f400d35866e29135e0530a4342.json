@@ -1,0 +1,76 @@
+{
+  "case_id": "TCC-009",
+  "name": "任务纯观察者可读所属项目",
+  "executed_at": "2026-12-02T18:03:51+09:00",
+  "expected": "anrou3可读所属项目",
+  "actual": "{\"http\": 200, \"response\": {\"errCode\": 1002, \"errMsg\": \"NoPermissionError\", \"errDlt\": \"没有项目权限\"}, \"request_id\": \"d1dddaee-5d1a-43e9-bb56-37c6201f93ae\"}",
+  "precondition": "TEST/自动化测试公司；独立OBS1202数据；账号与版本见数据页",
+  "actors": {
+    "outsider": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "user_id": "ouvux8iur1hlz2",
+      "user_name": "anrou3",
+      "company_name": "自动化测试公司",
+      "environment": "test",
+      "role": "outsider"
+    }
+  },
+  "dataset_ids": [
+    "FIXSET-OBS",
+    "pro_1519932852"
+  ],
+  "registry_objects": [
+    {
+      "id": "FIXSET-OBS",
+      "kind": "数据组",
+      "at": "",
+      "source": "[本地证据]",
+      "state": "可复用；按用例建立所需角色并还原",
+      "related": "cmtvcdid8ghgi89, cmtvcdidgispj5m, cmtvcdldj4gpqc4, cmtvcdn34ofpzum, pro_1069460575, pro_1519932852, pro_2124241953, pro_2736789712, task_comment, task_vcdgv5z8hjzn, task_vcdgvgc9tudy, task_vcdgvjnuulvc, task_vcdgvpietlgd, task_vcdgvtaysrtv, task_vcdgvzp6jzsr, task_vcdgw2wxdyji, task_vcdgwaeickcu, task_vcdgwjc6unus, task_vcdi9jectwqv, task_vcdmmwhbhnt4, task_vcdmnwc4gkh3, task_vcdn3jzheyk1, task_vcdn5bei1qot, task_vcdntuc02zi9, task_vcdnu6ohrgpq, task_vcdnugsjbmsi, task_vcdnuptnm6eg, task_vcdoqfp1wwko",
+      "notes": "本批数据组中项目任务当前归属部门空间；普通任务不依附空间。",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "pro_1519932852",
+      "type": "项目",
+      "name": "OBS1202-173738-纯观察者权限隔离",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "",
+      "owner_name": "",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "1519932852",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [],
+      "verified_at": "2026-12-02T21:07:56+09:00",
+      "reuse": "可复用；先检查成员和观察者角色",
+      "source": "[本地证据]",
+      "notes": "",
+      "registry_snapshot_only": true
+    }
+  ],
+  "snapshot_note": "对象名称和最后核验状态来自当前共享数据集，仅供定位；断言时状态以本文件原始请求/响应和actual为准。",
+  "authentication_evidence": "当前最新失败记录未保存原始请求头，无法追溯当次真实token；占位符明确表示缺失，不使用新登录token或其他轮次token冒充。",
+  "requests": [
+    {
+      "id": "d1dddaee-5d1a-43e9-bb56-37c6201f93ae",
+      "at": "2026-12-02T18:03:51",
+      "role": "outsider",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_1519932852"
+      },
+      "http": 200,
+      "ms": 363,
+      "response": {
+        "errCode": 1002,
+        "errMsg": "NoPermissionError",
+        "errDlt": "没有项目权限"
+      }
+    }
+  ]
+}

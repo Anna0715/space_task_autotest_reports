@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# ACL-017 复核普通任务详情越权
+# 当前最新失败记录未保存原始请求头，无法追溯当次真实token；占位符明确表示缺失，不使用新登录token或其他轮次token冒充。
+
+# 时间：2026-12-02T17:59:18；角色：outsider；原请求ID：aa498268-1268-4b11-8936-a877b72c00fe
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vcdgw2wxdyji?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OUTSIDER_API_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OUTSIDER_API_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: aa498268-1268-4b11-8936-a877b72c00fe' \
+  --header 'x-request-id: aa498268-1268-4b11-8936-a877b72c00fe'

@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# TCC-009 任务纯观察者可读所属项目
+# 当前最新失败记录未保存原始请求头，无法追溯当次真实token；占位符明确表示缺失，不使用新登录token或其他轮次token冒充。
+
+# 时间：2026-12-02T18:03:51；角色：outsider；原请求ID：d1dddaee-5d1a-43e9-bb56-37c6201f93ae
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OUTSIDER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OUTSIDER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: d1dddaee-5d1a-43e9-bb56-37c6201f93ae' \
+  --header 'x-request-id: d1dddaee-5d1a-43e9-bb56-37c6201f93ae' \
+  --data-raw '{"projectID":"pro_1519932852"}'

@@ -1,0 +1,20 @@
+# 历史复现产物：包含真实历史token。原请求ID与本条最新失败记录不同，不能作为本次token证明。
+#!/usr/bin/env bash
+# ACL-016 存在实际评论时无关人不能读取
+# 首轮：失败；部署后复测：失败
+# 已按用户要求填入本轮对应账号的登录态。
+
+# 原始证据 request_id=b64397be-c2bf-41dd-88b0-5eff22fb1371
+curl --silent --show-error --max-time 40 -X GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vcdgv5z8hjzn/comments?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to&page=1&page_size=20' \
+  -H "authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5NjIwNzc1NSwibmJmIjoxNzk2MjAwNTU1LCJpYXQiOjE3OTYyMDA1NTV9.RnYPqmphCRbfLry5_yFoSU9NunLJGqSxTJQzjFxjU8Y" \
+  -H "token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5NjIwNzc1NSwibmJmIjoxNzk2MjAwNTU1LCJpYXQiOjE3OTYyMDA1NTV9.RnYPqmphCRbfLry5_yFoSU9NunLJGqSxTJQzjFxjU8Y" \
+  -H 'content-type: application/json' \
+  -H 'accept-language: zh-CN' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'user-id: ouvux8iur1hlz2' \
+  -H 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  -H 'client-version: 1.1.105' \
+  -H 'operationid: b64397be-c2bf-41dd-88b0-5eff22fb1371' \
+  -H 'x-request-id: b64397be-c2bf-41dd-88b0-5eff22fb1371'
+

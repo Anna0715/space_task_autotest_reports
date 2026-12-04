@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:47:27+09:00",
+  "generated_at": "2026-12-04T16:11:42+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -6038,5 +6038,35 @@
     }
   ],
   "strict_new_ui_contract": false,
+  "retained_token_attachments": [
+    {
+      "case_id": "ACL-016",
+      "file": "api/1ceb71e9f3d564c61f9203b6-attachment.txt",
+      "sha256": "696ccabeaf545dd7f0831a35017ff7ec6fbfe332f1aae15e713252f0995beb32",
+      "source_kind": "historical_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "ACL-011",
+      "file": "api/1dd49cc91fb7ef24daadc370-attachment.txt",
+      "sha256": "bfcfd048eca867b8d74a65b5eb45667491c603b000838464f1b4e9e378101663",
+      "source_kind": "historical_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "ACL-017",
+      "file": "api/73f318803cff2ac21c2cc2c6-attachment.txt",
+      "sha256": "d8e03890e7bcad1b88b850c0209d9b5ce954e9165e9e295b35b1a9bfa0503d50",
+      "source_kind": "historical_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "ACL-005",
+      "file": "api/5ee1cfa4197b2ff2cf33a8ce-attachment.txt",
+      "sha256": "4de64af5b898c2524f76a5e1f3d0b969bdf52c2caf75b208b004cb8ca3fc30d4",
+      "source_kind": "historical_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    }
+  ],
   "report_media_policy": "仅失败用例上传截图和操作录屏；成功用例仅展示步骤及结果；本地原始证据保留。"
 }

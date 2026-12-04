@@ -1,0 +1,794 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# NTF-023 项目评论点赞或表情通知纯项目观察者
+# 当前最新失败记录未保存原始请求头，无法追溯当次真实token；占位符明确表示缺失，不使用新登录token或其他轮次token冒充。
+
+# 时间：2026-12-04T12:57:38；角色：creator；原请求ID：c1a5a853-2401-4d53-9852-88abcdeee266
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: c1a5a853-2401-4d53-9852-88abcdeee266' \
+  --header 'x-request-id: c1a5a853-2401-4d53-9852-88abcdeee266' \
+  --data-raw '{"projectID":"pro_2736789712"}'
+
+# 时间：2026-12-04T12:57:38；角色：creator；原请求ID：4c5a91ff-22bc-4107-950b-d82ca19198d7
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 4c5a91ff-22bc-4107-950b-d82ca19198d7' \
+  --header 'x-request-id: 4c5a91ff-22bc-4107-950b-d82ca19198d7' \
+  --data-raw '{"groupID":"2736789712","page":1,"pageSize":100}'
+
+# 时间：2026-12-04T12:57:38；角色：creator；原请求ID：6255348c-7ba1-4052-871c-87a16bfed065
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 6255348c-7ba1-4052-871c-87a16bfed065' \
+  --header 'x-request-id: 6255348c-7ba1-4052-871c-87a16bfed065' \
+  --data-raw '{"projectID":"pro_2736789712"}'
+
+# 时间：2026-12-04T12:57:39；角色：creator；原请求ID：0c053a5a-94c3-4b1a-b180-5150f921151e
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 0c053a5a-94c3-4b1a-b180-5150f921151e' \
+  --header 'x-request-id: 0c053a5a-94c3-4b1a-b180-5150f921151e' \
+  --data-raw '{"groupID":"2736789712","page":1,"pageSize":100}'
+
+# 时间：2026-12-04T12:57:39；角色：creator；原请求ID：2dfda112-179f-467b-a94f-f4cf7a8c3366
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/projects/pro_2736789712/comments \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_API_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_API_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 2dfda112-179f-467b-a94f-f4cf7a8c3366' \
+  --header 'x-request-id: 2dfda112-179f-467b-a94f-f4cf7a8c3366' \
+  --data-raw '{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","project_id":"pro_2736789712","blocks":[{"text":{"text":"NOBS1204-125624-NTF-023-client-OK"}}],"content":"NOBS1204-125624-NTF-023-client-OK"}'
+
+# 时间：2026-12-04T12:57:43；角色：observer；原请求ID：8c7216e5-3921-4daf-aa67-6ff22e076ef9
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 8c7216e5-3921-4daf-aa67-6ff22e076ef9' \
+  --header 'x-request-id: 8c7216e5-3921-4daf-aa67-6ff22e076ef9' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:57:43；角色：creator；原请求ID：a3a2b363-934f-42f0-a4e3-9932884d1c8d
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: a3a2b363-934f-42f0-a4e3-9932884d1c8d' \
+  --header 'x-request-id: a3a2b363-934f-42f0-a4e3-9932884d1c8d' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:57:44；角色：executor；原请求ID：6cbd1c67-0e8d-4a28-800e-e2b330d1b900
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/comments/reactions \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_EXECUTOR_API_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_EXECUTOR_API_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 6cbd1c67-0e8d-4a28-800e-e2b330d1b900' \
+  --header 'x-request-id: 6cbd1c67-0e8d-4a28-800e-e2b330d1b900' \
+  --data-raw '{"comment_id":"cmtvcnptbmwpbdh","emoji":"[OK]"}'
+
+# 时间：2026-12-04T12:57:44；角色：executor；原请求ID：08f0858c-fe35-409f-974d-08c39ee359fe
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/projects/pro_2736789712/comments?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to&page=1&page_size=100&anchor_comment_id=cmtvcnptbmwpbdh' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_EXECUTOR_API_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_EXECUTOR_API_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 08f0858c-fe35-409f-974d-08c39ee359fe' \
+  --header 'x-request-id: 08f0858c-fe35-409f-974d-08c39ee359fe'
+
+# 时间：2026-12-04T12:57:44；角色：observer；原请求ID：6c85404b-432a-4219-801f-d16007d45785
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 6c85404b-432a-4219-801f-d16007d45785' \
+  --header 'x-request-id: 6c85404b-432a-4219-801f-d16007d45785' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:57:45；角色：creator；原请求ID：41f31ea6-4f46-4423-80f4-e92f53cd5bb6
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 41f31ea6-4f46-4423-80f4-e92f53cd5bb6' \
+  --header 'x-request-id: 41f31ea6-4f46-4423-80f4-e92f53cd5bb6' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:57:45；角色：creator；原请求ID：86678475-c0f1-4f08-a42b-be95817e5551
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 86678475-c0f1-4f08-a42b-be95817e5551' \
+  --header 'x-request-id: 86678475-c0f1-4f08-a42b-be95817e5551' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:57:51；角色：observer；原请求ID：6de13629-4dfe-4b9a-8b40-b4bfcb359ae1
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 6de13629-4dfe-4b9a-8b40-b4bfcb359ae1' \
+  --header 'x-request-id: 6de13629-4dfe-4b9a-8b40-b4bfcb359ae1' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:57:51；角色：creator；原请求ID：0fe3f05c-3a6f-4429-bdb9-b28047e4e42f
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 0fe3f05c-3a6f-4429-bdb9-b28047e4e42f' \
+  --header 'x-request-id: 0fe3f05c-3a6f-4429-bdb9-b28047e4e42f' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:57:51；角色：creator；原请求ID：1655f22d-5a10-460f-b7e5-06c6360f3a05
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 1655f22d-5a10-460f-b7e5-06c6360f3a05' \
+  --header 'x-request-id: 1655f22d-5a10-460f-b7e5-06c6360f3a05' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:57:57；角色：observer；原请求ID：7ad9bdc7-959a-42bd-92eb-142df3ad1b0e
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 7ad9bdc7-959a-42bd-92eb-142df3ad1b0e' \
+  --header 'x-request-id: 7ad9bdc7-959a-42bd-92eb-142df3ad1b0e' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:57:57；角色：creator；原请求ID：8b67151e-583b-4213-a67f-0ee8a9fae48f
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 8b67151e-583b-4213-a67f-0ee8a9fae48f' \
+  --header 'x-request-id: 8b67151e-583b-4213-a67f-0ee8a9fae48f' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:57:57；角色：creator；原请求ID：f7e4f88a-7a50-4251-8db4-f16e621fedb2
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: f7e4f88a-7a50-4251-8db4-f16e621fedb2' \
+  --header 'x-request-id: f7e4f88a-7a50-4251-8db4-f16e621fedb2' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:58:03；角色：observer；原请求ID：dd566663-5bf1-4a2c-aa5f-14457b460aaa
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: dd566663-5bf1-4a2c-aa5f-14457b460aaa' \
+  --header 'x-request-id: dd566663-5bf1-4a2c-aa5f-14457b460aaa' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:58:03；角色：creator；原请求ID：7ecd71b3-a512-4a29-8811-f9849cd39a63
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 7ecd71b3-a512-4a29-8811-f9849cd39a63' \
+  --header 'x-request-id: 7ecd71b3-a512-4a29-8811-f9849cd39a63' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:58:03；角色：creator；原请求ID：95f090dd-1364-4441-8fb3-90ed7d562362
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 95f090dd-1364-4441-8fb3-90ed7d562362' \
+  --header 'x-request-id: 95f090dd-1364-4441-8fb3-90ed7d562362' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:58:09；角色：observer；原请求ID：76152fe4-4d73-49fb-842b-5945eaea9be3
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 76152fe4-4d73-49fb-842b-5945eaea9be3' \
+  --header 'x-request-id: 76152fe4-4d73-49fb-842b-5945eaea9be3' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:58:09；角色：creator；原请求ID：a4f550ed-a272-4417-9928-e8ba8532d965
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: a4f550ed-a272-4417-9928-e8ba8532d965' \
+  --header 'x-request-id: a4f550ed-a272-4417-9928-e8ba8532d965' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:58:10；角色：creator；原请求ID：40e43d1e-85f6-4f9d-b958-da3b335697a9
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 40e43d1e-85f6-4f9d-b958-da3b335697a9' \
+  --header 'x-request-id: 40e43d1e-85f6-4f9d-b958-da3b335697a9' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:58:15；角色：observer；原请求ID：8aceff23-4c64-4b25-94a5-d0d65e8b0335
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 8aceff23-4c64-4b25-94a5-d0d65e8b0335' \
+  --header 'x-request-id: 8aceff23-4c64-4b25-94a5-d0d65e8b0335' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:58:15；角色：creator；原请求ID：6d4c2b68-aae8-4f6c-8a07-0d866af233be
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 6d4c2b68-aae8-4f6c-8a07-0d866af233be' \
+  --header 'x-request-id: 6d4c2b68-aae8-4f6c-8a07-0d866af233be' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:58:16；角色：creator；原请求ID：d8e26b62-02a2-4c91-9f97-378af95b7254
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: d8e26b62-02a2-4c91-9f97-378af95b7254' \
+  --header 'x-request-id: d8e26b62-02a2-4c91-9f97-378af95b7254' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:58:21；角色：observer；原请求ID：8f406325-2c72-4617-9a50-16162c757bfb
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 8f406325-2c72-4617-9a50-16162c757bfb' \
+  --header 'x-request-id: 8f406325-2c72-4617-9a50-16162c757bfb' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:58:21；角色：creator；原请求ID：b1939655-0fbb-4c04-96a0-5a7540b56005
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: b1939655-0fbb-4c04-96a0-5a7540b56005' \
+  --header 'x-request-id: b1939655-0fbb-4c04-96a0-5a7540b56005' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:58:22；角色：creator；原请求ID：88b1f52d-637c-4ae4-a6a3-d2a0c32afd39
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 88b1f52d-637c-4ae4-a6a3-d2a0c32afd39' \
+  --header 'x-request-id: 88b1f52d-637c-4ae4-a6a3-d2a0c32afd39' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:58:27；角色：observer；原请求ID：8bc7a558-3b9b-4211-92d4-089cb8d1a789
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 8bc7a558-3b9b-4211-92d4-089cb8d1a789' \
+  --header 'x-request-id: 8bc7a558-3b9b-4211-92d4-089cb8d1a789' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:58:28；角色：creator；原请求ID：fae4ba56-fc23-4891-a373-a4ccb44c76e4
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: fae4ba56-fc23-4891-a373-a4ccb44c76e4' \
+  --header 'x-request-id: fae4ba56-fc23-4891-a373-a4ccb44c76e4' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:58:28；角色：creator；原请求ID：02c3f91d-b7e8-49c0-9a60-aa0fdc993afa
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 02c3f91d-b7e8-49c0-9a60-aa0fdc993afa' \
+  --header 'x-request-id: 02c3f91d-b7e8-49c0-9a60-aa0fdc993afa' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:58:29；角色：observer；原请求ID：c7c96e8c-981c-4136-a390-691918fc5c16
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_OBSERVER_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: c7c96e8c-981c-4136-a390-691918fc5c16' \
+  --header 'x-request-id: c7c96e8c-981c-4136-a390-691918fc5c16' \
+  --data-raw '{"userID":"ouvux8il9lkk69"}'
+
+# 时间：2026-12-04T12:58:30；角色：creator；原请求ID：7270dcd3-dc32-4c53-8d2c-072de259c5bf
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 7270dcd3-dc32-4c53-8d2c-072de259c5bf' \
+  --header 'x-request-id: 7270dcd3-dc32-4c53-8d2c-072de259c5bf' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 时间：2026-12-04T12:58:30；角色：creator；原请求ID：90f1c9e6-569e-422c-87a8-9f3235dbe201
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 90f1c9e6-569e-422c-87a8-9f3235dbe201' \
+  --header 'x-request-id: 90f1c9e6-569e-422c-87a8-9f3235dbe201' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":2523,"end":2523,"num":1}],"order":1}'
+
+# 时间：2026-12-04T12:58:31；角色：creator；原请求ID：26d8e766-ff9c-47f0-9c3c-6768d71b9d24
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request DELETE 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/comments/cmtvcnptbmwpbdh?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_API_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_API_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 26d8e766-ff9c-47f0-9c3c-6768d71b9d24' \
+  --header 'x-request-id: 26d8e766-ff9c-47f0-9c3c-6768d71b9d24'
+
+# 时间：2026-12-04T12:58:31；角色：creator；原请求ID：b5139350-10f8-4564-9940-0f701790d3ad
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: b5139350-10f8-4564-9940-0f701790d3ad' \
+  --header 'x-request-id: b5139350-10f8-4564-9940-0f701790d3ad' \
+  --data-raw '{"projectID":"pro_2736789712"}'
+
+# 时间：2026-12-04T12:58:31；角色：creator；原请求ID：67841118-de3e-4b5d-b8a1-5730d5144446
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 67841118-de3e-4b5d-b8a1-5730d5144446' \
+  --header 'x-request-id: 67841118-de3e-4b5d-b8a1-5730d5144446' \
+  --data-raw '{"groupID":"2736789712","page":1,"pageSize":100}'
+
+# 时间：2026-12-04T12:58:32；角色：creator；原请求ID：7d5d40be-3609-4ded-9284-f3f0c1fb48b7
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 7d5d40be-3609-4ded-9284-f3f0c1fb48b7' \
+  --header 'x-request-id: 7d5d40be-3609-4ded-9284-f3f0c1fb48b7' \
+  --data-raw '{"groupID":"2736789712","page":1,"pageSize":100}'
+
+# 时间：2026-12-04T12:58:32；角色：creator；原请求ID：af8e1461-c95a-43e7-b687-2d1dda90b55b
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: af8e1461-c95a-43e7-b687-2d1dda90b55b' \
+  --header 'x-request-id: af8e1461-c95a-43e7-b687-2d1dda90b55b' \
+  --data-raw '{"groupID":"2736789712","page":1,"pageSize":100}'
+
+# 时间：2026-12-04T12:58:33；角色：creator；原请求ID：25a89ca7-e430-41a5-9113-4143c270bed5
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: 25a89ca7-e430-41a5-9113-4143c270bed5' \
+  --header 'x-request-id: 25a89ca7-e430-41a5-9113-4143c270bed5' \
+  --data-raw '{"projectID":"pro_2736789712"}'
+
+# 时间：2026-12-04T12:58:33；角色：creator；原请求ID：b1ed56f5-029c-4366-a679-d789f0f4fdfa
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: b1ed56f5-029c-4366-a679-d789f0f4fdfa' \
+  --header 'x-request-id: b1ed56f5-029c-4366-a679-d789f0f4fdfa' \
+  --data-raw '{"projectID":"pro_2736789712"}'
+
+# 时间：2026-12-04T12:58:33；角色：creator；原请求ID：f9943af0-8cb0-4470-8eed-3af345b47a05
+# 请求头来源：固定字段依据原脚本重建；动态鉴权/设备/版本未记录，必须补原值
+curl --silent --show-error --max-time 40 --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header "authorization: Bearer ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header "token: ${ORIGINAL_CREATOR_IM_TOKEN:?当次token未留存}" \
+  --header 'content-type: application/json' \
+  --header 'cache-control: no-cache' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header "device-id: ${ORIGINAL_DEVICE_ID:?当次device-id未留存}" \
+  --header "client-version: ${ORIGINAL_CLIENT_VERSION:?当次client-version未留存}" \
+  --header 'operationid: f9943af0-8cb0-4470-8eed-3af345b47a05' \
+  --header 'x-request-id: f9943af0-8cb0-4470-8eed-3af345b47a05' \
+  --data-raw '{"groupID":"2736789712","page":1,"pageSize":100}'
