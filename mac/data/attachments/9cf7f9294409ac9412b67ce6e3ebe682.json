@@ -1,0 +1,72 @@
+{
+  "id": "93a92f78-fc83-4c81-a247-993f1958280d",
+  "at": "2026-12-04T16:51:06",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/space/get_space_member_list",
+  "request": {
+    "spaceID": "2346768898",
+    "pagination": {
+      "pageNumber": 1,
+      "showNumber": 100
+    }
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "total": 4,
+      "members": [
+        {
+          "spaceID": "2346768898",
+          "userID": "ouvglipwh5wpi9",
+          "nickname": "Auto_Hod",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+          "roleLevel": 100,
+          "joinTime": 1796212240043,
+          "operatorUserID": "ouvglipwh5wpi9",
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to"
+        },
+        {
+          "spaceID": "2346768898",
+          "userID": "ouvglfbcbndhqu",
+          "userTag": 2,
+          "nickname": "CEO",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVToxkqel5q",
+          "roleLevel": 60,
+          "joinTime": 1796212240050,
+          "operatorUserID": "ouvglipwh5wpi9",
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to"
+        },
+        {
+          "spaceID": "2346768898",
+          "userID": "ouvgllrjy9w5yw",
+          "userTag": 2,
+          "nickname": "CFO",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVWS8ynljm6",
+          "roleLevel": 60,
+          "joinTime": 1796212240050,
+          "operatorUserID": "ouvglipwh5wpi9",
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to"
+        },
+        {
+          "spaceID": "2346768898",
+          "userID": "ouvglith8aaa0g",
+          "nickname": "自动化_Anna2",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VJYNxLjimsaq",
+          "roleLevel": 20,
+          "joinTime": 1796212240059,
+          "operatorUserID": "ouvglipwh5wpi9",
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to"
+        }
+      ]
+    }
+  }
+}

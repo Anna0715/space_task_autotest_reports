@@ -1,0 +1,46 @@
+{
+  "id": "44e01f46-42b1-4c11-9c28-d245800e9fc8",
+  "at": "2026-12-04T16:51:11",
+  "role": "subject",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/query",
+  "request": {
+    "query_scope": 2,
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to",
+    "space_id": "2346768898",
+    "project_id": "pro_2351658737",
+    "chat_id": "",
+    "panel_scope": 0,
+    "userTenantInfos": [
+      {
+        "userId": "ouvux8iur1hlz2",
+        "tenantId": "T1120BFPA"
+      }
+    ],
+    "filterConditions": [
+      {
+        "filterName": "task_id",
+        "condition": "IN",
+        "values": [
+          "task_vchyhc5cnv44"
+        ]
+      }
+    ],
+    "sortCondition": {},
+    "page": 1,
+    "page_size": 100
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "tasks": [],
+      "total": 0
+    },
+    "message": "success"
+  }
+}
