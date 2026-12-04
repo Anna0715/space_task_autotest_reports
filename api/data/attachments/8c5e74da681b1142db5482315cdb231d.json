@@ -1,0 +1,94 @@
+{
+  "id": "1b7bd6d6-b08a-4bbf-9789-69df04244911",
+  "at": "2026-12-03T13:33:00",
+  "role": "subject",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/query-children",
+  "request": {
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to",
+    "parent_task_id": "task_vchyirrqunpc",
+    "parent_task_tenant_id": "T1120BFPA",
+    "parent_task_depth": 1,
+    "has_matched_descendant": true,
+    "matched_path_node_ids": [],
+    "page": 1,
+    "page_size": 100
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "tasks": [
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1796270106000",
+          "create_time": "2026-12-03T03:55:06Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": true,
+          "isOverdue": false,
+          "level": 2,
+          "matched_path_node_ids": [],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            }
+          ],
+          "parent_task_id": "task_vchyirrqunpc",
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_2351658737",
+          "project_name": "****",
+          "reminderTags": [],
+          "self_matched": false,
+          "source_type": 1,
+          "source_unit_name": "****",
+          "space_id": "2346768898",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vchyj0xmasob",
+          "task_tenant_id": "T1120BFPA",
+          "title": "POBS1203-125455-继承可见的后代任务",
+          "updateTime": "1796270106000",
+          "update_time": "2026-12-03T03:55:06Z"
+        }
+      ],
+      "total": 1
+    },
+    "message": "success"
+  }
+}

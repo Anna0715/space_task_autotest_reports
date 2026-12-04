@@ -1,0 +1,5530 @@
+{
+  "generated_at": "2026-12-04T14:45:11+09:00",
+  "ui_platform": "ios",
+  "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
+  "panels": {
+    "api": {
+      "counts": {
+        "passed": 233,
+        "skipped": 11,
+        "failed": 8
+      },
+      "cases": [
+        {
+          "id": "ACL-002",
+          "name": "项目无关人不能编辑项目",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-003",
+          "name": "无关人不能读取项目任务详情",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-001",
+          "name": "项目无关人无法读取项目",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-004",
+          "name": "无关人不能读取子任务详情",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:19+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-006",
+          "name": "无关人任务列表隔离",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:19+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-009",
+          "name": "普通项目成员可读取项目",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-010",
+          "name": "无关人不可评论项目任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-007",
+          "name": "创建人可读取任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-008",
+          "name": "执行人可读取任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-013",
+          "name": "无关人不可读取项目操作记录",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-012",
+          "name": "无关人不可读取任务操作记录",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-014",
+          "name": "无关人不可修改任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:21+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-001",
+          "name": "详情添加项目观察者并持久化",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:22+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-003",
+          "name": "项目观察者不能编辑项目描述",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:22+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-004",
+          "name": "项目观察者不能增删观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:22+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-002",
+          "name": "项目观察者读取项目",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:22+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-006",
+          "name": "项目多人及重复观察者去重",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:24+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-007",
+          "name": "不传观察者字段保留原值",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:25+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-008",
+          "name": "清空项目观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:26+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-009",
+          "name": "移除后回收项目只读权限",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:26+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-010",
+          "name": "移除后另一观察者也回收权限",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:26+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-011",
+          "name": "移除观察者保留既有负责人权限",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:28+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-012",
+          "name": "项目创建人及执行人可兼任观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:29+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-013",
+          "name": "清空后重新添加",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:31+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-004",
+          "name": "空观察者允许创建",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "CMT-001",
+          "name": "创建人评论回归",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:48+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "CMT-002",
+          "name": "执行人评论回归",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:48+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "CMT-003",
+          "name": "无关人不能删别人评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:49+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "CMT-004",
+          "name": "可读任务的回复功能回归",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:49+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "CMT-005",
+          "name": "评论作者可删自己评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:42:49+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UR-001",
+          "name": "更新提醒第九系统项观察者",
+          "status": "skipped",
+          "executed_at": "2026-12-02T17:42:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-015",
+          "name": "项目观察者增删操作记录",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:45:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-005",
+          "name": "观察者不自动成为项目群成员",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:45:42+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-015",
+          "name": "无关人普通任务列表隔离",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:46:24+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-016",
+          "name": "新建项目携带观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:49:48+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-017",
+          "name": "新建项目观察者立即只读",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:50:11+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCC-018",
+          "name": "项目观察者可读取操作记录",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:50:11+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-001",
+          "name": "新建项目观察者通知",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:01+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-002",
+          "name": "项目状态变更通知观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:06+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-006",
+          "name": "项目评论通知观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:24+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-007",
+          "name": "观察者本人评论不通知本人",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:29+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCMT-001",
+          "name": "项目观察者可删除自己评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:29+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "PCMT-002",
+          "name": "项目观察者不能删他人评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:30+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-008",
+          "name": "同值提交不重复通知观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-009",
+          "name": "移除项目观察者不通知被移除人",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:39+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-010",
+          "name": "移除后重新添加再次通知",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:42+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-011",
+          "name": "新建项目时执行人与观察者重合仅发观察者卡片",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-012",
+          "name": "操作人添加自己不自发观察者通知",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:56:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-016",
+          "name": "存在实际评论时无关人不能读取",
+          "status": "failed",
+          "executed_at": "2026-12-02T17:59:18+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-011",
+          "name": "无关人不可读取任务评论",
+          "status": "failed",
+          "executed_at": "2026-12-02T17:59:18+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-017",
+          "name": "复核普通任务详情越权",
+          "status": "failed",
+          "executed_at": "2026-12-02T17:59:18+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "ACL-005",
+          "name": "无关人不能读取普通任务详情",
+          "status": "failed",
+          "executed_at": "2026-12-02T17:59:18+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-001",
+          "name": "创建项目任务携带多个观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:59:19+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-002",
+          "name": "更新子任务观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:59:21+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-003",
+          "name": "普通任务创建观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T17:59:21+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-014",
+          "name": "观察者可看评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:01:59+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-015",
+          "name": "观察者可看动态与记录",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:01:59+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-013",
+          "name": "观察者可发任务评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:01+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-017",
+          "name": "移除观察者保留执行人权限",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:05+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-018",
+          "name": "普通任务子观察者可看整树",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:07+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-019",
+          "name": "不传replaceCc保留观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:08+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-020",
+          "name": "观察者重复与本人去重",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:09+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "FLT-IN",
+          "name": "观察者筛选 IN",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:11+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "FLT-NIN",
+          "name": "观察者筛选 NIN",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:11+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "FLT-IS_NULL",
+          "name": "观察者筛选 IS_NULL",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:12+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "FLT-IS_NOT_NULL",
+          "name": "观察者筛选 IS_NOT_NULL",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:12+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-021",
+          "name": "观察者删除自己任务评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:13+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-022",
+          "name": "观察者不能删除他人任务评论",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:02:13+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-BASE",
+          "name": "纯观察者授权前对照",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-005",
+          "name": "纯观察者可读当前任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:49+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-006",
+          "name": "纯观察者可读全部后代",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-007",
+          "name": "纯观察者不能读祖先",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-008",
+          "name": "纯观察者不能读兄弟",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-009",
+          "name": "任务纯观察者可读所属项目",
+          "status": "failed",
+          "executed_at": "2026-12-02T18:03:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-010",
+          "name": "纯观察者不能编辑标题",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-011",
+          "name": "纯观察者不能编辑状态",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-012",
+          "name": "纯观察者不能增删观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:52+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TCC-016",
+          "name": "移除纯观察者回收本任务及后代权限",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:03:53+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-001",
+          "name": "新增任务观察者收到卡片",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:01+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-002",
+          "name": "任务状态变更通知观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:04+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-003",
+          "name": "任务评论通知观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:07+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-004",
+          "name": "任务时间变更不新增观察者BOT",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:11+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-005",
+          "name": "任务描述变更不新增观察者BOT",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:16+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-006",
+          "name": "新增执行人不通知现有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-007",
+          "name": "移除任务观察者不通知被移除人",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:24+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-008",
+          "name": "重新添加任务观察者再次通知",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:27+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-009",
+          "name": "任务同一操作执行人和观察者去重",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:30+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "TNT-010",
+          "name": "任务操作人添加自己不自发通知",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:07:35+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "FLT-EQ",
+          "name": "观察者等于按完整人员集合匹配",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:18:15+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "FLT-NE",
+          "name": "观察者不等于按完整人员集合匹配",
+          "status": "passed",
+          "executed_at": "2026-12-02T18:18:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-001",
+          "name": "授权前：项目任务全部列表不返回本批任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:39+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-002",
+          "name": "授权前：普通任务全部列表不返回本批任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:40+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-003",
+          "name": "确认账号仅有任务观察者身份",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:45+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-004",
+          "name": "仅项目主任务观察者：全部列表返回任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-005",
+          "name": "仅项目子任务观察者：全部列表发现本人可读子任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-006",
+          "name": "项目无关对照不返回",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-007",
+          "name": "仅普通任务观察者：全部列表返回任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-008",
+          "name": "非群成员但仅群任务观察者：全部列表返回任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-009",
+          "name": "仅普通子任务观察者：列表按根任务聚合",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-010",
+          "name": "普通任务无关对照不返回",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-011",
+          "name": "项目我执行的不误归类仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-012",
+          "name": "项目我创建的不误归类仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:48+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-013",
+          "name": "项目我关注的不误归类仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:48+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-014",
+          "name": "普通我执行的不误归类仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:49+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-015",
+          "name": "普通我创建的不误归类仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:49+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-016",
+          "name": "普通我关注的不误归类仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-017",
+          "name": "项目基础任务列表包含仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-018",
+          "name": "普通基础任务列表包含仅观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-04T10:52:28+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-019",
+          "name": "移除后项目列表回收仅观察者授权",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:55+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-020",
+          "name": "移除后普通任务列表回收仅观察者授权",
+          "status": "passed",
+          "executed_at": "2026-12-02T19:52:55+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-001",
+          "name": "二级/三级子任务授权前均不在本人全部列表",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:05:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-002",
+          "name": "本人只被加为二级子任务观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:05:52+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-003",
+          "name": "仅二级子任务观察者：全部列表直接返回该子任务行",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:05:53+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-004",
+          "name": "移除二级子任务观察者后从全部列表消失",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:05:55+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-005",
+          "name": "本人只被加为三级子任务观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:05:58+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-006",
+          "name": "仅三级子任务观察者：全部列表直接返回三级任务行",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:05:58+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-007",
+          "name": "仅三级任务观察者加载其可读后代列表",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:05:59+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-SUB-LST-008",
+          "name": "移除三级子任务观察者后回收列表授权",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:06:00+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-001",
+          "name": "先核实归属组织为真实部门",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:39+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-002",
+          "name": "创建后回读确认是真部门空间",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:40+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-003",
+          "name": "排除部门空间自动成员/管理员授权",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-004",
+          "name": "部门空间授权前全部列表不返回本批任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:48+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-005",
+          "name": "仅增加任务观察者，不增加空间/项目角色",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-006",
+          "name": "部门空间：仅主任务观察者也在全部列表",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:52+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-007",
+          "name": "部门空间：仅二级子任务观察者也在全部列表",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:53+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-008",
+          "name": "部门空间：仅观察者不误入我执行的",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:53+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-009",
+          "name": "部门空间：仅观察者不误入我创建的",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:54+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-010",
+          "name": "部门空间：仅观察者不误入我关注的",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:54+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-011",
+          "name": "部门空间：项目基础列表返回观察者主子任务",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:55+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-012",
+          "name": "部门空间：移除观察者后列表回收",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:50:57+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-013",
+          "name": "部门空间：仅三级子任务为本人观察者",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:51:00+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-014",
+          "name": "部门空间：仅三级观察者，列表返回三级任务本身",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:51:00+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-015",
+          "name": "部门空间：观察者可加载四级后代任务列表",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:51:01+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-DEPT-LST-016",
+          "name": "部门空间：撤回三级观察者后列表回收",
+          "status": "passed",
+          "executed_at": "2026-12-02T20:51:02+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-001",
+          "name": "核验项目纯观察者身份",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:03:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-002",
+          "name": "项目观察者仍可读取项目详情",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-006",
+          "name": "指定无关任务ID不能绕过列表权限",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:03:20+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-007",
+          "name": "项目观察者不可读取无关主任务详情",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:21+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-008",
+          "name": "项目观察者不可读取无关子任务详情",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:21+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-009",
+          "name": "项目观察者可读取本人创建的任务",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:21+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-010",
+          "name": "项目观察者可读取本人执行的任务",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:22+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-011",
+          "name": "项目观察者可读取本人观察的任务",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:22+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-015",
+          "name": "无关任务评论不能被项目观察者读取",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:25+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-016",
+          "name": "相关任务评论仍然可读",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:05:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-017",
+          "name": "项目下无相关任务时列表为空",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:03:26+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-018",
+          "name": "无关联项目的主子任务详情均拒绝",
+          "status": "skipped",
+          "executed_at": "2026-12-03T13:03:27+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-023",
+          "name": "全部项目任务列表仅返回当前有权查看的任务",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:32:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-024",
+          "name": "项目内列表按当前任务权限过滤",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:32:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-025",
+          "name": "基础任务列表按当前任务权限过滤",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:32:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-026",
+          "name": "分页列表不混入无关任务或重复记录",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:32:57+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-027",
+          "name": "本人创建的任务在列表返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:32:57+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-028",
+          "name": "本人执行的任务在列表返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:32:58+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-029",
+          "name": "本人观察的任务在列表返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:32:59+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-030",
+          "name": "仅子任务相关不返回无权祖先和兄弟",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:33:00+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-031",
+          "name": "有权任务的后代通过子任务列表返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:33:00+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-032",
+          "name": "撤销任务观察者后从列表回收权限",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:33:03+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-033",
+          "name": "移除项目观察者保留其他任务角色的列表权限",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:33:06+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-034",
+          "name": "先列表可见再从真实UI关注",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:33:06+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-035",
+          "name": "正常关注后撤销原授权从全部项目基础列表消失",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:33:10+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-036",
+          "name": "保留关注但撤销任务观察者后，关注列表不得返回无权任务",
+          "status": "failed",
+          "executed_at": "2026-12-04T10:42:42+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-SCOPE-037",
+          "name": "重新授予任务查看权限后恢复列表展示",
+          "status": "passed",
+          "executed_at": "2026-12-03T13:33:13+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-001",
+          "name": "仅项目观察者可获得可见项目观察者候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:31+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-002",
+          "name": "指定不可见项目ID不能泄露观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:31+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-003",
+          "name": "混合可见不可见项目只聚合可见部分",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:31+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-004",
+          "name": "多个可见项目合并并去重观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:32+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-006",
+          "name": "仅项目执行人可获得本项目观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:32+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-007",
+          "name": "仅项目管理员可获得本项目观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:33+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-008",
+          "name": "普通项目成员可获得本项目观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:33+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-009",
+          "name": "空间创建人可获得空间项目观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:33+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-010",
+          "name": "仅任务观察者不能获得不可见项目观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-014",
+          "name": "可见项目观察者为空时返回空候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-005",
+          "name": "无项目条件时仅返回全部可见项目的观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:35+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-011",
+          "name": "项目名称命中不可见项目仍不返回观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-012",
+          "name": "项目名称查询只聚合匹配的可见项目",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-013",
+          "name": "不存在的项目ID返回空候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:37+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-015",
+          "name": "重复项目ID不产生重复候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:37+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-016",
+          "name": "候选接口忽略非project筛选条件",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:37+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-017",
+          "name": "新增项目观察者授权后候选范围及时扩大",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:39+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-018",
+          "name": "移除唯一项目授权后候选不再泄露",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-019",
+          "name": "从项目移除观察者后候选人同步移除",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:43+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-FILTER-020",
+          "name": "项目名称无匹配时返回空候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:44+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-001",
+          "name": "仅项目观察者兼任务创建人在全部任务列表显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-004",
+          "name": "仅项目观察者兼任务创建人在项目内任务列表显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-002",
+          "name": "仅项目观察者兼任务执行人在全部任务列表显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:48+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-005",
+          "name": "仅项目观察者兼任务执行人在项目内任务列表显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:49+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-003",
+          "name": "仅项目观察者兼任务观察者在全部任务列表显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:50+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-006",
+          "name": "仅项目观察者兼任务观察者在项目内任务列表显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-007",
+          "name": "仅项目观察者的相关任务在项目内子任务返回项显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:52+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-008",
+          "name": "仅项目观察者的相关任务在全部列表子任务返回项显示真实来源",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:53+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-009",
+          "name": "仅任务观察者在全部任务列表隐藏项目与部门名称",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:54+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-010",
+          "name": "仅任务观察者在项目内任务列表隐藏项目与部门名称",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:55+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-011",
+          "name": "仅任务观察者查看子任务时隐藏项目与部门名称",
+          "status": "passed",
+          "executed_at": "2026-12-03T20:59:56+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-PCC-MASK-012",
+          "name": "任务观察者新增与撤销项目观察者时脱敏随权限变化",
+          "status": "passed",
+          "executed_at": "2026-12-03T21:00:03+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-001",
+          "name": "项目观察者返回完整项目@候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:44+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-002",
+          "name": "仅任务相关人员不扩入项目评论候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:45+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-003",
+          "name": "空间成员与管理人员不因空间身份进入候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:45+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-004",
+          "name": "其他项目的成员和观察者不进入候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-005",
+          "name": "一人兼任多个项目角色只返回一次",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-006",
+          "name": "多个执行人管理员和观察者全部返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-007",
+          "name": "缺少普通成员或执行人时其他角色不漏返",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:47+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-008",
+          "name": "新增移除项目观察者同步更新@候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-009",
+          "name": "只传项目ID也按项目自身范围返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:52+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-P-010",
+          "name": "排除项目任务人员参数不影响项目观察者范围",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:53+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-001",
+          "name": "仅任务观察者返回任务相关人上级及观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:08+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-002",
+          "name": "创建人多层实线上级完整返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:09+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-003",
+          "name": "执行人多层实线上级完整返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:09+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-004",
+          "name": "无实线上级时不补入部门负责人",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:10+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-005",
+          "name": "创建执行链重合时公共上级只返回一次",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:10+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-006",
+          "name": "任务观察者自己的上级不因观察者身份返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:11+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-007",
+          "name": "项目普通成员和其他项目观察者不扩入任务候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:11+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-008",
+          "name": "多个任务执行人和观察者完整去重返回",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:12+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-009",
+          "name": "新增移除任务观察者同步更新候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-T-010",
+          "name": "无项目的普通任务沿用任务观察者范围",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-001",
+          "name": "项目观察者兼任务创建人使用项目观察者范围",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:54+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-002",
+          "name": "项目观察者兼任务执行人使用项目观察者范围",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:54+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-003",
+          "name": "项目观察者兼任务观察者优先项目范围不带上级",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:54+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-004",
+          "name": "项目普通成员不进入项目观察者的任务@候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:55+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-005",
+          "name": "其他项目观察者不自动进入任务@候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:55+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-006",
+          "name": "任务创建执行上级不因汇报关系进入项目档候选",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:56+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-007",
+          "name": "项目与任务角色重叠时正确去重",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:56+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-008",
+          "name": "观察者身份增删使候选在两档之间切换",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:02+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-009",
+          "name": "项目观察者看到当前任务观察者的动态变化",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:07+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-PT-010",
+          "name": "任务ID决定项目归属而非前端遗漏字段",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:05:08+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-001",
+          "name": "仅子任务观察者沿用任务观察者范围",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:30+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-002",
+          "name": "项目与子任务双观察者按项目档不带上级",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:31+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-003",
+          "name": "项目观察者兼子任务创建人使用项目档",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:31+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-004",
+          "name": "项目观察者兼子任务执行人使用项目档",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:32+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-005",
+          "name": "仅父任务创建人在子任务中@子任务直接人员",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:32+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-006",
+          "name": "仅父任务执行人在子任务中@子任务直接人员",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:33+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-007",
+          "name": "仅父任务观察者在子任务中@子任务直接人员",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:33+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-008",
+          "name": "父任务多角色及子任务候选重叠时正确去重",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-009",
+          "name": "父任务角色返回全部子任务执行人及观察者",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-010",
+          "name": "父任务角色不能带入子任务创建执行人的上级",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-011",
+          "name": "父任务角色不混入父任务和兄弟任务人员",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-OBS-AT-C-012",
+          "name": "父任务观察者获取的子任务候选随子任务观察者变化",
+          "status": "passed",
+          "executed_at": "2026-12-03T19:04:44+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-LST-SEARCH-017",
+          "name": "仅任务观察者的普通任务完整标题检索接口链路",
+          "status": "passed",
+          "executed_at": "2026-12-04T10:54:21+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-013",
+          "name": "项目描述变更不通知现有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T11:12:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-014",
+          "name": "项目结束时间变更不通知现有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T11:13:08+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-015",
+          "name": "新增其他执行人不通知现有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T11:13:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-016",
+          "name": "项目开始时间变更不通知现有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:27:04+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-017",
+          "name": "移除其他执行人不通知现有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:27:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-018",
+          "name": "项目优先级变更不通知现有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:28:05+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-019",
+          "name": "项目逾期通知纯项目观察者",
+          "status": "failed",
+          "executed_at": "2026-12-04T12:51:23+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-020",
+          "name": "项目评论被回复时通知未被直接回复的观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:29:10+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-021",
+          "name": "观察者自己的项目评论被回复",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:29:41+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-022",
+          "name": "项目评论中@观察者的提醒",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:30:12+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-023",
+          "name": "项目评论点赞或表情通知纯项目观察者",
+          "status": "failed",
+          "executed_at": "2026-12-04T12:58:30+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-024",
+          "name": "观察者本人添加评论表情不通知自己",
+          "status": "skipped",
+          "executed_at": "2026-12-04T12:59:27+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-025",
+          "name": "评论多重接收条件仅一张并按模板优先级去重",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:32:02+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-026",
+          "name": "观察者兼执行人时状态变更通知去重",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:32:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-027",
+          "name": "操作人兼观察者修改项目状态不通知本人",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:33:05+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "NTF-028",
+          "name": "同次更新新增执行人与观察者只发送执行人身份卡",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:33:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        }
+      ]
+    },
+    "ui": {
+      "counts": {
+        "passed": 79,
+        "skipped": 10
+      },
+      "cases": [
+        {
+          "id": "UI-001",
+          "name": "创建任务时多选3名观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:13:03+09:00",
+          "recording_count": 1,
+          "screenshot_count": 5,
+          "source_screenshot_count": 5,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-002",
+          "name": "创建人可兼任观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:13:03+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-003",
+          "name": "创建时观察者允许留空",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:54:16+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-004",
+          "name": "项目成员选人范围",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:57:01+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-005",
+          "name": "观察者清空",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:13:31+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-006",
+          "name": "清空后重新打开仍为空",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:13:34+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-007",
+          "name": "重新增加多名观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:13:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-010",
+          "name": "六种筛选条件可选",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:36:33+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-011",
+          "name": "EQ实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:46:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-012",
+          "name": "NE实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:49:28+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-013",
+          "name": "IN实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:49:34+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-014",
+          "name": "NIN实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:50:44+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-015",
+          "name": "IS_NULL实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:50:49+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-016",
+          "name": "IS_NOT_NULL实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:50:54+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-018",
+          "name": "按当前用户名筛选自己",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:38:04+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-019",
+          "name": "群入口创建多观察者任务",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:42:35+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 5,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-020",
+          "name": "创建人/执行人兼任观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:42:35+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-021",
+          "name": "群成员选择范围",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-022",
+          "name": "空观察者可直接创建",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:44:46+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-023",
+          "name": "重新打开选人器保留3人",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:42:35+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-024",
+          "name": "清空所有观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:43:01+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-025",
+          "name": "清空后持久化",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:43:05+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-026",
+          "name": "详情再次添加多名观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:43:34+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-027",
+          "name": "IN实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:11:36+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-028",
+          "name": "EQ实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:12:12+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-029",
+          "name": "NE实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:12:20+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-030",
+          "name": "NIN实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:12:28+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-031",
+          "name": "IS_NULL实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:12:33+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-032",
+          "name": "IS_NOT_NULL实际筛选",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:12:38+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-033",
+          "name": "新建项目表单展示观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:06:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-034",
+          "name": "创建项目携带创建人观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:06:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-035",
+          "name": "创建后观察者持久化",
+          "status": "passed",
+          "executed_at": "2026-12-04T14:01:08+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-036",
+          "name": "创建项目观察者留空",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:15:31+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-037",
+          "name": "详情选择多名观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:06:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-038",
+          "name": "多观察者重新打开持久化",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:07:53+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-039",
+          "name": "项目观察者清空与重开",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:08:43+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-040",
+          "name": "项目增删观察者操作记录",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-041",
+          "name": "任务观察者卡片内容",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:29:29+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-043",
+          "name": "项目观察者卡片内容",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:21:30+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-046",
+          "name": "任务标题/状态只读交互",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:24:52+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-047",
+          "name": "任务时间与描述禁用",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:24:55+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-048",
+          "name": "任务观察者不可改观察者",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:24:55+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-050",
+          "name": "纯项目观察者不可修改项目",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:20:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-051",
+          "name": "纯观察者发表评论",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:25:50+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-053",
+          "name": "可以删除本人评论",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:26:24+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-055",
+          "name": "项目观察者可读本任务",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:58:38+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-056",
+          "name": "项目观察者可读后代",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:34:40+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-057",
+          "name": "项目观察者不可读祖先",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-058",
+          "name": "项目观察者不可读兄弟",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-059",
+          "name": "普通任务按根任务聚合",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:27:32+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-060",
+          "name": "普通子任务观察者可读整树",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:27:32+09:00",
+          "recording_count": 1,
+          "screenshot_count": 5,
+          "source_screenshot_count": 5,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-061",
+          "name": "移除任务观察者回收本任务及后代",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-062",
+          "name": "移除项目观察者回收读权限",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:48:22+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-063",
+          "name": "移除观察者保留已有执行人身份",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:50:07+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-064",
+          "name": "任务增删观察者操作记录",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-066",
+          "name": "普通任务详情被无关人读取",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-067",
+          "name": "普通任务评论被无关人读取",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-068",
+          "name": "更新提醒第9项配置",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-069",
+          "name": "项目创建阶段多账号选择",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:16:59+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-001",
+          "name": "空间项目：未授权的全部列表基线",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:46:12+09:00",
+          "recording_count": 1,
+          "screenshot_count": 11,
+          "source_screenshot_count": 11,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-002",
+          "name": "普通任务：未授权的全部列表基线",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:46:22+09:00",
+          "recording_count": 1,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-003",
+          "name": "仅为项目主任务观察者，全部列表返回且能点入",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:30:16+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-004",
+          "name": "仅为普通群主任务观察者，全部列表返回且能点入",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:26:50+09:00",
+          "recording_count": 1,
+          "screenshot_count": 5,
+          "source_screenshot_count": 5,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-005",
+          "name": "保留已执行：仅为项目子任务观察者，列表返回本子任务",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:34:18+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 2,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-006",
+          "name": "保留已执行：普通仅子任务观察者按根任务聚合",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:27:32+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-007",
+          "name": "同项目无关对照始终不出现在全部列表",
+          "status": "passed",
+          "executed_at": "2026-12-04T14:04:28+09:00",
+          "recording_count": 3,
+          "screenshot_count": 30,
+          "source_screenshot_count": 30,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-008",
+          "name": "同来源群无关对照始终不出现在全部列表",
+          "status": "passed",
+          "executed_at": "2026-12-04T14:04:39+09:00",
+          "recording_count": 3,
+          "screenshot_count": 14,
+          "source_screenshot_count": 14,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-009",
+          "name": "空间项目：仅观察者不误归入我创建的",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:25:44+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-010",
+          "name": "空间项目：仅观察者不误归入我执行的",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:25:58+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-011",
+          "name": "空间项目：仅观察者不误归入我关注的",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:26:08+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-012",
+          "name": "普通任务：仅观察者不误归入我创建的",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:28:02+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-013",
+          "name": "普通任务：仅观察者不误归入我执行的",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:28:13+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-014",
+          "name": "普通任务：仅观察者不误归入我关注的",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:28:25+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-015",
+          "name": "空间项目：移除纯观察者后全部列表消失",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:46:12+09:00",
+          "recording_count": 1,
+          "screenshot_count": 11,
+          "source_screenshot_count": 11,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-016",
+          "name": "普通任务：移除纯观察者后全部列表消失",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:46:22+09:00",
+          "recording_count": 1,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-LST-017",
+          "name": "仅观察者普通任务完整标题搜索漏查",
+          "status": "skipped",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-001",
+          "name": "iOS 项目卡片到项目详情的导航适配",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:20:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 3,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-002",
+          "name": "iOS 项目观察者只读名单底部面板",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:20:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-003",
+          "name": "iOS 项目观察者BOT卡片进入详情",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:21:32+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-004",
+          "name": "iOS 项目观察者评论@全屏选人范围",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:22:19+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-005",
+          "name": "iOS 仅任务观察者默认列表进入任务",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:25:29+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-006",
+          "name": "iOS 任务观察者评论@无上级范围",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:25:29+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-007",
+          "name": "iOS 普通群任务的公司组织选人适配",
+          "status": "passed",
+          "executed_at": "2026-12-04T12:42:35+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 8,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-008",
+          "name": "iOS仅任务观察者的项目及来源脱敏和入口限制",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:24:50+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-009",
+          "name": "iOS任务观察者BOT详情入口",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:29:29+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-010",
+          "name": "iOS任务观察者@候选包含完整实线上级排除虚线",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:30:54+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-011",
+          "name": "iOS项目和任务双观察者@范围优先项目档",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:31:40+09:00",
+          "recording_count": 1,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-012",
+          "name": "iOS父任务创建人在子任务@只包含当前直接人员",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:36:13+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-OBS-013",
+          "name": "iOS项目观察者查看相关子任务来源不脱敏",
+          "status": "passed",
+          "executed_at": "2026-12-04T13:58:38+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        }
+      ]
+    }
+  },
+  "excluded": [
+    {
+      "id": "UI-008",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-009",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-042",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-044",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-045",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-049",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-052",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-054",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-065",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "UI-070",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "API-PCC-SCOPE-003",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-004",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-005",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-012",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-013",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-014",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-019",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-020",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-021",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-PCC-SCOPE-022",
+      "reason": "废弃用例不参与回归统计"
+    }
+  ],
+  "evidence_issues": [
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-001",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-002",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-003",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_recording_gap",
+      "id": "UI-004",
+      "detail": "已有真实结果缺少可交付录屏；不伪造补录为原执行证据。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-004",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-005",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-006",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-007",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-010",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_recording_gap",
+      "id": "UI-011",
+      "detail": "已有真实结果缺少可交付录屏；不伪造补录为原执行证据。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-011",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-012",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-013",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-014",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-015",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "system_notification_still_withheld",
+      "file": "163-observer-not-empty-result.png"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-016",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-018",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "system_notification_still_withheld",
+      "file": "127-isolated-group-ui.png"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-019",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-020",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-022",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-023",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-024",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-025",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-026",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-027",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-028",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-029",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-030",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-031",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-032",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-033",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-034",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-035",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-036",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-037",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-038",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-039",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-041",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-043",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-046",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-047",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-048",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "system_notification_still_withheld",
+      "file": "080-observer-space-projects.png"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-050",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-051",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-053",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-055",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "system_notification_still_withheld",
+      "file": "116-child-descendant-entry.png"
+    },
+    {
+      "kind": "system_notification_still_withheld",
+      "file": "117-inherited-grandchild-detail.png"
+    },
+    {
+      "kind": "historical_recording_gap",
+      "id": "UI-056",
+      "detail": "已有真实结果缺少可交付录屏；不伪造补录为原执行证据。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-056",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-059",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-060",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-062",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-063",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-069",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-001",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-002",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_recording_gap",
+      "id": "UI-LST-003",
+      "detail": "已有真实结果缺少可交付录屏；不伪造补录为原执行证据。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-003",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-004",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_recording_gap",
+      "id": "UI-LST-005",
+      "detail": "已有真实结果缺少可交付录屏；不伪造补录为原执行证据。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-005",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-006",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-007",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-008",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-009",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-010",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-011",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-012",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-013",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-014",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-015",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-LST-016",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "system_notification_still_withheld",
+      "file": "080-observer-space-projects.png"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-001",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-002",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-003",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-004",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-005",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-006",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-007",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-008",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-009",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-010",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-011",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-012",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "historical_action_trace_gap",
+      "id": "UI-IOS-OBS-013",
+      "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    }
+  ],
+  "media": [
+    {
+      "file": "d578ae783d25e76bb28dad93-attachment.png",
+      "sha256": "d578ae783d25e76bb28dad936c92f02cb58d03ebba15b90b041a8f41ab278881",
+      "bytes": 609279,
+      "type": "image/png"
+    },
+    {
+      "file": "b8d18f0c073cca673504455e-attachment.png",
+      "sha256": "b8d18f0c073cca673504455eba9123b85c43dd0dbe62a25d6e9a1f38ce416a63",
+      "bytes": 507888,
+      "type": "image/png"
+    },
+    {
+      "file": "c348ff2740346bb3eaea4c55-attachment.png",
+      "sha256": "c348ff2740346bb3eaea4c552cf1ed500a5bc338f7bae21815f73809061b8101",
+      "bytes": 487220,
+      "type": "image/png"
+    },
+    {
+      "file": "b4a69b61e28df6169cd477da-attachment.png",
+      "sha256": "b4a69b61e28df6169cd477da9c167f383d93b107378b106225811fc4315af8f4",
+      "bytes": 625153,
+      "type": "image/png"
+    },
+    {
+      "file": "f3d330016520b2c39feb48b0-attachment.png",
+      "sha256": "f3d330016520b2c39feb48b0151aa205a88381328a530df25f05a913042f3d1d",
+      "bytes": 447565,
+      "type": "image/png"
+    },
+    {
+      "file": "688cc01940db01807798c8db-attachment.mp4",
+      "sha256": "688cc01940db01807798c8db200ea6641da71c815e701014eecf22c5cd9c2973",
+      "bytes": 559476,
+      "type": "video/mp4"
+    },
+    {
+      "file": "21a706b387587d813bdc300b-attachment.png",
+      "sha256": "21a706b387587d813bdc300b010a5a3aed282f930eff452733fb8ce352c909b6",
+      "bytes": 509589,
+      "type": "image/png"
+    },
+    {
+      "file": "daaa6af8e1feb96e59b17a3d-attachment.png",
+      "sha256": "daaa6af8e1feb96e59b17a3df98cd32b8edad0786eaab7a003f49bc75e1a49f3",
+      "bytes": 611938,
+      "type": "image/png"
+    },
+    {
+      "file": "cb318cb8eedc425e7a085877-attachment.mp4",
+      "sha256": "cb318cb8eedc425e7a0858772ea905bd4f5ddd9ac9a0e0891627eda339787acd",
+      "bytes": 198825,
+      "type": "video/mp4"
+    },
+    {
+      "file": "3fb26f70b8e8c90d573b28f9-attachment.png",
+      "sha256": "3fb26f70b8e8c90d573b28f9032d14f9e5efee8e8fc01f6185e5aa1291f9f519",
+      "bytes": 484987,
+      "type": "image/png"
+    },
+    {
+      "file": "d2080c3162b9c668a53c5fcc-attachment.png",
+      "sha256": "d2080c3162b9c668a53c5fcc15e24526372f1f3957bd912a0bb61f0124b82ba9",
+      "bytes": 483375,
+      "type": "image/png"
+    },
+    {
+      "file": "b0909e22d32cfb75e0891fed-attachment.png",
+      "sha256": "b0909e22d32cfb75e0891feddfb58396ba04d1491aebe8d1c39261dc5aecb070",
+      "bytes": 409358,
+      "type": "image/png"
+    },
+    {
+      "file": "8383c5be4689f69523c90c7a-attachment.png",
+      "sha256": "8383c5be4689f69523c90c7aebcf8669e385283d1f487442004bbf293d15c518",
+      "bytes": 624400,
+      "type": "image/png"
+    },
+    {
+      "file": "e0d180929dc0d1cb1365ffee-attachment.png",
+      "sha256": "e0d180929dc0d1cb1365ffee10bf0034ec0a904a99e6a8d18134a08239e2de8c",
+      "bytes": 608694,
+      "type": "image/png"
+    },
+    {
+      "file": "ffc6870f01f150134bf34d4c-attachment.png",
+      "sha256": "ffc6870f01f150134bf34d4caf373c17192a88d324b164dddddba6ef45bafb72",
+      "bytes": 645158,
+      "type": "image/png"
+    },
+    {
+      "file": "5244a365ed76712739cfa4db-attachment.png",
+      "sha256": "5244a365ed76712739cfa4db2bb6ceff06fe17b0592067b062d9485b65bde737",
+      "bytes": 842979,
+      "type": "image/png"
+    },
+    {
+      "file": "8c7ae09713fb30c6b9d5ab11-attachment.png",
+      "sha256": "8c7ae09713fb30c6b9d5ab1122edecdbf6dc51bc2a982558d01a78d7bb8b093a",
+      "bytes": 876358,
+      "type": "image/png"
+    },
+    {
+      "file": "57b7a76968fd9b9725068231-attachment.png",
+      "sha256": "57b7a76968fd9b972506823179c5431637fd2391dea4580d762dfeb5527f541f",
+      "bytes": 794862,
+      "type": "image/png"
+    },
+    {
+      "file": "6713b4f331abad3a0552e4b2-attachment.mp4",
+      "sha256": "6713b4f331abad3a0552e4b2a970129c7c8e648b00ac390fea2926ffb54ac2d7",
+      "bytes": 284722,
+      "type": "video/mp4"
+    },
+    {
+      "file": "59ba4cc80e87b688319d13e0-attachment.png",
+      "sha256": "59ba4cc80e87b688319d13e02ff325fa3b5dae243f0094e37520924939e54797",
+      "bytes": 595734,
+      "type": "image/png"
+    },
+    {
+      "file": "712a0f1162624e01bdd34ead-attachment.png",
+      "sha256": "712a0f1162624e01bdd34ead0672874b8b8e28f86373ca1efe3d9e6591427c63",
+      "bytes": 571121,
+      "type": "image/png"
+    },
+    {
+      "file": "79a18adfcf8e8682fc80a616-attachment.png",
+      "sha256": "79a18adfcf8e8682fc80a616e45e7993bf20e39f50295d6744a1e0b8c5c7f917",
+      "bytes": 395507,
+      "type": "image/png"
+    },
+    {
+      "file": "4ac7b5c93c0bcb0b538ec5c5-attachment.png",
+      "sha256": "4ac7b5c93c0bcb0b538ec5c5c444d5baf1196f2f21a071bf595e22fcf7368611",
+      "bytes": 571818,
+      "type": "image/png"
+    },
+    {
+      "file": "adba0c294852e1b0941a57b4-attachment.png",
+      "sha256": "adba0c294852e1b0941a57b4501057bfcb05091aa779799dc89aa8c8d460b574",
+      "bytes": 532705,
+      "type": "image/png"
+    },
+    {
+      "file": "024e50c7d321be1194b00f2f-attachment.mp4",
+      "sha256": "024e50c7d321be1194b00f2fb285ab1cf40a40a743241a4c19341a098c6c5f6d",
+      "bytes": 584667,
+      "type": "video/mp4"
+    },
+    {
+      "file": "34fa402f180f335bdcbad2e2-attachment.png",
+      "sha256": "34fa402f180f335bdcbad2e2630803fe8708d24ed9e6ab066cdf464ecbecd397",
+      "bytes": 579075,
+      "type": "image/png"
+    },
+    {
+      "file": "41301e4e61f4ee3e5e7c86cd-attachment.png",
+      "sha256": "41301e4e61f4ee3e5e7c86cdf9df84e2f6fddbbd391f6006185049576dddb565",
+      "bytes": 461512,
+      "type": "image/png"
+    },
+    {
+      "file": "3b5a598f91e20060e0b06a71-attachment.png",
+      "sha256": "3b5a598f91e20060e0b06a71bece9947d72dac7ce9f65d00f136449e54fc3278",
+      "bytes": 570783,
+      "type": "image/png"
+    },
+    {
+      "file": "7479873a13886090ec33d654-attachment.png",
+      "sha256": "7479873a13886090ec33d654802d1d52479509e04d8617865e7e232495cdee63",
+      "bytes": 469426,
+      "type": "image/png"
+    },
+    {
+      "file": "628e118e147ccaebdbc42daf-attachment.png",
+      "sha256": "628e118e147ccaebdbc42daf1ca0897d0e1af4c144e2eaf5b91dbf3ca9f49e5a",
+      "bytes": 572696,
+      "type": "image/png"
+    },
+    {
+      "file": "e756b7e4a2edf3802951446d-attachment.png",
+      "sha256": "e756b7e4a2edf3802951446dc71a501a4ad8c02dc62f844983fef5b17e8e4b05",
+      "bytes": 398957,
+      "type": "image/png"
+    },
+    {
+      "file": "62462fdeb6ada786bd7e9793-attachment.png",
+      "sha256": "62462fdeb6ada786bd7e9793e1c6d21e609a437550aa5929bd950dfc175068b3",
+      "bytes": 517567,
+      "type": "image/png"
+    },
+    {
+      "file": "9c00c0032a037d265e348902-attachment.png",
+      "sha256": "9c00c0032a037d265e348902eb0851c7a3deefb9656b80d09b1329e04d9a21b9",
+      "bytes": 834754,
+      "type": "image/png"
+    },
+    {
+      "file": "b8061e0796385f79866b29a3-attachment.png",
+      "sha256": "b8061e0796385f79866b29a31f32a98e12fa4419613d58ecf13ab8412757e101",
+      "bytes": 854960,
+      "type": "image/png"
+    },
+    {
+      "file": "9c5c7655c32f9a4c9c9866fe-attachment.png",
+      "sha256": "9c5c7655c32f9a4c9c9866fed599f0b1428197cd88216bd2123a3198832f1f9b",
+      "bytes": 1052751,
+      "type": "image/png"
+    },
+    {
+      "file": "1d8ca5fad7b09ef4a3335da8-attachment.png",
+      "sha256": "1d8ca5fad7b09ef4a3335da8d1bdaa6b2b6a5c36a63d8cd17e52dc2dfd952032",
+      "bytes": 678733,
+      "type": "image/png"
+    },
+    {
+      "file": "318243b8ff79ee8768979b13-attachment.png",
+      "sha256": "318243b8ff79ee8768979b13c0ec4560ed155fbdd914a72aa3178cc767b964ef",
+      "bytes": 521556,
+      "type": "image/png"
+    },
+    {
+      "file": "8935d53ae25a8cb914672bdc-attachment.png",
+      "sha256": "8935d53ae25a8cb914672bdc85a48430590491e436611d09612a38e12616f1f6",
+      "bytes": 625219,
+      "type": "image/png"
+    },
+    {
+      "file": "ab68dbdf0c6ace1ce41b6350-attachment.png",
+      "sha256": "ab68dbdf0c6ace1ce41b6350e898d9ca2e10e69a4539c3a40763c67f09037afb",
+      "bytes": 445855,
+      "type": "image/png"
+    },
+    {
+      "file": "93b0dae44a6e685ae9c39053-attachment.mp4",
+      "sha256": "93b0dae44a6e685ae9c390534a6ee8d4710224ce56a5dfe3592e46ab9d8aa6b9",
+      "bytes": 835397,
+      "type": "video/mp4"
+    },
+    {
+      "file": "e0c34e3ccc4d767c0e834a55-attachment.png",
+      "sha256": "e0c34e3ccc4d767c0e834a55016043e19e28bbcd60a00ab239fa6fd0dcdc95cb",
+      "bytes": 500491,
+      "type": "image/png"
+    },
+    {
+      "file": "523e0bc550e3ac1be7406792-attachment.png",
+      "sha256": "523e0bc550e3ac1be7406792fa63f59a4c0d028f09107180d05eed5f622ae05f",
+      "bytes": 653232,
+      "type": "image/png"
+    },
+    {
+      "file": "66f93167187c07e86fdd1874-attachment.png",
+      "sha256": "66f93167187c07e86fdd18748c882301a3296fd6c3fd0d9717ba98ab3d67a0cc",
+      "bytes": 596699,
+      "type": "image/png"
+    },
+    {
+      "file": "a6de532ecd7b6841ae3fb321-attachment.png",
+      "sha256": "a6de532ecd7b6841ae3fb3211ffbc0bb98f72e8d5b6d56701d60c7b7cd20ae5e",
+      "bytes": 624036,
+      "type": "image/png"
+    },
+    {
+      "file": "12798629780082dfaa0814ae-attachment.png",
+      "sha256": "12798629780082dfaa0814ae356e7676e8de83cea71f64cc5f8e261e2db96d1a",
+      "bytes": 608701,
+      "type": "image/png"
+    },
+    {
+      "file": "e5a1be684e46da1db116e176-attachment.png",
+      "sha256": "e5a1be684e46da1db116e176d55d900045b4ba63d62a3e573e25d2a11fb50c1d",
+      "bytes": 679368,
+      "type": "image/png"
+    },
+    {
+      "file": "9698ec522de18683595544b8-attachment.png",
+      "sha256": "9698ec522de18683595544b8f0bd7d9f70c87104a0eecbb83ffae571a00ab0c4",
+      "bytes": 645344,
+      "type": "image/png"
+    },
+    {
+      "file": "c532051b83d6d686433ad89b-attachment.png",
+      "sha256": "c532051b83d6d686433ad89bbf5ff615e3be2845e05a65dc2856b0e621e32c58",
+      "bytes": 794922,
+      "type": "image/png"
+    },
+    {
+      "file": "b865df327a2ec035fb394415-attachment.png",
+      "sha256": "b865df327a2ec035fb394415c8fd75cf419efd55028189bd8ece282a36fde50c",
+      "bytes": 808280,
+      "type": "image/png"
+    },
+    {
+      "file": "b91a14b7257b28405f9a9769-attachment.png",
+      "sha256": "b91a14b7257b28405f9a9769735cdab2c5e6405cfb60e482930723d819d5deb8",
+      "bytes": 873250,
+      "type": "image/png"
+    },
+    {
+      "file": "14adc841e2d6053fdafcc881-attachment.mp4",
+      "sha256": "14adc841e2d6053fdafcc881d278a02ef1651629319af88861b1f39073467ebf",
+      "bytes": 1398818,
+      "type": "video/mp4"
+    },
+    {
+      "file": "10478565a3ae6c49fe6c22c5-attachment.png",
+      "sha256": "10478565a3ae6c49fe6c22c5299ca5621bfa37b873e2294bbcbeda819655d087",
+      "bytes": 832560,
+      "type": "image/png"
+    },
+    {
+      "file": "1a636ac1c5afb4d96f2f85a2-attachment.png",
+      "sha256": "1a636ac1c5afb4d96f2f85a219eba58e06fa08131d6ccaf925f13331504a01a2",
+      "bytes": 820695,
+      "type": "image/png"
+    },
+    {
+      "file": "86e2f0c04b3eea76018b719f-attachment.png",
+      "sha256": "86e2f0c04b3eea76018b719f8033289e94c51e53f6d69d92dfd68825c277cd26",
+      "bytes": 833142,
+      "type": "image/png"
+    },
+    {
+      "file": "ca5a71e71727155c123a3c36-attachment.png",
+      "sha256": "ca5a71e71727155c123a3c36455744010597e8f8fb5a202c742ba7bd6771641f",
+      "bytes": 991083,
+      "type": "image/png"
+    },
+    {
+      "file": "36f8ceb27e8e7fcf5c371ec9-attachment.png",
+      "sha256": "36f8ceb27e8e7fcf5c371ec95ac93300dc29ae49903655df669bb4c41feaff80",
+      "bytes": 834285,
+      "type": "image/png"
+    },
+    {
+      "file": "c6e05e4069bc0952dcfb71bb-attachment.png",
+      "sha256": "c6e05e4069bc0952dcfb71bb52482f83aae38d8ffe00eec4e0f6fc051f6220eb",
+      "bytes": 992814,
+      "type": "image/png"
+    },
+    {
+      "file": "183b2c018e53a3e92457375b-attachment.png",
+      "sha256": "183b2c018e53a3e92457375b5411fb175c43077e380f8e33a54066e07ac73e26",
+      "bytes": 826252,
+      "type": "image/png"
+    },
+    {
+      "file": "4fd84f711758688827badccb-attachment.png",
+      "sha256": "4fd84f711758688827badccb933544d8c5d7c1b92e6f44d77909bba53f3bc5b1",
+      "bytes": 990170,
+      "type": "image/png"
+    },
+    {
+      "file": "e09db72db57d79ffb474489a-attachment.png",
+      "sha256": "e09db72db57d79ffb474489a96461b863def07c9ad849b8ec15adbffa66e6762",
+      "bytes": 827186,
+      "type": "image/png"
+    },
+    {
+      "file": "1f4a513102ff1db5c681626b-attachment.png",
+      "sha256": "1f4a513102ff1db5c681626b421ab20c7ec513e43c094c89b03456c5b4e13f15",
+      "bytes": 985735,
+      "type": "image/png"
+    },
+    {
+      "file": "806e4d0b0f401e0e74e62ba0-attachment.png",
+      "sha256": "806e4d0b0f401e0e74e62ba00d264660e1abcf97f82e58af91678f031cb9169e",
+      "bytes": 412301,
+      "type": "image/png"
+    },
+    {
+      "file": "432cbe720e583803c6e77cb6-attachment.png",
+      "sha256": "432cbe720e583803c6e77cb61259a49a45225e58721a79a60b7c2f01332a47c9",
+      "bytes": 553790,
+      "type": "image/png"
+    },
+    {
+      "file": "5c186dce68121419fbf3d3d7-attachment.png",
+      "sha256": "5c186dce68121419fbf3d3d7be9aad307ab9aef46a975515ef29c4d3bea2dd45",
+      "bytes": 618035,
+      "type": "image/png"
+    },
+    {
+      "file": "76a7aeeb02af453e8461dd89-attachment.mp4",
+      "sha256": "76a7aeeb02af453e8461dd894539de26c8ba0921a5ce2e131659631adae2669e",
+      "bytes": 2280968,
+      "type": "video/mp4"
+    },
+    {
+      "file": "1782238c9de374fef24b2ea1-attachment.png",
+      "sha256": "1782238c9de374fef24b2ea187194a4e833127c303d8afc9e3861435fe063a26",
+      "bytes": 710539,
+      "type": "image/png"
+    },
+    {
+      "file": "0624e00841a23ac2a560f56c-attachment.png",
+      "sha256": "0624e00841a23ac2a560f56c5cacade36ef96e79a3b98a05106085dd40a2b962",
+      "bytes": 422320,
+      "type": "image/png"
+    },
+    {
+      "file": "2330b75bfe98b736b11b5ed6-attachment.png",
+      "sha256": "2330b75bfe98b736b11b5ed6363c0c4572ef46f5c1e6cb30a843a63ea955b493",
+      "bytes": 1371379,
+      "type": "image/png"
+    },
+    {
+      "file": "fa5655621036c0180f330d4d-attachment.png",
+      "sha256": "fa5655621036c0180f330d4d8920dc9f32cc5e17249d5e02a81cab06d63af061",
+      "bytes": 621878,
+      "type": "image/png"
+    },
+    {
+      "file": "66f5c842fc247adbcc169328-attachment.png",
+      "sha256": "66f5c842fc247adbcc16932838e1eff68d0368a639c86b2af23fc73ba115e856",
+      "bytes": 661999,
+      "type": "image/png"
+    },
+    {
+      "file": "ce22e3f7ce7c00844500dcc8-attachment.mp4",
+      "sha256": "ce22e3f7ce7c00844500dcc830997e7125cc494e37d050e945ff30e2bcf82787",
+      "bytes": 683225,
+      "type": "video/mp4"
+    },
+    {
+      "file": "c5e30fcba6467dcc4acc0269-attachment.png",
+      "sha256": "c5e30fcba6467dcc4acc02696cb0873e2f42684361c0545f9b63fefb5f5702fe",
+      "bytes": 420941,
+      "type": "image/png"
+    },
+    {
+      "file": "15c68defb5c075123b8dfd32-attachment.png",
+      "sha256": "15c68defb5c075123b8dfd32240f625059e0b3fbfd04a3d7ab38594659d032fc",
+      "bytes": 604337,
+      "type": "image/png"
+    },
+    {
+      "file": "7417a9291e9e68ea90ba5395-attachment.mp4",
+      "sha256": "7417a9291e9e68ea90ba5395c94037577bed0ef9f6555a6e9370a4ab0b493d24",
+      "bytes": 421395,
+      "type": "video/mp4"
+    },
+    {
+      "file": "2d9e654cdbfd6df1b0e6fd2e-attachment.png",
+      "sha256": "2d9e654cdbfd6df1b0e6fd2e9f2288c8472fbcd26137ccca42721d50e20192a1",
+      "bytes": 603055,
+      "type": "image/png"
+    },
+    {
+      "file": "dd379e244230109ce48b7b6f-attachment.png",
+      "sha256": "dd379e244230109ce48b7b6f102768c245d50599d56d8ca54009fbc463ec0294",
+      "bytes": 628803,
+      "type": "image/png"
+    },
+    {
+      "file": "ef83f591c6273295d38c26a4-attachment.png",
+      "sha256": "ef83f591c6273295d38c26a4c2e236ca7d4ec8ddf4bc83944d4759de16ab3dd7",
+      "bytes": 446703,
+      "type": "image/png"
+    },
+    {
+      "file": "8b22de29720e3d6464334c16-attachment.png",
+      "sha256": "8b22de29720e3d6464334c1671840ccbd1e46356e9bce653a0ec7e63ff2ea407",
+      "bytes": 628233,
+      "type": "image/png"
+    },
+    {
+      "file": "d22a9df9808f07a0acc0c252-attachment.png",
+      "sha256": "d22a9df9808f07a0acc0c2522d6e3985f6a21d685559161da570b5b4e96b2149",
+      "bytes": 495781,
+      "type": "image/png"
+    },
+    {
+      "file": "87fdf216579c206caabc264d-attachment.png",
+      "sha256": "87fdf216579c206caabc264da7a4ad8f0504d4c6aac7715df7b2e595fb633a5a",
+      "bytes": 432140,
+      "type": "image/png"
+    },
+    {
+      "file": "2ca441a0a4180bf86ebf1f09-attachment.png",
+      "sha256": "2ca441a0a4180bf86ebf1f0939d4f556edb3c14822257c1a296e42cf75da44bc",
+      "bytes": 409990,
+      "type": "image/png"
+    },
+    {
+      "file": "5ac04cb383f8b58a9094bd97-attachment.png",
+      "sha256": "5ac04cb383f8b58a9094bd97f43787bbdc6605dc417ff71b1ba4739ba072fb7c",
+      "bytes": 620163,
+      "type": "image/png"
+    },
+    {
+      "file": "83f3d19ef38954c8298ce391-attachment.png",
+      "sha256": "83f3d19ef38954c8298ce3919a58f6423a31e23e8be6e524882efdd51dafb43e",
+      "bytes": 605966,
+      "type": "image/png"
+    },
+    {
+      "file": "896088a57e22e70f27caa551-attachment.png",
+      "sha256": "896088a57e22e70f27caa55131efd58668c1509f67bc63d910c6cd59a37450a2",
+      "bytes": 743513,
+      "type": "image/png"
+    },
+    {
+      "file": "9f7cee761117d567fd948cce-attachment.png",
+      "sha256": "9f7cee761117d567fd948cce496361e122da091784a658a4ce949c2150e7dc30",
+      "bytes": 654395,
+      "type": "image/png"
+    },
+    {
+      "file": "46ab26131f75cca5725834a1-attachment.mp4",
+      "sha256": "46ab26131f75cca5725834a10ba662dff9a24eca090a643caf5c33283aaa0c35",
+      "bytes": 283462,
+      "type": "video/mp4"
+    },
+    {
+      "file": "6dcfd0df44ec33ebeeb5a124-attachment.png",
+      "sha256": "6dcfd0df44ec33ebeeb5a124edd4a122a884e55eb0a8095bcc86191a3771b3f8",
+      "bytes": 734816,
+      "type": "image/png"
+    },
+    {
+      "file": "2e4b3f43c53b3ae281e242a5-attachment.mp4",
+      "sha256": "2e4b3f43c53b3ae281e242a581922a043ff0be0cc6c9f6460d82df322c78ddfb",
+      "bytes": 446264,
+      "type": "video/mp4"
+    },
+    {
+      "file": "f59c314ee1e0767b25eeb864-attachment.png",
+      "sha256": "f59c314ee1e0767b25eeb8644ce4de795caf837ba2ac6a062da6917a596ee26d",
+      "bytes": 1046167,
+      "type": "image/png"
+    },
+    {
+      "file": "97ced5b4e70045de8bfa7642-attachment.png",
+      "sha256": "97ced5b4e70045de8bfa76421acc0f9a91aa5bb32a0e2ef3a03f0c9cda324542",
+      "bytes": 621775,
+      "type": "image/png"
+    },
+    {
+      "file": "0c147436bb2810e9d924b9c8-attachment.mp4",
+      "sha256": "0c147436bb2810e9d924b9c848fc4967c1ec1df17c18b1409c34a4d73deb8c77",
+      "bytes": 650298,
+      "type": "video/mp4"
+    },
+    {
+      "file": "1e0a47bf424667ba17106535-attachment.png",
+      "sha256": "1e0a47bf424667ba1710653573f38991540b06c41e8ae79148508030c2d6f5b1",
+      "bytes": 608806,
+      "type": "image/png"
+    },
+    {
+      "file": "90ba9ba26954353bd14766e1-attachment.png",
+      "sha256": "90ba9ba26954353bd14766e11e5ea8fa874ae37b19507f7c16e1042c94f789fa",
+      "bytes": 608838,
+      "type": "image/png"
+    },
+    {
+      "file": "3fac24faaab8718c976437a9-attachment.png",
+      "sha256": "3fac24faaab8718c976437a99392bffa742c65912fa233eee1c6f8e22cd2c0bc",
+      "bytes": 493145,
+      "type": "image/png"
+    },
+    {
+      "file": "5985810807c9e884c8d81ad5-attachment.png",
+      "sha256": "5985810807c9e884c8d81ad52b14fb1e99b1141f29608e183e874939404aac07",
+      "bytes": 519949,
+      "type": "image/png"
+    },
+    {
+      "file": "8f5bc5787e1c8c8537b09978-attachment.png",
+      "sha256": "8f5bc5787e1c8c8537b099780d1b6634d934ae433ab6678d71eac04461d55a2d",
+      "bytes": 688107,
+      "type": "image/png"
+    },
+    {
+      "file": "e00ad54e1dd3f8b1d31c497c-attachment.png",
+      "sha256": "e00ad54e1dd3f8b1d31c497cfb9134c367cdadd886f7372f5d1fd4228d28ca83",
+      "bytes": 568495,
+      "type": "image/png"
+    },
+    {
+      "file": "2e30689eaf1812a3e8b0b6f0-attachment.png",
+      "sha256": "2e30689eaf1812a3e8b0b6f00dd5d4f19562b393ebd58e77b7e10edffeef2320",
+      "bytes": 733975,
+      "type": "image/png"
+    },
+    {
+      "file": "ef9560f14bf53e6ee3f5d9c4-attachment.png",
+      "sha256": "ef9560f14bf53e6ee3f5d9c40635fb436f17aaf2cd2c938b698efb276bb92b66",
+      "bytes": 627107,
+      "type": "image/png"
+    },
+    {
+      "file": "c1e6ecf1cf0e71d5486b8f6a-attachment.png",
+      "sha256": "c1e6ecf1cf0e71d5486b8f6a1ce424e0ef71e1dcf70929076a5fc40949ddb9a3",
+      "bytes": 806395,
+      "type": "image/png"
+    },
+    {
+      "file": "85d3c163c5572e1d6e50456e-attachment.png",
+      "sha256": "85d3c163c5572e1d6e50456e2f4c6ea0910cf52f1ed10e4ad0f493526bcf223d",
+      "bytes": 667469,
+      "type": "image/png"
+    },
+    {
+      "file": "5c19ce514ff579eb95cda447-attachment.mp4",
+      "sha256": "5c19ce514ff579eb95cda4474c66418e576634a927bd562ce9c056cfa91f8909",
+      "bytes": 501337,
+      "type": "video/mp4"
+    },
+    {
+      "file": "402f8ee7a0126255b10d1e2a-attachment.png",
+      "sha256": "402f8ee7a0126255b10d1e2af5ea3647ff4a3ba241527442abfe45a73da200c0",
+      "bytes": 660636,
+      "type": "image/png"
+    },
+    {
+      "file": "cebd8271054f5d60551a612f-attachment.png",
+      "sha256": "cebd8271054f5d60551a612fee27461d987c0151fda6389b03cd3bd9366f3007",
+      "bytes": 964681,
+      "type": "image/png"
+    },
+    {
+      "file": "3d2a7aef58e2f93d820438b5-attachment.png",
+      "sha256": "3d2a7aef58e2f93d820438b5d14a68cf2f695d9d35c1473dffe1682159a6652c",
+      "bytes": 628260,
+      "type": "image/png"
+    },
+    {
+      "file": "cdb19b1580e019217a236fca-attachment.png",
+      "sha256": "cdb19b1580e019217a236fca60208e58598d2df84dad652d86774ba4f20538f3",
+      "bytes": 661407,
+      "type": "image/png"
+    },
+    {
+      "file": "7f31cb12cd704d91694e2da5-attachment.png",
+      "sha256": "7f31cb12cd704d91694e2da56d1256a93de12a55c1c7acd4b064fcf28e3b18fb",
+      "bytes": 657690,
+      "type": "image/png"
+    },
+    {
+      "file": "213a501ee02c2cec4f5bfa54-attachment.mp4",
+      "sha256": "213a501ee02c2cec4f5bfa542afe90f09b909409796b5396c0d536ba3cc9619d",
+      "bytes": 1626996,
+      "type": "video/mp4"
+    },
+    {
+      "file": "976730a5e3bc627705cadae3-attachment.png",
+      "sha256": "976730a5e3bc627705cadae34dba1f338b73f25f1c9c1c5c694d8f4c79f712d2",
+      "bytes": 645421,
+      "type": "image/png"
+    },
+    {
+      "file": "d77dd8bff93e814da7ffae53-attachment.png",
+      "sha256": "d77dd8bff93e814da7ffae537c205e91266a1b33bfc337de5fa7ac152c068146",
+      "bytes": 620079,
+      "type": "image/png"
+    },
+    {
+      "file": "ca0717610461ca9011df3db0-attachment.png",
+      "sha256": "ca0717610461ca9011df3db006d0a7cd0e5f2a88b75a08c385d5c8e64ef0612d",
+      "bytes": 621894,
+      "type": "image/png"
+    },
+    {
+      "file": "bbf5ba9b38ea6e287cd73bc4-attachment.png",
+      "sha256": "bbf5ba9b38ea6e287cd73bc4b06a3dd876666af519a95b52dbee5a238379f133",
+      "bytes": 794965,
+      "type": "image/png"
+    },
+    {
+      "file": "76043472f891617707ddb4da-attachment.png",
+      "sha256": "76043472f891617707ddb4da4e6f5a5540405e3bfd2330b1561710047c6e940a",
+      "bytes": 860090,
+      "type": "image/png"
+    },
+    {
+      "file": "e604a6d8cad465c497146aa9-attachment.mp4",
+      "sha256": "e604a6d8cad465c497146aa9877e69294e3a06de56f4684097ec782a0ae8bd2e",
+      "bytes": 938333,
+      "type": "video/mp4"
+    },
+    {
+      "file": "2db10046b3056e3a5aa519f7-attachment.png",
+      "sha256": "2db10046b3056e3a5aa519f7ef476c3c89ede36ba5b3ac195f6bed5ed28acad0",
+      "bytes": 660194,
+      "type": "image/png"
+    },
+    {
+      "file": "21d0aec09811eabb0c74d9c2-attachment.png",
+      "sha256": "21d0aec09811eabb0c74d9c2876c64fb2f5042f98d521e350c57e34238d6e43e",
+      "bytes": 661660,
+      "type": "image/png"
+    },
+    {
+      "file": "6046444a93703905601ff854-attachment.png",
+      "sha256": "6046444a93703905601ff854ebfc94319a5662a972d707f7eb55ba24dd48eb92",
+      "bytes": 646500,
+      "type": "image/png"
+    },
+    {
+      "file": "b0b4a2f444fa227ee32a27c1-attachment.mp4",
+      "sha256": "b0b4a2f444fa227ee32a27c1bc833290f1b13d6ba67c45f5001ad0ecec1f7503",
+      "bytes": 200848,
+      "type": "video/mp4"
+    },
+    {
+      "file": "b62cd47eb97e1be7fc3d5da8-attachment.png",
+      "sha256": "b62cd47eb97e1be7fc3d5da848cc4ce81f0ad1dc14b0cae98822822d492386ea",
+      "bytes": 596486,
+      "type": "image/png"
+    },
+    {
+      "file": "925bfca4c4a556bd50e01212-attachment.png",
+      "sha256": "925bfca4c4a556bd50e0121274b47cd377ca93cf06f7d8f0fee08195f88ecc30",
+      "bytes": 412615,
+      "type": "image/png"
+    },
+    {
+      "file": "50bee9bd141661235721c44a-attachment.png",
+      "sha256": "50bee9bd141661235721c44ac27d1312fa535802444ab6994102921bf7899188",
+      "bytes": 678121,
+      "type": "image/png"
+    },
+    {
+      "file": "a30c2ba9bc86b4e42dc59221-attachment.png",
+      "sha256": "a30c2ba9bc86b4e42dc59221a468c945acfeaeb89dcd7bfa32df353d9c8e9dc0",
+      "bytes": 690088,
+      "type": "image/png"
+    },
+    {
+      "file": "ca46c45cfebca4753dc56444-attachment.png",
+      "sha256": "ca46c45cfebca4753dc5644473fc3900db198879b63d7088dafe7e76620f2317",
+      "bytes": 1050976,
+      "type": "image/png"
+    },
+    {
+      "file": "069b10e81d6b0b4013ddcb4b-attachment.png",
+      "sha256": "069b10e81d6b0b4013ddcb4b867d5cc68058fe7e4b9a510a7f1e3f8e1dfb91af",
+      "bytes": 1067576,
+      "type": "image/png"
+    },
+    {
+      "file": "b532ca0107f1c41a99b5463d-attachment.png",
+      "sha256": "b532ca0107f1c41a99b5463d14e5f0c19410ee8a4be31fce1f48a8423858d9b7",
+      "bytes": 1111843,
+      "type": "image/png"
+    },
+    {
+      "file": "d4badf3a7000388383b1161c-attachment.png",
+      "sha256": "d4badf3a7000388383b1161ccf619be34dfe98daaf91ab0f9cda9d96d3202f87",
+      "bytes": 1123707,
+      "type": "image/png"
+    },
+    {
+      "file": "9996b7f73c34e0150e3fb3ad-attachment.png",
+      "sha256": "9996b7f73c34e0150e3fb3ad8eb0474d5eeca2227d373f39b1835a1f9822356a",
+      "bytes": 1082035,
+      "type": "image/png"
+    },
+    {
+      "file": "347b2520b24c423485c23220-attachment.png",
+      "sha256": "347b2520b24c423485c2322076222c6ed56348b3bb6b40ae00a0e7110fe5d505",
+      "bytes": 1085524,
+      "type": "image/png"
+    },
+    {
+      "file": "b1388659371b8102b32926a3-attachment.png",
+      "sha256": "b1388659371b8102b32926a3ed884fdb30738371e25ad061d86827c95eb49921",
+      "bytes": 1053368,
+      "type": "image/png"
+    },
+    {
+      "file": "4e8a9eeb075b6615fd510b62-attachment.mp4",
+      "sha256": "4e8a9eeb075b6615fd510b622e57689a8d64a5cd448412a11269349f3bb9d4c2",
+      "bytes": 2325042,
+      "type": "video/mp4"
+    },
+    {
+      "file": "7db9d340a12cf8abf36aff0d-attachment.png",
+      "sha256": "7db9d340a12cf8abf36aff0d1fe993d9cce411cd8fa206329d0a7c41eb23a76d",
+      "bytes": 653583,
+      "type": "image/png"
+    },
+    {
+      "file": "d9db74d34cd49c3f11c7c90c-attachment.png",
+      "sha256": "d9db74d34cd49c3f11c7c90cd94ad9ae5db9d52fe717a40d1c8895e51606f406",
+      "bytes": 666806,
+      "type": "image/png"
+    },
+    {
+      "file": "fb335941f352ab9a33cf65ad-attachment.png",
+      "sha256": "fb335941f352ab9a33cf65ade204028b9b5ab3dfa1eec95794275f36ce9e4e7f",
+      "bytes": 990604,
+      "type": "image/png"
+    },
+    {
+      "file": "7cc5033dfb425ca4d6848078-attachment.png",
+      "sha256": "7cc5033dfb425ca4d6848078e5b25599f225a407140119501129c7b1de698409",
+      "bytes": 989865,
+      "type": "image/png"
+    },
+    {
+      "file": "cfcbbe57659d625ec2b2dc5a-attachment.png",
+      "sha256": "cfcbbe57659d625ec2b2dc5a9812423b811d8c0ce7ad57d46cf7ca387af7ba22",
+      "bytes": 1054093,
+      "type": "image/png"
+    },
+    {
+      "file": "5547155db03a911915179df3-attachment.png",
+      "sha256": "5547155db03a911915179df32d2a413ce649ca0e9d448c4a519b36e18a91ba14",
+      "bytes": 653707,
+      "type": "image/png"
+    },
+    {
+      "file": "e18826651d579f26f4586635-attachment.png",
+      "sha256": "e18826651d579f26f45866354bb22fef0917ca8b8ea23e7b70331acc290e1901",
+      "bytes": 1002194,
+      "type": "image/png"
+    },
+    {
+      "file": "0c7bd178f0aec2fb60a99a25-attachment.png",
+      "sha256": "0c7bd178f0aec2fb60a99a25f1a7436e373644a70018530b1d52d79ec850e2e2",
+      "bytes": 1022493,
+      "type": "image/png"
+    },
+    {
+      "file": "bca71a8ad6941968b29cc71d-attachment.png",
+      "sha256": "bca71a8ad6941968b29cc71dfb6c9836f6daa95d7f6ada50219d04cb667b7c1d",
+      "bytes": 642430,
+      "type": "image/png"
+    },
+    {
+      "file": "c30570c2a9d77da4de2f0063-attachment.png",
+      "sha256": "c30570c2a9d77da4de2f006398087ece4573b7548fe202b91cfd9e9a5732916b",
+      "bytes": 1052788,
+      "type": "image/png"
+    },
+    {
+      "file": "28ce7fafa4c20f92dc1aa4cf-attachment.png",
+      "sha256": "28ce7fafa4c20f92dc1aa4cf3ea8fc50e44a1187049edac387a69886449b074c",
+      "bytes": 1066140,
+      "type": "image/png"
+    },
+    {
+      "file": "e054f5fe96a4d3dfd087e4e2-attachment.png",
+      "sha256": "e054f5fe96a4d3dfd087e4e218cc16de3117d301ac8243649e4c16954cba473c",
+      "bytes": 1087221,
+      "type": "image/png"
+    },
+    {
+      "file": "515417af4a129f277f2fed20-attachment.png",
+      "sha256": "515417af4a129f277f2fed2083c9aae8065221c8c4dbf4d11e6ea0fa12e7e525",
+      "bytes": 1122348,
+      "type": "image/png"
+    },
+    {
+      "file": "38aaa430648aef1f53aff043-attachment.png",
+      "sha256": "38aaa430648aef1f53aff0434accc6045413f78a920881043e4a2541899e5fb4",
+      "bytes": 1095640,
+      "type": "image/png"
+    },
+    {
+      "file": "efa009aaaa48f64127b0faff-attachment.png",
+      "sha256": "efa009aaaa48f64127b0faff6aa04980e86b44d7d2020e7eb2f52218d6e11bc1",
+      "bytes": 1077508,
+      "type": "image/png"
+    },
+    {
+      "file": "119474e648133c62e7d23091-attachment.png",
+      "sha256": "119474e648133c62e7d23091078aa4a1a597cfa9182247a96762d3f68ab7367e",
+      "bytes": 1052873,
+      "type": "image/png"
+    },
+    {
+      "file": "d9014419ff127d9da1d4d035-attachment.png",
+      "sha256": "d9014419ff127d9da1d4d035cbf0285ede418b75e220120b86d085b4bc548d71",
+      "bytes": 621675,
+      "type": "image/png"
+    },
+    {
+      "file": "90a4b362137b2d5bebd64a3e-attachment.png",
+      "sha256": "90a4b362137b2d5bebd64a3e9082af934d70121eae9986d2e9d258bab542fa7a",
+      "bytes": 677783,
+      "type": "image/png"
+    },
+    {
+      "file": "7b7dd777116a56c12b786c19-attachment.png",
+      "sha256": "7b7dd777116a56c12b786c1940f0464e7f0f649e9071b9683c773b65df558f3d",
+      "bytes": 690097,
+      "type": "image/png"
+    },
+    {
+      "file": "b3b9be9cfc4130ff5796f536-attachment.png",
+      "sha256": "b3b9be9cfc4130ff5796f5365528e58351ce285e9a5440dc2421464fb77ee9ad",
+      "bytes": 1050443,
+      "type": "image/png"
+    },
+    {
+      "file": "2a66df5c99d96e69c596b1f4-attachment.png",
+      "sha256": "2a66df5c99d96e69c596b1f41bb091484c457de3ea7a1cb8ffb4d8d3d508b817",
+      "bytes": 1068035,
+      "type": "image/png"
+    },
+    {
+      "file": "0dca64107dd42d864c7dbf61-attachment.png",
+      "sha256": "0dca64107dd42d864c7dbf6160a6e4617a8bf2adb892ede4eeb51f9f9e9d8f5c",
+      "bytes": 1111568,
+      "type": "image/png"
+    },
+    {
+      "file": "b8eee9779f091c255d496eae-attachment.png",
+      "sha256": "b8eee9779f091c255d496eaef412d81b9c35fbb472fc8d7503bc2db24bbb18b6",
+      "bytes": 1124906,
+      "type": "image/png"
+    },
+    {
+      "file": "d71a3ad7abb992489b3189e1-attachment.png",
+      "sha256": "d71a3ad7abb992489b3189e1bcf84bf5627559e700d1f7b69b7d4b8362d3a100",
+      "bytes": 1078828,
+      "type": "image/png"
+    },
+    {
+      "file": "9a005c7862f9269c4e986aac-attachment.png",
+      "sha256": "9a005c7862f9269c4e986aac6d38091e8dbf92b7c411d00373abd1717dc21b44",
+      "bytes": 1075127,
+      "type": "image/png"
+    },
+    {
+      "file": "02092e12501f923ea9fef6e1-attachment.png",
+      "sha256": "02092e12501f923ea9fef6e16c758e122ab183d378a3de53f2ecbe26f2daab60",
+      "bytes": 1053076,
+      "type": "image/png"
+    },
+    {
+      "file": "3925da4f67cda863cd15dbf4-attachment.mp4",
+      "sha256": "3925da4f67cda863cd15dbf40113c866324e86f6f605359227c6fcf45198e6dc",
+      "bytes": 2370066,
+      "type": "video/mp4"
+    },
+    {
+      "file": "a2088be0ba8236086a6b55c1-attachment.mp4",
+      "sha256": "a2088be0ba8236086a6b55c1aeb99d4eb82315edfd5c2d416c71c8186886f6e7",
+      "bytes": 2378989,
+      "type": "video/mp4"
+    },
+    {
+      "file": "227bf1850e15f8652ccfa796-attachment.png",
+      "sha256": "227bf1850e15f8652ccfa7969bd202553617c23ee1949a01f1c66c0e3796f431",
+      "bytes": 988549,
+      "type": "image/png"
+    },
+    {
+      "file": "713a73ab35fc3a3562464ca2-attachment.png",
+      "sha256": "713a73ab35fc3a3562464ca2f9d1c330d1f48b8ea927c8492d713557ca4bb511",
+      "bytes": 1022171,
+      "type": "image/png"
+    },
+    {
+      "file": "c834e93acddd3f3b421ddcfb-attachment.png",
+      "sha256": "c834e93acddd3f3b421ddcfbe8a9dd5c2eb6604bd1642ed77cdb99b869957f46",
+      "bytes": 653837,
+      "type": "image/png"
+    },
+    {
+      "file": "5c45c4b2e85f8e52000b4dc0-attachment.png",
+      "sha256": "5c45c4b2e85f8e52000b4dc034f1cd5ebe4266ab12a53db941b77de5142c2506",
+      "bytes": 667419,
+      "type": "image/png"
+    },
+    {
+      "file": "a85d20173138125242915b60-attachment.png",
+      "sha256": "a85d20173138125242915b60e8c5435a723b08cc07a2aa0ca8322cc3a3acb367",
+      "bytes": 990433,
+      "type": "image/png"
+    },
+    {
+      "file": "e49125c8bb84ed3dc658baac-attachment.png",
+      "sha256": "e49125c8bb84ed3dc658baac9ba004f7361ea6cf5663e10d28d97bb35fa4bc48",
+      "bytes": 989655,
+      "type": "image/png"
+    },
+    {
+      "file": "049c668383f281a794d79dfe-attachment.png",
+      "sha256": "049c668383f281a794d79dfea1a48b2a627ff5cca7f249adbf31987a1f1de7e6",
+      "bytes": 1058122,
+      "type": "image/png"
+    },
+    {
+      "file": "ebeaaef00a2a16a5d501593b-attachment.png",
+      "sha256": "ebeaaef00a2a16a5d501593bf1aa429e344f8dc9e13f8c1ed87c6ccff5fd04c8",
+      "bytes": 1055868,
+      "type": "image/png"
+    },
+    {
+      "file": "4a39964440775647bca2496f-attachment.mp4",
+      "sha256": "4a39964440775647bca2496f93921ac5d119e24d097e290d9a673da6b41db1ce",
+      "bytes": 1503514,
+      "type": "video/mp4"
+    },
+    {
+      "file": "b757b1061314c5e8c663647c-attachment.png",
+      "sha256": "b757b1061314c5e8c663647c6ec0cfa29f62b6ac7060fc10c3abd3dc2abfbfdd",
+      "bytes": 1064249,
+      "type": "image/png"
+    },
+    {
+      "file": "e7ef5124e92bdf26cccb7e32-attachment.png",
+      "sha256": "e7ef5124e92bdf26cccb7e322e6c74a75fcc6f1cd779f9e8a33f8d22fb0042d0",
+      "bytes": 1091140,
+      "type": "image/png"
+    },
+    {
+      "file": "e9b8fc7a5c10d37084b53936-attachment.png",
+      "sha256": "e9b8fc7a5c10d37084b53936c98401d41640758800294496520b3569e92e41da",
+      "bytes": 889854,
+      "type": "image/png"
+    },
+    {
+      "file": "7940c180f4d30755eb2745e9-attachment.png",
+      "sha256": "7940c180f4d30755eb2745e9d36ee835d8598abae8cbcbe034bf3c19d19fd2bf",
+      "bytes": 821034,
+      "type": "image/png"
+    },
+    {
+      "file": "9194a775439a1bc832d5043d-attachment.png",
+      "sha256": "9194a775439a1bc832d5043dc7cf77a5c199964954eb223a46072829d3c4f39e",
+      "bytes": 801718,
+      "type": "image/png"
+    },
+    {
+      "file": "00b597683b68dca62fa396cf-attachment.png",
+      "sha256": "00b597683b68dca62fa396cff283c0e70f18e456249d03371aa83f5e88494e6c",
+      "bytes": 757135,
+      "type": "image/png"
+    },
+    {
+      "file": "51d8f75643b0fd2794567abc-attachment.png",
+      "sha256": "51d8f75643b0fd2794567abc31e16332d507a2f2283abcc98f9b9b631c983e47",
+      "bytes": 757704,
+      "type": "image/png"
+    },
+    {
+      "file": "704bb26d5d31647e55b9e2c4-attachment.mp4",
+      "sha256": "704bb26d5d31647e55b9e2c45124062b2cb662e540af19b2660722b65c522cec",
+      "bytes": 471441,
+      "type": "video/mp4"
+    },
+    {
+      "file": "542d632aaaaddba42bfd0739-attachment.png",
+      "sha256": "542d632aaaaddba42bfd07394b27105daa99a0bbafeb8a411f243cc1450a1411",
+      "bytes": 801867,
+      "type": "image/png"
+    },
+    {
+      "file": "1050fe91fbb4c862e4f97a60-attachment.png",
+      "sha256": "1050fe91fbb4c862e4f97a60a158996405461a0df8465146c62c5c781581bc8d",
+      "bytes": 757313,
+      "type": "image/png"
+    },
+    {
+      "file": "e452c4248325abd4fe6f9538-attachment.png",
+      "sha256": "e452c4248325abd4fe6f9538f8f7fc7f5bb4ce794af8bcceaf12b2001501f41f",
+      "bytes": 798107,
+      "type": "image/png"
+    },
+    {
+      "file": "d2e8be70573c2201402b2695-attachment.png",
+      "sha256": "d2e8be70573c2201402b2695b89450163b48ae7ef08a68b5bf5a7441ef787bfd",
+      "bytes": 752663,
+      "type": "image/png"
+    },
+    {
+      "file": "768c43533efa0e8361bb6605-attachment.png",
+      "sha256": "768c43533efa0e8361bb66059e2c1ceb50e5c5f90050799c918371a550ef1446",
+      "bytes": 265884,
+      "type": "image/png"
+    },
+    {
+      "file": "7b00a01a42d00e589269b806-attachment.png",
+      "sha256": "7b00a01a42d00e589269b8060199a2683f92d51b2ab95bd3744d87ec21db4df5",
+      "bytes": 282292,
+      "type": "image/png"
+    },
+    {
+      "file": "5be446ce4af5dab61cf17ae1-attachment.png",
+      "sha256": "5be446ce4af5dab61cf17ae1fee94558a79b0790af1c95df45cd864c2da12193",
+      "bytes": 287464,
+      "type": "image/png"
+    },
+    {
+      "file": "bc9c86eb35010429570e0b8e-attachment.png",
+      "sha256": "bc9c86eb35010429570e0b8e6ac09a77cf2686bb37404cb3fc7685e7e88f113c",
+      "bytes": 289993,
+      "type": "image/png"
+    },
+    {
+      "file": "90be73acf9e06a2f6dbf686c-attachment.mp4",
+      "sha256": "90be73acf9e06a2f6dbf686c3a3044f82783442bd7332d7114846f01d9b04857",
+      "bytes": 341723,
+      "type": "video/mp4"
+    },
+    {
+      "file": "2464b074cceeea3b6b53abe7-attachment.mp4",
+      "sha256": "2464b074cceeea3b6b53abe75fc177c903cb59b30b736804d999ef75e8049498",
+      "bytes": 172632,
+      "type": "video/mp4"
+    },
+    {
+      "file": "df5deb93c29221aad7b6bf7c-attachment.png",
+      "sha256": "df5deb93c29221aad7b6bf7cfa245062ac41ad9e0f0bdaceedc20658a2c0e8ac",
+      "bytes": 449664,
+      "type": "image/png"
+    },
+    {
+      "file": "ace04a56c758cb3b2a2421c1-attachment.png",
+      "sha256": "ace04a56c758cb3b2a2421c17d619889578ea4dad2ea8664a5a8012276c11284",
+      "bytes": 608185,
+      "type": "image/png"
+    },
+    {
+      "file": "7b06af164f2b8d82dffa1dcd-attachment.png",
+      "sha256": "7b06af164f2b8d82dffa1dcddf76dfd96f475256032c90e29fd1d7036b223b30",
+      "bytes": 458967,
+      "type": "image/png"
+    },
+    {
+      "file": "8aa61774d8e35689ac362e8e-attachment.mp4",
+      "sha256": "8aa61774d8e35689ac362e8e7860e49899573c10e7b6d5286545a07a8d943bff",
+      "bytes": 163161,
+      "type": "video/mp4"
+    },
+    {
+      "file": "c73921f72ddcfa5b5e05052e-attachment.png",
+      "sha256": "c73921f72ddcfa5b5e05052e5a24cc2ffbe6eeb1f7a2f13c53cc6cddc977ccab",
+      "bytes": 483858,
+      "type": "image/png"
+    },
+    {
+      "file": "9abc0826cd73dc954b705ae9-attachment.png",
+      "sha256": "9abc0826cd73dc954b705ae930314182ed55a91743b9330b752c22ec5bbde50f",
+      "bytes": 677501,
+      "type": "image/png"
+    },
+    {
+      "file": "5d6b39bd0be9d87b681f5438-attachment.png",
+      "sha256": "5d6b39bd0be9d87b681f5438d9ae33f75d79789673e1d30909ef011a305808e7",
+      "bytes": 603821,
+      "type": "image/png"
+    },
+    {
+      "file": "c3d8d7340ff2d6d00bc2a6cf-attachment.png",
+      "sha256": "c3d8d7340ff2d6d00bc2a6cf2ca2b0533a28f29bcf098480bf25ab3013b9ea34",
+      "bytes": 1052615,
+      "type": "image/png"
+    },
+    {
+      "file": "d4562a628afcedc943ac60ff-attachment.png",
+      "sha256": "d4562a628afcedc943ac60ffc6cc5c1c4fcabeb3064141715525c8a7ba2e0887",
+      "bytes": 653505,
+      "type": "image/png"
+    },
+    {
+      "file": "3eff0022b0b6e1581e99cb27-attachment.png",
+      "sha256": "3eff0022b0b6e1581e99cb2702ab7788ec5f1fc9c92d563f621e06199bb68af6",
+      "bytes": 633693,
+      "type": "image/png"
+    },
+    {
+      "file": "cce6678ca91f94ae315291cd-attachment.mp4",
+      "sha256": "cce6678ca91f94ae315291cdfbec55c12e0484e375208d4d5c401e3e552a69dc",
+      "bytes": 266380,
+      "type": "video/mp4"
+    },
+    {
+      "file": "3d9be46c49835cb01a45b0ea-attachment.png",
+      "sha256": "3d9be46c49835cb01a45b0eaa0fa7029f49dfa595b8700a04406f83f92303592",
+      "bytes": 612126,
+      "type": "image/png"
+    },
+    {
+      "file": "6ef54d880c218d5cc2810416-attachment.mp4",
+      "sha256": "6ef54d880c218d5cc2810416d54785f9951d6665a92fe0930fe77f7a567f1e9f",
+      "bytes": 317203,
+      "type": "video/mp4"
+    },
+    {
+      "file": "9eb56c0d199e500c47d434d6-attachment.png",
+      "sha256": "9eb56c0d199e500c47d434d6a4d9cf5bb0e6a458faca5c7181fdd6be91a3186b",
+      "bytes": 576713,
+      "type": "image/png"
+    },
+    {
+      "file": "6e8f8761674d847d87cc17d3-attachment.mp4",
+      "sha256": "6e8f8761674d847d87cc17d38a6945baac530752f05a8e19dad5d0035ae77441",
+      "bytes": 343015,
+      "type": "video/mp4"
+    },
+    {
+      "file": "c09d39092c7f137ed8cfd52a-attachment.png",
+      "sha256": "c09d39092c7f137ed8cfd52aabd3439a1209afc50d6e3d2ede5d9c93197885ed",
+      "bytes": 687460,
+      "type": "image/png"
+    },
+    {
+      "file": "5a2462600c0c6b663ba4e144-attachment.png",
+      "sha256": "5a2462600c0c6b663ba4e144ad1a286b8a837a8129b7ac4cd786155958bd3916",
+      "bytes": 508645,
+      "type": "image/png"
+    },
+    {
+      "file": "0d014608edb29e09455f8329-attachment.mp4",
+      "sha256": "0d014608edb29e09455f83296ec60781725aa30e09484ef8eacbcb7c9049505c",
+      "bytes": 645102,
+      "type": "video/mp4"
+    },
+    {
+      "file": "7d26cf7b8b615e3b42e15f7c-attachment.png",
+      "sha256": "7d26cf7b8b615e3b42e15f7cdd70b35d697fd77b9538da2e29685d6454a9a259",
+      "bytes": 675224,
+      "type": "image/png"
+    }
+  ],
+  "strict_new_ui_contract": false
+}

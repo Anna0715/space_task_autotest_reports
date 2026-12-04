@@ -1,0 +1,159 @@
+[
+  {
+    "id": "1003ca34-7e39-421f-b384-430ca914a9b9",
+    "at": "2026-12-02T17:56:24",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 1,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3628
+        }
+      }
+    }
+  },
+  {
+    "id": "25b94fb6-95a0-472a-a4b7-8e943ee1d96c",
+    "at": "2026-12-02T17:56:25",
+    "role": "observer",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/projects/pro_2736789712/comments",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "project_id": "pro_2736789712",
+      "blocks": [
+        {
+          "text": {
+            "text": "观察者本人评论及删除验证"
+          }
+        }
+      ],
+      "content": "[{\"text\": {\"text\": \"观察者本人评论及删除验证\"}}]"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "comment": {
+          "author": {
+            "company_id": "orvglfbb9yi5to",
+            "reg_user_id": "ruvux8iugdwuc4",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8il9lkk69",
+            "user_name": ""
+          },
+          "blocks": [
+            {
+              "text": {
+                "text": "观察者本人评论及删除验证"
+              }
+            }
+          ],
+          "comment_id": "cmtvcdldj4gpqc4",
+          "company_id": "orvglfbb9yi5to",
+          "content": "[{\"text\": {\"text\": \"观察者本人评论及删除验证\"}}]",
+          "created_at": "2026-12-02T08:56:25.424Z",
+          "entity_id": "pro_2736789712",
+          "entity_type": "COMMENT_ENTITY_TYPE_PROJECT",
+          "is_deleted": false,
+          "is_placeholder": false,
+          "level": 1,
+          "link_urls": [],
+          "reactions": [],
+          "replies": [],
+          "source_type": 0,
+          "tenant_id": "T1120BFPA",
+          "updated_at": "2026-12-02T08:56:25.424Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "8b498ce5-1e66-4735-88b8-1765a377da60",
+    "at": "2026-12-02T17:56:27",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 1,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3628
+        }
+      }
+    }
+  },
+  {
+    "id": "00885d46-bbe5-4a49-aaeb-abb2a1cea4c7",
+    "at": "2026-12-02T17:56:29",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/msg/newest_seq",
+    "request": {
+      "userID": "ouvux8il9lkk69"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "maxSeqs": {
+          "n_ouvux8il9lkk69_ouvux8il9lkk69": 1,
+          "sg_1211356330": 1,
+          "sg_2174015056": 1,
+          "sg_2373153637": 107,
+          "sg_2591493779": 107,
+          "sg_3155268939": 1,
+          "sg_3484112775": 1,
+          "sg_3807707704": 6,
+          "sg_904236816": 1,
+          "sg_919786629": 1,
+          "si_BotSpaceAssistant_ouvux8il9lkk69": 3628
+        }
+      }
+    }
+  }
+]

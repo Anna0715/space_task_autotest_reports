@@ -1,0 +1,88 @@
+[
+  {
+    "id": "8e1ba1c7-94c9-4ef4-8bc1-7564571f8103",
+    "at": "2026-12-03T19:05:11",
+    "role": "anrou3",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/comments/at-users",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "task_id": "task_vcj9gjaq49du"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "users": [
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX80z6rn7wh",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux80vw1hunq",
+            "user_name": "anrou16"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8JH43tmde",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8j5rzezjd",
+            "user_name": "anrou14"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX80r7mvqct",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux80kd7jnga",
+            "user_name": "anrou15"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVWS8ynljm6",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvgllrjy9w5yw",
+            "user_name": "CFO"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuCa6zp2",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ilxqmbpc",
+            "user_name": "anrou11"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ih7lwuyy",
+            "user_name": "anrou1"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVToxkqel5q",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvglfbcbndhqu",
+            "user_name": "CEO"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8iur1hlz2",
+            "user_name": "anrou3"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ius3zcz7",
+            "user_name": "anrou4"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "id": "d9865240-f24d-49af-b5b8-4461984b5882",
+  "at": "2026-12-03T20:59:39",
+  "role": "subject",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_user_all_projects",
+  "request": {
+    "filterConditions": [
+      {
+        "filterName": "project",
+        "condition": "IN",
+        "values": [
+          "pro_280470346"
+        ]
+      }
+    ],
+    "projectName": ""
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "total": 1,
+      "projects": [
+        {
+          "projectID": "pro_280470346",
+          "spaceID": "2346768898",
+          "projectName": "PCF1203-142106-不可见项目-独立观察者",
+          "creatorUserID": "ouvglipwh5wpi9",
+          "groupID": "280470346",
+          "createTime": 1796275270516,
+          "updateTime": 1796299178150,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "creatorNickName": "Auto_Hod",
+          "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+          "ownerName": "自动化一级部门",
+          "ownerID": "ouvglihnpuc2it",
+          "spaceName": "DOBS1202-205038-部门空间",
+          "spaceType": 2,
+          "companyName": "自动化测试公司",
+          "isNew": true,
+          "ccUserIDs": [
+            "ouvux8ilajc38a",
+            "ouvux8iur1hlz2"
+          ]
+        }
+      ]
+    }
+  }
+}

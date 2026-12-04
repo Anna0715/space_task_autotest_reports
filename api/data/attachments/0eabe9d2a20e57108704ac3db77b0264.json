@@ -1,0 +1,107 @@
+[
+  {
+    "id": "edbd5db0-ee1a-4165-a038-c0e95b360667",
+    "at": "2026-12-02T18:01:59",
+    "role": "observer",
+    "method": "POST",
+    "host": "im",
+    "path": "/operation/get_operation_logs",
+    "request": {
+      "page": 0,
+      "pageSize": 100,
+      "createTime": 1796202118874,
+      "entityType": "task",
+      "entityId": "task_vcdgvgc9tudy",
+      "tenantId": "T1120BFPA",
+      "companyId": "orvglfbb9yi5to"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 5,
+        "logs": [
+          {
+            "entityType": "task",
+            "entityID": "task_vcdgvgc9tudy",
+            "operatorName": "anrou1",
+            "operatorID": "ouvux8ih7lwuyy",
+            "action": 3,
+            "target": 22,
+            "extra": [
+              {
+                "type": 1,
+                "text": "anrou2",
+                "entityId": "{\"user_id\":\"ouvux8il9lkk69\",\"user_name\":\"anrou2\",\"tenant_id\":\"T1120BFPA\",\"company_id\":\"orvglfbb9yi5to\"}"
+              }
+            ],
+            "createTime": 1796201855068,
+            "operatorTenantID": "T1120BFPA",
+            "operatorCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "entityType": "task",
+            "entityID": "task_vcdgvgc9tudy",
+            "operatorName": "anrou1",
+            "operatorID": "ouvux8ih7lwuyy",
+            "action": 1,
+            "target": 20,
+            "result": "OBS1202-173738-grandchild",
+            "createTime": 1796200661878,
+            "operatorTenantID": "T1120BFPA",
+            "operatorCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "entityType": "task",
+            "entityID": "task_vcdgvgc9tudy",
+            "operatorName": "anrou1",
+            "operatorID": "ouvux8ih7lwuyy",
+            "action": 2,
+            "target": 10,
+            "extra": [
+              {
+                "type": 2,
+                "text": "[\"\",\"观察者接口与权限自动化验证\"]"
+              }
+            ],
+            "createTime": 1796200661320,
+            "operatorTenantID": "T1120BFPA",
+            "operatorCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "entityType": "task",
+            "entityID": "task_vcdgvgc9tudy",
+            "operatorName": "anrou1",
+            "operatorID": "ouvux8ih7lwuyy",
+            "action": 3,
+            "target": 15,
+            "extra": [
+              {
+                "type": 1,
+                "text": "anrou4",
+                "entityId": "{\"user_id\":\"ouvux8ius3zcz7\",\"user_name\":\"anrou4\",\"tenant_id\":\"T1120BFPA\",\"company_id\":\"orvglfbb9yi5to\"}"
+              }
+            ],
+            "createTime": 1796200661315,
+            "operatorTenantID": "T1120BFPA",
+            "operatorCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "entityType": "task",
+            "entityID": "task_vcdgvgc9tudy",
+            "operatorName": "anrou1",
+            "operatorID": "ouvux8ih7lwuyy",
+            "action": 1,
+            "target": 20,
+            "result": "OBS1202-173738-child",
+            "createTime": 1796200661291,
+            "operatorTenantID": "T1120BFPA",
+            "operatorCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  }
+]

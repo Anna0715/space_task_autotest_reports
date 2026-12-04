@@ -1,0 +1,843 @@
+[
+  {
+    "id": "0528c176-e952-4f5c-a5cf-2ba1e59c898b",
+    "at": "2026-12-03T13:03:11",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/space/get_spaces_info",
+    "request": {
+      "spaceIDs": [
+        "2346768898"
+      ]
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "Spaces": [
+          {
+            "spaceID": "2346768898",
+            "spaceName": "DOBS1202-205038-部门空间",
+            "createTime": 1796212240034,
+            "creatorUserID": "ouvglipwh5wpi9",
+            "spaceType": 2,
+            "ownerID": "ouvglihnpuc2it",
+            "ownerName": "自动化一级部门",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "memberCount": 4,
+            "updateTime": 1796212240034
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cea7c069-3c3e-4349-9353-0c56c79d1328",
+    "at": "2026-12-03T13:03:12",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/space/get_space_member_list",
+    "request": {
+      "spaceID": "2346768898",
+      "pagination": {
+        "pageNumber": 1,
+        "showNumber": 100
+      }
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 4,
+        "members": [
+          {
+            "spaceID": "2346768898",
+            "userID": "ouvglipwh5wpi9",
+            "nickname": "Auto_Hod",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+            "roleLevel": 100,
+            "joinTime": 1796212240043,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          },
+          {
+            "spaceID": "2346768898",
+            "userID": "ouvglfbcbndhqu",
+            "userTag": 2,
+            "nickname": "CEO",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVToxkqel5q",
+            "roleLevel": 60,
+            "joinTime": 1796212240050,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          },
+          {
+            "spaceID": "2346768898",
+            "userID": "ouvgllrjy9w5yw",
+            "userTag": 2,
+            "nickname": "CFO",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVWS8ynljm6",
+            "roleLevel": 60,
+            "joinTime": 1796212240050,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          },
+          {
+            "spaceID": "2346768898",
+            "userID": "ouvglith8aaa0g",
+            "nickname": "自动化_Anna2",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VJYNxLjimsaq",
+            "roleLevel": 20,
+            "joinTime": 1796212240059,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "38d520fb-988b-44e9-910d-9b61f4131385",
+    "at": "2026-12-03T13:03:12",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2351658737"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2351658737",
+          "spaceID": "2346768898",
+          "projectName": "POBS1203-125455-项目观察者相关任务",
+          "creatorUserID": "ouvglipwh5wpi9",
+          "groupID": "2351658737",
+          "createTime": 1796270095654,
+          "updateTime": 1796270108445,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "ccUserIDs": [
+            "ouvux8iur1hlz2"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8iur1hlz2",
+              "nickname": "anrou3",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "2651d68b-d287-4ac5-91b4-5c0b4e82fb6b",
+    "at": "2026-12-03T13:03:12",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2351658737",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2351658737",
+            "userID": "ouvglipwh5wpi9",
+            "roleLevel": 100,
+            "joinTime": 1796270095654,
+            "nickname": "Auto_Hod",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+            "joinSource": 2,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "inviterUserID": "ouvglipwh5wpi9",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2351658737",
+            "userID": "ouvglith8aaa0g",
+            "roleLevel": 20,
+            "joinTime": 1796270095654,
+            "nickname": "自动化_Anna2",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VJYNxLjimsaq",
+            "joinSource": 2,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "inviterUserID": "ouvglipwh5wpi9",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to",
+            "nicknamePinyin": "zdh zidonghua"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bd3bfa61-a970-45b8-9619-4f1698e712e0",
+    "at": "2026-12-03T13:03:13",
+    "role": "subject",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_follow_status",
+    "request": {
+      "projectID": "pro_2351658737"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 1004,
+      "errMsg": "RecordNotFoundError",
+      "errDlt": "Error: mongo: no documents in result mongo find one | -> mongoutil.FindOne[...]() github.com/zelto-jp/<email>/db/mongoutil/util.go:152 -> mgo.(*UserFollowMgo).GetFollowStatus() github.com/zelto-jp/im-server/v3/pkg/common/storage/database/mgo/user_follow.go:249 -> controller.(*userFollowDatabase).GetFollowStatus() github.com/zelto-jp/im-server/v3/pkg/common/storage/controller/user_follow.go:103 -> group.(*ProjectServer).GetFollowStatus() github.com/zelto-jp/im-server/v3/internal/rpc/group/project.go:4860 -> group._Project_GetFollowStatus_Handler.func1() github.com/zelto-jp/<email>/im/group/project_grpc.pb.go:2424 -> startrpc.StartWithGrpcMetrics[...].prommetricsUnaryInterceptor.func22() github.com/zelto-jp/im-server/v3/pkg/common/startrpc/start.go:313 -> grpc.getChainUnaryHandler.func1() google.golang.org/<email>/server.go:1256 -> validator.UnaryServerInterceptor.func1() github.com/zelto-jp/im-server/v3/pkg/validator/validator.go:46 -> grpc.getChainUnaryHandler.func1.getChainUnaryHandler.1() google.golang.org/<email>/server.go:1256 -> mw.RpcServerInterceptor() github.com/zelto-jp/<email>/mw/rpc_server_interceptor.go:56 -> grpc.getChainUnaryHandler.func1() google.golang.org/<email>/server.go:1256 -> server.UnaryTracingInterceptor() github.com/zelto-jp/<email>/mw/grpc/server/trace.go:28 -> grpc.getChainUnaryHandler.func1.getChainUnaryHandler.1() google.golang.org/<email>/server.go:1256 -> versionctx.enableVersionCtxInterceptor() github.com/zelto-jp/im-server/v3/pkg/common/storage/versionctx/rpc.go:13 -> grpc.getChainUnaryHandler.func1() google.golang.org/<email>/server.go:1256 -> go-grpc-prometheus.(*ServerMetrics).UnaryServerInterceptor.func1() github.com/grpc-ecosystem/<email>/server_metrics.go:107 -> grpc.NewServer.chainUnaryServerInterceptors.chainUnaryInterceptors.func1() google.golang.org/<email>/server.go:1247 -> group._Project_GetFollowStatus_Handler() github.com/zelto-jp/<email>/im/group/project_grpc.pb.go:2426 -> grpc.(*Server).processUnaryRPC() google.golang.org/<email>/server.go:1443 -> grpc.(*Server).handleStream() google.golang.org/<email>/server.go:1859 -> grpc.(*Server).serveStreams.func2.1() google.golang.org/<email>/server.go:1079 failed to get follow status"
+    }
+  },
+  {
+    "id": "0fd3128c-d5d5-494e-85d7-0505e5a37ceb",
+    "at": "2026-12-03T13:03:13",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_2517207075"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_2517207075",
+          "spaceID": "2346768898",
+          "projectName": "POBS1203-125455-项目观察者无相关任务",
+          "creatorUserID": "ouvglipwh5wpi9",
+          "groupID": "2517207075",
+          "createTime": 1796270096229,
+          "updateTime": 1796270109097,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "ccUserIDs": [
+            "ouvux8iur1hlz2"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8iur1hlz2",
+              "nickname": "anrou3",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "a21a3fe2-0e2c-4279-a924-7737432c1541",
+    "at": "2026-12-03T13:03:14",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "2517207075",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "2517207075",
+            "userID": "ouvglipwh5wpi9",
+            "roleLevel": 100,
+            "joinTime": 1796270096229,
+            "nickname": "Auto_Hod",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+            "joinSource": 2,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "inviterUserID": "ouvglipwh5wpi9",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "2517207075",
+            "userID": "ouvglith8aaa0g",
+            "roleLevel": 20,
+            "joinTime": 1796270096229,
+            "nickname": "自动化_Anna2",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VJYNxLjimsaq",
+            "joinSource": 2,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "inviterUserID": "ouvglipwh5wpi9",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to",
+            "nicknamePinyin": "zdh zidonghua"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "51ad4a49-d8ab-4043-977d-c9e3cb1dcf8c",
+    "at": "2026-12-03T13:03:14",
+    "role": "subject",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_follow_status",
+    "request": {
+      "projectID": "pro_2517207075"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 1004,
+      "errMsg": "RecordNotFoundError",
+      "errDlt": "Error: mongo: no documents in result mongo find one | -> mongoutil.FindOne[...]() github.com/zelto-jp/<email>/db/mongoutil/util.go:152 -> mgo.(*UserFollowMgo).GetFollowStatus() github.com/zelto-jp/im-server/v3/pkg/common/storage/database/mgo/user_follow.go:249 -> controller.(*userFollowDatabase).GetFollowStatus() github.com/zelto-jp/im-server/v3/pkg/common/storage/controller/user_follow.go:103 -> group.(*ProjectServer).GetFollowStatus() github.com/zelto-jp/im-server/v3/internal/rpc/group/project.go:4860 -> group._Project_GetFollowStatus_Handler.func1() github.com/zelto-jp/<email>/im/group/project_grpc.pb.go:2424 -> startrpc.StartWithGrpcMetrics[...].prommetricsUnaryInterceptor.func22() github.com/zelto-jp/im-server/v3/pkg/common/startrpc/start.go:313 -> grpc.getChainUnaryHandler.func1() google.golang.org/<email>/server.go:1256 -> validator.UnaryServerInterceptor.func1() github.com/zelto-jp/im-server/v3/pkg/validator/validator.go:46 -> grpc.getChainUnaryHandler.func1.getChainUnaryHandler.1() google.golang.org/<email>/server.go:1256 -> mw.RpcServerInterceptor() github.com/zelto-jp/<email>/mw/rpc_server_interceptor.go:56 -> grpc.getChainUnaryHandler.func1() google.golang.org/<email>/server.go:1256 -> server.UnaryTracingInterceptor() github.com/zelto-jp/<email>/mw/grpc/server/trace.go:28 -> grpc.getChainUnaryHandler.func1.getChainUnaryHandler.1() google.golang.org/<email>/server.go:1256 -> versionctx.enableVersionCtxInterceptor() github.com/zelto-jp/im-server/v3/pkg/common/storage/versionctx/rpc.go:13 -> grpc.getChainUnaryHandler.func1() google.golang.org/<email>/server.go:1256 -> go-grpc-prometheus.(*ServerMetrics).UnaryServerInterceptor.func1() github.com/grpc-ecosystem/<email>/server_metrics.go:107 -> grpc.NewServer.chainUnaryServerInterceptors.chainUnaryInterceptors.func1() google.golang.org/<email>/server.go:1247 -> group._Project_GetFollowStatus_Handler() github.com/zelto-jp/<email>/im/group/project_grpc.pb.go:2426 -> grpc.(*Server).processUnaryRPC() google.golang.org/<email>/server.go:1443 -> grpc.(*Server).handleStream() google.golang.org/<email>/server.go:1859 -> grpc.(*Server).serveStreams.func2.1() google.golang.org/<email>/server.go:1079 failed to get follow status"
+    }
+  },
+  {
+    "id": "a587f9a6-4e0d-4245-9a3c-af973ea8ff0c",
+    "at": "2026-12-03T13:03:14",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vchyi0tcdaxn?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796270102000",
+          "created_at": "2026-12-03T03:55:02Z",
+          "customFieldValues": [],
+          "description": "项目观察者任务范围对照数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 1,
+          "project_id": "pro_2351658737",
+          "project_name": "POBS1203-125455-项目观察者相关任务",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "DOBS1202-205038-部门空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vchyi0tcdaxn",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "POBS1203-125455-与本人无关的任务",
+          "updateTime": "1796270108000",
+          "updated_at": "2026-12-03T03:55:08Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "836930f3-e234-4133-bbd5-5c72888770d5",
+    "at": "2026-12-03T13:03:15",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vchyiagtmajc?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796270103000",
+          "created_at": "2026-12-03T03:55:03Z",
+          "customFieldValues": [],
+          "description": "项目观察者任务范围对照数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 2,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            }
+          ],
+          "parent_task_id": "task_vchyi0tcdaxn",
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_2351658737",
+          "project_name": "POBS1203-125455-项目观察者相关任务",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "DOBS1202-205038-部门空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vchyiagtmajc",
+          "task_path": "/task_vchyi0tcdaxn/",
+          "tenant_id": "T1120BFPA",
+          "title": "POBS1203-125455-无关任务的子任务",
+          "updateTime": "1796270103000",
+          "updated_at": "2026-12-03T03:55:03Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "72da3a88-7fcd-43b3-a389-6983a65ffff4",
+    "at": "2026-12-03T13:03:15",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vchyilblin08?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796270103000",
+          "created_at": "2026-12-03T03:55:03Z",
+          "customFieldValues": [],
+          "description": "项目观察者任务范围对照数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 2,
+          "project_id": "pro_2351658737",
+          "project_name": "POBS1203-125455-项目观察者相关任务",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "DOBS1202-205038-部门空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vchyilblin08",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "POBS1203-125455-仅子任务相关的上级任务",
+          "updateTime": "1796270105000",
+          "updated_at": "2026-12-03T03:55:05Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "bfb80c45-8360-4c55-b484-f6b87d4f016d",
+    "at": "2026-12-03T13:03:16",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vchyihevh4da?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796270105000",
+          "created_at": "2026-12-03T03:55:05Z",
+          "customFieldValues": [],
+          "description": "项目观察者任务范围对照数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 2,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            }
+          ],
+          "parent_task_id": "task_vchyilblin08",
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_2351658737",
+          "project_name": "POBS1203-125455-项目观察者相关任务",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "DOBS1202-205038-部门空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vchyihevh4da",
+          "task_path": "/task_vchyilblin08/",
+          "tenant_id": "T1120BFPA",
+          "title": "POBS1203-125455-相关子任务的无关兄弟",
+          "updateTime": "1796270105000",
+          "updated_at": "2026-12-03T03:55:05Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "c309b852-3123-4a33-921c-60917b4b06cc",
+    "at": "2026-12-03T13:03:16",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vchyj9tpzvjk?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796270107000",
+          "created_at": "2026-12-03T03:55:07Z",
+          "customFieldValues": [],
+          "description": "项目观察者任务范围对照数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 1,
+          "project_id": "pro_2517207075",
+          "project_name": "POBS1203-125455-项目观察者无相关任务",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "DOBS1202-205038-部门空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vchyj9tpzvjk",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "POBS1203-125455-无关联项目的主任务",
+          "updateTime": "1796270107000",
+          "updated_at": "2026-12-03T03:55:07Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "441769a9-a097-4464-9fc2-b0b1350b8640",
+    "at": "2026-12-03T13:03:17",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vchyjj2q5zw1?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796270107000",
+          "created_at": "2026-12-03T03:55:07Z",
+          "customFieldValues": [],
+          "description": "项目观察者任务范围对照数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 2,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglithnxvilz",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglith8aaa0g",
+                "user_name": "自动化_Anna2"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvglipxilktap",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvglipwh5wpi9",
+                "user_name": "Auto_Hod"
+              }
+            }
+          ],
+          "parent_task_id": "task_vchyj9tpzvjk",
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_2517207075",
+          "project_name": "POBS1203-125455-项目观察者无相关任务",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "DOBS1202-205038-部门空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vchyjj2q5zw1",
+          "task_path": "/task_vchyj9tpzvjk/",
+          "tenant_id": "T1120BFPA",
+          "title": "POBS1203-125455-无关联项目的子任务",
+          "updateTime": "1796270107000",
+          "updated_at": "2026-12-03T03:55:07Z"
+        }
+      },
+      "message": "success"
+    }
+  }
+]

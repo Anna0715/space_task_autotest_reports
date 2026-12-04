@@ -1,0 +1,55 @@
+{
+  "id": "33da7193-eabc-4d23-b3d9-69bbe22b5e02",
+  "at": "2026-12-04T12:28:09",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_project",
+  "request": {
+    "projectID": "pro_2736789712"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "projectInfo": {
+        "projectID": "pro_2736789712",
+        "spaceID": "1214529508",
+        "projectName": "OBS1202-173738-新建带观察者",
+        "description": "部署后通知复核 1796202455.294925",
+        "status": 1,
+        "creatorUserID": "ouvux8ih7lwuyy",
+        "startTime": 1796201762581,
+        "endTime": 1796375255295,
+        "groupID": "2736789712",
+        "createTime": 1796201388009,
+        "updateTime": 1796354888722,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to",
+        "projectTenantID": "T1120BFPA",
+        "descriptionUpdateTime": 1796350364252,
+        "actualStartTime": 1796201763523,
+        "ccUserIDs": [
+          "ouvux8il9lkk69",
+          "ouvux8ih7lwuyy"
+        ],
+        "ccUsers": [
+          {
+            "userID": "ouvux8il9lkk69",
+            "nickname": "anrou2",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+            "status": 3
+          },
+          {
+            "userID": "ouvux8ih7lwuyy",
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "status": 3
+          }
+        ]
+      }
+    }
+  }
+}

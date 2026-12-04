@@ -1,0 +1,938 @@
+[
+  {
+    "id": "4e61fd67-f43a-4e85-9e9c-ed72d9ab8822",
+    "at": "2026-12-03T19:05:13",
+    "role": "creator",
+    "method": "PATCH",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcj9gjaq49du",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "replaceCc": true,
+      "cc": [
+        {
+          "user_id": "ouvux8iur1hlz2",
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to"
+        },
+        {
+          "user_id": "ouvux8ius3zcz7",
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to"
+        },
+        {
+          "user_id": "ouvux8ylgwo97a",
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task_detail": {
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": false,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796287595000",
+          "created_at": "2026-12-03T08:46:35Z",
+          "customFieldValues": [],
+          "description": "观察者评论候选范围回归数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": true,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jnkqup1p",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j5rzezjd",
+                "user_name": "anrou14"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8yrn1m1tx",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ylgwo97a",
+                "user_name": "anrou18"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_280470346",
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcj9gjaq49du",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OAT1203-174606-base",
+          "updateTime": "1796292313000",
+          "updated_at": "2026-12-03T10:05:13Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "b7c344c8-def7-4052-9dac-453dfe60bae6",
+    "at": "2026-12-03T19:05:14",
+    "role": "anrou14",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcj9gjaq49du?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796287595000",
+          "created_at": "2026-12-03T08:46:35Z",
+          "customFieldValues": [],
+          "description": "观察者评论候选范围回归数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jnkqup1p",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j5rzezjd",
+                "user_name": "anrou14"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8yrn1m1tx",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ylgwo97a",
+                "user_name": "anrou18"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_280470346",
+          "project_name": "****",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "****",
+          "space_id": "2346768898",
+          "space_name": "****",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcj9gjaq49du",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OAT1203-174606-base",
+          "updateTime": "1796292313000",
+          "updated_at": "2026-12-03T10:05:13Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "ede48f88-0b6f-4870-83b1-595ad527358b",
+    "at": "2026-12-03T19:05:14",
+    "role": "anrou3",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/comments/at-users",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "task_id": "task_vcj9gjaq49du"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "users": [
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX80z6rn7wh",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux80vw1hunq",
+            "user_name": "anrou16"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8JH43tmde",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8j5rzezjd",
+            "user_name": "anrou14"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX80r7mvqct",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux80kd7jnga",
+            "user_name": "anrou15"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVWS8ynljm6",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvgllrjy9w5yw",
+            "user_name": "CFO"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuCa6zp2",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ilxqmbpc",
+            "user_name": "anrou11"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ih7lwuyy",
+            "user_name": "anrou1"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVToxkqel5q",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvglfbcbndhqu",
+            "user_name": "CEO"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8iur1hlz2",
+            "user_name": "anrou3"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ius3zcz7",
+            "user_name": "anrou4"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8yRxnzmee",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ylgwo97a",
+            "user_name": "anrou18"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "518d2892-11d6-4f96-9fb2-872cad401cb2",
+    "at": "2026-12-03T19:05:15",
+    "role": "creator",
+    "method": "PATCH",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcj9gjaq49du",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "replaceCc": true,
+      "cc": [
+        {
+          "user_id": "ouvux8iur1hlz2",
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to"
+        },
+        {
+          "user_id": "ouvux8ius3zcz7",
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task_detail": {
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": false,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796287595000",
+          "created_at": "2026-12-03T08:46:35Z",
+          "customFieldValues": [],
+          "description": "观察者评论候选范围回归数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": true,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jnkqup1p",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j5rzezjd",
+                "user_name": "anrou14"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_280470346",
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcj9gjaq49du",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OAT1203-174606-base",
+          "updateTime": "1796292315000",
+          "updated_at": "2026-12-03T10:05:15Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "9a6f00c4-aaef-4649-b7b6-722982aea5e9",
+    "at": "2026-12-03T19:05:15",
+    "role": "anrou14",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcj9gjaq49du?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796287595000",
+          "created_at": "2026-12-03T08:46:35Z",
+          "customFieldValues": [],
+          "description": "观察者评论候选范围回归数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jnkqup1p",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j5rzezjd",
+                "user_name": "anrou14"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_280470346",
+          "project_name": "****",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "****",
+          "space_id": "2346768898",
+          "space_name": "****",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcj9gjaq49du",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OAT1203-174606-base",
+          "updateTime": "1796292315000",
+          "updated_at": "2026-12-03T10:05:15Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "47c0052f-bf2c-48d8-b61d-36c1ff1bc6bf",
+    "at": "2026-12-03T19:05:16",
+    "role": "anrou3",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/comments/at-users",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "task_id": "task_vcj9gjaq49du"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "users": [
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX80z6rn7wh",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux80vw1hunq",
+            "user_name": "anrou16"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8JH43tmde",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8j5rzezjd",
+            "user_name": "anrou14"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX80r7mvqct",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux80kd7jnga",
+            "user_name": "anrou15"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVWS8ynljm6",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvgllrjy9w5yw",
+            "user_name": "CFO"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuCa6zp2",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ilxqmbpc",
+            "user_name": "anrou11"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ih7lwuyy",
+            "user_name": "anrou1"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVToxkqel5q",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvglfbcbndhqu",
+            "user_name": "CEO"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8iur1hlz2",
+            "user_name": "anrou3"
+          },
+          {
+            "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "company_id": "orvglfbb9yi5to",
+            "tenant_id": "T1120BFPA",
+            "user_id": "ouvux8ius3zcz7",
+            "user_name": "anrou4"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "6914286a-5451-4168-b087-bf7dad6b11fe",
+    "at": "2026-12-03T19:05:16",
+    "role": "creator",
+    "method": "PATCH",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcj9gjaq49du",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "replaceCc": true,
+      "cc": [
+        {
+          "user_id": "ouvux8iur1hlz2",
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to"
+        },
+        {
+          "user_id": "ouvux8ius3zcz7",
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task_detail": {
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": false,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796287595000",
+          "created_at": "2026-12-03T08:46:35Z",
+          "customFieldValues": [],
+          "description": "观察者评论候选范围回归数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": true,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jnkqup1p",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j5rzezjd",
+                "user_name": "anrou14"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_280470346",
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "2346768898",
+          "space_name": "",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcj9gjaq49du",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OAT1203-174606-base",
+          "updateTime": "1796292317000",
+          "updated_at": "2026-12-03T10:05:17Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "0780d1c5-82b0-4b5d-8585-fd01916d3547",
+    "at": "2026-12-03T19:05:17",
+    "role": "anrou14",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcj9gjaq49du?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796287595000",
+          "created_at": "2026-12-03T08:46:35Z",
+          "customFieldValues": [],
+          "description": "观察者评论候选范围回归数据",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jnkqup1p",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j5rzezjd",
+                "user_name": "anrou14"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_280470346",
+          "project_name": "****",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "****",
+          "space_id": "2346768898",
+          "space_name": "****",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcj9gjaq49du",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OAT1203-174606-base",
+          "updateTime": "1796292317000",
+          "updated_at": "2026-12-03T10:05:17Z"
+        }
+      },
+      "message": "success"
+    }
+  }
+]

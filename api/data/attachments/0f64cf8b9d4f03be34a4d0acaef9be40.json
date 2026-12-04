@@ -1,0 +1,81 @@
+{
+  "id": "184f162b-311f-45e6-a56f-4cfc7d397f93",
+  "at": "2026-12-03T20:59:40",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/set_project_info_ex",
+  "request": {
+    "groupID": "280470346",
+    "ccUserIDs": {
+      "values": [
+        "ouvux8ilajc38a"
+      ]
+    }
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "projectInfo": {
+        "projectID": "pro_280470346",
+        "spaceID": "2346768898",
+        "projectName": "PCF1203-142106-不可见项目-独立观察者",
+        "creatorUserID": "ouvglipwh5wpi9",
+        "groupID": "280470346",
+        "createTime": 1796275270516,
+        "updateTime": 1796299179871,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to",
+        "projectTenantID": "T1120BFPA",
+        "creatorNickName": "Auto_Hod",
+        "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+        "ownerName": "自动化一级部门",
+        "ownerID": "ouvglihnpuc2it",
+        "spaceName": "DOBS1202-205038-部门空间",
+        "members": [
+          {
+            "groupID": "280470346",
+            "userID": "ouvglipwh5wpi9",
+            "roleLevel": 100,
+            "joinTime": 1796275270516,
+            "joinSource": 2,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "inviterUserID": "ouvglipwh5wpi9",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "280470346",
+            "userID": "ouvglith8aaa0g",
+            "roleLevel": 20,
+            "joinTime": 1796275270516,
+            "joinSource": 2,
+            "operatorUserID": "ouvglipwh5wpi9",
+            "inviterUserID": "ouvglipwh5wpi9",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ],
+        "joinUserIDs": [
+          "ouvglipwh5wpi9"
+        ],
+        "spaceType": 2,
+        "companyName": "自动化测试公司",
+        "ccUserIDs": [
+          "ouvux8ilajc38a"
+        ],
+        "ccUsers": [
+          {
+            "userID": "ouvux8ilajc38a",
+            "nickname": "anrou6",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8Inzmppfm",
+            "status": 3
+          }
+        ]
+      }
+    }
+  }
+}

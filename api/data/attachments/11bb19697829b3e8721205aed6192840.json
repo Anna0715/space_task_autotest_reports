@@ -1,0 +1,163 @@
+{
+  "id": "2fe3549b-a2c7-4721-838f-2168fab825e1",
+  "at": "2026-12-03T13:32:56",
+  "role": "subject",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/query",
+  "request": {
+    "query_scope": 5,
+    "tenant_id": "",
+    "company_id": "",
+    "space_id": "",
+    "project_id": "",
+    "chat_id": "",
+    "panel_scope": 0,
+    "userTenantInfos": [
+      {
+        "userId": "ouvux8iur1hlz2",
+        "tenantId": "T1120BFPA"
+      }
+    ],
+    "filterConditions": [],
+    "sortCondition": {},
+    "page": 28,
+    "page_size": 2
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "tasks": [
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1789460705000",
+          "create_time": "2026-09-15T08:25:05Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "matched_path_node_ids": [],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvfhdfgu550uw",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvgllrjy9w5yw",
+                "user_name": "CFO"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jikyqxsy",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8j2ze0zkk",
+                "user_name": "anrou9"
+              }
+            }
+          ],
+          "priority": 2,
+          "progress_child_count": 0,
+          "project_id": "pro_293318509",
+          "project_name": "Gamma 支付升级 [AEFIX:P-A-GAMMA:v1]",
+          "reminderTags": [],
+          "self_matched": false,
+          "source_type": 1,
+          "source_unit_name": "技术中心",
+          "space_id": "1737627372",
+          "start_time": null,
+          "status": 3,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vvh8kiyi2mgo",
+          "task_tenant_id": "T1120BFPA",
+          "title": "数据库容量评估 [AEFIX:T-A-003:v1]",
+          "updateTime": "1789460705000",
+          "update_time": "2026-09-15T08:25:05Z"
+        },
+        {
+          "attachments": [],
+          "company_name": "自动化测试公司",
+          "completed_child_count": 0,
+          "createTime": "1789460704000",
+          "create_time": "2026-09-15T08:25:04Z",
+          "customFieldValues": [],
+          "end_time": null,
+          "group_id": "",
+          "has_matched_descendant": false,
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "matched_path_node_ids": [],
+          "members": [
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvfhdfgu550uw",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvgllrjy9w5yw",
+                "user_name": "CFO"
+              }
+            },
+            {
+              "added_by_company_id": "",
+              "added_by_tenant_id": "",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jhdq7rgk",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iurjdw2m",
+                "user_name": "anrou8"
+              }
+            }
+          ],
+          "priority": 2,
+          "progress_child_count": 0,
+          "project_id": "pro_293318509",
+          "project_name": "Gamma 支付升级 [AEFIX:P-A-GAMMA:v1]",
+          "reminderTags": [],
+          "self_matched": false,
+          "source_type": 1,
+          "source_unit_name": "技术中心",
+          "space_id": "1737627372",
+          "start_time": null,
+          "status": 4,
+          "taskStatus": 0,
+          "task_company_id": "orvglfbb9yi5to",
+          "task_id": "task_vvh8ku4vpmj6",
+          "task_tenant_id": "T1120BFPA",
+          "title": "支付白名单联调 [AEFIX:T-A-002:v1]",
+          "updateTime": "1789460704000",
+          "update_time": "2026-09-15T08:25:04Z"
+        }
+      ],
+      "total": 58
+    },
+    "message": "success"
+  }
+}

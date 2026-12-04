@@ -1,0 +1,146 @@
+{
+  "id": "NTF-024",
+  "type": "接口自动化",
+  "module": "项目观察者通知（按执行人规则）",
+  "name": "观察者本人添加评论表情不通知自己",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司，部门空间1214529508，项目pro_2736789712。anrou1操作，anrou2(ouvux8il9lkk69)为当前项目观察者，非创建人、执行人、管理员、普通成员或空间成员。执行前由测试准备步骤回读角色；每例记录BOT会话seq，按项目和接收人过滤新增卡片，清理时恢复原字段/角色。",
+  "account": "anrou1、anrou2",
+  "role_bindings": {
+    "operator": {
+      "name": "anrou1",
+      "user_id": "ouvux8ih7lwuyy"
+    },
+    "observer": {
+      "name": "anrou2",
+      "user_id": "ouvux8il9lkk69"
+    },
+    "other_executor": {
+      "name": "anrou4",
+      "user_id": "ouvux8ius3zcz7"
+    },
+    "control": {
+      "name": "anrou3",
+      "user_id": "ouvux8iur1hlz2"
+    },
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to"
+  },
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "pro_2736789712"
+  ],
+  "steps": "先按NTF-023确认非本人添加表情时观察者可收到通知；随后记录新seq，由anrou2对同项目评论首次添加另一表情；检查本人BOT并清理。",
+  "expected": "表情添加成功但anrou2本人匹配通知为0条；若阳性前置不通过，不得把“完全没实现观察者表情通知”误记为本例通过。",
+  "status": "阻塞",
+  "actual": {
+    "status_reason": "已回读确认本人[OK]表情添加成功且创建人收到通知；观察者正向接收前置NTF-023未通过，不能由0条通知判定排除本人逻辑。",
+    "emoji": "[OK]",
+    "reaction_added": true,
+    "persisted_readback_verified": true,
+    "persisted_reaction": {
+      "count": 1,
+      "emoji": "[OK]",
+      "users": [
+        {
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8il9lkk69",
+          "user_name": "anrou2"
+        }
+      ]
+    },
+    "comment_id": "cmtvcnpiiscno5n",
+    "expected_notification_count": 0,
+    "notification_count": 0,
+    "control_notification_counts": {
+      "creator": 1
+    },
+    "wait_seconds": 45,
+    "receiver_role": "observer",
+    "restoration": {
+      "fields_restored": true,
+      "members_restored": true,
+      "at": "2026-12-04T12:59:30+09:00",
+      "removed_temporary_members": []
+    },
+    "deleted_test_comments": [
+      "cmtvcnpiiscno5n"
+    ]
+  },
+  "executed_at": "2026-12-04T12:59:27+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "current_state": "本轮[OK]表情专项执行结束，原项目角色已恢复，临时评论已删除；表情添加已独立回读。",
+  "entry": "POST /api/oa/v1/collabbff/comments/reactions；POST /msg/newest_seq、/msg/pull_msg_by_seq",
+  "request_ids": [
+    "1b8cbfb7-c171-42e4-93db-0c9e5621187d",
+    "a090892f-ac52-460c-8f87-8f30f54accb9",
+    "226651e5-3bcb-48a7-9030-e13ad09e11c0",
+    "0d005eab-4d30-4657-ad65-8e76088f2891",
+    "991af32b-aa9c-48db-9322-2727c500f79b",
+    "6bfce376-c557-48c3-92e7-920e07a37a39",
+    "6e218abd-c84b-41b3-a4df-4b00cf983d48",
+    "8b674bfc-b8e8-4c6f-a3fd-1c39ea5f31f4",
+    "b56288ea-e196-433e-a663-815a8f8a211f",
+    "cd998cce-a46c-4670-8d6d-496fae62f732",
+    "169f0d36-22af-4743-8933-d57767d5796b",
+    "260f00f1-46c5-4093-8d4d-62a2b4a84e0d",
+    "5f5d86da-cf20-4709-bbf7-509b5859db26",
+    "9326d086-90e4-43ee-8fec-97d0ce89d1a6",
+    "63ac4213-06ed-47fc-b43b-2fa788df4641",
+    "a3910c56-6781-4a9a-9e30-2bb7d7fcaff3",
+    "a9f02ee6-cb6f-40d9-8cbc-b9c9eb27523d",
+    "f47f4f9b-6376-42fd-a261-6d4a3607afe7",
+    "6e06f407-33fa-4130-b2c5-c9c966360d99",
+    "05f7b438-ef1c-48f5-8753-0e00af652bcf",
+    "2c656262-0a74-4eea-85ca-9c4dc6bbf334",
+    "f027819e-d2fa-4bb8-b69a-53a10c0c46ab",
+    "c49d93f4-5860-455c-af64-dae0f7133418",
+    "fb392240-fa6b-4a1c-9131-d01668c2cbd2",
+    "a04df4e9-84c3-45cd-8f1e-546a7f56a705",
+    "fba44c74-4f2e-48d8-871c-38036bcccdba",
+    "54466c2c-ea78-466b-8398-cd90d6753475",
+    "578d001a-b423-4790-b70d-422e37ea82d4",
+    "6e3ec396-21aa-4504-bf87-b17358b8df17",
+    "9bdd17be-ef8d-481d-987b-8f9e2de96748",
+    "d087c3f3-a4a4-4600-838e-e941f05961a2",
+    "a536b7c5-8320-4c48-9f08-4b23fedbeef8",
+    "8b90d89c-c4e6-4be2-ba91-5b1ed1716fd0",
+    "92f4a3cb-3bb4-4dc7-9b8f-6ff1e25792b4",
+    "9c0987cd-0acc-4371-9c27-d687374eb875",
+    "6ba2db7b-8ccb-42b1-8652-bf0d93b3d220",
+    "e7f6f8f2-3d8a-4ba7-b669-f5c07b5e1b7b",
+    "f3c8a72f-bd89-4146-af0c-eb36b99fd307",
+    "754d4738-7022-4fae-9378-039554f5de93",
+    "9453c086-d3fb-4e0b-b1e9-e56f211513cc",
+    "7fa7fe94-3668-435f-9976-0f36d806f210",
+    "c08ba685-106a-42fe-9e71-8f3812a7c9a3",
+    "1a9b6289-7c4f-4ee5-a5d1-aea08b4b8fea",
+    "4af523e1-fa2d-42a4-b91e-7df977c8d9a7"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "source_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。\n来源：用户2026-12-04提供POST /api/oa/v1/collabbff/comments/reactions及emoji=[OK]请求。",
+  "notes": "单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。\n本次使用[OK]重新执行，并独立回读reactions确认表情及操作人；原Unicode表情执行证据保留。前次添加接口也返回is_added=true、count=1，不能将未通知等同于未添加表情。",
+  "lifecycle": "有效",
+  "project_names": [
+    "OBS1202-173738-新建带观察者"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_source": "用户2026-12-04最新通知口径",
+  "platform_origin": "explicit",
+  "platform_reason": "客户端无关的项目通知业务规则",
+  "execution_platform": null,
+  "business_rule_version": "observer-notification-20261204",
+  "implementation_gap": "",
+  "expected_notification_count": 0,
+  "notification_receiver_id": "ouvux8il9lkk69",
+  "notification_trigger_actor_id": "ouvux8il9lkk69",
+  "display_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。\n来源：用户2026-12-04提供POST /api/oa/v1/collabbff/comments/reactions及emoji=[OK]请求。\n单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。\n本次使用[OK]重新执行，并独立回读reactions确认表情及操作人；原Unicode表情执行证据保留。前次添加接口也返回is_added=true、count=1，不能将未通知等同于未添加表情。\n适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "evaluation_method": "真实TEST接口；按客户端[OK]格式新增表情，独立GET评论列表核验表情计数和操作人，观察BOT45秒。",
+  "report_pending_platform": false
+}

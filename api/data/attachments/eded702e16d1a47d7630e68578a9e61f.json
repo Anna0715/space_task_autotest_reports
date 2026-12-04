@@ -1,0 +1,567 @@
+[
+  {
+    "id": "5e51d857-46d2-453e-87a0-4639e8ce55a2",
+    "at": "2026-12-02T19:52:43",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcdorobh3u4r?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796208749000",
+          "created_at": "2026-12-02T10:52:29Z",
+          "customFieldValues": [],
+          "description": "本人仅作为观察者的任务列表验证",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_593220346",
+          "project_name": "OLST1202-195227-仅任务观察者列表",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglfbbkw8vhl",
+          "source_unit_name": "自动化测试公司",
+          "space_id": "1214529508",
+          "space_name": "OBS1202-173738-权限空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcdorobh3u4r",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OLST1202-195227-project_root",
+          "updateTime": "1796208761000",
+          "updated_at": "2026-12-02T10:52:41Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "e6dfe869-0e54-4103-a713-60defcad5db2",
+    "at": "2026-12-02T19:52:43",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcdorr0jdlgq?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796208751000",
+          "created_at": "2026-12-02T10:52:31Z",
+          "customFieldValues": [],
+          "description": "本人仅作为观察者的任务列表验证",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 2,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            }
+          ],
+          "parent_task_id": "task_vcdoridaazta",
+          "priority": 0,
+          "progress_child_count": 1,
+          "project_id": "pro_593220346",
+          "project_name": "OLST1202-195227-仅任务观察者列表",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglfbbkw8vhl",
+          "source_unit_name": "自动化测试公司",
+          "space_id": "1214529508",
+          "space_name": "OBS1202-173738-权限空间",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcdorr0jdlgq",
+          "task_path": "/task_vcdoridaazta/",
+          "tenant_id": "T1120BFPA",
+          "title": "OLST1202-195227-project_child",
+          "updateTime": "1796208761000",
+          "updated_at": "2026-12-02T10:52:41Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "de3618f9-c737-4747-b4af-951e59f2dd21",
+    "at": "2026-12-02T19:52:44",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcdosk14bzgi?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796208753000",
+          "created_at": "2026-12-02T10:52:33Z",
+          "customFieldValues": [],
+          "description": "本人仅作为观察者的任务列表验证",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_name": "个人",
+          "space_name": "",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcdosk14bzgi",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OLST1202-195227-personal_root",
+          "updateTime": "1796208762000",
+          "updated_at": "2026-12-02T10:52:42Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "927f6100-bc53-4300-9e98-54f04eca4f3e",
+    "at": "2026-12-02T19:52:44",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcdosjfokqyc?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796208755000",
+          "created_at": "2026-12-02T10:52:35Z",
+          "customFieldValues": [],
+          "description": "本人仅作为观察者的任务列表验证",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 2,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            }
+          ],
+          "parent_task_id": "task_vcdosatdyyrb",
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_name": "个人",
+          "space_name": "",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcdosjfokqyc",
+          "task_path": "/task_vcdosatdyyrb/",
+          "tenant_id": "T1120BFPA",
+          "title": "OLST1202-195227-personal_child",
+          "updateTime": "1796208762000",
+          "updated_at": "2026-12-02T10:52:42Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "4ed96829-21e9-4e0c-8507-8e39aa6949c9",
+    "at": "2026-12-02T19:52:45",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcdot0rhjsvc?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "attachments": [],
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796208756000",
+          "created_at": "2026-12-02T10:52:36Z",
+          "customFieldValues": [],
+          "description": "本人仅作为观察者的任务列表验证",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8j0kor5ei",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ius3zcz7",
+                "user_name": "anrou4"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_chat_id": "sg_895950049",
+          "source_type": 1,
+          "source_unit_name": "个人",
+          "space_name": "",
+          "start_time": null,
+          "status": 1,
+          "taskStatus": 0,
+          "task_id": "task_vcdot0rhjsvc",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "OLST1202-195227-group_root",
+          "updateTime": "1796208763000",
+          "updated_at": "2026-12-02T10:52:43Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "c27a7352-b845-4a06-b802-9db0cbe77e4c",
+    "at": "2026-12-02T19:52:45",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_593220346"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_593220346",
+          "spaceID": "1214529508",
+          "projectName": "OLST1202-195227-仅任务观察者列表",
+          "creatorUserID": "ouvux8ih7lwuyy",
+          "groupID": "593220346",
+          "createTime": 1796208747936,
+          "updateTime": 1796208761192,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA"
+        }
+      }
+    }
+  },
+  {
+    "id": "42256797-c56e-4b96-8b77-eb0347f74c0c",
+    "at": "2026-12-02T19:52:45",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project_member_list",
+    "request": {
+      "groupID": "593220346",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 2,
+        "members": [
+          {
+            "groupID": "593220346",
+            "userID": "ouvux8ih7lwuyy",
+            "roleLevel": 100,
+            "joinTime": 1796208747936,
+            "nickname": "anrou1",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          },
+          {
+            "groupID": "593220346",
+            "userID": "ouvux8ius3zcz7",
+            "roleLevel": 20,
+            "joinTime": 1796208747936,
+            "nickname": "anrou4",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+            "joinSource": 2,
+            "operatorUserID": "ouvux8ih7lwuyy",
+            "inviterUserID": "ouvux8ih7lwuyy",
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to"
+          }
+        ]
+      }
+    }
+  }
+]

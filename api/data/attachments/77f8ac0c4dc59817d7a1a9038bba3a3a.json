@@ -1,0 +1,246 @@
+[
+  {
+    "id": "f28a79bd-fed0-4c36-9b1b-781e634504d3",
+    "at": "2026-12-03T20:59:38",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/set_project_info_ex",
+    "request": {
+      "groupID": "280470346",
+      "ccUserIDs": {
+        "values": [
+          "ouvux8ilajc38a",
+          "ouvux8iur1hlz2"
+        ]
+      }
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_280470346",
+          "spaceID": "2346768898",
+          "projectName": "PCF1203-142106-不可见项目-独立观察者",
+          "creatorUserID": "ouvglipwh5wpi9",
+          "groupID": "280470346",
+          "createTime": 1796275270516,
+          "updateTime": 1796299178150,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "creatorNickName": "Auto_Hod",
+          "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+          "ownerName": "自动化一级部门",
+          "ownerID": "ouvglihnpuc2it",
+          "spaceName": "DOBS1202-205038-部门空间",
+          "members": [
+            {
+              "groupID": "280470346",
+              "userID": "ouvglipwh5wpi9",
+              "roleLevel": 100,
+              "joinTime": 1796275270516,
+              "joinSource": 2,
+              "operatorUserID": "ouvglipwh5wpi9",
+              "inviterUserID": "ouvglipwh5wpi9",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "280470346",
+              "userID": "ouvglith8aaa0g",
+              "roleLevel": 20,
+              "joinTime": 1796275270516,
+              "joinSource": 2,
+              "operatorUserID": "ouvglipwh5wpi9",
+              "inviterUserID": "ouvglipwh5wpi9",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ],
+          "joinUserIDs": [
+            "ouvglipwh5wpi9"
+          ],
+          "spaceType": 2,
+          "companyName": "自动化测试公司",
+          "ccUserIDs": [
+            "ouvux8ilajc38a",
+            "ouvux8iur1hlz2"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ilajc38a",
+              "nickname": "anrou6",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8Inzmppfm",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8iur1hlz2",
+              "nickname": "anrou3",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "e3016d38-8dc7-49de-8d85-1f1f28f7867c",
+    "at": "2026-12-03T20:59:38",
+    "role": "creator",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_project",
+    "request": {
+      "projectID": "pro_280470346"
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "projectInfo": {
+          "projectID": "pro_280470346",
+          "spaceID": "2346768898",
+          "projectName": "PCF1203-142106-不可见项目-独立观察者",
+          "creatorUserID": "ouvglipwh5wpi9",
+          "groupID": "280470346",
+          "createTime": 1796275270516,
+          "updateTime": 1796299178150,
+          "tenantID": "T1120BFPA",
+          "companyID": "orvglfbb9yi5to",
+          "projectTenantID": "T1120BFPA",
+          "ccUserIDs": [
+            "ouvux8ilajc38a",
+            "ouvux8iur1hlz2"
+          ],
+          "ccUsers": [
+            {
+              "userID": "ouvux8ilajc38a",
+              "nickname": "anrou6",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8Inzmppfm",
+              "status": 3
+            },
+            {
+              "userID": "ouvux8iur1hlz2",
+              "nickname": "anrou3",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+              "status": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "d9865240-f24d-49af-b5b8-4461984b5882",
+    "at": "2026-12-03T20:59:39",
+    "role": "subject",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_user_all_projects",
+    "request": {
+      "filterConditions": [
+        {
+          "filterName": "project",
+          "condition": "IN",
+          "values": [
+            "pro_280470346"
+          ]
+        }
+      ],
+      "projectName": ""
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "total": 1,
+        "projects": [
+          {
+            "projectID": "pro_280470346",
+            "spaceID": "2346768898",
+            "projectName": "PCF1203-142106-不可见项目-独立观察者",
+            "creatorUserID": "ouvglipwh5wpi9",
+            "groupID": "280470346",
+            "createTime": 1796275270516,
+            "updateTime": 1796299178150,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "creatorNickName": "Auto_Hod",
+            "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VGliPY6zyeph",
+            "ownerName": "自动化一级部门",
+            "ownerID": "ouvglihnpuc2it",
+            "spaceName": "DOBS1202-205038-部门空间",
+            "spaceType": 2,
+            "companyName": "自动化测试公司",
+            "isNew": true,
+            "ccUserIDs": [
+              "ouvux8ilajc38a",
+              "ouvux8iur1hlz2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "7e82e1b3-eea9-48f2-8afa-14dabef42487",
+    "at": "2026-12-03T20:59:39",
+    "role": "subject",
+    "method": "POST",
+    "host": "im",
+    "path": "/project/get_all_project_ccs",
+    "request": {
+      "filterConditions": [
+        {
+          "filterName": "project",
+          "condition": "IN",
+          "values": [
+            "pro_280470346"
+          ]
+        }
+      ],
+      "isFollow": false,
+      "projectName": ""
+    },
+    "http": 200,
+    "response": {
+      "errCode": 0,
+      "errMsg": "",
+      "errDlt": "",
+      "data": {
+        "items": [
+          {
+            "userID": "ouvux8iur1hlz2",
+            "nickname": "anrou3",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+            "createTime": 1788780887,
+            "status": 3,
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to",
+            "ex": "{\"company_name\":\"\"}"
+          },
+          {
+            "userID": "ouvux8ilajc38a",
+            "nickname": "anrou6",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8Inzmppfm",
+            "createTime": 1788780886,
+            "status": 3,
+            "userTenantID": "T1120BFPA",
+            "userCompanyID": "orvglfbb9yi5to",
+            "ex": "{\"company_name\":\"\"}"
+          }
+        ]
+      }
+    }
+  }
+]

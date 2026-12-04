@@ -1,0 +1,62 @@
+{
+  "id": "9aa27dab-3e8b-47e2-8b4f-e92a803ccc9e",
+  "at": "2026-12-02T17:42:48",
+  "role": "executor",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vcdgv5z8hjzn/comments",
+  "request": {
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to",
+    "task_id": "task_vcdgv5z8hjzn",
+    "blocks": [
+      {
+        "text": {
+          "text": "执行人评论"
+        }
+      }
+    ],
+    "content": "[{\"text\": {\"text\": \"执行人评论\"}}]"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "comment": {
+        "author": {
+          "company_id": "orvglfbb9yi5to",
+          "reg_user_id": "ruvux8j0kor5ei",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8ius3zcz7",
+          "user_name": ""
+        },
+        "blocks": [
+          {
+            "text": {
+              "text": "执行人评论"
+            }
+          }
+        ],
+        "comment_id": "cmtvcdidgispj5m",
+        "company_id": "orvglfbb9yi5to",
+        "content": "[{\"text\": {\"text\": \"执行人评论\"}}]",
+        "created_at": "2026-12-02T08:42:48.712Z",
+        "entity_id": "task_vcdgv5z8hjzn",
+        "entity_type": "COMMENT_ENTITY_TYPE_TASK",
+        "is_deleted": false,
+        "is_placeholder": false,
+        "level": 1,
+        "link_urls": [],
+        "reactions": [],
+        "replies": [],
+        "source_type": 0,
+        "tenant_id": "T1120BFPA",
+        "updated_at": "2026-12-02T08:42:48.712Z"
+      },
+      "comment_id": "cmtvcdidgispj5m"
+    },
+    "message": "success"
+  }
+}

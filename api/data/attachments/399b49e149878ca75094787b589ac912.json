@@ -1,0 +1,72 @@
+{
+  "id": "1bbc2c16-f058-4a53-9e9d-25f28a485f75",
+  "at": "2026-12-03T19:04:45",
+  "role": "anrou3",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/comments/at-users",
+  "request": {
+    "tenant_id": "T1120BFPA",
+    "project_id": "pro_1165674375"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "users": [
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvglipwh5wpi9",
+          "user_name": ""
+        },
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8ilajc38a",
+          "user_name": "anrou6"
+        },
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvglith8aaa0g",
+          "user_name": ""
+        },
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8ius3zcz7",
+          "user_name": ""
+        },
+        {
+          "avatar_url": "",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8ivvd0nkr",
+          "user_name": "anrou5"
+        },
+        {
+          "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J5Rhlhrx",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8iur1hlz2",
+          "user_name": "anrou3"
+        },
+        {
+          "avatar_url": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8il9lkk69",
+          "user_name": "anrou2"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

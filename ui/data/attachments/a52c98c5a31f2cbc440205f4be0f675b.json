@@ -1,0 +1,46 @@
+{
+  "id": "UI-061",
+  "type": "UI自动化",
+  "module": "撤权与记录",
+  "name": "移除任务观察者回收本任务及后代",
+  "priority": "P1",
+  "precondition": "TEST；自动化测试公司；2026-12-02 后台部署后；仅操作本轮UIOBS1202隔离样本。纯观察者anrou3在授权前四个项目任务均拒绝读取，见acl-before-grant.json。",
+  "account": "anrou1→anrou3",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UIOBS",
+    "pro_2964001950",
+    "task_vcdtwap2eape",
+    "task_vcdtwkkjalgk"
+  ],
+  "steps": "先用UI取消临时任务关注→创建人从列表打开root/child并移除anrou3观察者→anrou3重新点击原BOT详情按钮",
+  "expected": "两者均不可读取",
+  "status": "未验证",
+  "actual": "本任务补测通过：BOT显示查看详情失败/暂无权限查看该任务。后代补测未完成：本任务入口已拒绝，孙任务没有独立BOT卡片或列表可达入口。原“本任务及后代均通过”撤回，复合用例整体记未验证。",
+  "executed_at": "2026-12-02T19:22:05+09:00",
+  "environment": "TEST",
+  "execution_space": "公司空间；普通任务部分不依附空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "先用UI取消临时任务关注→创建人从列表打开root/child并移除anrou3观察者→anrou3重新点击原BOT详情按钮",
+  "request_ids": [],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "正常产品入口未完成验证。原task-revoked通过goto替换本任务及孙任务ID，撤出原通过；新证据只支持本任务入口拒绝。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]\n正常产品入口未完成验证。原task-revoked通过goto替换本任务及孙任务ID，撤出原通过；新证据只支持本任务入口拒绝。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：两端通用的UI业务规则；未据此验证iOS具体交互；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UIOBS1202-任务纯观察者隔离"
+  ],
+  "task_names": [
+    "UIOBS1202-UIchild",
+    "UIOBS1202-UIgrandchild"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "两端通用的UI业务规则；未据此验证iOS具体交互",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": "mac",
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：两端通用的UI业务规则；未据此验证iOS具体交互；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "report_pending_platform": true
+}

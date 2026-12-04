@@ -1,0 +1,40 @@
+{
+  "id": "UI-067",
+  "type": "UI自动化",
+  "module": "发现的问题",
+  "name": "普通任务评论被无关人读取",
+  "priority": "P1",
+  "precondition": "TEST；自动化测试公司；2026-12-02 后台部署后；仅操作本轮UIOBS1202隔离样本。纯观察者anrou3在授权前四个项目任务均拒绝读取，见acl-before-grant.json。",
+  "account": "anrou3",
+  "dataset_ids": [
+    "FIXSET-UIOBS",
+    "task_vcdwlu7mh0dd"
+  ],
+  "steps": "anrou3普通消息任务列表→按目标完整任务名称搜索→全局正常搜索目标名称",
+  "expected": "应拒绝读取评论",
+  "status": "未验证",
+  "actual": "普通任务列表没有目标；任务名称搜索没有可点击任务；全局搜索显示暂无相关搜索结果。账号没有隔离群成员身份，也没有目标观察者BOT卡片，无法由真实产品入口打开任务及评论。原p.goto替换taskId后reload的泄露现象保留为历史直达验证，与接口权限结论分开，不再计正常UI失败。",
+  "executed_at": "2026-12-02T19:20:34+09:00",
+  "environment": "TEST",
+  "execution_space": "普通任务；不直接依附空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "anrou3普通消息任务列表→按目标完整任务名称搜索→全局正常搜索目标名称",
+  "request_ids": [],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "正常产品入口未完成验证。原失败结果撤出正常UI失败统计；没有真实入口，当前结论为未验证，不能据此宣布接口问题已修复。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]\n正常产品入口未完成验证。原失败结果撤出正常UI失败统计；没有真实入口，当前结论为未验证，不能据此宣布接口问题已修复。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：两端通用的UI业务规则；未据此验证iOS具体交互；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [],
+  "task_names": [
+    "UIOBS1202-群普通任务-空观察者"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "两端通用的UI业务规则；未据此验证iOS具体交互",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": "mac",
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：两端通用的UI业务规则；未据此验证iOS具体交互；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "report_pending_platform": true
+}
