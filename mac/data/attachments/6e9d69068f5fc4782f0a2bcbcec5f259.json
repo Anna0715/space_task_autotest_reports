@@ -1,0 +1,3145 @@
+{
+  "case_id": "NTF-019",
+  "name": "项目逾期通知纯项目观察者",
+  "executed_at": "2026-12-04T17:19:08+09:00",
+  "expected": "纯项目观察者与执行人同样进入逾期通知接收范围；一次有效逾期检查收到1张本项目“项目已逾期”卡片，带项目与结束时间；多重身份不重复。",
+  "actual": {
+    "status_reason": "通知数不符：expected=1, actual=0",
+    "expected_notification_count": 1,
+    "notification_count": 0,
+    "control_notification_counts": {
+      "creator": 1,
+      "executor": 1
+    },
+    "action_at": "2026-12-04T17:18:24+09:00",
+    "titles": [],
+    "message_ids": [],
+    "polls": [
+      {
+        "at": "2026-12-04T17:18:54+09:00",
+        "seconds_after_trigger_ack": 30.003,
+        "counts": {
+          "observer": 0,
+          "creator": 1,
+          "executor": 1
+        }
+      },
+      {
+        "at": "2026-12-04T17:19:06+09:00",
+        "seconds_after_trigger_ack": 41.933,
+        "counts": {
+          "observer": 0,
+          "creator": 1,
+          "executor": 1
+        }
+      }
+    ],
+    "project_id": "pro_2736789712",
+    "project_name": "OBS1202-173738-新建带观察者",
+    "restoration": {
+      "fields_restored": true,
+      "members_restored": true,
+      "at": "2026-12-04T17:19:12+09:00",
+      "removed_temporary_members": []
+    },
+    "trigger": "POST /project/check_overdue_projects；与cron的CheckOverdueProjects为同一业务入口",
+    "trigger_request_id": "7205ad88-18e2-4363-a911-8360ec4acb98",
+    "first_validation_at": "2026-12-04T17:18:54+09:00",
+    "first_validation_delay_seconds": 30.003,
+    "wait_seconds": 44.259,
+    "observer": "anrou2",
+    "trigger_account": "anrou1",
+    "executor_control": "anrou4"
+  },
+  "precondition": "TEST/自动化测试公司，部门空间1214529508，项目pro_2736789712。anrou1操作，anrou2(ouvux8il9lkk69)为当前项目观察者，非创建人、执行人、管理员、普通成员或空间成员。执行前由测试准备步骤回读角色；每例记录BOT会话seq，按项目和接收人过滤新增卡片，清理时恢复原字段/角色。",
+  "actors": {
+    "creator": {
+      "user_name": "anrou1",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to"
+    },
+    "executor": {
+      "user_name": "anrou4",
+      "user_id": "ouvux8ius3zcz7",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to"
+    },
+    "observer": {
+      "user_name": "anrou2",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to"
+    }
+  },
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "pro_1069460575",
+    "pro_2736789712"
+  ],
+  "registry_objects": [
+    {
+      "id": "1214529508",
+      "type": "空间",
+      "name": "OBS1202-173738-权限空间",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "ouvglihnpuc2it",
+      "owner_name": "自动化一级部门",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [],
+      "verified_at": "2026-12-02T21:07:56+09:00",
+      "reuse": "可复用；先检查成员和观察者角色",
+      "source": "[本地证据]",
+      "notes": "原公司空间已于2026-12-02 21:07:56原位改为部门空间，ID未变",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "FIXSET-OBS",
+      "kind": "数据组",
+      "at": "",
+      "source": "[本地证据]",
+      "state": "可复用；按用例建立所需角色并还原",
+      "related": "cmtvcdid8ghgi89, cmtvcdidgispj5m, cmtvcdldj4gpqc4, cmtvcdn34ofpzum, pro_1069460575, pro_1519932852, pro_2124241953, pro_2736789712, task_comment, task_vcdgv5z8hjzn, task_vcdgvgc9tudy, task_vcdgvjnuulvc, task_vcdgvpietlgd, task_vcdgvtaysrtv, task_vcdgvzp6jzsr, task_vcdgw2wxdyji, task_vcdgwaeickcu, task_vcdgwjc6unus, task_vcdi9jectwqv, task_vcdmmwhbhnt4, task_vcdmnwc4gkh3, task_vcdn3jzheyk1, task_vcdn5bei1qot, task_vcdntuc02zi9, task_vcdnu6ohrgpq, task_vcdnugsjbmsi, task_vcdnuptnm6eg, task_vcdoqfp1wwko",
+      "notes": "本批数据组中项目任务当前归属部门空间；普通任务不依附空间。",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "pro_1069460575",
+      "type": "项目",
+      "name": "OBS1202-173738-观察者项目",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "",
+      "owner_name": "",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "1069460575",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [
+        "ouvux8ius3zcz7"
+      ],
+      "verified_at": "2026-12-04T17:18:18+09:00",
+      "reuse": "可复用；先检查成员和观察者角色",
+      "source": "[本地证据]",
+      "notes": "",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "pro_2736789712",
+      "type": "项目",
+      "name": "OBS1202-173738-新建带观察者",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "",
+      "owner_name": "",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "2736789712",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [
+        "ouvux8ih7lwuyy",
+        "ouvux8il9lkk69"
+      ],
+      "verified_at": "2026-12-04T17:19:30+09:00",
+      "reuse": "可复用；先检查成员和观察者角色",
+      "source": "[本地证据]",
+      "notes": "",
+      "registry_snapshot_only": true
+    }
+  ],
+  "snapshot_note": "对象名称和最后核验状态来自当前共享数据集，仅供定位；断言时状态以本文件原始请求/响应和actual为准。",
+  "authentication_evidence": "curl使用当次捕获的真实请求头和token。",
+  "requests": [
+    {
+      "id": "1ca6aa69-20d3-4d21-b542-1a6098cd1e61",
+      "at": "2026-12-04T17:18:19",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 396,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796356767528,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "1ca6aa69-20d3-4d21-b542-1a6098cd1e61",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "1ca6aa69-20d3-4d21-b542-1a6098cd1e61",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "de690ee7-6fbf-46b8-8541-c6d5461b9731",
+      "at": "2026-12-04T17:18:19",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 413,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "de690ee7-6fbf-46b8-8541-c6d5461b9731",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "de690ee7-6fbf-46b8-8541-c6d5461b9731",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "37adf65a-edc0-45cb-8d1f-c07341df0634",
+      "at": "2026-12-04T17:18:19",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 354,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "37adf65a-edc0-45cb-8d1f-c07341df0634",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "37adf65a-edc0-45cb-8d1f-c07341df0634",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "767d97d8-108d-4bdb-8ea1-eac31af8ae9b",
+      "at": "2026-12-04T17:18:20",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 419,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796356767528,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "767d97d8-108d-4bdb-8ea1-eac31af8ae9b",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "767d97d8-108d-4bdb-8ea1-eac31af8ae9b",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "747fbe35-b870-47f5-bf70-524db3584b54",
+      "at": "2026-12-04T17:18:20",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 379,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "747fbe35-b870-47f5-bf70-524db3584b54",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "747fbe35-b870-47f5-bf70-524db3584b54",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "1272c389-1508-460b-821a-e27b90d7c31c",
+      "at": "2026-12-04T17:18:21",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 418,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796356767528,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "1272c389-1508-460b-821a-e27b90d7c31c",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "1272c389-1508-460b-821a-e27b90d7c31c",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "694b1df4-738c-48c4-915a-8dacd6cb4279",
+      "at": "2026-12-04T17:18:21",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/set_project_info_ex",
+      "request": {
+        "groupID": "2736789712",
+        "status": {
+          "value": 1
+        },
+        "startTime": {
+          "value": 1796368400620
+        },
+        "endTime": {
+          "value": 1796372000620
+        },
+        "managerUserIDs": {
+          "values": [
+            "ouvux8ius3zcz7"
+          ]
+        }
+      },
+      "http": 200,
+      "ms": 623,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "managerUserIDs": [
+              "ouvux8ius3zcz7"
+            ],
+            "startTime": 1796368400620,
+            "endTime": 1796372000620,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372301362,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "creatorNickName": "anrou1",
+            "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "ownerName": "自动化一级部门",
+            "ownerID": "ouvglihnpuc2it",
+            "spaceName": "OBS1202-173738-权限空间",
+            "managers": [
+              {
+                "userID": "ouvux8ius3zcz7",
+                "nickname": "anrou4",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+                "status": 3
+              }
+            ],
+            "members": [
+              {
+                "groupID": "2736789712",
+                "userID": "ouvux8ih7lwuyy",
+                "roleLevel": 100,
+                "joinTime": 1796201388009,
+                "joinSource": 2,
+                "operatorUserID": "ouvux8ih7lwuyy",
+                "inviterUserID": "ouvux8ih7lwuyy",
+                "userTenantID": "T1120BFPA",
+                "userCompanyID": "orvglfbb9yi5to"
+              },
+              {
+                "groupID": "2736789712",
+                "userID": "ouvux8ius3zcz7",
+                "roleLevel": 20,
+                "joinTime": 1796201388009,
+                "joinSource": 2,
+                "operatorUserID": "ouvux8ih7lwuyy",
+                "inviterUserID": "ouvux8ih7lwuyy",
+                "userTenantID": "T1120BFPA",
+                "userCompanyID": "orvglfbb9yi5to"
+              }
+            ],
+            "joinUserIDs": [
+              "ouvux8ih7lwuyy"
+            ],
+            "isOverdue": true,
+            "spaceType": 2,
+            "companyName": "自动化测试公司",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "694b1df4-738c-48c4-915a-8dacd6cb4279",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "694b1df4-738c-48c4-915a-8dacd6cb4279",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "f48cf195-7ed7-49c9-b5fa-0aa2e053fec8",
+      "at": "2026-12-04T17:18:22",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 424,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "managerUserIDs": [
+              "ouvux8ius3zcz7"
+            ],
+            "startTime": 1796368400620,
+            "endTime": 1796372000620,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372301362,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "f48cf195-7ed7-49c9-b5fa-0aa2e053fec8",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "f48cf195-7ed7-49c9-b5fa-0aa2e053fec8",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "9619653c-227c-4bb9-9a8a-290e1b15890e",
+      "at": "2026-12-04T17:18:22",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 342,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "managerUserIDs": [
+              "ouvux8ius3zcz7"
+            ],
+            "startTime": 1796368400620,
+            "endTime": 1796372000620,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372301362,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "9619653c-227c-4bb9-9a8a-290e1b15890e",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "9619653c-227c-4bb9-9a8a-290e1b15890e",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "117a9568-a270-4dde-a07d-25def7ada64b",
+      "at": "2026-12-04T17:18:22",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 453,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "117a9568-a270-4dde-a07d-25def7ada64b",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "117a9568-a270-4dde-a07d-25def7ada64b",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "6e0c0d6b-a7ec-40a6-bdfa-b0272090f72f",
+      "at": "2026-12-04T17:18:23",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 434,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "6e0c0d6b-a7ec-40a6-bdfa-b0272090f72f",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "6e0c0d6b-a7ec-40a6-bdfa-b0272090f72f",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "5e1600a5-3118-46ed-9fec-ffe68b0a7f2b",
+      "at": "2026-12-04T17:18:23",
+      "role": "observer",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8il9lkk69"
+      },
+      "http": 200,
+      "ms": 337,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "n_ouvux8il9lkk69_ouvux8il9lkk69": 12,
+            "sg_1211356330": 1,
+            "sg_2174015056": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2736789712": 1,
+            "sg_2964001950": 1,
+            "sg_3155268939": 1,
+            "sg_3484112775": 1,
+            "sg_3807707704": 6,
+            "sg_681119560": 1,
+            "sg_904236816": 1,
+            "sg_919786629": 1,
+            "si_BotSpaceAssistant_ouvux8il9lkk69": 3669
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "5e1600a5-3118-46ed-9fec-ffe68b0a7f2b",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8il9lkk69",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "5e1600a5-3118-46ed-9fec-ffe68b0a7f2b",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "bb4708c8-0f01-47e4-862b-e047df0a4ccc",
+      "at": "2026-12-04T17:18:23",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8ih7lwuyy"
+      },
+      "http": 200,
+      "ms": 325,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "sg_1359778695": 1,
+            "sg_1441609472": 1,
+            "sg_1545594753": 1,
+            "sg_2066760372": 1,
+            "sg_2166350633": 1,
+            "sg_2174015056": 1,
+            "sg_2294709262": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2604909453": 1,
+            "sg_2736789712": 1,
+            "sg_280470346": 2,
+            "sg_2964001950": 1,
+            "sg_3348138702": 1,
+            "sg_3504369423": 1,
+            "sg_3937284032": 1,
+            "sg_681119560": 1,
+            "sg_756579732": 1,
+            "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2524
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "bb4708c8-0f01-47e4-862b-e047df0a4ccc",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "bb4708c8-0f01-47e4-862b-e047df0a4ccc",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "c27f7575-345f-4c6c-8dfd-6e350f662a73",
+      "at": "2026-12-04T17:18:24",
+      "role": "executor",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8ius3zcz7"
+      },
+      "http": 200,
+      "ms": 368,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "sg_1165674375": 4,
+            "sg_2066760372": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2736789712": 1,
+            "sg_2964001950": 1,
+            "sg_3155268939": 1,
+            "sg_3348138702": 1,
+            "sg_3484112775": 1,
+            "sg_3807707704": 6,
+            "sg_681119560": 1,
+            "sg_904236816": 1,
+            "sg_919786629": 1,
+            "si_BotSpaceAssistant_ouvux8ius3zcz7": 3186
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "c27f7575-345f-4c6c-8dfd-6e350f662a73",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ius3zcz7",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "c27f7575-345f-4c6c-8dfd-6e350f662a73",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "7205ad88-18e2-4363-a911-8360ec4acb98",
+      "at": "2026-12-04T17:18:24",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/check_overdue_projects",
+      "request": {},
+      "http": 200,
+      "ms": 355,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {}
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "7205ad88-18e2-4363-a911-8360ec4acb98",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "7205ad88-18e2-4363-a911-8360ec4acb98",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "8fcd63bd-8000-47cf-b012-41a60a98035b",
+      "at": "2026-12-04T17:18:55",
+      "role": "observer",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8il9lkk69"
+      },
+      "http": 200,
+      "ms": 401,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "n_ouvux8il9lkk69_ouvux8il9lkk69": 12,
+            "sg_1211356330": 1,
+            "sg_2174015056": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2736789712": 1,
+            "sg_2964001950": 1,
+            "sg_3155268939": 1,
+            "sg_3484112775": 1,
+            "sg_3807707704": 6,
+            "sg_681119560": 1,
+            "sg_904236816": 1,
+            "sg_919786629": 1,
+            "si_BotSpaceAssistant_ouvux8il9lkk69": 3669
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "8fcd63bd-8000-47cf-b012-41a60a98035b",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8il9lkk69",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "8fcd63bd-8000-47cf-b012-41a60a98035b",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "f1aac675-ccb9-41b5-8546-45825619a8a9",
+      "at": "2026-12-04T17:18:55",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8ih7lwuyy"
+      },
+      "http": 200,
+      "ms": 321,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "sg_1359778695": 1,
+            "sg_1441609472": 1,
+            "sg_1545594753": 1,
+            "sg_2066760372": 1,
+            "sg_2166350633": 1,
+            "sg_2174015056": 1,
+            "sg_2294709262": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2604909453": 1,
+            "sg_2736789712": 1,
+            "sg_280470346": 2,
+            "sg_2964001950": 1,
+            "sg_3348138702": 1,
+            "sg_3504369423": 1,
+            "sg_3937284032": 1,
+            "sg_681119560": 1,
+            "sg_756579732": 1,
+            "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2525
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "f1aac675-ccb9-41b5-8546-45825619a8a9",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "f1aac675-ccb9-41b5-8546-45825619a8a9",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "69abe556-f0a3-408a-ae0e-dfdfa13c5b00",
+      "at": "2026-12-04T17:18:55",
+      "role": "executor",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8ius3zcz7"
+      },
+      "http": 200,
+      "ms": 381,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "sg_1165674375": 4,
+            "sg_2066760372": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2736789712": 1,
+            "sg_2964001950": 1,
+            "sg_3155268939": 1,
+            "sg_3348138702": 1,
+            "sg_3484112775": 1,
+            "sg_3807707704": 6,
+            "sg_681119560": 1,
+            "sg_904236816": 1,
+            "sg_919786629": 1,
+            "si_BotSpaceAssistant_ouvux8ius3zcz7": 3187
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "69abe556-f0a3-408a-ae0e-dfdfa13c5b00",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ius3zcz7",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "69abe556-f0a3-408a-ae0e-dfdfa13c5b00",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "618bd923-0e4e-4f7b-97c7-6b8e288f3e9d",
+      "at": "2026-12-04T17:18:56",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/pull_msg_by_seq",
+      "request": {
+        "userID": "ouvux8ih7lwuyy",
+        "seqRanges": [
+          {
+            "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+            "begin": 2525,
+            "end": 2525,
+            "num": 1
+          }
+        ],
+        "order": 1
+      },
+      "http": 200,
+      "ms": 368,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "msgs": {
+            "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+              "Msgs": [
+                {
+                  "sendID": "BotSpaceAssistant",
+                  "recvID": "ouvux8ih7lwuyy",
+                  "clientMsgID": "91bb63dc986243989d2fc4e47e4e1e60",
+                  "serverMsgID": "3900a6418b6a0fb5b37fe7f5056a2762",
+                  "senderNickname": "任务空间助手",
+                  "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                  "sessionType": 1,
+                  "msgFrom": 200,
+                  "contentType": 127,
+                  "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aWg3bHd1eXlcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGloN2x3dXl5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGloN2x3dXl5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzIwMDA2MjB9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzIwMDA2MjAsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpaDdsd3V5eVwiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+                  "seq": 2525,
+                  "sendTime": 1796372316654,
+                  "createTime": 1796372316654,
+                  "options": {
+                    "conversationUpdate": true,
+                    "history": true,
+                    "isNotNotification": true,
+                    "isSendMsg": true,
+                    "notPrivate": false,
+                    "offlinePush": true,
+                    "persistent": true,
+                    "reactionFromCache": false,
+                    "senderConversationUpdate": false,
+                    "senderSync": true,
+                    "unreadCount": true
+                  },
+                  "attachedInfo": "{\"isReadV2\":false}"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "618bd923-0e4e-4f7b-97c7-6b8e288f3e9d",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "618bd923-0e4e-4f7b-97c7-6b8e288f3e9d",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "beaeea63-b3e9-474b-9e93-3d8fc01253fd",
+      "at": "2026-12-04T17:18:56",
+      "role": "executor",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/pull_msg_by_seq",
+      "request": {
+        "userID": "ouvux8ius3zcz7",
+        "seqRanges": [
+          {
+            "conversationID": "si_BotSpaceAssistant_ouvux8ius3zcz7",
+            "begin": 3187,
+            "end": 3187,
+            "num": 1
+          }
+        ],
+        "order": 1
+      },
+      "http": 200,
+      "ms": 373,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "msgs": {
+            "si_BotSpaceAssistant_ouvux8ius3zcz7": {
+              "Msgs": [
+                {
+                  "sendID": "BotSpaceAssistant",
+                  "recvID": "ouvux8ius3zcz7",
+                  "clientMsgID": "1e4998f2d4a99945f621e4748c5d08a6",
+                  "serverMsgID": "11f8ed8739e340515d00dcbc58d0c35f",
+                  "senderNickname": "任务空间助手",
+                  "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                  "sessionType": 1,
+                  "msgFrom": 200,
+                  "contentType": 127,
+                  "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aXVzM3pjejdcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGl1czN6Y3o3XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGl1czN6Y3o3XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzIwMDA2MjB9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzIwMDA2MjAsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpdXMzemN6N1wiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+                  "seq": 3187,
+                  "sendTime": 1796372316671,
+                  "createTime": 1796372316671,
+                  "options": {
+                    "conversationUpdate": true,
+                    "history": true,
+                    "isNotNotification": true,
+                    "isSendMsg": true,
+                    "notPrivate": false,
+                    "offlinePush": true,
+                    "persistent": true,
+                    "reactionFromCache": false,
+                    "senderConversationUpdate": false,
+                    "senderSync": true,
+                    "unreadCount": true
+                  },
+                  "attachedInfo": "{\"isReadV2\":false}"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "beaeea63-b3e9-474b-9e93-3d8fc01253fd",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ius3zcz7",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "beaeea63-b3e9-474b-9e93-3d8fc01253fd",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "29e77010-da80-45b1-8b12-65a4280cac49",
+      "at": "2026-12-04T17:19:07",
+      "role": "observer",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8il9lkk69"
+      },
+      "http": 200,
+      "ms": 363,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "n_ouvux8il9lkk69_ouvux8il9lkk69": 12,
+            "sg_1211356330": 1,
+            "sg_2174015056": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2736789712": 1,
+            "sg_2964001950": 1,
+            "sg_3155268939": 1,
+            "sg_3484112775": 1,
+            "sg_3807707704": 6,
+            "sg_681119560": 1,
+            "sg_904236816": 1,
+            "sg_919786629": 1,
+            "si_BotSpaceAssistant_ouvux8il9lkk69": 3669
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "29e77010-da80-45b1-8b12-65a4280cac49",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8il9lkk69",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "29e77010-da80-45b1-8b12-65a4280cac49",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "22e8b6c2-2613-4253-9f89-633e8b3c651f",
+      "at": "2026-12-04T17:19:07",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8ih7lwuyy"
+      },
+      "http": 200,
+      "ms": 401,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "sg_1359778695": 1,
+            "sg_1441609472": 1,
+            "sg_1545594753": 1,
+            "sg_2066760372": 1,
+            "sg_2166350633": 1,
+            "sg_2174015056": 1,
+            "sg_2294709262": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2604909453": 1,
+            "sg_2736789712": 1,
+            "sg_280470346": 2,
+            "sg_2964001950": 1,
+            "sg_3348138702": 1,
+            "sg_3504369423": 1,
+            "sg_3937284032": 1,
+            "sg_681119560": 1,
+            "sg_756579732": 1,
+            "si_BotSpaceAssistant_ouvux8ih7lwuyy": 2525
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "22e8b6c2-2613-4253-9f89-633e8b3c651f",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "22e8b6c2-2613-4253-9f89-633e8b3c651f",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "0ee667e0-c3ad-4708-b749-e6a2a13cd7bf",
+      "at": "2026-12-04T17:19:07",
+      "role": "executor",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/newest_seq",
+      "request": {
+        "userID": "ouvux8ius3zcz7"
+      },
+      "http": 200,
+      "ms": 417,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "maxSeqs": {
+            "sg_1165674375": 4,
+            "sg_2066760372": 1,
+            "sg_2373153637": 107,
+            "sg_2591493779": 107,
+            "sg_2736789712": 1,
+            "sg_2964001950": 1,
+            "sg_3155268939": 1,
+            "sg_3348138702": 1,
+            "sg_3484112775": 1,
+            "sg_3807707704": 6,
+            "sg_681119560": 1,
+            "sg_904236816": 1,
+            "sg_919786629": 1,
+            "si_BotSpaceAssistant_ouvux8ius3zcz7": 3187
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "0ee667e0-c3ad-4708-b749-e6a2a13cd7bf",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ius3zcz7",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "0ee667e0-c3ad-4708-b749-e6a2a13cd7bf",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "112336f6-c5f0-440f-84df-0ae59f6a590f",
+      "at": "2026-12-04T17:19:08",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/pull_msg_by_seq",
+      "request": {
+        "userID": "ouvux8ih7lwuyy",
+        "seqRanges": [
+          {
+            "conversationID": "si_BotSpaceAssistant_ouvux8ih7lwuyy",
+            "begin": 2525,
+            "end": 2525,
+            "num": 1
+          }
+        ],
+        "order": 1
+      },
+      "http": 200,
+      "ms": 623,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "msgs": {
+            "si_BotSpaceAssistant_ouvux8ih7lwuyy": {
+              "Msgs": [
+                {
+                  "sendID": "BotSpaceAssistant",
+                  "recvID": "ouvux8ih7lwuyy",
+                  "clientMsgID": "91bb63dc986243989d2fc4e47e4e1e60",
+                  "serverMsgID": "3900a6418b6a0fb5b37fe7f5056a2762",
+                  "senderNickname": "任务空间助手",
+                  "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                  "sessionType": 1,
+                  "msgFrom": 200,
+                  "contentType": 127,
+                  "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aWg3bHd1eXlcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGloN2x3dXl5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGloN2x3dXl5XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzIwMDA2MjB9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzIwMDA2MjAsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpaDdsd3V5eVwiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+                  "seq": 2525,
+                  "sendTime": 1796372316654,
+                  "createTime": 1796372316654,
+                  "options": {
+                    "conversationUpdate": true,
+                    "history": true,
+                    "isNotNotification": true,
+                    "isSendMsg": true,
+                    "notPrivate": false,
+                    "offlinePush": true,
+                    "persistent": true,
+                    "reactionFromCache": false,
+                    "senderConversationUpdate": false,
+                    "senderSync": true,
+                    "unreadCount": true
+                  },
+                  "attachedInfo": "{\"isReadV2\":false}"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "112336f6-c5f0-440f-84df-0ae59f6a590f",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "112336f6-c5f0-440f-84df-0ae59f6a590f",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "92faeaf6-e3dc-4d60-b49c-488c1ac69308",
+      "at": "2026-12-04T17:19:08",
+      "role": "executor",
+      "method": "POST",
+      "host": "im",
+      "path": "/msg/pull_msg_by_seq",
+      "request": {
+        "userID": "ouvux8ius3zcz7",
+        "seqRanges": [
+          {
+            "conversationID": "si_BotSpaceAssistant_ouvux8ius3zcz7",
+            "begin": 3187,
+            "end": 3187,
+            "num": 1
+          }
+        ],
+        "order": 1
+      },
+      "http": 200,
+      "ms": 401,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "msgs": {
+            "si_BotSpaceAssistant_ouvux8ius3zcz7": {
+              "Msgs": [
+                {
+                  "sendID": "BotSpaceAssistant",
+                  "recvID": "ouvux8ius3zcz7",
+                  "clientMsgID": "1e4998f2d4a99945f621e4748c5d08a6",
+                  "serverMsgID": "11f8ed8739e340515d00dcbc58d0c35f",
+                  "senderNickname": "任务空间助手",
+                  "senderFaceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/space_avatar/flv3jissgayyhq.png",
+                  "sessionType": 1,
+                  "msgFrom": 200,
+                  "contentType": 127,
+                  "content": "<redacted>+8mk9CUzEyMDItMTczNzM4LeaWsOW7uuW4puinguWvn+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IuaJp+ihjOS6uu+8mnt7dXNlcjpvdXZ1eDhpdXMzemN6N319IiwidXNlcnMiOlt7InVzZXJJRCI6Im91dnV4OGl1czN6Y3o3IiwidXNlck5hbWUiOiJhbnJvdTQifV0sInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6Iue7k+adn+aXtumXtO+8mnt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6Iue7k+adn+aXtumXtO+8miIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/vvIzlkI7nu63lsIbmr4/ml6Xlj5HpgIHmj5DphpIiLCJ2YWx1ZSI6MH0s<redacted>+Q6YaSIiwidmFsdWUiOjAsInVybCI6ImloaXZlOi8vc3BhY2Uvc3RvcFJlbWluZD9wYXJhbWV0ZXJzPXtcInVzZXJJZFwiOlwib3V2dXg4aXVzM3pjejdcIixcImVudGl0eVR5cGVcIjpcInByb2plY3Rfb3ZlcmR1ZVwiLFwiZW50aXR5SWRcIjpcInByb18yNzM2Nzg5NzEyXCJ9In1dLCJzdGF0dXMiOjAsInN0YXR1c1RleHQiOiLljrvlpITnkIYiLCJleHRyYSI6<redacted>+iAhSIsInZhbHVlIjowfSx7InR5cGUiOiJwbGFjZWhvbGRlcl90ZXh0IiwidGV4dCI6IkFzc2lnbmVlczoge3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0IjoiRW5kIHRpbWU6IHt7dGltZToxNzk2MzcyMDAwNjIwfX0iLCJ0ZXh0Q29sb3IiOiIjQ0UyRTMzIiwidGV4dExhYmVsTmFtZSI6IkVuZCBkYXRlOiIsInRleHRMYWJlbFZhbHVlIjoxNzk2MzcyMDAwNjIwLCJ2YWx1ZSI6MH0s<redacted>/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGl1czN6Y3o3XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJlbnRpdHlJZCI6InByb18yNzM2Nzg5NzEyIiwiZW50aXR5VHlwZSI6InByb2plY3Rfb3ZlcmR1ZSIsImZyYW1lQ29sb3IiOiIjQ0UyRTMzIiwiamEtSlAiOnsidGl0bGUiOiLjg5fjg63jgrjjgqfjgq/jg4jjgYzmnJ/pmZDjgpLotoXpgY7jgZfjgb7jgZfjgZ8iLCJ0aXRsZUNvbG9yIjoiIzNDNjJFRCIsInRpdGxlQmFja2dyb3VuZCI6IiNFM0VERkYiLCJib2R5Ijpb<redacted>/jg4jvvJpPQlMxMjAyLTE3MzczOC3mlrDlu7rluKbop4Llr5/ogIUiLCJ2YWx1ZSI6MH0s<redacted>+O5pel44Oq44Oe44Kk44Oz44OJ44KS6YCB5L+h44GX44G+44GZ44CCIiwidmFsdWUiOjB9LHsidHlwZSI6ImxpbmsiLCJsYWJlbCI6IuODquODnuOCpOODs+ODieOCkuWBnOatoiIsInZhbHVlIjowLCJ1cmwiOiJpaGl2ZTovL3NwYWNlL3N0b3BSZW1pbmQ/cGFyYW1ldGVycz17XCJ1c2VySWRcIjpcIm91dnV4OGl1czN6Y3o3XCIsXCJlbnRpdHlUeXBlXCI6XCJwcm9qZWN0X292ZXJkdWVcIixcImVudGl0eUlkXCI6XCJwcm9fMjczNjc4OTcxMlwifSJ9XSwic3RhdHVzIjowLCJzdGF0dXNUZXh0Ijoi5Y675aSE55CGIiwiZXh0cmEiOnsiZW50aXR5SWQiOiJwcm9fMjczNjc4OTcxMiIsImVudGl0eVR5cGUiOiJwcm9qZWN0X292ZXJkdWUiLCJmcmFtZUNvbG9yIjoiI0NFMkUzMyIsInN0eWxlVmVyc2lvbiI6MX19LCJzdHlsZVZlcnNpb24iOjEsInpoLUNOIjp7InRpdGxlIjoi6aG555uu5bey6YC+5pyfIiwidGl0bGVDb2xvciI6IiMzQzYyRUQiLCJ0aXRsZUJhY2tncm91bmQiOiIjRTNFREZGIiwiYm9keSI6W3sidHlwZSI6InRleHQiLCJ0ZXh0Ijoi6aG555uu77yaT0JTMTIwMi0xNzM3Mzgt5paw5bu65bim6KeC5a+f6ICFIiwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi5omn6KGM5Lq677yae3t1c2VyOm91dnV4OGl1czN6Y3o3fX0iLCJ1c2VycyI6W3sidXNlcklEIjoib3V2dXg4aXVzM3pjejciLCJ1c2VyTmFtZSI6ImFucm91NCJ9XSwidmFsdWUiOjB9LHsidHlwZSI6InBsYWNlaG9sZGVyX3RleHQiLCJ0ZXh0Ijoi57uT5p2f5pe26Ze077yae3t0aW1lOjE3OTYzNzIwMDA2MjB9fSIsInRleHRDb2xvciI6IiNDRTJFMzMiLCJ0ZXh0TGFiZWxOYW1lIjoi57uT5p2f5pe26Ze077yaIiwidGV4dExhYmVsVmFsdWUiOjE3OTYzNzIwMDA2MjAsInZhbHVlIjowfSx7InR5cGUiOiJidXR0b24iLCJsYWJlbCI6IuafpeeciyIsInZhbHVlIjowLCJqdW1wVG8iOiJpaGl2ZTovL3NwYWNlL3Byb2plY3Q/dHlwZT1vdmVydGltZVx1MDAyNnBhcmFtZXRlcnM9JTdCJTIyc3BhY2VJZCUyMiUzQSUyMjEyMTQ1Mjk1MDglMjIlMkMlMjJ0ZW5hbnRJZCUyMiUzQSUyMlQxMTIwQkZQQSUyMiUyQyUyMnByb2plY3RJZCUyMiUzQSUyMnByb18yNzM2Nzg5NzEyJTIyJTJDJTIyY29tcGFueUlkJTIyJTNBJTIyb3J2Z2xmYmI5eWk1dG8lMjIlMkMlMjJwcm9qZWN0TmFtZSUyMiUzQSUyMk9CUzEyMDItMTczNzM4LSVFNiU5NiVCMCVFNSVCQiVCQSVFNSVCOCVBNiVFOCVBNyU4MiVFNSVBRiU5RiVFOCU4MCU4NSUyMiU3RCIsIm9wdGlvbnMiOlt7ImxhYmVsIjoi5p+l55yLIiwidmFsdWUiOjB9XX0s<redacted>++8jOWQjue7reWwhuavj+aXpeWPkemAgeaPkOmGkiIsInZhbHVlIjowfSx7InR5cGUiOiJsaW5rIiwibGFiZWwiOiLkuI3lho3mj5DphpIiLCJ2YWx1ZSI6MCwidXJsIjoiaWhpdmU6Ly9zcGFjZS9zdG9wUmVtaW5kP3BhcmFtZXRlcnM9e1widXNlcklkXCI6XCJvdXZ1eDhpdXMzemN6N1wiLFwiZW50aXR5VHlwZVwiOlwicHJvamVjdF9vdmVyZHVlXCIsXCJlbnRpdHlJZFwiOlwicHJvXzI3MzY3ODk3MTJcIn0ifV0sInN0YXR1cyI6MCwic3RhdHVzVGV4dCI6IuWOu+WkhOeQhiIsImV4dHJhIjp7ImVudGl0eUlkIjoicHJvXzI3MzY3ODk3MTIiLCJlbnRpdHlUeXBlIjoicHJvamVjdF9vdmVyZHVlIiwiZnJhbWVDb2xvciI6IiNDRTJFMzMiLCJzdHlsZVZlcnNpb24iOjF9fX19",
+                  "seq": 3187,
+                  "sendTime": 1796372316671,
+                  "createTime": 1796372316671,
+                  "options": {
+                    "conversationUpdate": true,
+                    "history": true,
+                    "isNotNotification": true,
+                    "isSendMsg": true,
+                    "notPrivate": false,
+                    "offlinePush": true,
+                    "persistent": true,
+                    "reactionFromCache": false,
+                    "senderConversationUpdate": false,
+                    "senderSync": true,
+                    "unreadCount": true
+                  },
+                  "attachedInfo": "{\"isReadV2\":false}"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "92faeaf6-e3dc-4d60-b49c-488c1ac69308",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ius3zcz7",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "92faeaf6-e3dc-4d60-b49c-488c1ac69308",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "da38c604-9052-4ce0-967f-3dcb4554330b",
+      "at": "2026-12-04T17:19:09",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 405,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "managerUserIDs": [
+              "ouvux8ius3zcz7"
+            ],
+            "startTime": 1796368400620,
+            "endTime": 1796372000620,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372301362,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "da38c604-9052-4ce0-967f-3dcb4554330b",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "da38c604-9052-4ce0-967f-3dcb4554330b",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "15a6bf22-d912-45f3-9626-fc819678902e",
+      "at": "2026-12-04T17:19:09",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/set_project_info_ex",
+      "request": {
+        "groupID": "2736789712",
+        "startTime": {
+          "value": 1796201762581
+        },
+        "endTime": {
+          "value": 1796375255295
+        },
+        "managerUserIDs": {
+          "values": []
+        }
+      },
+      "http": 200,
+      "ms": 621,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372349653,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "creatorNickName": "anrou1",
+            "creatorFaceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+            "ownerName": "自动化一级部门",
+            "ownerID": "ouvglihnpuc2it",
+            "spaceName": "OBS1202-173738-权限空间",
+            "members": [
+              {
+                "groupID": "2736789712",
+                "userID": "ouvux8ih7lwuyy",
+                "roleLevel": 100,
+                "joinTime": 1796201388009,
+                "joinSource": 2,
+                "operatorUserID": "ouvux8ih7lwuyy",
+                "inviterUserID": "ouvux8ih7lwuyy",
+                "userTenantID": "T1120BFPA",
+                "userCompanyID": "orvglfbb9yi5to"
+              },
+              {
+                "groupID": "2736789712",
+                "userID": "ouvux8ius3zcz7",
+                "roleLevel": 20,
+                "joinTime": 1796201388009,
+                "joinSource": 2,
+                "operatorUserID": "ouvux8ih7lwuyy",
+                "inviterUserID": "ouvux8ih7lwuyy",
+                "userTenantID": "T1120BFPA",
+                "userCompanyID": "orvglfbb9yi5to"
+              }
+            ],
+            "joinUserIDs": [
+              "ouvux8ih7lwuyy"
+            ],
+            "spaceType": 2,
+            "companyName": "自动化测试公司",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "15a6bf22-d912-45f3-9626-fc819678902e",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "15a6bf22-d912-45f3-9626-fc819678902e",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "f50078ae-e8ba-4121-b857-3bac439fc92a",
+      "at": "2026-12-04T17:19:10",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 420,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372349653,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "f50078ae-e8ba-4121-b857-3bac439fc92a",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "f50078ae-e8ba-4121-b857-3bac439fc92a",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "fda97b5a-b531-418d-95dc-8316d2956194",
+      "at": "2026-12-04T17:19:10",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 426,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "fda97b5a-b531-418d-95dc-8316d2956194",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "fda97b5a-b531-418d-95dc-8316d2956194",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "cd8ef8c5-04cc-4124-990a-5a4ce0464659",
+      "at": "2026-12-04T17:19:11",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 374,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "cd8ef8c5-04cc-4124-990a-5a4ce0464659",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "cd8ef8c5-04cc-4124-990a-5a4ce0464659",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "6b6c420e-44dc-4b0a-938b-6425da1f9883",
+      "at": "2026-12-04T17:19:11",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 447,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "6b6c420e-44dc-4b0a-938b-6425da1f9883",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "6b6c420e-44dc-4b0a-938b-6425da1f9883",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "4d2e457c-6388-41da-8482-7799937bfe2f",
+      "at": "2026-12-04T17:19:12",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 412,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372349653,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "4d2e457c-6388-41da-8482-7799937bfe2f",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "4d2e457c-6388-41da-8482-7799937bfe2f",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "fab50cba-a22b-4388-9bb1-9cfc73e2cabc",
+      "at": "2026-12-04T17:19:12",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 437,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372349653,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "fab50cba-a22b-4388-9bb1-9cfc73e2cabc",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "fab50cba-a22b-4388-9bb1-9cfc73e2cabc",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "26ac2ddd-5088-4d75-ac80-8cbd2e58e50d",
+      "at": "2026-12-04T17:19:12",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 428,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "26ac2ddd-5088-4d75-ac80-8cbd2e58e50d",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "26ac2ddd-5088-4d75-ac80-8cbd2e58e50d",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "febc0607-8fe5-48cd-b544-ec0d87aa407e",
+      "at": "2026-12-04T17:19:13",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project",
+      "request": {
+        "projectID": "pro_2736789712"
+      },
+      "http": 200,
+      "ms": 339,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "projectInfo": {
+            "projectID": "pro_2736789712",
+            "spaceID": "1214529508",
+            "projectName": "OBS1202-173738-新建带观察者",
+            "description": "部署后通知复核 1796202455.294925",
+            "status": 1,
+            "creatorUserID": "ouvux8ih7lwuyy",
+            "startTime": 1796201762581,
+            "endTime": 1796375255295,
+            "groupID": "2736789712",
+            "createTime": 1796201388009,
+            "updateTime": 1796372349653,
+            "tenantID": "T1120BFPA",
+            "companyID": "orvglfbb9yi5to",
+            "projectTenantID": "T1120BFPA",
+            "descriptionUpdateTime": 1796350364252,
+            "actualStartTime": 1796201763523,
+            "ccUserIDs": [
+              "ouvux8ih7lwuyy",
+              "ouvux8il9lkk69"
+            ],
+            "ccUsers": [
+              {
+                "userID": "ouvux8ih7lwuyy",
+                "nickname": "anrou1",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+                "status": 3
+              },
+              {
+                "userID": "ouvux8il9lkk69",
+                "nickname": "anrou2",
+                "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+                "status": 3
+              }
+            ]
+          }
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "febc0607-8fe5-48cd-b544-ec0d87aa407e",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "febc0607-8fe5-48cd-b544-ec0d87aa407e",
+        "x-timezone": "9"
+      }
+    },
+    {
+      "id": "e5339005-2a8a-4c81-9062-458165ab940d",
+      "at": "2026-12-04T17:19:13",
+      "role": "creator",
+      "method": "POST",
+      "host": "im",
+      "path": "/project/get_project_member_list",
+      "request": {
+        "groupID": "2736789712",
+        "page": 1,
+        "pageSize": 100
+      },
+      "http": 200,
+      "ms": 428,
+      "response": {
+        "errCode": 0,
+        "errMsg": "",
+        "errDlt": "",
+        "data": {
+          "total": 2,
+          "members": [
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ih7lwuyy",
+              "roleLevel": 100,
+              "joinTime": 1796201388009,
+              "nickname": "anrou1",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IkYi2vxw",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            },
+            {
+              "groupID": "2736789712",
+              "userID": "ouvux8ius3zcz7",
+              "roleLevel": 20,
+              "joinTime": 1796201388009,
+              "nickname": "anrou4",
+              "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8J0ek42yr",
+              "joinSource": 2,
+              "operatorUserID": "ouvux8ih7lwuyy",
+              "inviterUserID": "ouvux8ih7lwuyy",
+              "userTenantID": "T1120BFPA",
+              "userCompanyID": "orvglfbb9yi5to"
+            }
+          ]
+        }
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "e5339005-2a8a-4c81-9062-458165ab940d",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "e5339005-2a8a-4c81-9062-458165ab940d",
+        "x-timezone": "9"
+      }
+    }
+  ]
+}

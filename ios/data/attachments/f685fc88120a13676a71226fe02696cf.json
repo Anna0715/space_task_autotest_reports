@@ -1,0 +1,154 @@
+{
+  "id": "NTF-019",
+  "type": "接口自动化",
+  "module": "项目观察者通知（按执行人规则）",
+  "name": "项目逾期通知纯项目观察者",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司，部门空间1214529508，项目pro_2736789712。anrou1操作，anrou2(ouvux8il9lkk69)为当前项目观察者，非创建人、执行人、管理员、普通成员或空间成员。执行前由测试准备步骤回读角色；每例记录BOT会话seq，按项目和接收人过滤新增卡片，清理时恢复原字段/角色。",
+  "account": "anrou1、anrou2",
+  "role_bindings": {
+    "operator": {
+      "name": "anrou1",
+      "user_id": "ouvux8ih7lwuyy"
+    },
+    "observer": {
+      "name": "anrou2",
+      "user_id": "ouvux8il9lkk69"
+    },
+    "other_executor": {
+      "name": "anrou4",
+      "user_id": "ouvux8ius3zcz7"
+    },
+    "control": {
+      "name": "anrou3",
+      "user_id": "ouvux8iur1hlz2"
+    },
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to"
+  },
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "pro_1069460575",
+    "pro_2736789712"
+  ],
+  "steps": "为隔离项目准备未完成且已到期的有效结束时间；回读纯观察者身份；触发项目逾期检查；按目标项目/接收人统计该次检查新增通知；恢复时间和状态。",
+  "expected": "纯项目观察者与执行人同样进入逾期通知接收范围；一次有效逾期检查收到1张本项目“项目已逾期”卡片，带项目与结束时间；多重身份不重复。",
+  "status": "失败",
+  "actual": {
+    "status_reason": "通知数不符：expected=1, actual=0",
+    "expected_notification_count": 1,
+    "notification_count": 0,
+    "control_notification_counts": {
+      "creator": 1,
+      "executor": 1
+    },
+    "action_at": "2026-12-04T17:18:24+09:00",
+    "titles": [],
+    "message_ids": [],
+    "polls": [
+      {
+        "at": "2026-12-04T17:18:54+09:00",
+        "seconds_after_trigger_ack": 30.003,
+        "counts": {
+          "observer": 0,
+          "creator": 1,
+          "executor": 1
+        }
+      },
+      {
+        "at": "2026-12-04T17:19:06+09:00",
+        "seconds_after_trigger_ack": 41.933,
+        "counts": {
+          "observer": 0,
+          "creator": 1,
+          "executor": 1
+        }
+      }
+    ],
+    "project_id": "pro_2736789712",
+    "project_name": "OBS1202-173738-新建带观察者",
+    "restoration": {
+      "fields_restored": true,
+      "members_restored": true,
+      "at": "2026-12-04T17:19:12+09:00",
+      "removed_temporary_members": []
+    },
+    "trigger": "POST /project/check_overdue_projects；与cron的CheckOverdueProjects为同一业务入口",
+    "trigger_request_id": "7205ad88-18e2-4363-a911-8360ec4acb98",
+    "first_validation_at": "2026-12-04T17:18:54+09:00",
+    "first_validation_delay_seconds": 30.003,
+    "wait_seconds": 44.259,
+    "observer": "anrou2",
+    "trigger_account": "anrou1",
+    "executor_control": "anrou4"
+  },
+  "executed_at": "2026-12-04T17:19:08+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "current_state": "本次执行完成；项目原字段、观察者、执行人/管理员及项目成员角色已精确恢复。",
+  "entry": "POST https://test-im-api.oa-test.org/project/check_overdue_projects；POST https://test-im-api.oa-test.org/msg/newest_seq、/msg/pull_msg_by_seq",
+  "request_ids": [
+    "1ca6aa69-20d3-4d21-b542-1a6098cd1e61",
+    "de690ee7-6fbf-46b8-8541-c6d5461b9731",
+    "37adf65a-edc0-45cb-8d1f-c07341df0634",
+    "767d97d8-108d-4bdb-8ea1-eac31af8ae9b",
+    "747fbe35-b870-47f5-bf70-524db3584b54",
+    "1272c389-1508-460b-821a-e27b90d7c31c",
+    "694b1df4-738c-48c4-915a-8dacd6cb4279",
+    "f48cf195-7ed7-49c9-b5fa-0aa2e053fec8",
+    "9619653c-227c-4bb9-9a8a-290e1b15890e",
+    "117a9568-a270-4dde-a07d-25def7ada64b",
+    "6e0c0d6b-a7ec-40a6-bdfa-b0272090f72f",
+    "5e1600a5-3118-46ed-9fec-ffe68b0a7f2b",
+    "bb4708c8-0f01-47e4-862b-e047df0a4ccc",
+    "c27f7575-345f-4c6c-8dfd-6e350f662a73",
+    "7205ad88-18e2-4363-a911-8360ec4acb98",
+    "8fcd63bd-8000-47cf-b012-41a60a98035b",
+    "f1aac675-ccb9-41b5-8546-45825619a8a9",
+    "69abe556-f0a3-408a-ae0e-dfdfa13c5b00",
+    "618bd923-0e4e-4f7b-97c7-6b8e288f3e9d",
+    "beaeea63-b3e9-474b-9e93-3d8fc01253fd",
+    "29e77010-da80-45b1-8b12-65a4280cac49",
+    "22e8b6c2-2613-4253-9f89-633e8b3c651f",
+    "0ee667e0-c3ad-4708-b749-e6a2a13cd7bf",
+    "112336f6-c5f0-440f-84df-0ae59f6a590f",
+    "92faeaf6-e3dc-4d60-b49c-488c1ac69308",
+    "da38c604-9052-4ce0-967f-3dcb4554330b",
+    "15a6bf22-d912-45f3-9626-fc819678902e",
+    "f50078ae-e8ba-4121-b857-3bac439fc92a",
+    "fda97b5a-b531-418d-95dc-8316d2956194",
+    "cd8ef8c5-04cc-4124-990a-5a4ce0464659",
+    "6b6c420e-44dc-4b0a-938b-6425da1f9883",
+    "4d2e457c-6388-41da-8482-7799937bfe2f",
+    "fab50cba-a22b-4388-9bb1-9cfc73e2cabc",
+    "26ac2ddd-5088-4d75-ac80-8cbd2e58e50d",
+    "febc0607-8fe5-48cd-b544-ec0d87aa407e",
+    "e5339005-2a8a-4c81-9062-458165ab940d"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "source_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。\n补充口径：用户2026-12-04指出逾期通知须触发定时任务；已核对cron及手动入口调用同一RPC。",
+  "notes": "单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。；待验证实现差异：im-server ProjectOverdueBot当前只收集创建人、管理员、执行人，未追加纯观察者。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。\n本轮仅专项复测NTF-019：调用/project/check_overdue_projects，观察80秒；对照均无通知时标阻塞，不将其认定为观察者接收范围缺陷。原20秒执行的原始证据保留在observer-notification-execution-20261204-122115。\n来源：用户2026-12-04要求重跑报告全部失败用例；逾期场景先触发定时任务同一业务入口，成功返回后约30秒首次校验。 本次结果覆盖前次结果；其他用例未重跑。 已实际触发cron同一检查入口，成功返回后30.003秒首检；为排除队列延迟约42秒补查，创建人/执行人各1条、纯观察者始终0条。",
+  "lifecycle": "有效",
+  "project_names": [
+    "OBS1202-173738-观察者项目",
+    "OBS1202-173738-新建带观察者"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_source": "用户2026-12-04最新通知口径",
+  "platform_origin": "explicit",
+  "platform_reason": "客户端无关的项目通知业务规则",
+  "execution_platform": null,
+  "business_rule_version": "observer-notification-20261204",
+  "implementation_gap": "im-server ProjectOverdueBot当前只收集创建人、管理员、执行人，未追加纯观察者。",
+  "expected_notification_count": 1,
+  "notification_receiver_id": "ouvux8il9lkk69",
+  "notification_trigger_actor_id": "ouvux8ih7lwuyy",
+  "display_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。\n补充口径：用户2026-12-04指出逾期通知须触发定时任务；已核对cron及手动入口调用同一RPC。\n单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。；待验证实现差异：im-server ProjectOverdueBot当前只收集创建人、管理员、执行人，未追加纯观察者。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。\n本轮仅专项复测NTF-019：调用/project/check_overdue_projects，观察80秒；对照均无通知时标阻塞，不将其认定为观察者接收范围缺陷。原20秒执行的原始证据保留在observer-notification-execution-20261204-122115。\n来源：用户2026-12-04要求重跑报告全部失败用例；逾期场景先触发定时任务同一业务入口，成功返回后约30秒首次校验。 本次结果覆盖前次结果；其他用例未重跑。 已实际触发cron同一检查入口，成功返回后30.003秒首检；为排除队列延迟约42秒补查，创建人/执行人各1条、纯观察者始终0条。\n适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "evaluation_method": "本次真实TEST接口重跑；原请求头、token及请求ID在执行时留存，非历史响应重判",
+  "repro_focus_request_id": "7205ad88-18e2-4363-a911-8360ec4acb98",
+  "report_pending_platform": false
+}

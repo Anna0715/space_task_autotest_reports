@@ -1,0 +1,148 @@
+{
+  "id": "NTF-023",
+  "type": "接口自动化",
+  "module": "项目观察者通知（按执行人规则）",
+  "name": "项目评论点赞或表情通知纯项目观察者",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司，部门空间1214529508，项目pro_2736789712。anrou1操作，anrou2(ouvux8il9lkk69)为当前项目观察者，非创建人、执行人、管理员、普通成员或空间成员。执行前由测试准备步骤回读角色；每例记录BOT会话seq，按项目和接收人过滤新增卡片，清理时恢复原字段/角色。",
+  "account": "anrou1、anrou2、anrou4",
+  "role_bindings": {
+    "operator": {
+      "name": "anrou1",
+      "user_id": "ouvux8ih7lwuyy"
+    },
+    "observer": {
+      "name": "anrou2",
+      "user_id": "ouvux8il9lkk69"
+    },
+    "other_executor": {
+      "name": "anrou4",
+      "user_id": "ouvux8ius3zcz7"
+    },
+    "control": {
+      "name": "anrou3",
+      "user_id": "ouvux8iur1hlz2"
+    },
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to"
+  },
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "cmtvcotkvy1sfex",
+    "pro_1069460575",
+    "pro_2736789712"
+  ],
+  "steps": "由anrou1创建本例评论，由anrou4首次添加指定表情，确认接口isAdded=true；anrou2既不是评论作者也不是操作人，仅是项目观察者；统计其BOT并清理表情/评论。",
+  "expected": "纯项目观察者与执行人一样收到1张本项目评论表情通知，不要求评论为本人所写；仅新增表情触发。",
+  "status": "通过",
+  "actual": {
+    "status_reason": "实际动作、通知数量及内容符合预期",
+    "expected_notification_count": 1,
+    "notification_count": 1,
+    "control_notification_counts": {
+      "creator": 1
+    },
+    "action_at": "2026-12-04T17:19:20+09:00",
+    "titles": [
+      "anrou4 用表情回复了项目评论"
+    ],
+    "message_ids": [
+      "6c206d51c2f1884cda9154b617904256"
+    ],
+    "polls": [
+      {
+        "at": "2026-12-04T17:19:27+09:00",
+        "counts": {
+          "observer": 1,
+          "creator": 1
+        }
+      }
+    ],
+    "project_id": "pro_2736789712",
+    "project_name": "OBS1202-173738-新建带观察者",
+    "restoration": {
+      "fields_restored": true,
+      "members_restored": true,
+      "at": "2026-12-04T17:19:30+09:00",
+      "removed_temporary_members": []
+    },
+    "emoji": "[OK]",
+    "reaction_added": true,
+    "persisted_readback_verified": true,
+    "persisted_reaction": {
+      "count": 1,
+      "emoji": "[OK]",
+      "users": [
+        {
+          "company_id": "orvglfbb9yi5to",
+          "tenant_id": "T1120BFPA",
+          "user_id": "ouvux8ius3zcz7",
+          "user_name": "anrou4"
+        }
+      ]
+    },
+    "comment_id": "cmtvcotkvy1sfex",
+    "configured_max_wait_seconds": 45,
+    "actual_observation_elapsed_seconds": 7.0,
+    "deleted_test_comments": [
+      "cmtvcotkvy1sfex"
+    ]
+  },
+  "executed_at": "2026-12-04T17:19:27+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "current_state": "本次执行完成；项目原字段、观察者、执行人/管理员及项目成员角色已精确恢复。本轮临时评论已删除。",
+  "entry": "POST /api/oa/v1/collabbff/comments/reactions；POST /msg/newest_seq、/msg/pull_msg_by_seq",
+  "request_ids": [
+    "0d6c3531-292e-4771-85c4-c98c20b3fbfb",
+    "aed8a83f-bec7-421a-822f-8d405dd63cb6",
+    "a3d7e1b3-1084-4fee-936d-ff6aa4d66372",
+    "50d728cd-0824-4781-a223-453cb80ce209",
+    "b69c123a-2936-48db-92d9-f63a8d7343d5",
+    "eee040ee-ac75-4378-b95b-a827aeb693f9",
+    "80b3581a-5005-4475-9710-e58ffc33b7b2",
+    "159d76dd-08b5-46e2-9166-1d864ee35174",
+    "990514c0-7606-44bd-b480-b13cf9b93e20",
+    "b9c813bb-8f21-4dec-8744-0a5ced5729f6",
+    "50956990-ee9b-44ab-b3cc-de824184a90d",
+    "7b6a4d1b-53ff-44ae-bb62-7b096e179cc0",
+    "b73788a3-aaa0-4ada-9e7b-a750cce9ab56",
+    "24e5baca-9073-42a6-aba7-5a3d1f57968b",
+    "692e5853-c02e-44a2-be62-12f9164a52ca",
+    "a9c99d10-5fc4-404d-9c00-d6bcd6632d22",
+    "902b49b4-f151-4d8a-9722-c455a15aab65",
+    "dcdda2a8-105f-4a7f-a7fa-eb55092714e5",
+    "c52d97c7-c1ed-4b75-acd5-8dafb48f9fc3",
+    "88e22ae8-2bc9-476c-992a-af5510266da2",
+    "395c991f-ec57-43d4-add9-53ee216eb766",
+    "d1ce010e-9326-4afe-8172-dbe38b8ee87b",
+    "961d4b52-784d-4daf-abaf-c0176442571b",
+    "509dc405-1208-4629-9670-fc289f9fd3f4"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "source_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。\n来源：用户2026-12-04提供POST /api/oa/v1/collabbff/comments/reactions及emoji=[OK]请求。",
+  "notes": "单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。；待验证实现差异：collab-bff collectProjectCommentReactionReceiverIDs当前未把纯项目观察者加入收件人。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。\n本次使用[OK]重新执行，并独立回读reactions确认表情及操作人；原Unicode表情执行证据保留。前次添加接口也返回is_added=true、count=1，不能将未通知等同于未添加表情。\n来源：用户2026-12-04要求重跑报告全部失败用例；逾期场景先触发定时任务同一业务入口，成功返回后约30秒首次校验。 本次结果覆盖前次结果；其他用例未重跑。 本轮真实创建评论、anrou4添加[OK]并回读持久化；观察者和创建人各1条通知，阳性前置与去重均符合；临时评论已删除。45秒为等待上限，实际通过时间以本次poll时间为准。",
+  "lifecycle": "有效",
+  "project_names": [
+    "OBS1202-173738-观察者项目",
+    "OBS1202-173738-新建带观察者"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_source": "用户2026-12-04最新通知口径",
+  "platform_origin": "explicit",
+  "platform_reason": "客户端无关的项目通知业务规则",
+  "execution_platform": null,
+  "business_rule_version": "observer-notification-20261204",
+  "implementation_gap": "collab-bff collectProjectCommentReactionReceiverIDs当前未把纯项目观察者加入收件人。",
+  "expected_notification_count": 1,
+  "notification_receiver_id": "ouvux8il9lkk69",
+  "notification_trigger_actor_id": "ouvux8ius3zcz7",
+  "display_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。\n来源：用户2026-12-04提供POST /api/oa/v1/collabbff/comments/reactions及emoji=[OK]请求。\n单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。；待验证实现差异：collab-bff collectProjectCommentReactionReceiverIDs当前未把纯项目观察者加入收件人。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。\n本次使用[OK]重新执行，并独立回读reactions确认表情及操作人；原Unicode表情执行证据保留。前次添加接口也返回is_added=true、count=1，不能将未通知等同于未添加表情。\n来源：用户2026-12-04要求重跑报告全部失败用例；逾期场景先触发定时任务同一业务入口，成功返回后约30秒首次校验。 本次结果覆盖前次结果；其他用例未重跑。 本轮真实创建评论、anrou4添加[OK]并回读持久化；观察者和创建人各1条通知，阳性前置与去重均符合；临时评论已删除。45秒为等待上限，实际通过时间以本次poll时间为准。\n适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "evaluation_method": "本次真实TEST接口重跑；原请求头、token及请求ID在执行时留存，非历史响应重判",
+  "repro_focus_request_id": "990514c0-7606-44bd-b480-b13cf9b93e20",
+  "report_pending_platform": false
+}
