@@ -1,0 +1,347 @@
+{
+  "id": "API-UR2-TIME-001",
+  "type": "接口自动化",
+  "module": "通知及定时周期",
+  "name": "真实一次性到期状态及双端逾期通知",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "anrou14、anrou16",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbsl0ievcc"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.真实一次性到期状态及双端逾期通知，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "自然定时任务处理后，周期保持已逾期，未完成对象及安排人各收到1条逾期通知。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第7、23、26页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。",
+  "source_section": "第7、23、26页",
+  "started_at": "2026-12-05T12:58:08+09:00",
+  "status": "通过",
+  "actual": {
+    "history": {
+      "nextCursor": "",
+      "periods": [
+        {
+          "doneCount": 0,
+          "dueAtMs": "1796442600000",
+          "periodId": "upvcte3fujzncg",
+          "startAtMs": "1796442596430",
+          "status": 4,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 3,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "cards": {
+      "taskcreator": [
+        {
+          "seq": 5292,
+          "serverMsgID": "bb12afbcc529b35b6d08099470f2fa30",
+          "sendTime": 1796442600326,
+          "card": {
+            "title": "任务逾期未更新",
+            "titleBackground": "red",
+            "body": [
+              {
+                "type": "placeholder_text",
+                "text": "任务名称：UR1205-schedule"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "安排要求：更新优先级"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "更新频率：一次"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "截止时间：{{time:1796442600000}}"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "说明：更新项目进展"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "未完成 1 人：{{user:ouvux80vw1hunq}}",
+                "users": [
+                  {
+                    "userID": "ouvux80vw1hunq",
+                    "userName": ""
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "查看详情",
+                "jumpTo": "ihive://space/task?type=task&parameters={\"projectId\":\"pro_223584751\",\"spaceId\":\"1214529508\",\"taskId\":\"task_vctbsl0ievcc\",\"tenantId\":\"T1120BFPA\"}",
+                "options": [
+                  {
+                    "label": "查看详情"
+                  }
+                ]
+              }
+            ],
+            "status": 0,
+            "extra": {
+              "entityId": "task_vctbsl0ievcc",
+              "entityType": "task_update_reminder_overdue",
+              "frameColor": "red",
+              "styleVersion": 1,
+              "titleTag": {
+                "color": "blue",
+                "text": "我安排的"
+              }
+            }
+          },
+          "task_id": "task_vctbsl0ievcc"
+        }
+      ],
+      "target": [
+        {
+          "seq": 3160,
+          "serverMsgID": "fa0cc1dc451005b0292d09a0a7367e27",
+          "sendTime": 1796442596474,
+          "card": {
+            "title": "你有一条新的任务更新提醒",
+            "titleBackground": "blue",
+            "body": [
+              {
+                "type": "placeholder_text",
+                "text": "任务名称：UR1205-schedule"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "安排要求：更新优先级"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "更新频率：一次"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "截止时间：{{time:1796442600000}}"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "说明：更新项目进展"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "安排人：{{user:ouvux8j5rzezjd}}",
+                "users": [
+                  {
+                    "userID": "ouvux8j5rzezjd",
+                    "userName": ""
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "查看详情",
+                "jumpTo": "ihive://space/task?type=task&parameters={\"projectId\":\"pro_223584751\",\"spaceId\":\"1214529508\",\"taskId\":\"task_vctbsl0ievcc\",\"tenantId\":\"T1120BFPA\"}",
+                "options": [
+                  {
+                    "label": "查看详情"
+                  }
+                ]
+              }
+            ],
+            "status": 0,
+            "extra": {
+              "entityId": "task_vctbsl0ievcc",
+              "entityType": "task_update_reminder_created",
+              "frameColor": "blue",
+              "styleVersion": 1,
+              "titleTag": {
+                "color": "yellow",
+                "text": "提醒我的"
+              }
+            }
+          },
+          "task_id": "task_vctbsl0ievcc"
+        },
+        {
+          "seq": 3162,
+          "serverMsgID": "14ba71a736bc1fb5613ac859b98417f5",
+          "sendTime": 1796442600313,
+          "card": {
+            "title": "任务更新已逾期",
+            "titleBackground": "red",
+            "body": [
+              {
+                "type": "placeholder_text",
+                "text": "任务名称：UR1205-schedule"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "安排要求：更新优先级"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "更新频率：一次"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "截止时间：{{time:1796442600000}}"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "说明：更新项目进展"
+              },
+              {
+                "type": "placeholder_text",
+                "text": "安排人：{{user:ouvux8j5rzezjd}}",
+                "users": [
+                  {
+                    "userID": "ouvux8j5rzezjd",
+                    "userName": ""
+                  }
+                ]
+              },
+              {
+                "type": "button",
+                "label": "查看详情",
+                "jumpTo": "ihive://space/task?type=task&parameters={\"projectId\":\"pro_223584751\",\"spaceId\":\"1214529508\",\"taskId\":\"task_vctbsl0ievcc\",\"tenantId\":\"T1120BFPA\"}",
+                "options": [
+                  {
+                    "label": "查看详情"
+                  }
+                ]
+              }
+            ],
+            "status": 0,
+            "extra": {
+              "entityId": "task_vctbsl0ievcc",
+              "entityType": "task_update_reminder_target_overdue",
+              "frameColor": "red",
+              "styleVersion": 1,
+              "titleTag": {
+                "color": "yellow",
+                "text": "提醒我的"
+              }
+            }
+          },
+          "task_id": "task_vctbsl0ievcc"
+        }
+      ]
+    },
+    "due": 1796442600000,
+    "validated_at": "2026-12-05T12:58:11+09:00",
+    "seconds_after_due": 491.131,
+    "scheduler": "TEST自然定时任务，未调用全局未来时钟"
+  },
+  "executed_at": "2026-12-05T12:58:11+09:00",
+  "request_ids": [
+    "6eae05c3-a776-4032-8617-1f7dca7300be",
+    "bdfcc43c-e547-4cca-9321-ca834ea8b1f7",
+    "e2d303cb-922e-4371-98be-1b665ea59703",
+    "a9485b9e-7d83-4093-bd64-8d36c5d0f3cd",
+    "9b1607ff-4294-4492-a8de-486a795e3b55",
+    "bd405515-c61d-40db-8d01-6832b308525e"
+  ],
+  "repro_focus_request_id": "bd405515-c61d-40db-8d01-6832b308525e",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第7、23、26页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第7、23、26页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第7、23、26页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-schedule"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou14",
+    "anrou16"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "6eae05c3-a776-4032-8617-1f7dca7300be",
+      "username": "anrou14",
+      "role_alias": "taskcreator",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "bdfcc43c-e547-4cca-9321-ca834ea8b1f7",
+      "username": "anrou14",
+      "role_alias": "taskcreator",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "e2d303cb-922e-4371-98be-1b665ea59703",
+      "username": "anrou14",
+      "role_alias": "taskcreator",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "a9485b9e-7d83-4093-bd64-8d36c5d0f3cd",
+      "username": "anrou14",
+      "role_alias": "taskcreator",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "9b1607ff-4294-4492-a8de-486a795e3b55",
+      "username": "anrou16",
+      "role_alias": "target",
+      "user_id": "ouvux80vw1hunq",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "bd405515-c61d-40db-8d01-6832b308525e",
+      "username": "anrou16",
+      "role_alias": "target",
+      "user_id": "ouvux80vw1hunq",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "taskcreator、target",
+  "report_pending_platform": false
+}

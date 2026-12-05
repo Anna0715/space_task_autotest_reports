@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "3c1ed740-ac11-4e6c-9619-010fdbdf718f",
+    "at": "2026-12-05T22:19:34",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/create",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "title": "UR1205-失败复测-field_complete-221934",
+      "description": "",
+      "status": 2,
+      "priority": 0,
+      "source_type": 1,
+      "space_id": "1214529508",
+      "project_id": "pro_2140760681",
+      "owners": [
+        {
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to",
+          "user_id": "ouvux80vw1hunq"
+        }
+      ],
+      "cc": []
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task_detail": {
+          "actualStartTime": "1796476774947",
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796476775000",
+          "created_at": "2026-12-05T13:19:35Z",
+          "customFieldValues": [],
+          "description": "",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_2140760681",
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "1214529508",
+          "space_name": "",
+          "start_time": null,
+          "status": 2,
+          "taskStatus": 0,
+          "task_id": "task_vcvxt3ykxnrb",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "UR1205-失败复测-field_complete-221934",
+          "updateTime": "1796476775000",
+          "updated_at": "2026-12-05T13:19:35Z"
+        },
+        "task_id": "task_vcvxt3ykxnrb"
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "bf63af98-2bdd-40a9-818c-58755125a5fb",
+    "at": "2026-12-05T22:19:35",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/custom-field/create",
+    "request": {
+      "scopeType": 1,
+      "scopeId": "pro_2140760681",
+      "name": "失败复测-字段完成-221934",
+      "fieldType": 1
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "field": {
+          "config": {
+            "dateFormat": 0,
+            "options": [],
+            "textFormat": 1
+          },
+          "createTime": "1796476775496",
+          "fieldId": "cfvcvxtcnppy5v",
+          "fieldType": 1,
+          "name": "失败复测-字段完成-221934",
+          "scopeId": "pro_2140760681",
+          "scopeType": 1,
+          "updateTime": "1796476775496"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "c18b9ff2-aba8-4cce-9d52-a3037c6b9c43",
+    "at": "2026-12-05T22:19:36",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders",
+    "request": {
+      "taskId": "task_vcvxt3ykxnrb",
+      "source": 1,
+      "reminders": [
+        {
+          "targetUserIds": [
+            "ouvux80vw1hunq"
+          ],
+          "itemKeys": [
+            "cf:cfvcvxtcnppy5v"
+          ],
+          "repeatMode": 1,
+          "intervalDays": 0,
+          "completeMode": 2,
+          "firstDueAtMs": 1796547600000,
+          "note": "接口失败复测说明"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "addedAssignees": [],
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796547600000",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 1,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "08358960-93c2-4225-9735-16b7699422d0",
+    "at": "2026-12-05T22:19:36",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/custom-field/delete",
+    "request": {
+      "fieldId": "cfvcvxtcnppy5v"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {},
+      "message": "success"
+    }
+  },
+  {
+    "id": "080a47e7-ab45-451a-a71f-a1d3788fc1f9",
+    "at": "2026-12-05T22:19:37",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "67affeb1-18f7-464a-9218-2945897df73e",
+    "at": "2026-12-05T22:19:37",
+    "role": "creator",
+    "method": "PATCH",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "status": 3
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task_detail": {
+          "actualEndTime": "1796476777600",
+          "actualStartTime": "1796476774947",
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": "2026-12-05T13:19:38Z",
+          "completed_child_count": 0,
+          "createTime": "1796476775000",
+          "created_at": "2026-12-05T13:19:35Z",
+          "customFieldValues": [],
+          "description": "",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_2140760681",
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "1214529508",
+          "space_name": "",
+          "start_time": null,
+          "status": 3,
+          "taskStatus": 0,
+          "task_id": "task_vcvxt3ykxnrb",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "UR1205-失败复测-field_complete-221934",
+          "updateTime": "1796476778000",
+          "updated_at": "2026-12-05T13:19:38Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "3f0695c3-33f5-4cf9-83c5-c65f1d9fcac7",
+    "at": "2026-12-05T22:19:38",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task": {
+          "actualEndTime": "1796476777600",
+          "actualStartTime": "1796476774947",
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": "2026-12-05T13:19:38Z",
+          "completed_child_count": 0,
+          "createTime": "1796476775000",
+          "created_at": "2026-12-05T13:19:35Z",
+          "customFieldValues": [],
+          "description": "",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_2140760681",
+          "project_name": "UR1205-COV-SIDE-202054-field-lifecycle-isolated",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "1214529508",
+          "space_name": "OBS1202-173738-权限空间",
+          "start_time": null,
+          "status": 3,
+          "taskStatus": 0,
+          "task_id": "task_vcvxt3ykxnrb",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "UR1205-失败复测-field_complete-221934",
+          "updateTime": "1796476778000",
+          "updated_at": "2026-12-05T13:19:38Z"
+        }
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "41165a74-3067-429f-893a-3d5f3f168666",
+    "at": "2026-12-05T22:19:38",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "c5bbdd12-990f-4007-844e-79b246cf623f",
+    "at": "2026-12-05T22:19:39",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "317ad7d5-d4bf-4c05-afe0-3881be69dda3",
+    "at": "2026-12-05T22:19:41",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "df2f7cc0-9f69-46bc-9d28-b8a527979bc9",
+    "at": "2026-12-05T22:19:42",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "4f7b98dc-80bf-4f32-bbda-748deceb2e23",
+    "at": "2026-12-05T22:19:43",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "930deb76-49ac-428a-adf2-74107867bca8",
+    "at": "2026-12-05T22:19:45",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "ee9175a3-8eb5-44d7-adbd-484d8b74e389",
+    "at": "2026-12-05T22:19:46",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "2321567f-6922-433e-9756-db7104bfba32",
+    "at": "2026-12-05T22:19:48",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "1a01dc5c-e25c-45ea-a2c6-42a4e0395de7",
+    "at": "2026-12-05T22:19:49",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "08a54693-f1be-4e6e-bcbd-503e13868c0a",
+    "at": "2026-12-05T22:19:50",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvxt3ykxnrb/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 1,
+                "key": "cf:cfvcvxtcnppy5v",
+                "name": "失败复测-字段完成-221934",
+                "type": "projectCustomField"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "0",
+            "note": "接口失败复测说明",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796547600000",
+              "periodId": "upvcvxtnveerno",
+              "startAtMs": "1796476776136",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvxtnvy5cho",
+            "reminderStatus": 4,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvxt3ykxnrb",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "id": "TNT-001",
+  "type": "接口自动化",
+  "module": "通知",
+  "name": "新增任务观察者收到卡片",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；独立OBS1202数据；账号与版本见数据页",
+  "account": "anrou3、anrou1",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "pro_1069460575",
+    "pro_1519932852",
+    "task_vcdnu6ohrgpq"
+  ],
+  "steps": "新增任务观察者收到卡片",
+  "expected": "本任务匹配通知数=1",
+  "status": "通过",
+  "actual": "{\"role\":\"outsider\",\"project_id\":\"task_vcdnu6ohrgpq\",\"before\":3301,\"after\":3302,\"count\":1,\"titles\":[\"你被添加为任务观察者\"],\"message_ids\":[\"a5abf48e15f9ac5680ef532e01303228\"]}",
+  "executed_at": "2026-12-02T18:07:01+09:00",
+  "environment": "TEST",
+  "execution_space": "公司空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "POST /msg/newest_seq\nPATCH /api/oa/v1/collabbff/tasks/task_vcdnu6ohrgpq\nPOST /msg/pull_msg_by_seq",
+  "request_ids": [
+    "b323b5a4-c372-4851-8362-40d54b807ffc",
+    "17be6461-ee07-4719-9736-e138450ccb08",
+    "2fe043bf-45af-43d8-b331-d1970293268a",
+    "cc79ff2d-3dd3-41ad-b42c-556fce28c63b"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第3页「通知」；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第3页「通知」；执行来源：[本地证据]\n原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "OBS1202-173738-观察者项目",
+    "OBS1202-173738-纯观察者权限隔离"
+  ],
+  "task_names": [
+    "OBS1202-173738-acl_child"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "execution_usernames": [
+    "anrou3",
+    "anrou1"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "b323b5a4-c372-4851-8362-40d54b807ffc",
+      "username": "anrou3",
+      "role_alias": "outsider",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "17be6461-ee07-4719-9736-e138450ccb08",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "2fe043bf-45af-43d8-b331-d1970293268a",
+      "username": "anrou3",
+      "role_alias": "outsider",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "cc79ff2d-3dd3-41ad-b42c-556fce28c63b",
+      "username": "anrou3",
+      "role_alias": "outsider",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1、anrou3",
+  "report_pending_platform": false
+}

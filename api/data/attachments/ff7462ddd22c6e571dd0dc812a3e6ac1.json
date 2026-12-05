@@ -1,0 +1,73 @@
+{
+  "id": "API-UR2-HIS-023",
+  "type": "接口自动化",
+  "module": "历史记录与周期明细",
+  "name": "历史反向日期区间拒绝",
+  "priority": "P1",
+  "precondition": "TEST；复用已核验部门空间1214529508、项目pro_223584751及普通群；使用本批专属任务。提醒安排人/对象按fixtures和preflight回读。",
+  "account": "anrou1",
+  "dataset_ids": [
+    "FIXSET-UR-COVERAGE-1205",
+    "pro_223584751",
+    "task_vcvovtzt4e3q"
+  ],
+  "steps": "1.回读本例任务、真实提醒ID与安排人/对象身份。\n2.历史反向日期区间拒绝，调用公开HTTP接口。\n3.逐项校验：起始晚于结束返回业务参数错误，无历史内容。\n4.涉及变更时回读配置、历史及任务执行人；不使用数据库造周期、mock或全局时钟。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou1 GET /api/oa/v1/collabbff/update-reminders/urvcvow76syr4z/periods?fromMs=1796634000000&toMs=1796547600000",
+  "expected": "起始晚于结束返回业务参数错误，无历史内容。",
+  "actual": {
+    "businessCode": 2001001,
+    "businessMsg": "日期范围不合法",
+    "code": 2001001,
+    "message": "日期范围不合法"
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:01:17+09:00",
+  "executed_at": "2026-12-05T20:01:18+09:00",
+  "request_ids": [
+    "a5a11eda-367a-4846-b3a2-ce148a8d6ecb"
+  ],
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "部门空间/普通群（按具体任务）",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "coverage_ui_cases": [
+    "UI-UR2-263"
+  ],
+  "code_branch_source": "updatereminder_query_logic.go",
+  "notes": "来源：PRD第22—28页、UI-UR2-263及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "source_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-263；代码分支：updatereminder_query_logic.go",
+  "verification_level": "http",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-263；代码分支：updatereminder_query_logic.go\n来源：PRD第22—28页、UI-UR2-263及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-历史筛选补充-project"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou1"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "a5a11eda-367a-4846-b3a2-ce148a8d6ecb",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1（creator）",
+  "report_pending_platform": false
+}

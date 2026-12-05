@@ -1,0 +1,57 @@
+{
+  "id": "UI-UR2-135",
+  "type": "UI自动化",
+  "module": "描述解析与版本",
+  "name": "纯AI提醒提醒时间变化删除旧历史后创建新版本",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：ai_desc=UR1205-ai_desc（task_vctbsclp0gjs）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\nR1由智能设置或描述解析创建，从未人工修改并成功保存；R1有自然产生的历史H1。完整描述中仅提醒时间变化；A/B原为合法执行人。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "未执行（计划账号：anrou16、anrou14）",
+  "dataset_ids": [
+    "1214529508",
+    "DATA-UI-UR2-135",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbsclp0gjs"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 编辑完整描述仅改变「提醒时间」，其他有效意图完整保留，保存描述并失焦，等待自动智能解析。\n4. 等待成功后查看卡片数和新配置，打开新卡片历史。\n5. 通过正常列表及其他已有入口再次查看本任务提醒。",
+  "expected": "1. 删除纯AI旧提醒及其全部历史，创建新提醒；不保留旧卡片或旧新关联。\n2. 新提醒历史中不能查看H1；不能按手动删除保留历史规则处理本路径。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "待执行",
+  "execution_platform": null,
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第15、16、17页「Story 1.3 描述智能解析／纯AI结构替换」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；替换的提醒ID属内部字段；本UI例通过旧卡片消失、新配置及旧历史不可达验证可见结果，ID断言由主线程接口用例承担。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-HISTORY-FIXTURE，详见coverage-ui.json。；UI入口纠正来源：用户2026-12-05要求对照UI稿修改不一致用例；Figma填写描述页明确「保存后会智能解析描述中的提醒并帮你创建」，无独立解析按钮。 https://www.figma.com/design/w9QI7S7dW1MDy4XtyaYpDO?node-id=11313-131627；此为原测试描述错误纠正，保留编号及原始记录，未把定义修改记为重新执行。",
+  "source_section": "Story 1.3 描述智能解析／纯AI结构替换",
+  "fixture_aliases": [
+    "ai_desc"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": null,
+  "actual": "本轮仅设计UI用例，接口验证及数据准备不代表UI执行结果。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "真实基础数据已构造并回读；本轮UI未执行，逐例按完整步骤设置对应配置。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.3 描述智能解析／纯AI结构替换；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.3 描述智能解析／纯AI结构替换；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第15、16、17页「Story 1.3 描述智能解析／纯AI结构替换」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；替换的提醒ID属内部字段；本UI例通过旧卡片消失、新配置及旧历史不可达验证可见结果，ID断言由主线程接口用例承担。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-HISTORY-FIXTURE，详见coverage-ui.json。；UI入口纠正来源：用户2026-12-05要求对照UI稿修改不一致用例；Figma填写描述页明确「保存后会智能解析描述中的提醒并帮你创建」，无独立解析按钮。 https://www.figma.com/design/w9QI7S7dW1MDy4XtyaYpDO?node-id=11313-131627；此为原测试描述错误纠正，保留编号及原始记录，未把定义修改记为重新执行。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-ai_desc"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "report_pending_platform": true
+}

@@ -1,0 +1,187 @@
+{
+  "id": "API-UR2-QRY-008",
+  "type": "接口自动化",
+  "module": "提醒列表分组与组合筛选",
+  "name": "状态筛选后顶部统计按匹配提醒配置计数",
+  "priority": "P1",
+  "precondition": "TEST；复用已核验部门空间1214529508、项目pro_223584751及普通群；使用本批专属任务。提醒安排人/对象按fixtures和preflight回读。",
+  "account": "anrou14",
+  "dataset_ids": [
+    "FIXSET-FAIL-RERUN-1205",
+    "pro_309404112",
+    "task_vcvxjguwh0f9",
+    "task_vcvxjnz6sk8v",
+    "task_vcvxjpp3ghzn",
+    "task_vcvxjwtum7gp"
+  ],
+  "steps": "1.使用本轮真实构造的待更新、部分更新、已更新、已逾期配置作阳性。\n2.分别传status=1/2/3/4请求提醒列表，并完整核对分页范围。\n3.校验各行状态匹配筛选值，顶部stats每项与匹配提醒配置数相等。\n4.原代码注释“不受状态筛选影响”属于待验证实现，不能代替PRD预期。",
+  "expected": "PRD第20页：顶部按符合当前视角和全部筛选条件的提醒配置数统计。分别筛选待更新、部分更新、已更新、已逾期时，只统计匹配配置；先验证每个状态的真实阳性记录与完整分页，再比对分项及合计。",
+  "actual": {
+    "reason": "PRD与源码统计分歧：PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 0, \"partial\": 1, \"pending\": 79, \"updated\": 38} expected={\"pending\": 79, \"partial\": 0, \"updated\": 0, \"overdue\": 0}；PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 0, \"partial\": 1, \"pending\": 79, \"updated\": 38} expected={\"pending\": 0, \"partial\": 1, \"updated\": 0, \"overdue\": 0}；PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 0, \"partial\": 1, \"pending\": 79, \"updated\": 38} expected={\"pending\": 0, \"partial\": 0, \"updated\": 38, \"overdue\": 0}；PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 24, \"partial\": 0, \"pending\": 0, \"updated\": 2} expected={\"pending\": 0, \"partial\": 0, \"updated\": 0, \"overdue\": 24}"
+  },
+  "status": "失败",
+  "started_at": "2026-12-05T22:28:18+09:00",
+  "executed_at": "2026-12-05T22:28:28+09:00",
+  "request_ids": [
+    "06b15515-5b9b-4cdf-b3e0-290fb68cc7c6",
+    "e673817a-9d29-48b5-b128-b39f6ce4a886",
+    "333629be-94d2-4f14-b78f-4ae80998813c",
+    "a8084eb9-806f-492c-89f1-2dbe24893f43",
+    "82fbe56e-2d28-49e0-b815-9d271a52d6ad",
+    "3171cb59-4789-4b88-af22-e4449bb077e8",
+    "6069b11a-60f9-437f-b2cc-b9c4b81f4783",
+    "212bce80-573c-4c66-a1b3-55607289072e",
+    "81d44704-b566-4cd9-ad19-f9793edc52e9",
+    "89049733-87e1-444b-af15-16ead97cb2ce",
+    "60e340bc-684a-42e0-9752-65b350236df1",
+    "2c62646b-e7bc-4fdd-b5df-28b126addeb3"
+  ],
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "部门空间/普通群（按具体任务）",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "coverage_ui_cases": [
+    "UI-UR2-246",
+    "UI-UR2-248"
+  ],
+  "code_branch_source": "updatereminder_query_logic.go",
+  "notes": "来源：PRD第22—28页、UI-UR2-246、UI-UR2-248及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n来源：用户2026-12-05要求真实执行用户名、本地时间及所有失败用例重跑。来源：用户2026-12-05要求报告所有失败重跑、账号显示真实用户名及本地时间。本轮使用当次登录和独立数据，原记录另存；不改业务源码，不把准备或源码检查当HTTP通过。 原用例把源码“不受状态筛选影响”误写为业务预期；本次依据PRD第20页纠正，并实际重新请求。原定义、通过记录与证据保存到definition-audit，非产品需求变更。",
+  "source_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-246、UI-UR2-248；代码分支：updatereminder_query_logic.go",
+  "verification_level": "http",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-246、UI-UR2-248；代码分支：updatereminder_query_logic.go\n来源：PRD第22—28页、UI-UR2-246、UI-UR2-248及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n来源：用户2026-12-05要求真实执行用户名、本地时间及所有失败用例重跑。来源：用户2026-12-05要求报告所有失败重跑、账号显示真实用户名及本地时间。本轮使用当次登录和独立数据，原记录另存；不改业务源码，不把准备或源码检查当HTTP通过。 原用例把源码“不受状态筛选影响”误写为业务预期；本次依据PRD第20页纠正，并实际重新请求。原定义、通过记录与证据保存到definition-audit，非产品需求变更。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-失败复测-221856"
+  ],
+  "task_names": [
+    "UR1205-失败复测-updated-221858",
+    "UR1205-失败复测-pending-221857",
+    "UR1205-失败复测-overdue-221858",
+    "UR1205-失败复测-partial-221857"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou14"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "06b15515-5b9b-4cdf-b3e0-290fb68cc7c6",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "e673817a-9d29-48b5-b128-b39f6ce4a886",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "333629be-94d2-4f14-b78f-4ae80998813c",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "a8084eb9-806f-492c-89f1-2dbe24893f43",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "82fbe56e-2d28-49e0-b815-9d271a52d6ad",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "3171cb59-4789-4b88-af22-e4449bb077e8",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "6069b11a-60f9-437f-b2cc-b9c4b81f4783",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "212bce80-573c-4c66-a1b3-55607289072e",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "81d44704-b566-4cd9-ad19-f9793edc52e9",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "89049733-87e1-444b-af15-16ead97cb2ce",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "60e340bc-684a-42e0-9752-65b350236df1",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    },
+    {
+      "request_id": "2c62646b-e7bc-4fdd-b5df-28b126addeb3",
+      "username": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "role_alias": "taskcreator",
+      "source": "当次捕获请求头及preflight"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1（creator）",
+  "repro_focus_request_id": "2c62646b-e7bc-4fdd-b5df-28b126addeb3",
+  "execution_identities": [
+    {
+      "role_alias": "taskcreator",
+      "user_name": "anrou14",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to"
+    }
+  ],
+  "issue_domain_reason": "PRD与源码统计分歧：PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 0, \"partial\": 1, \"pending\": 79, \"updated\": 38} expected={\"pending\": 79, \"partial\": 0, \"updated\": 0, \"overdue\": 0}；PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 0, \"partial\": 1, \"pending\": 79, \"updated\": 38} expected={\"pending\": 0, \"partial\": 1, \"updated\": 0, \"overdue\": 0}；PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 0, \"partial\": 1, \"pending\": 79, \"updated\": 38} expected={\"pending\": 0, \"partial\": 0, \"updated\": 38, \"overdue\": 0}；PRD第20页要求统计符合当前全部筛选条件；actual={\"overdue\": 24, \"partial\": 0, \"pending\": 0, \"updated\": 2} expected={\"pending\": 0, \"partial\": 0, \"updated\": 0, \"overdue\": 24}",
+  "issue_domain": "任务",
+  "report_pending_platform": false
+}

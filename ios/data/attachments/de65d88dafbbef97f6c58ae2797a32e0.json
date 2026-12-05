@@ -1,0 +1,67 @@
+{
+  "id": "TCC-009",
+  "type": "接口自动化",
+  "module": "任务观察者",
+  "name": "任务纯观察者不可读所属项目",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；独立OBS1202数据；账号与版本见数据页",
+  "account": "anrou3",
+  "dataset_ids": [
+    "FIXSET-OBS",
+    "pro_1519932852"
+  ],
+  "steps": "使用仅为任务观察者、无所属项目角色的anrou3，调用POST /project/get_project查询该任务所属项目；校验业务权限错误且未返回项目信息。",
+  "expected": "仅为任务观察者不获得所属项目读取权；返回errCode=1002、NoPermissionError（没有项目权限），不返回项目信息。",
+  "status": "通过",
+  "actual": "{\"http\": 200, \"response\": {\"errCode\": 1002, \"errMsg\": \"NoPermissionError\", \"errDlt\": \"没有项目权限\"}, \"request_id\": \"d1dddaee-5d1a-43e9-bb56-37c6201f93ae\"}",
+  "executed_at": "2026-12-02T18:03:51+09:00",
+  "environment": "TEST",
+  "execution_space": "公司空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "POST /project/get_project",
+  "request_ids": [
+    "d1dddaee-5d1a-43e9-bb56-37c6201f93ae"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n来源：用户2026-12-04明确更正TCC-009为“任务纯观察者不可读所属项目”；原执行脚本isolated_acl.py及原响应request_id=d1dddaee-5d1a-43e9-bb56-37c6201f93ae。 原用例把项目读取授权预期写反，本次修正错误定义；不是新PRD业务规则变更。根据原始HTTP 200、errCode=1002、NoPermissionError、没有项目权限重判为通过；未重新执行接口，保留2026-12-02原执行时间和请求ID。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]\n来源：用户2026-12-04明确更正TCC-009为“任务纯观察者不可读所属项目”；原执行脚本isolated_acl.py及原响应request_id=d1dddaee-5d1a-43e9-bb56-37c6201f93ae。",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]\n来源：用户2026-12-04明确更正TCC-009为“任务纯观察者不可读所属项目”；原执行脚本isolated_acl.py及原响应request_id=d1dddaee-5d1a-43e9-bb56-37c6201f93ae。\n原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n来源：用户2026-12-04明确更正TCC-009为“任务纯观察者不可读所属项目”；原执行脚本isolated_acl.py及原响应request_id=d1dddaee-5d1a-43e9-bb56-37c6201f93ae。 原用例把项目读取授权预期写反，本次修正错误定义；不是新PRD业务规则变更。根据原始HTTP 200、errCode=1002、NoPermissionError、没有项目权限重判为通过；未重新执行接口，保留2026-12-02原执行时间和请求ID。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "OBS1202-173738-纯观察者权限隔离"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "judgement_at": "2026-12-04T16:30:26+09:00",
+  "evaluation_method": "依据用户更正预期及已存原始响应重新判定；本次未重新执行接口",
+  "previous_definition": {
+    "name": "任务纯观察者可读所属项目",
+    "steps": "任务纯观察者可读所属项目",
+    "expected": "anrou3可读所属项目",
+    "status": "失败",
+    "actual": "{\"http\": 200, \"response\": {\"errCode\": 1002, \"errMsg\": \"NoPermissionError\", \"errDlt\": \"没有项目权限\"}, \"request_id\": \"d1dddaee-5d1a-43e9-bb56-37c6201f93ae\"}"
+  },
+  "execution_usernames": [
+    "anrou3"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "d1dddaee-5d1a-43e9-bb56-37c6201f93ae",
+      "username": "anrou3",
+      "role_alias": "outsider",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou3",
+  "report_pending_platform": false
+}

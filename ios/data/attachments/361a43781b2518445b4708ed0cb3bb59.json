@@ -1,0 +1,66 @@
+{
+  "id": "db01b377-bf9d-4e9b-84b3-04867796b7bc",
+  "at": "2026-12-05T22:19:27",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+  "request": {
+    "projectId": "pro_309404112",
+    "ownerUserIds": [
+      "ouvux80vw1hunq"
+    ],
+    "scene": 1,
+    "text": "2027年2月30日18点提醒anrou16更新任务描述。"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [
+        {
+          "fields": [
+            "date"
+          ],
+          "index": 0,
+          "reminderId": ""
+        }
+      ],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [
+        {
+          "ambiguousNames": [],
+          "config": {
+            "completeMode": 2,
+            "firstDueAtMs": "1796461200000",
+            "intervalDays": 0,
+            "itemKeys": [
+              "description"
+            ],
+            "note": "",
+            "repeatMode": 3,
+            "source": 2,
+            "sourceText": "2027年2月30日18点提醒anrou16更新任务描述。",
+            "targetUserIds": [
+              "ouvux80vw1hunq"
+            ]
+          },
+          "missingFields": [],
+          "sourceText": "2027年2月30日18点提醒anrou16更新任务描述。",
+          "unmatchedNames": []
+        }
+      ],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 2,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

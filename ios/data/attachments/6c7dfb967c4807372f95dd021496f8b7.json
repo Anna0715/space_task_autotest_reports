@@ -1,0 +1,168 @@
+{
+  "id": "API-OBS-AT-P-009",
+  "type": "接口自动化",
+  "module": "项目观察者评论@人",
+  "name": "只传项目ID也按项目自身范围返回",
+  "priority": "P1",
+  "precondition": "构造器已配置并回读：anrou3在目标对象上仅具有本用例要求的身份，临时项目成员已移除；实线/虚线上级从既有组织数据回读，不修改组织关系。",
+  "account": "anrou3",
+  "dataset_ids": [
+    "2346768898",
+    "FIXSET-OBS-AT-1203",
+    "pro_1165674375"
+  ],
+  "steps": "1. 执行器回读已构造的身份与归属，复用当前数据组。\n2. anrou3真实登录后调用评论@候选接口。\n3. 以已绑定的实际用户ID集合比较缺少、多出、重复及展示字段；动态场景每阶段均检查并还原。",
+  "expected": "项目创建人 ∪ 项目执行人 ∪ 项目管理员 ∪ 普通项目成员 ∪ 项目观察者。省略空间ID与完整真实参数返回相同身份集合。\n具体预期：Auto_Hod、自动化_Anna2、anrou2、anrou6、anrou3、anrou4、anrou5。其他人员不因无关身份进入；同人去重。\n本轮判定例外：user_name为空暂忽略；仍校验候选范围、去重及租户/公司身份字段。",
+  "status": "通过",
+  "actual": "阶段1：预期7人，实际7人；人员集合一致。user_name为空（按用户口径暂忽略）：Auto_Hod、自动化_Anna2、anrou4。候选无重复，租户/公司字段完整。\n阶段2：预期7人，实际7人；人员集合一致。user_name为空（按用户口径暂忽略）：Auto_Hod、自动化_Anna2、anrou4。候选无重复，租户/公司字段完整。",
+  "executed_at": "2026-12-03T19:04:52+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "current_state": "数据已就绪：具体项目/任务、父子层级、直接角色和组织链均已回读；构造阶段保证单一身份；候选接口结果另按实际执行覆盖。",
+  "entry": "POST /api/oa/v1/collabbff/comments/at-users",
+  "request_ids": [
+    "b29189a3-7d8a-461b-9e3d-da0eb5aa3890",
+    "7250a39c-7984-4299-a04a-fc42f810d57b"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "source_notes": "来源：用户2026-12-03补充观察者评论@人范围：项目评论、任务评论、子任务评论；同日补充确认：同时是项目观察者与当前任务观察者时按项目观察者范围，不带任务上级。",
+  "notes": "来源：用户2026-12-03补充观察者评论@人范围：项目评论、任务评论、子任务评论；同日补充确认：同时是项目观察者与当前任务观察者时按项目观察者范围，不带任务上级。\n用户2026-12-03要求：身份条件由构造器保证，不作为交给用户处理的前置；上级关系复用data.xlsx并通过组织接口回读。\n仅验证评论@候选，不发送实际评论。\n来源：用户2026-12-03补充「user_name返回为空先忽略，不作为失败的条件」；本批观察者评论@候选暂不以空姓名判失败，保留原始响应和空值观察记录。",
+  "lifecycle": "有效",
+  "planned_task_required": false,
+  "planned_project_required": false,
+  "assertion_spec": {
+    "range": "P",
+    "commenter": "项目观察者",
+    "scope_expression": "项目创建人 ∪ 项目执行人 ∪ 项目管理员 ∪ 普通项目成员 ∪ 项目观察者",
+    "extra_check": "省略空间ID与完整真实参数返回相同身份集合。",
+    "exclude_roles": "",
+    "request_template": {
+      "tenant_id": "<目标对象租户ID>",
+      "project_id": "pro_1165674375"
+    }
+  },
+  "display_notes": "来源：用户2026-12-03补充观察者评论@人范围：项目评论、任务评论、子任务评论；同日补充确认：同时是项目观察者与当前任务观察者时按项目观察者范围，不带任务上级。\n来源：用户2026-12-03补充观察者评论@人范围：项目评论、任务评论、子任务评论；同日补充确认：同时是项目观察者与当前任务观察者时按项目观察者范围，不带任务上级。\n用户2026-12-03要求：身份条件由构造器保证，不作为交给用户处理的前置；上级关系复用data.xlsx并通过组织接口回读。\n仅验证评论@候选，不发送实际评论。\n来源：用户2026-12-03补充「user_name返回为空先忽略，不作为失败的条件」；本批观察者评论@候选暂不以空姓名判失败，保留原始响应和空值观察记录。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "PCF1203-142106-可见项目A-项目观察者"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "fixture_binding": {
+    "scope": "P",
+    "task": null,
+    "project": "broad",
+    "actor": "anrou3",
+    "mode": "full_context",
+    "targets": [],
+    "expected_user_ids": [
+      "ouvglipwh5wpi9",
+      "ouvglith8aaa0g",
+      "ouvux8il9lkk69",
+      "ouvux8ilajc38a",
+      "ouvux8iur1hlz2",
+      "ouvux8ius3zcz7",
+      "ouvux8ivvd0nkr"
+    ],
+    "expected_names": "Auto_Hod、自动化_Anna2、anrou2、anrou6、anrou3、anrou4、anrou5"
+  },
+  "setup_status": "已构造并回读",
+  "comparison": [
+    {
+      "phase": 1,
+      "request_id": "b29189a3-7d8a-461b-9e3d-da0eb5aa3890",
+      "actor": "anrou3",
+      "expected_ids": [
+        "ouvglipwh5wpi9",
+        "ouvglith8aaa0g",
+        "ouvux8il9lkk69",
+        "ouvux8ilajc38a",
+        "ouvux8iur1hlz2",
+        "ouvux8ius3zcz7",
+        "ouvux8ivvd0nkr"
+      ],
+      "actual_ids": [
+        "ouvglipwh5wpi9",
+        "ouvux8ilajc38a",
+        "ouvglith8aaa0g",
+        "ouvux8ius3zcz7",
+        "ouvux8ivvd0nkr",
+        "ouvux8iur1hlz2",
+        "ouvux8il9lkk69"
+      ],
+      "missing": [],
+      "unexpected": [],
+      "duplicate_count": 0,
+      "identity_missing": [],
+      "empty_names": [
+        "ouvglipwh5wpi9",
+        "ouvglith8aaa0g",
+        "ouvux8ius3zcz7"
+      ],
+      "ignore_empty_user_name": true
+    },
+    {
+      "phase": 2,
+      "request_id": "7250a39c-7984-4299-a04a-fc42f810d57b",
+      "actor": "anrou3",
+      "expected_ids": [
+        "ouvglipwh5wpi9",
+        "ouvglith8aaa0g",
+        "ouvux8il9lkk69",
+        "ouvux8ilajc38a",
+        "ouvux8iur1hlz2",
+        "ouvux8ius3zcz7",
+        "ouvux8ivvd0nkr"
+      ],
+      "actual_ids": [
+        "ouvglipwh5wpi9",
+        "ouvux8ilajc38a",
+        "ouvglith8aaa0g",
+        "ouvux8ius3zcz7",
+        "ouvux8ivvd0nkr",
+        "ouvux8iur1hlz2",
+        "ouvux8il9lkk69"
+      ],
+      "missing": [],
+      "unexpected": [],
+      "duplicate_count": 0,
+      "identity_missing": [],
+      "empty_names": [
+        "ouvglipwh5wpi9",
+        "ouvglith8aaa0g",
+        "ouvux8ius3zcz7"
+      ],
+      "ignore_empty_user_name": true
+    }
+  ],
+  "evidence_file": "[本地证据]",
+  "candidate_scope_status": "通过",
+  "display_status": "暂忽略（user_name为空）",
+  "reassessed_at": "2026-12-03T19:13:04+09:00",
+  "assessment": {
+    "kind": "根据原始响应重判",
+    "source": "来源：用户2026-12-03补充「user_name返回为空先忽略，不作为失败的条件」；本批观察者评论@候选暂不以空姓名判失败，保留原始响应和空值观察记录。",
+    "previous_status": "失败"
+  },
+  "validation_policy": {
+    "ignore_empty_user_name": true,
+    "source": "来源：用户2026-12-03补充「user_name返回为空先忽略，不作为失败的条件」；本批观察者评论@候选暂不以空姓名判失败，保留原始响应和空值观察记录。"
+  },
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "execution_usernames": [
+    "anrou3"
+  ],
+  "account_identity_evidence": [
+    {
+      "username": "anrou3",
+      "identity_source": "original_named_execution_account"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou3",
+  "report_pending_platform": false
+}

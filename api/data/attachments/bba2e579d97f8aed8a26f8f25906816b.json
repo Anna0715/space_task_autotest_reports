@@ -1,0 +1,66 @@
+{
+  "id": "API-UR2-COV-CAND-003",
+  "type": "接口自动化",
+  "module": "候选范围与隔离",
+  "name": "无taskId的新建普通群草稿候选为空",
+  "priority": "P1",
+  "precondition": "TEST；已回读复用项目/部门空间/普通群；只修改side-fixtures中的专属任务。真实角色见preflight和本例请求证据。",
+  "account": "anrou1",
+  "dataset_ids": [
+    "1844828049",
+    "FIXSET-UR-COV-SIDE-1205"
+  ],
+  "steps": "1.核对本例专属任务、操作者和执行人集合。\n2.无taskId的新建普通群草稿候选为空，使用公开HTTP入口。\n3.逐项断言：已有普通群groupId单独取候选返回空；草稿创建人/执行人由客户端本地合并。\n4.回读真实任务/提醒；涉及角色与成员调整时finally恢复并回读。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou1 POST /api/oa/v1/collabbff/update-reminders/mention-candidates",
+  "expected": "已有普通群groupId单独取候选返回空；草稿创建人/执行人由客户端本地合并。",
+  "actual": {
+    "users": []
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:20:59+09:00",
+  "executed_at": "2026-12-05T20:21:00+09:00",
+  "request_ids": [
+    "2cab4050-6fde-4e8c-b3ef-7b1176f00548"
+  ],
+  "verification_level": "http",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "普通群/复用部门空间项目，具体见side-fixtures",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "source_notes": "来源：用户2026-12-05最终权限/执行人/描述保存口径；side-audit.json SIDE-CAND-02；公开HTTP与本地源码条件分支。",
+  "notes": "本轮真实HTTP补充，不证明Mac保存/失焦是否自动发送scene=2请求；不使用历史分页、列表、摘要、DB写入、mock或内部tick。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "owners_before": {},
+  "task_names": [],
+  "project_names": [],
+  "audit_id": "SIDE-CAND-02",
+  "lifecycle": "有效",
+  "code_branch_source": "[本地证据]；[本地证据]",
+  "coverage_ui_cases": [],
+  "coverage_ui_note": "关联对应UI的接口业务前提；UI点击、自动触发、样式及通知展示仍需独立UI执行，不将此例通过覆盖整条UI结果。",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "display_notes": "来源：用户2026-12-05最终权限/执行人/描述保存口径；side-audit.json SIDE-CAND-02；公开HTTP与本地源码条件分支。\n本轮真实HTTP补充，不证明Mac保存/失焦是否自动发送scene=2请求；不使用历史分页、列表、摘要、DB写入、mock或内部tick。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "reference_scope": "配置、组织、成员或数据组级检查",
+  "execution_usernames": [
+    "anrou1"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "2cab4050-6fde-4e8c-b3ef-7b1176f00548",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1（creator）",
+  "report_pending_platform": false
+}

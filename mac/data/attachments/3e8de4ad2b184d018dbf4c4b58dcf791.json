@@ -1,0 +1,45 @@
+{
+  "id": "e7b35f50-1a07-41bd-8051-0b5f85c9f5ee",
+  "at": "2026-12-05T22:19:09",
+  "role": "space_member",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/get_project",
+  "request": {
+    "projectID": "pro_461598502"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "projectInfo": {
+        "projectID": "pro_461598502",
+        "spaceID": "688590528",
+        "projectName": "UR1205-UI纯项目创建人",
+        "creatorUserID": "ouvux8iurzskq0",
+        "managerUserIDs": [
+          "ouvux8ius3zcz7"
+        ],
+        "groupID": "461598502",
+        "createTime": 1796444824428,
+        "updateTime": 1796444824428,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to",
+        "projectTenantID": "T1120BFPA",
+        "ccUserIDs": [
+          "ouvux8il9lkk69"
+        ],
+        "ccUsers": [
+          {
+            "userID": "ouvux8il9lkk69",
+            "nickname": "anrou2",
+            "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8IuB5ifvo",
+            "status": 3
+          }
+        ]
+      }
+    }
+  }
+}

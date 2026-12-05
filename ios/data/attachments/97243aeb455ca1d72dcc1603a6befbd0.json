@@ -1,0 +1,413 @@
+{
+  "id": "API-PCC-SCOPE-036",
+  "type": "接口自动化",
+  "module": "项目观察者任务列表权限（修正版）",
+  "name": "保留关注但撤销任务观察者后，客户端关注列表不得返回无权任务",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司/T1120BFPA；anrou3仅项目观察者、非空间及项目成员/管理员；根任务task_vchyhc5cnv44。执行前cc为空，临时赋予任务观察者以确认既有正常UI关注isFollow=true和直接角色仅role=5；结束恢复执行前cc集合。",
+  "account": "Auto_Hod、anrou3",
+  "dataset_ids": [
+    "2346768898",
+    "FIXSET-POBS1203",
+    "pro_2351658737",
+    "pro_2517207075",
+    "task_vchyhc5cnv44"
+  ],
+  "steps": "核对用户提供的客户端关注请求query_scope=5、panel_scope=3、空筛选、page_size=10及登录身份；记录初始cc；临时授予任务观察者，确认客户端关注入口返回目标且isFollow=true；撤销观察者并由创建人回读cc为空；完整翻页验证客户端关注入口及其他任务列表均不返回目标；结束严格恢复执行前cc集合。scope=6/panel_scope=0仅为独立差异诊断，不作本例失败依据。",
+  "expected": "客户端关注列表POST /tasks/query使用query_scope=5、panel_scope=3；撤销唯一任务观察者授权后不返回目标，即使仍保持关注。全部、项目内、基础列表亦不返回；执行后恢复初始cc集合。",
+  "status": "通过",
+  "actual": {
+    "summary": "按用户真实客户端请求实测通过：授权前关注入口返回目标且isFollow=true；撤权后真实关注入口与其他列表均不返回。",
+    "task_id": "task_vchyhc5cnv44",
+    "subject_user_id": "ouvux8iur1hlz2",
+    "client_query_scope": 5,
+    "client_panel_scope": 3,
+    "source_request_id": "cf7346b4-97d7-4718-baec-f6911b6f57c2",
+    "before_followed_returned": true,
+    "before_isFollow": true,
+    "client_followed_after_revoke_returned": false,
+    "client_followed_request_ids": [
+      "cc0fe788-a495-446b-86ea-e364b652a2ab"
+    ],
+    "returned_after_revoke": {
+      "all_id": false,
+      "all_ui": false,
+      "project_id": false,
+      "project_ui": false,
+      "basic": false,
+      "followed_id": false,
+      "followed_ui": false
+    },
+    "restored_exact_initial_cc": true,
+    "final_cc": [],
+    "separate_diagnostic": {
+      "query_scope": 6,
+      "panel_scope": 0,
+      "returned": true,
+      "excluded_from_verdict": true,
+      "request_ids": [
+        "b78220e2-88b7-4143-a5b3-6ae5d8122104"
+      ]
+    }
+  },
+  "executed_at": "2026-12-04T16:51:13+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "current_state": "执行前及结束时目标任务观察者均为空。真实客户端关注入口scope=5/panel_scope=3与其他任务列表均不返回目标。历史UI关注关系没有通过接口改动。",
+  "entry": "/tasks/query、/tasks/project/basic/list、/tasks/query-children；真实UI仅用于关注前置",
+  "request_ids": [
+    "7a31d4b2-9ba4-4013-b1d3-221998f1ea2f",
+    "93a92f78-fc83-4c81-a247-993f1958280d",
+    "39ee9dc0-e73a-4828-8aa0-7185b4e72307",
+    "cbc6d6d0-bfec-4a2d-a80d-978533781664",
+    "40228ed6-cb85-480d-9772-837ed0a72f7d",
+    "52477a67-ebd5-4be6-8043-f89a237cf291",
+    "ca19a52c-2eaa-4585-ac29-d0e7c60c583f",
+    "51b400e2-ea47-428b-8194-e74a40ee92e9",
+    "90fb6411-fee4-43c7-abc9-92e50c50f9c1",
+    "28367c52-e3bd-40e5-9226-e412b3e7755c",
+    "44e01f46-42b1-4c11-9c28-d245800e9fc8",
+    "5ad7d319-c0ee-4401-997c-111a6d2bfa66",
+    "95fded9e-1016-4332-a525-91646230532d",
+    "3fd75613-42e1-491d-b71f-2b7c2441346c",
+    "d4c34be3-1f79-4f74-9250-8370dd41a936",
+    "cc0fe788-a495-446b-86ea-e364b652a2ab",
+    "e01b3ec0-dca6-4b74-ba03-b4f502b4a8cb",
+    "f5d3f3cf-b432-46bd-8df9-7e8aff0c4a1b",
+    "328388ef-179d-48b5-a48b-caee9d63fdde",
+    "9740f4b2-712a-4508-8c37-6386b17b18cb"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "source_notes": "来源：用户2026-12-03更正：看不到任务不能关注，禁止直接调用任务关注接口；须有权时从真实UI关注。关注不保留查看权，撤销原授权后应从列表消失。任务详情与评论权限拦截暂不校验。\n来源：用户2026-12-04澄清：取消关注不影响已有任务查看权限；撤销任务观察者且无其他任务查看授权时，即使仍关注也不应返回任务。本轮保留真实UI既有关注，仅撤销和恢复任务观察者，区别核验query_scope=6关注列表。\n来源：用户2026-12-04要求复核API-PCC-SCOPE-036是否步骤有误；本轮当前test真实接口复测，原始请求头按请求ID留存。\n来源：用户2026-12-04提供客户端原curl，关注列表实际query_scope=5、panel_scope=3；本轮使用用户原token、client-version=1.1.106及原请求头重放，仅生成新的请求ID。",
+  "notes": "来源：用户2026-12-04提供客户端原curl，关注列表实际query_scope=5、panel_scope=3；本轮使用用户原token、client-version=1.1.106及原请求头重放，仅生成新的请求ID。 旧用例将scope=6/panel_scope=0误当客户端关注入口，错误归类为本例失败；这是测试入口修正，业务规则未变，不作为新PRD变更。真实客户端入口授权前返回目标且isFollow=true；撤销任务观察者并回读cc为空后，全部/项目内/基础/真实关注入口均不返回。结束严格恢复执行前空观察者集合，未调用关注接口、未刷新用户登录态。本轮另以相同token仅切换scope=6/panel_scope=0作差异诊断，仍返回，但该分支不纳入本例判定。原结果键_ui指空筛选的API请求，本轮没有执行UI。历史UI关注素材只用于证明前置。",
+  "lifecycle": "有效",
+  "action": "loss_followed",
+  "task_keys": [
+    "followed"
+  ],
+  "replaces": [
+    {
+      "sheet_name": "项目任务新增观察者角色",
+      "type": "接口自动化",
+      "id": "API-PCC-SCOPE-012"
+    },
+    {
+      "sheet_name": "项目任务新增观察者角色",
+      "type": "接口自动化",
+      "id": "API-PCC-SCOPE-020"
+    }
+  ],
+  "display_notes": "来源：用户2026-12-03更正：看不到任务不能关注，禁止直接调用任务关注接口；须有权时从真实UI关注。关注不保留查看权，撤销原授权后应从列表消失。任务详情与评论权限拦截暂不校验。\n来源：用户2026-12-04澄清：取消关注不影响已有任务查看权限；撤销任务观察者且无其他任务查看授权时，即使仍关注也不应返回任务。本轮保留真实UI既有关注，仅撤销和恢复任务观察者，区别核验query_scope=6关注列表。\n来源：用户2026-12-04要求复核API-PCC-SCOPE-036是否步骤有误；本轮当前test真实接口复测，原始请求头按请求ID留存。\n来源：用户2026-12-04提供客户端原curl，关注列表实际query_scope=5、panel_scope=3；本轮使用用户原token、client-version=1.1.106及原请求头重放，仅生成新的请求ID。\n来源：用户2026-12-04提供客户端原curl，关注列表实际query_scope=5、panel_scope=3；本轮使用用户原token、client-version=1.1.106及原请求头重放，仅生成新的请求ID。 旧用例将scope=6/panel_scope=0误当客户端关注入口，错误归类为本例失败；这是测试入口修正，业务规则未变，不作为新PRD变更。真实客户端入口授权前返回目标且isFollow=true；撤销任务观察者并回读cc为空后，全部/项目内/基础/真实关注入口均不返回。结束严格恢复执行前空观察者集合，未调用关注接口、未刷新用户登录态。本轮另以相同token仅切换scope=6/panel_scope=0作差异诊断，仍返回，但该分支不纳入本例判定。原结果键_ui指空筛选的API请求，本轮没有执行UI。历史UI关注素材只用于证明前置。\n替代旧用例：项目任务新增观察者角色/接口自动化/API-PCC-SCOPE-012、项目任务新增观察者角色/接口自动化/API-PCC-SCOPE-020\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "POBS1203-125455-项目观察者相关任务",
+    "POBS1203-125455-项目观察者无相关任务"
+  ],
+  "task_names": [
+    "POBS1203-125455-本人仅关注的任务"
+  ],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "last_verdict_before_20261204": {
+    "name": "正常关注后撤销原授权不能从关注列表查到",
+    "precondition": "TEST，anrou3仅项目观察者且非空间/项目成员；任务角色依真实夹具；关注只允许先有列表查看权再经真实UI完成。",
+    "steps": "先在正常列表确认可见，使用真实UI关注；随后仅通过任务列表接口验证。",
+    "status": "失败",
+    "actual": "临时撤权阶段（13:33:12，响应成员中无anrou3观察者）scope6仍返回目标；随后已恢复观察者，目前各列表返回属于正常。",
+    "executed_at": "2026-12-03T13:33:12+09:00",
+    "request_ids": [
+      "165eee35-be52-405c-b4dc-5c86db5f5e9f",
+      "97a9acae-c349-4f1a-bdb3-24f60bb0085e",
+      "fc755b7d-b174-4834-a4f2-0c0dbe8e0fe1",
+      "0217de5c-4a08-4648-903c-8b751541e723"
+    ],
+    "evidence": [
+      "[本地证据]",
+      "[本地证据]",
+      "[本地证据]"
+    ],
+    "scripts": [
+      "[本地证据]"
+    ],
+    "current_state": "任务观察者已恢复；当前列表返回正常；历史断言只针对临时撤权阶段。"
+  },
+  "business_rule_confirmation": {
+    "date": "2026-12-04",
+    "source": "用户当前消息",
+    "unfollow_with_task_permission": "任务仍可见，仅从关注列表移除",
+    "remove_task_cc_with_no_other_permission": "即使仍关注也应从任务列表及关注列表消失",
+    "client_followed_entry": "用户实际curl：query_scope=5,panel_scope=3；scope=6/panel_scope=0不等同该客户端入口"
+  },
+  "previous_execution": {
+    "executed_at": "2026-12-04T16:40:31+09:00",
+    "status": "失败",
+    "actual": {
+      "summary": "当前真实复测：全部/项目内/基础列表均隐藏；scope=6关注列表在带task_id筛选和空筛选时均返回无任务直接角色的目标，间隔复查仍返回。",
+      "task_id": "task_vchyhc5cnv44",
+      "subject_user_id": "ouvux8iur1hlz2",
+      "initial_cc": [],
+      "returned_after_revoke": {
+        "all_id": false,
+        "all_ui": false,
+        "project_id": false,
+        "project_ui": false,
+        "basic": false,
+        "followed_id": true,
+        "followed_ui": true
+      },
+      "followed_request_ids": {
+        "with_task_id": [
+          "44b34c5f-0a1a-44b5-9227-7dc374a0b024"
+        ],
+        "without_filter": [
+          "ba1eb0a6-be92-4b5e-b68d-46332c944cf6"
+        ]
+      },
+      "delayed_followed_returns": [
+        {
+          "at": "2026-12-04T16:40:22+09:00",
+          "with_task_id": true,
+          "without_filter": true
+        },
+        {
+          "at": "2026-12-04T16:40:28+09:00",
+          "with_task_id": true,
+          "without_filter": true
+        }
+      ],
+      "restored_exact_initial_cc": true,
+      "final_cc": [],
+      "final_all_list_returns_target": false
+    },
+    "request_ids": [
+      "43e12050-87f1-47a2-9097-48624296c5eb",
+      "1cc9d9c6-998b-4ae2-bae1-4786d4c0c717",
+      "3b9fef43-d942-470f-9e3e-57c1e8c06816",
+      "8f22f138-2196-4020-960e-49b8ed6c794b",
+      "9d9a3ccc-fe58-400c-a9c0-4ddc91afc558",
+      "b6d1e868-1be4-4a7d-9af5-639a7ec52fb6",
+      "8dc584d7-e19a-465d-83e2-da640a30ac3b",
+      "98f0571f-0165-4e49-8f4a-1f125ce38956",
+      "c3b47030-2ff5-488f-aba1-7f5b3b43e69e",
+      "f8721acc-dec4-42f0-8dd9-7edb2ff3a675",
+      "415113d6-76cf-455c-8bce-15aaf64a021f",
+      "5d636301-28f6-4de5-9e54-cbb621edea8a",
+      "8555f964-6b42-429a-8895-4acd55509db5",
+      "44b34c5f-0a1a-44b5-9227-7dc374a0b024",
+      "ba1eb0a6-be92-4b5e-b68d-46332c944cf6",
+      "99d49e43-d01d-4fe9-bafe-4e8582e7a9df",
+      "9646d4a0-bf02-430f-bcf1-df97bac06de7",
+      "881963f3-8815-48b2-936c-a068de171ffd",
+      "77b8d1ba-4a7a-4b0f-b5df-1cd216e19a77",
+      "25859547-d356-4194-b2f8-68a32a6da4df",
+      "bdd79326-290d-455d-91a0-50083f3d7864",
+      "b83593d7-75f2-4c85-aba4-94726da0d702",
+      "8a322510-1204-4117-97f6-852a33ba8b4e",
+      "4952ae21-0d8d-4822-8196-279991101309",
+      "30a984b8-3add-4fc8-b836-9ded4deb47e6"
+    ],
+    "evidence": [
+      "[本地证据]",
+      "[本地证据]",
+      "[本地证据]"
+    ],
+    "notes": "来源：用户2026-12-04要求复核API-PCC-SCOPE-036是否步骤有误；本轮当前test真实接口复测，原始请求头按请求ID留存。 执行前目标cc为空；临时添加anrou3为任务观察者以验证原UI关注仍为isFollow=true，确认本人仅role=5；撤销后创建人读回cc为空。任务全部/项目内/基础列表均不返回；scope=6带task_id筛选及空筛选条件均返回，3秒和5秒间隔复查仍返回。结束严格恢复执行前空观察者集合，没有重新加回观察者，没有调用关注接口。原始结果字段后缀_ui只表示空筛选的接口请求，不代表本轮执行UI。历史UI素材仅证明2026-12-03正常关注前置。",
+    "current_state": "本轮执行前和结束后目标任务cc均为空；已严格恢复原状态。anrou3全部列表不返回，scope=6关注列表仍在撤权后返回。"
+  },
+  "repro_focus_request_id": "cc0fe788-a495-446b-86ea-e364b652a2ab",
+  "media_purpose": "historical_ui_follow_precondition",
+  "media_note": "截图与录屏来自2026-12-03正常UI关注前置；本次为接口复测，没有重新执行UI。当前失败依据为本次请求头、curl、角色回读及列表原始响应。",
+  "execution_usernames": [
+    "Auto_Hod",
+    "anrou3"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "7a31d4b2-9ba4-4013-b1d3-221998f1ea2f",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "93a92f78-fc83-4c81-a247-993f1958280d",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "39ee9dc0-e73a-4828-8aa0-7185b4e72307",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "cbc6d6d0-bfec-4a2d-a80d-978533781664",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "40228ed6-cb85-480d-9772-837ed0a72f7d",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "52477a67-ebd5-4be6-8043-f89a237cf291",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "ca19a52c-2eaa-4585-ac29-d0e7c60c583f",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "51b400e2-ea47-428b-8194-e74a40ee92e9",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "90fb6411-fee4-43c7-abc9-92e50c50f9c1",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "28367c52-e3bd-40e5-9226-e412b3e7755c",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "44e01f46-42b1-4c11-9c28-d245800e9fc8",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "5ad7d319-c0ee-4401-997c-111a6d2bfa66",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "95fded9e-1016-4332-a525-91646230532d",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "3fd75613-42e1-491d-b71f-2b7c2441346c",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "d4c34be3-1f79-4f74-9250-8370dd41a936",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "cc0fe788-a495-446b-86ea-e364b652a2ab",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "e01b3ec0-dca6-4b74-ba03-b4f502b4a8cb",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "f5d3f3cf-b432-46bd-8df9-7e8aff0c4a1b",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "328388ef-179d-48b5-a48b-caee9d63fdde",
+      "username": "Auto_Hod",
+      "role_alias": "creator",
+      "user_id": "ouvglipwh5wpi9",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "9740f4b2-712a-4508-8c37-6386b17b18cb",
+      "username": "anrou3",
+      "role_alias": "subject",
+      "user_id": "ouvux8iur1hlz2",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou3/Auto_Hod",
+  "report_pending_platform": false
+}

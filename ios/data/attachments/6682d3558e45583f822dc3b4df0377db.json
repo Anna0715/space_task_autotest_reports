@@ -1,0 +1,189 @@
+{
+  "id": "API-UR2-COV-DESC-001",
+  "type": "接口自动化",
+  "module": "描述保存后正式同步",
+  "name": "保存的纯文本描述优先于请求text及mentioned，重复同步保留ID和周期",
+  "priority": "P1",
+  "precondition": "TEST；已回读复用项目/部门空间/普通群；只修改side-fixtures中的专属任务。真实角色见preflight和本例请求证据。",
+  "account": "anrou1",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-COV-SIDE-1205",
+    "pro_223584751",
+    "task_vcvxymqwprkf"
+  ],
+  "steps": "1.核对本例专属任务、操作者和执行人集合。\n2.保存的纯文本描述优先于请求text及mentioned，重复同步保留ID和周期，使用公开HTTP入口。\n3.逐项断言：保存「明天18点提醒anrou16更新任务描述。」并GET核验；请求携带22点/anrou22/任务标题也仅按保存内容创建source3；重复保存同步不重复，执行人、状态、优先级不变。只验证真实HTTP的保存PATCH→持久化GET→scene=2正式同步；不证明Mac保存/失焦是否自动发送scene=2。\n4.回读真实任务/提醒；涉及角色与成员调整时finally恢复并回读。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou1 POST /api/oa/v1/collabbff/tasks/create\n2. anrou1 GET /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\n3. anrou1 PATCH /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf\n4. anrou1 GET /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\n5. anrou1 POST /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf/update-reminders/ai\n6. anrou1 GET /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf/update-reminders\n7. anrou1 PATCH /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf\n8. anrou1 GET /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\n9. anrou1 POST /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf/update-reminders/ai\n10. anrou1 GET /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf/update-reminders\n11. anrou1 GET /api/oa/v1/collabbff/tasks/task_vcvxymqwprkf?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+  "expected": "保存「明天18点提醒anrou16更新任务描述。」并GET核验；请求携带22点/anrou22/任务标题也仅按保存内容创建source3；重复保存同步不重复，执行人、状态、优先级不变。只验证真实HTTP的保存PATCH→持久化GET→scene=2正式同步；不证明Mac保存/失焦是否自动发送scene=2。",
+  "actual": {
+    "assertion_result": "本例脚本中的全部断言实际通过；完整实际响应见该用例JSON与绑定请求。",
+    "full_result_saved": true,
+    "full_result_characters": 12264,
+    "result_keys": [
+      "patch",
+      "persisted_task",
+      "sync",
+      "persisted_reminder",
+      "retry_save",
+      "retry_sync",
+      "after_retry",
+      "owners_unchanged",
+      "boundary"
+    ]
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:38:19+09:00",
+  "executed_at": "2026-12-05T20:38:31+09:00",
+  "request_ids": [
+    "383eb91a-e776-4766-8009-d26adc6cf70c",
+    "fb346578-5e04-4afe-8953-0380ff39ae17",
+    "66423d45-63f9-4648-8130-5a39f334e116",
+    "4afd474d-df88-4d9d-8c0d-00386ace31ff",
+    "8d08cbe6-f435-4847-876b-731f26ab4688",
+    "b76b3d8b-4af9-448c-af79-3ebe6a083da7",
+    "02c8e1a9-7bb2-4b95-a0aa-d9d9974e2247",
+    "dc512512-6ce8-41b7-ab1b-a86ac52af2fd",
+    "c2c02134-e275-471c-b250-e401a25c45c7",
+    "d4bcb4f8-d8a2-4207-8ef8-c305ec85f63b",
+    "f215ce81-4c5e-45b2-b5da-62ba54686faa"
+  ],
+  "verification_level": "http",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "普通群/复用部门空间项目，具体见side-fixtures",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "source_notes": "来源：用户2026-12-05最终权限/执行人/描述保存口径；side-audit.json SIDE-DESC-02；公开HTTP与本地源码条件分支。",
+  "notes": "本轮真实HTTP补充，不证明Mac保存/失焦是否自动发送scene=2请求；不使用历史分页、列表、摘要、DB写入、mock或内部tick。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "owners_before": {},
+  "task_names": [
+    "UR1205-COV-SIDE-202054-desc_plain_authority"
+  ],
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "audit_id": "SIDE-DESC-02",
+  "lifecycle": "有效",
+  "code_branch_source": "[本地证据]；[本地证据]；[本地证据]",
+  "coverage_ui_cases": [
+    "UI-UR2-130",
+    "UI-UR2-131",
+    "UI-UR2-146"
+  ],
+  "coverage_ui_note": "关联对应UI的接口业务前提；UI点击、自动触发、样式及通知展示仍需独立UI执行，不将此例通过覆盖整条UI结果。",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "display_notes": "来源：用户2026-12-05最终权限/执行人/描述保存口径；side-audit.json SIDE-DESC-02；公开HTTP与本地源码条件分支。\n本轮真实HTTP补充，不证明Mac保存/失焦是否自动发送scene=2请求；不使用历史分页、列表、摘要、DB写入、mock或内部tick。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou1"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "383eb91a-e776-4766-8009-d26adc6cf70c",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "fb346578-5e04-4afe-8953-0380ff39ae17",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "66423d45-63f9-4648-8130-5a39f334e116",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "4afd474d-df88-4d9d-8c0d-00386ace31ff",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "8d08cbe6-f435-4847-876b-731f26ab4688",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "b76b3d8b-4af9-448c-af79-3ebe6a083da7",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "02c8e1a9-7bb2-4b95-a0aa-d9d9974e2247",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "dc512512-6ce8-41b7-ab1b-a86ac52af2fd",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "c2c02134-e275-471c-b250-e401a25c45c7",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "d4bcb4f8-d8a2-4207-8ef8-c305ec85f63b",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "f215ce81-4c5e-45b2-b5da-62ba54686faa",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1（creator）",
+  "report_pending_platform": false
+}

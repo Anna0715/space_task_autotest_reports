@@ -1,0 +1,56 @@
+{
+  "id": "UI-UR2-208",
+  "type": "UI自动化",
+  "module": "通知侧拉与页面保留",
+  "name": "提醒配置已修改正常点击侧拉保留来源页面全部状态",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：lifecycle=UR1205-lifecycle（task_vctbs23pwbq9）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n已通过真实正常流程产生提醒配置已修改，接收人A仍有任务访问权限。来源页面有明确URL、当前Tab、可用筛选及非顶部滚动状态；从产品现有通知入口打开卡片，不构造入口。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "未执行（计划账号：anrou4）",
+  "dataset_ids": [
+    "1214529508",
+    "DATA-UI-UR2-208",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbs23pwbq9"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 在通知点击前记录当前窗口、来源页URL、Tab、已设置筛选与滚动位置。\n4. 点击本例提醒配置已修改卡片或其查看详情。\n5. 检查独立任务详情从右侧打开，核对对应任务及当前用户可见提醒内容。\n6. 点击关闭或返回，核对来源页记录状态。",
+  "expected": "1. 在当前窗口打开独立任务详情侧拉，不跳转任务空间；来源页URL、Tab、筛选、滚动均不改变。\n2. 关闭/返回只关闭侧拉，回到原页面并保留状态，不新建导航历史代替关闭。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "待执行",
+  "execution_platform": null,
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第6、18、19页「Story 2/4 更新识别与通知／通知独立侧拉」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-NOTICE-SURFACE，详见coverage-ui.json。",
+  "source_section": "Story 2/4 更新识别与通知／通知独立侧拉",
+  "fixture_aliases": [
+    "lifecycle"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": null,
+  "actual": "本轮仅设计UI用例，接口验证及数据准备不代表UI执行结果。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "真实基础数据已构造并回读；本轮UI未执行，逐例按完整步骤设置对应配置。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 2/4 更新识别与通知／通知独立侧拉；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 2/4 更新识别与通知／通知独立侧拉；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第6、18、19页「Story 2/4 更新识别与通知／通知独立侧拉」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-NOTICE-SURFACE，详见coverage-ui.json。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-lifecycle"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [],
+  "planned_account_original": "anrou4（A通知接收人）",
+  "planned_usernames": [
+    "anrou4"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou4（A通知接收人）",
+  "report_pending_platform": true
+}

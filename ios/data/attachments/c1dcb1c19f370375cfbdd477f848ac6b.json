@@ -1,0 +1,57 @@
+{
+  "id": "UI-UR2-082",
+  "type": "UI自动化",
+  "module": "手动创建与时间控件",
+  "name": "新建任务草稿执行人进入提醒对象候选",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：root=UR1205-root（task_vctbqn1qftxv）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n新建任务已选项目但未保存；A可见且满足本任务编辑角色，已在草稿执行人中。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "未执行（计划账号：anrou16、anrou14）",
+  "dataset_ids": [
+    "1214529508",
+    "DATA-UI-UR2-082",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbqn1qftxv"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 打开提醒对象选择器搜索A并选中。\n4. 补齐提醒后返回任务草稿并完成最终创建。\n5. 从列表打开新任务核对执行人和提醒对象。",
+  "expected": "1. A作为草稿执行人可选，不绕过可见及编辑权限。\n2. 任务与提醒按原子规则一起保存。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "待执行",
+  "execution_platform": null,
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第4页「Story 1.1 手动创建／草稿执行人」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；来源用户2026-12-05明确补充：创建提醒时新增执行人与提醒必须同时成功，任一步失败全部失败；成功后移除提醒对象或删除提醒不移除执行人；候选仍须当前用户可见且具有当前任务编辑角色。PRD p4「分别保存、不自动加入」旧句已被替代，p9移除保留执行人及p10原子性沿用。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）",
+  "source_section": "Story 1.1 手动创建／草稿执行人",
+  "fixture_aliases": [
+    "root"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": null,
+  "actual": "本轮仅设计UI用例，接口验证及数据准备不代表UI执行结果。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "真实基础数据已构造并回读；本轮UI未执行，逐例按完整步骤设置对应配置。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 手动创建／草稿执行人；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 手动创建／草稿执行人；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第4页「Story 1.1 手动创建／草稿执行人」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；来源用户2026-12-05明确补充：创建提醒时新增执行人与提醒必须同时成功，任一步失败全部失败；成功后移除提醒对象或删除提醒不移除执行人；候选仍须当前用户可见且具有当前任务编辑角色。PRD p4「分别保存、不自动加入」旧句已被替代，p9移除保留执行人及p10原子性沿用。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-root"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "report_pending_platform": true
+}

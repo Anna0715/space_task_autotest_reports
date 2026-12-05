@@ -1,0 +1,430 @@
+{
+  "id": "NTF-021",
+  "type": "接口自动化",
+  "module": "项目观察者通知（按执行人规则）",
+  "name": "观察者自己的项目评论被回复",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司，部门空间1214529508，项目pro_2736789712。anrou1操作，anrou2(ouvux8il9lkk69)为当前项目观察者，非创建人、执行人、管理员、普通成员或空间成员。执行前由测试准备步骤回读角色；每例记录BOT会话seq，按项目和接收人过滤新增卡片，清理时恢复原字段/角色。",
+  "account": "anrou1、anrou2",
+  "role_bindings": {
+    "operator": {
+      "name": "anrou1",
+      "user_id": "ouvux8ih7lwuyy"
+    },
+    "observer": {
+      "name": "anrou2",
+      "user_id": "ouvux8il9lkk69"
+    },
+    "other_executor": {
+      "name": "anrou4",
+      "user_id": "ouvux8ius3zcz7"
+    },
+    "control": {
+      "name": "anrou3",
+      "user_id": "ouvux8iur1hlz2"
+    },
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to"
+  },
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "pro_2736789712"
+  ],
+  "steps": "由anrou2新增本例评论，准备通知稳定后记录seq；anrou1回复该评论；统计anrou2卡片；清理本例评论。",
+  "expected": "anrou2收到1张带原评论引用的被回复提醒；默认接收人身份不再额外发送第二张。",
+  "status": "通过",
+  "actual": {
+    "status_reason": "通知数量与内容符合预期",
+    "expected_notification_count": 1,
+    "notification_count": 1,
+    "titles": [
+      "anrou1 回复了项目评论"
+    ],
+    "message_ids": [
+      "bf84e033f9224c103a39758729ae42cc"
+    ],
+    "control_notification_counts": {},
+    "comment_id": "cmtvcnimhrttkum",
+    "wait_seconds": 20,
+    "receiver_role": "observer",
+    "restoration": {
+      "fields_restored": true,
+      "members_restored": true,
+      "at": "2026-12-04T12:29:46+09:00",
+      "removed_temporary_members": []
+    },
+    "deleted_test_comments": [
+      "cmtvcnimhrttkum",
+      "cmtvcnil8zacqvg"
+    ]
+  },
+  "executed_at": "2026-12-04T12:29:41+09:00",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "current_state": "本轮真实接口执行完成；原项目字段、执行人/观察者集合和项目成员角色已恢复，临时评论已删除。",
+  "entry": "POST /api/oa/v1/collabbff/projects/pro_2736789712/comments；POST https://test-im-api.oa-test.org/msg/newest_seq、/msg/pull_msg_by_seq",
+  "request_ids": [
+    "50eb4cba-9cba-400f-aa99-7bb0ce7e1a8b",
+    "2fb85970-e731-43d9-a64d-fd9d47d0cb7f",
+    "c0ccb945-4da1-4348-912a-4db254791efc",
+    "4e63bdf9-9fc7-47a7-a6d5-f31ef4f545f4",
+    "d1e2d72c-15d0-4e1f-88ab-85c66738304b",
+    "7735d493-62ac-4f5a-9ae5-393328398119",
+    "720597bb-af95-45b8-bdb6-4437dfa966b2",
+    "6189db9c-a012-475e-b051-9a96fb4fae85",
+    "256fe011-ffc5-49d5-91c4-335beb459881",
+    "c8a29fcb-70a4-4c7a-8afc-250e1089e77f",
+    "670d2c68-6c84-4505-8dbf-7ccef5c615ff",
+    "03de7987-75f6-4f2c-9c3c-b6994f77d2eb",
+    "7612299e-49d8-4b15-b01d-c33f42365cc8",
+    "7901425a-9c66-4aa9-8199-fe3cb842534f",
+    "73cc41df-ec25-4b5b-b5f5-c9ad5cacd93e",
+    "23143981-3aa1-4a43-8341-b8c67afaae4f",
+    "29a1c71b-8748-4313-93b2-da6f827e04a8",
+    "d5196760-d3be-49df-9932-a7e131b5c609",
+    "abdc603d-cc04-4807-80a0-d6a5b64a2b71",
+    "461f7017-4319-4190-a008-46da165eebed",
+    "a85bf5d8-ba0e-4142-93af-30fbd6e5ee8f",
+    "4683da58-742b-4ce1-9b90-2f5096fbaac3",
+    "9519a562-b888-44c2-8180-98a0dd313cd2",
+    "2f51cdd0-34ea-41ce-b571-7923c21a93aa",
+    "38da8ce0-4a70-43f9-8465-0a7bfb07e386",
+    "48265bb4-3ee2-4167-85e4-6dc3ded74fd9",
+    "e710049a-cdaf-4b77-869f-1a055fc65466",
+    "4a2a44fc-6490-47e2-af22-9db135424f8f",
+    "89d640b1-52a3-4a45-93ab-418551edcefb",
+    "378f620e-cc0c-4341-91bd-78346ee89acc",
+    "e056aeac-1e0b-4750-9d0e-da80e9585d4e",
+    "5bdf3585-6b24-436b-bb75-ebfd57e4afd7",
+    "5af6bbe0-8ef9-45ff-9580-300bcfa28a84"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "source_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。",
+  "notes": "单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。",
+  "lifecycle": "有效",
+  "project_names": [
+    "OBS1202-173738-新建带观察者"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_source": "用户2026-12-04最新通知口径",
+  "platform_origin": "explicit",
+  "platform_reason": "客户端无关的项目通知业务规则",
+  "execution_platform": null,
+  "business_rule_version": "observer-notification-20261204",
+  "implementation_gap": "",
+  "expected_notification_count": 1,
+  "notification_receiver_id": "ouvux8il9lkk69",
+  "notification_trigger_actor_id": "ouvux8ih7lwuyy",
+  "display_notes": "来源：观察者PRD；补充口径：用户2026-12-04最新要求：观察者的项目变更逻辑也按项目执行人的通知逻辑来，把用例修改下，多余的用例可以删除。\n执行来源：用户要求执行13条；本轮为真实TEST接口执行，按用户最新观察者通知口径判定。\n单一观察者身份由准备步骤保证，不能因兼任执行人/管理员而误判观察者通知。适用端mac&ios仅表示接口业务规则通用，不代表两端UI均已执行。\n本轮完整记录动作请求、通知拉取和清理请求；每条观察20秒，评论卡片按本次comment_id过滤，准备动作与正式通知窗口分开。\n适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-04最新通知口径；端=mac&ios；分类依据：客户端无关的项目通知业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "evaluation_method": "本轮真实接口执行；非历史响应重判",
+  "execution_usernames": [
+    "anrou1",
+    "anrou2"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "50eb4cba-9cba-400f-aa99-7bb0ce7e1a8b",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "2fb85970-e731-43d9-a64d-fd9d47d0cb7f",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "c0ccb945-4da1-4348-912a-4db254791efc",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "4e63bdf9-9fc7-47a7-a6d5-f31ef4f545f4",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "d1e2d72c-15d0-4e1f-88ab-85c66738304b",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "7735d493-62ac-4f5a-9ae5-393328398119",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "720597bb-af95-45b8-bdb6-4437dfa966b2",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "6189db9c-a012-475e-b051-9a96fb4fae85",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "256fe011-ffc5-49d5-91c4-335beb459881",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "c8a29fcb-70a4-4c7a-8afc-250e1089e77f",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "670d2c68-6c84-4505-8dbf-7ccef5c615ff",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "03de7987-75f6-4f2c-9c3c-b6994f77d2eb",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "7612299e-49d8-4b15-b01d-c33f42365cc8",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "7901425a-9c66-4aa9-8199-fe3cb842534f",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "73cc41df-ec25-4b5b-b5f5-c9ad5cacd93e",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "23143981-3aa1-4a43-8341-b8c67afaae4f",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "29a1c71b-8748-4313-93b2-da6f827e04a8",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "d5196760-d3be-49df-9932-a7e131b5c609",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "abdc603d-cc04-4807-80a0-d6a5b64a2b71",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "461f7017-4319-4190-a008-46da165eebed",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "a85bf5d8-ba0e-4142-93af-30fbd6e5ee8f",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "4683da58-742b-4ce1-9b90-2f5096fbaac3",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "9519a562-b888-44c2-8180-98a0dd313cd2",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "2f51cdd0-34ea-41ce-b571-7923c21a93aa",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "38da8ce0-4a70-43f9-8465-0a7bfb07e386",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "48265bb4-3ee2-4167-85e4-6dc3ded74fd9",
+      "username": "anrou2",
+      "role_alias": "observer",
+      "user_id": "ouvux8il9lkk69",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "e710049a-cdaf-4b77-869f-1a055fc65466",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "4a2a44fc-6490-47e2-af22-9db135424f8f",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "89d640b1-52a3-4a45-93ab-418551edcefb",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "378f620e-cc0c-4341-91bd-78346ee89acc",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "e056aeac-1e0b-4750-9d0e-da80e9585d4e",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "5bdf3585-6b24-436b-bb75-ebfd57e4afd7",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "5af6bbe0-8ef9-45ff-9580-300bcfa28a84",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1、anrou2",
+  "report_pending_platform": false
+}

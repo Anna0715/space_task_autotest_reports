@@ -1,0 +1,122 @@
+{
+  "id": "API-UR2-AI-004",
+  "type": "接口自动化",
+  "module": "AI智能设置与草稿",
+  "name": "多字段合并",
+  "priority": "P1",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "anrou14、anrou1",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbsttkckvu"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.多字段合并，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "真实AI按PRD解析；只生成草稿不落库，不猜测无权人员；{\"items\": [\"description\", \"priority\"], \"count\": 1}",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—14页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。",
+  "source_section": "第10—14页",
+  "started_at": "2026-12-05T12:50:31+09:00",
+  "status": "通过",
+  "actual": {
+    "created": [],
+    "defaulted": [],
+    "deletedReminderIds": [],
+    "detail": "",
+    "drafts": [
+      {
+        "ambiguousNames": [],
+        "config": {
+          "completeMode": 2,
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "itemKeys": [
+            "description",
+            "priority"
+          ],
+          "note": "",
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明天18:00提醒我更新任务描述和优先级",
+          "targetUserIds": [
+            "ouvux8ih7lwuyy"
+          ]
+        },
+        "missingFields": [],
+        "sourceText": "明天18:00提醒我更新任务描述和优先级",
+        "unmatchedNames": []
+      }
+    ],
+    "kept": [],
+    "noPermissionNames": [],
+    "reasonCode": "",
+    "result": 2,
+    "timeAdjustments": [],
+    "titleCode": 0
+  },
+  "executed_at": "2026-12-05T12:50:37+09:00",
+  "request_ids": [
+    "8dc59acc-0d1d-44c1-9cce-d07a0d30fca8",
+    "a1fcd0fe-1b9f-4d75-897f-4113b4bad481",
+    "b822c74a-17da-4ed7-9665-1344412e283b"
+  ],
+  "repro_focus_request_id": "b822c74a-17da-4ed7-9665-1344412e283b",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—14页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—14页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—14页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-ai"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou14",
+    "anrou1"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "8dc59acc-0d1d-44c1-9cce-d07a0d30fca8",
+      "username": "anrou14",
+      "role_alias": "taskcreator",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "a1fcd0fe-1b9f-4d75-897f-4113b4bad481",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "b822c74a-17da-4ed7-9665-1344412e283b",
+      "username": "anrou14",
+      "role_alias": "taskcreator",
+      "user_id": "ouvux8j5rzezjd",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "taskcreator、target",
+  "report_pending_platform": false
+}

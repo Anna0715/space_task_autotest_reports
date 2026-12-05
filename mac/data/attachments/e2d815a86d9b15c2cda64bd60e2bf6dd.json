@@ -1,0 +1,61 @@
+{
+  "id": "PCC-016",
+  "type": "接口自动化",
+  "module": "项目观察者",
+  "name": "新建项目携带观察者",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；独立OBS1202数据；账号与版本见数据页",
+  "account": "anrou1",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-OBS",
+    "pro_1069460575",
+    "pro_2736789712"
+  ],
+  "steps": "新建项目携带观察者",
+  "expected": "创建时保存anrou2，并能立即只读访问",
+  "status": "通过",
+  "actual": "[null,null,null,{\"project_id\":\"pro_2736789712\",\"cc\":[\"ouvux8il9lkk69\"]}]",
+  "executed_at": "2026-12-02T17:49:48+09:00",
+  "environment": "TEST",
+  "execution_space": "公司空间",
+  "current_state": "原空间1214529508已修复为部门空间；历史结果保留执行时条件",
+  "entry": "POST /project/create_space_project",
+  "request_ids": [
+    "c0576d64-1fac-4ba8-9946-6caba779f9f3"
+  ],
+  "prd": "[本地证据] - Mac】任务和项目字段增加观察者.pdf",
+  "notes": "原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。",
+  "lifecycle": "有效",
+  "source_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD - Mac】任务和项目字段增加观察者.pdf，第1—2页「观察者字段、列表和查看/编辑权限」；执行来源：[本地证据]\n原空间1214529508已于2026-12-02T21:07:56+09:00原位修复为部门空间，归属自动化一级部门。此前API/UI执行时仍为公司空间；历史结果保留原执行条件，不追溯改为部门空间通过。普通任务不依附该空间。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "OBS1202-173738-观察者项目",
+    "OBS1202-173738-新建带观察者"
+  ],
+  "task_names": [],
+  "reference_scope": "具体业务对象",
+  "platform": "mac&ios",
+  "platform_reason": "客户端无关的API业务规则",
+  "platform_origin": "rule",
+  "platform_source": "用户2026-12-03最新口径",
+  "execution_platform": null,
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：客户端无关的API业务规则；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "execution_usernames": [
+    "anrou1"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "c0576d64-1fac-4ba8-9946-6caba779f9f3",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "original_actor_snapshot",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1",
+  "report_pending_platform": false
+}

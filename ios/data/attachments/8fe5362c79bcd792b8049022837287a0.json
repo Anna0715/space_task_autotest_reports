@@ -1,0 +1,445 @@
+{
+  "id": "API-UR2-QRY-011",
+  "type": "接口自动化",
+  "module": "提醒列表分组与组合筛选",
+  "name": "清除频率筛选恢复完整默认结果",
+  "priority": "P1",
+  "precondition": "TEST；复用已核验部门空间1214529508、项目pro_223584751及普通群；使用本批专属任务。提醒安排人/对象按fixtures和preflight回读。",
+  "account": "anrou1",
+  "dataset_ids": [
+    "FIXSET-UR-COVERAGE-1205",
+    "pro_223584751",
+    "task_vcvovtzt4e3q"
+  ],
+  "steps": "1.回读本例任务、真实提醒ID与安排人/对象身份。\n2.清除频率筛选恢复完整默认结果，调用公开HTTP接口。\n3.逐项校验：切换monthly后重新查询默认，不残留筛选参数或缓存。\n4.涉及变更时回读配置、历史及任务执行人；不使用数据库造周期、mock或全局时钟。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou1 POST /api/oa/v1/collabbff/update-reminders/list\n2. anrou1 POST /api/oa/v1/collabbff/update-reminders/list\n3. anrou1 POST /api/oa/v1/collabbff/update-reminders/list",
+  "expected": "切换monthly后重新查询默认，不残留筛选参数或缓存。",
+  "actual": {
+    "filtered": {
+      "groups": [
+        {
+          "reminders": [
+            {
+              "canEdit": true,
+              "completeMode": 1,
+              "creator": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8ih7lwuyy",
+                "userName": "anrou1"
+              },
+              "firstDueAtMs": "1798452000000",
+              "intervalDays": 0,
+              "items": [
+                {
+                  "fieldType": 0,
+                  "key": "description",
+                  "name": "任务描述",
+                  "type": "system"
+                }
+              ],
+              "manualEdited": false,
+              "nextDueAtMs": "1798452000000",
+              "note": "UI-UR2-069-日程配置",
+              "period": {
+                "doneCount": 0,
+                "dueAtMs": "1798452000000",
+                "periodId": "upvcuiq6qavsug",
+                "startAtMs": "1796458512234",
+                "status": 1,
+                "totalCount": 1,
+                "users": [
+                  {
+                    "doneItemKeys": [],
+                    "lastUpdateAtMs": "0",
+                    "status": 1,
+                    "summary": [],
+                    "user": {
+                      "avatarUrl": "",
+                      "companyId": "orvglfbb9yi5to",
+                      "permissionLost": false,
+                      "tenantId": "T1120BFPA",
+                      "userId": "ouvux8ih7lwuyy",
+                      "userName": "anrou1"
+                    }
+                  }
+                ]
+              },
+              "reminderId": "urvcuiq6qlrerq",
+              "reminderStatus": 1,
+              "repeatMode": 4,
+              "source": 1,
+              "sourceText": "",
+              "targets": [
+                {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                }
+              ],
+              "taskId": "task_vcufifvwoylh",
+              "timezone": "Asia/Tokyo"
+            },
+            {
+              "canEdit": true,
+              "completeMode": 1,
+              "creator": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8ih7lwuyy",
+                "userName": "anrou1"
+              },
+              "firstDueAtMs": "1798538400000",
+              "intervalDays": 0,
+              "items": [
+                {
+                  "fieldType": 0,
+                  "key": "description",
+                  "name": "任务描述",
+                  "type": "system"
+                }
+              ],
+              "manualEdited": false,
+              "nextDueAtMs": "1798538400000",
+              "note": "UI-UR2-070-日程配置",
+              "period": {
+                "doneCount": 0,
+                "dueAtMs": "1798538400000",
+                "periodId": "upvcuisn2rovo6",
+                "startAtMs": "1796458520951",
+                "status": 1,
+                "totalCount": 1,
+                "users": [
+                  {
+                    "doneItemKeys": [],
+                    "lastUpdateAtMs": "0",
+                    "status": 1,
+                    "summary": [],
+                    "user": {
+                      "avatarUrl": "",
+                      "companyId": "orvglfbb9yi5to",
+                      "permissionLost": false,
+                      "tenantId": "T1120BFPA",
+                      "userId": "ouvux8ih7lwuyy",
+                      "userName": "anrou1"
+                    }
+                  }
+                ]
+              },
+              "reminderId": "urvcuisn27tekw",
+              "reminderStatus": 1,
+              "repeatMode": 4,
+              "source": 1,
+              "sourceText": "",
+              "targets": [
+                {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                }
+              ],
+              "taskId": "task_vcufifvwoylh",
+              "timezone": "Asia/Tokyo"
+            },
+            {
+              "canEdit": true,
+              "completeMode": 1,
+              "creator": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8ih7lwuyy",
+                "userName": "anrou1"
+              },
+              "firstDueAtMs": "1798624800000",
+              "intervalDays": 0,
+              "items": [
+                {
+                  "fieldType": 0,
+                  "key": "description",
+                  "name": "任务描述",
+                  "type": "system"
+                }
+              ],
+              "manualEdited": false,
+              "nextDueAtMs": "1798624800000",
+              "note": "UI-UR2-071-日程配置",
+              "period": {
+                "doneCount": 0,
+                "dueAtMs": "1798624800000",
+                "periodId": "upvcuiueqqauio",
+                "startAtMs": "1796458529742",
+                "status": 1,
+                "totalCount": 1,
+                "users": [
+                  {
+                    "doneItemKeys": [],
+                    "lastUpdateAtMs": "0",
+                    "status": 1,
+                    "summary": [],
+                    "user": {
+                      "avatarUrl": "",
+                      "companyId": "orvglfbb9yi5to",
+                      "permissionLost": false,
+                      "tenantId": "T1120BFPA",
+                      "userId": "ouvux8ih7lwuyy",
+                      "userName": "anrou1"
+                    }
+                  }
+                ]
+              },
+              "reminderId": "urvcuiueqfaacm",
+              "reminderStatus": 1,
+              "repeatMode": 4,
+              "source": 1,
+              "sourceText": "",
+              "targets": [
+                {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                }
+              ],
+              "taskId": "task_vcufifvwoylh",
+              "timezone": "Asia/Tokyo"
+            },
+            {
+              "canEdit": true,
+              "completeMode": 1,
+              "creator": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8ih7lwuyy",
+                "userName": "anrou1"
+              },
+              "firstDueAtMs": "1798711200000",
+              "intervalDays": 0,
+              "items": [
+                {
+                  "fieldType": 0,
+                  "key": "description",
+                  "name": "任务描述",
+                  "type": "system"
+                }
+              ],
+              "manualEdited": false,
+              "nextDueAtMs": "1798711200000",
+              "note": "UI-UR2-072-日程配置",
+              "period": {
+                "doneCount": 0,
+                "dueAtMs": "1798711200000",
+                "periodId": "upvcuiwqn1ybiy",
+                "startAtMs": "1796458538165",
+                "status": 1,
+                "totalCount": 1,
+                "users": [
+                  {
+                    "doneItemKeys": [],
+                    "lastUpdateAtMs": "0",
+                    "status": 1,
+                    "summary": [],
+                    "user": {
+                      "avatarUrl": "",
+                      "companyId": "orvglfbb9yi5to",
+                      "permissionLost": false,
+                      "tenantId": "T1120BFPA",
+                      "userId": "ouvux8ih7lwuyy",
+                      "userName": "anrou1"
+                    }
+                  }
+                ]
+              },
+              "reminderId": "urvcuiwqnx9asl",
+              "reminderStatus": 1,
+              "repeatMode": 4,
+              "source": 1,
+              "sourceText": "",
+              "targets": [
+                {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                }
+              ],
+              "taskId": "task_vcufifvwoylh",
+              "timezone": "Asia/Tokyo"
+            },
+            {
+              "canEdit": true,
+              "completeMode": 1,
+              "creator": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8ih7lwuyy",
+                "userName": "anrou1"
+              },
+              "firstDueAtMs": "1798797600000",
+              "intervalDays": 0,
+              "items": [
+                {
+                  "fieldType": 0,
+                  "key": "description",
+                  "name": "任务描述",
+                  "type": "system"
+                }
+              ],
+              "manualEdited": false,
+              "nextDueAtMs": "1798797600000",
+              "note": "UI-UR2-068-日程配置",
+              "period": {
+                "doneCount": 0,
+                "dueAtMs": "1798797600000",
+                "periodId": "upvcuincjzmdep",
+                "startAtMs": "1796458502670",
+                "status": 1,
+                "totalCount": 1,
+                "users": [
+                  {
+                    "doneItemKeys": [],
+                    "lastUpdateAtMs": "0",
+                    "status": 1,
+                    "summary": [],
+                    "user": {
+                      "avatarUrl": "",
+                      "companyId": "orvglfbb9yi5to",
+                      "permissionLost": false,
+                      "tenantId": "T1120BFPA",
+                      "userId": "ouvux8ih7lwuyy",
+                      "userName": "anrou1"
+                    }
+                  }
+                ]
+              },
+              "reminderId": "urvcuincj68bwu",
+              "reminderStatus": 1,
+              "repeatMode": 4,
+              "source": 1,
+              "sourceText": "",
+              "targets": [
+                {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                }
+              ],
+              "taskId": "task_vcufifvwoylh",
+              "timezone": "Asia/Tokyo"
+            }
+          ],
+          "task": {
+            "companyId": "orvglfbb9yi5to",
+            "priority": 0,
+            "projectId": "pro_223584751",
+            "status": 2,
+            "taskId": "task_vcufifvwoylh",
+            "tenantId": "T1120BFPA",
+            "title": "UR1205-边界-description",
+            "updatedAtMs": "1796463326000"
+          }
+        }
+      ],
+      "stats": {
+        "overdue": 0,
+        "partial": 0,
+        "pending": 5,
+        "updated": 0
+      },
+      "total": 1
+    },
+    "cleared_total": 58
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:01:42+09:00",
+  "executed_at": "2026-12-05T20:01:45+09:00",
+  "request_ids": [
+    "9cc548c9-b4ea-4c2b-bf22-6da873fb3af0",
+    "cc476f48-4f5d-4b22-ae6d-2b55ddf13b72",
+    "d52a7939-7616-42c5-8bea-c604007866b2"
+  ],
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "部门空间/普通群（按具体任务）",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "coverage_ui_cases": [
+    "UI-UR2-249"
+  ],
+  "code_branch_source": "updatereminder_query_logic.go",
+  "notes": "来源：PRD第22—28页、UI-UR2-249及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "source_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-249；代码分支：updatereminder_query_logic.go",
+  "verification_level": "http",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-249；代码分支：updatereminder_query_logic.go\n来源：PRD第22—28页、UI-UR2-249及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-历史筛选补充-project"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou1"
+  ],
+  "account_identity_evidence": [
+    {
+      "request_id": "9cc548c9-b4ea-4c2b-bf22-6da873fb3af0",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "cc476f48-4f5d-4b22-ae6d-2b55ddf13b72",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    },
+    {
+      "request_id": "d52a7939-7616-42c5-8bea-c604007866b2",
+      "username": "anrou1",
+      "role_alias": "creator",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "identity_source": "captured_user_id",
+      "source": "[本地证据]"
+    }
+  ],
+  "account_source": "按当次请求身份/原执行账号证据解析；角色代号不作为用户名",
+  "original_account_label": "anrou1（creator）",
+  "report_pending_platform": false
+}
