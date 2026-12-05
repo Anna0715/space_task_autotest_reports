@@ -1,0 +1,55 @@
+{
+  "id": "API-UR2-ROLE-002",
+  "type": "接口自动化",
+  "module": "角色候选精确范围",
+  "name": "纯项目管理角色候选-admin",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "admin",
+  "dataset_ids": [
+    "688590528",
+    "FIXSET-UR-UI-ROLES-1205",
+    "pro_461598502",
+    "task_vctnpqzgb2j2"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.纯项目管理角色候选-admin，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "按PRD项目创建人/管理员/执行人行，只返回项目创建人、管理员、执行人及当前任务创建人、执行人；不混入纯空间管理角色。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n问题标签：任务；分类依据：纯项目管理角色的候选列表扩入额外空间管理人员，属于任务权限与候选范围逻辑。 来源：用户2026-12-05要求执行结果按任务/AI分类；按原执行请求响应判断，本次未重跑。",
+  "source_section": "第2—4页",
+  "started_at": "2026-12-05T13:27:07+09:00",
+  "status": "失败",
+  "actual": {
+    "reason": "候选越过项目角色范围：extra=['ouvglfbcbndhqu', 'ouvglipwh5wpi9', 'ouvgllrjy9w5yw', 'ouvux8ih7lwuyy', 'ouvux8iurjdw2m'] missing=[]"
+  },
+  "executed_at": "2026-12-05T13:27:08+09:00",
+  "request_ids": [
+    "c16adafe-0be6-4bbd-930f-f5dc151e1786"
+  ],
+  "repro_focus_request_id": "c16adafe-0be6-4bbd-930f-f5dc151e1786",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n问题标签：任务；分类依据：纯项目管理角色的候选列表扩入额外空间管理人员，属于任务权限与候选范围逻辑。 来源：用户2026-12-05要求执行结果按任务/AI分类；按原执行请求响应判断，本次未重跑。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-UI纯项目创建人"
+  ],
+  "task_names": [
+    "UR1205-UI纯项目创建人任务"
+  ],
+  "reference_scope": "具体业务对象",
+  "issue_domain": "任务",
+  "issue_domain_reason": "纯项目管理角色的候选列表扩入额外空间管理人员，属于任务权限与候选范围逻辑。",
+  "issue_domain_source": "来源：用户2026-12-05要求执行结果按任务/AI分类；按原执行请求响应判断，本次未重跑。",
+  "report_pending_platform": false
+}
