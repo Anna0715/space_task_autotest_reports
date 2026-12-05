@@ -1,0 +1,37 @@
+{
+  "id": "cae9c934-c1f6-4236-95fd-83765cfa418c",
+  "at": "2026-12-05T15:24:29",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+  "request": {
+    "projectId": "pro_223584751",
+    "ownerUserIds": [
+      "ouvux80vw1hunq",
+      "ouvux964v5okfz"
+    ],
+    "scene": 2,
+    "text": "今天完成合同审核，明天继续完善任务说明。"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "no_intent",
+      "result": 3,
+      "timeAdjustments": [],
+      "titleCode": 3
+    },
+    "message": "success"
+  }
+}

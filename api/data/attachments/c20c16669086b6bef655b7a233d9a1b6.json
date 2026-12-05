@@ -1,0 +1,252 @@
+{
+  "case_id": "API-UR2-NLP-025",
+  "name": "不存在的日期不静默改期",
+  "executed_at": "2026-12-05T15:29:18+09:00",
+  "expected": "{\"invalid_time\": true}",
+  "actual": {
+    "input": "2027年2月30日18点提醒anrou16更新任务描述。",
+    "expected_semantics": {
+      "invalid_time": true
+    },
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "created": [],
+        "defaulted": [
+          {
+            "fields": [
+              "date"
+            ],
+            "index": 0,
+            "reminderId": ""
+          }
+        ],
+        "deletedReminderIds": [],
+        "detail": "",
+        "drafts": [
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796461200000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "description"
+              ],
+              "note": "",
+              "repeatMode": 3,
+              "source": 2,
+              "sourceText": "2027年2月30日18点提醒anrou16更新任务描述。",
+              "targetUserIds": [
+                "ouvux80vw1hunq"
+              ]
+            },
+            "missingFields": [],
+            "sourceText": "2027年2月30日18点提醒anrou16更新任务描述。",
+            "unmatchedNames": []
+          }
+        ],
+        "kept": [],
+        "noPermissionNames": [],
+        "reasonCode": "",
+        "result": 2,
+        "timeAdjustments": [],
+        "titleCode": 0
+      },
+      "message": "success"
+    },
+    "request_id": "742633bb-6348-4507-9efa-28258203237c",
+    "draft_only": true,
+    "reason": "不存在的日期被静默改成有效时间"
+  },
+  "precondition": "TEST；复用部门空间1214529508与项目pro_223584751；真实执行人名单anrou16/anrou21；原始候选及人员身份见本批回读。",
+  "actors": {
+    "creator": {
+      "user_name": "anrou1",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to"
+    }
+  },
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcufil5avcjm"
+  ],
+  "registry_objects": [
+    {
+      "id": "1214529508",
+      "type": "空间",
+      "name": "OBS1202-173738-权限空间",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "ouvglihnpuc2it",
+      "owner_name": "自动化一级部门",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [],
+      "verified_at": "2026-12-05T13:29:34+09:00",
+      "reuse": "真实部门空间；空间类型2与组织归属已回读。",
+      "source": "[本地证据]",
+      "notes": "原公司空间已于2026-12-02 21:07:56原位改为部门空间，ID未变",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "pro_223584751",
+      "type": "项目",
+      "name": "UR1205-任务更新提醒",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "ouvglihnpuc2it",
+      "owner_name": "自动化一级部门",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "223584751",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [
+        "ouvux8il9lkk69"
+      ],
+      "verified_at": "2026-12-05T13:29:34+09:00",
+      "source": "[本地证据]",
+      "reuse": "更新提醒独立项目；复用前核对本例目标角色和提醒配置。",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "task_vcufil5avcjm",
+      "name": "UR1205-边界-nlp",
+      "aliases": [
+        "nlp"
+      ],
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "project_id": "pro_223584751",
+      "parent_id": "",
+      "level": 1,
+      "creator": [
+        "ouvux8ih7lwuyy"
+      ],
+      "owners": [
+        "ouvux80vw1hunq",
+        "ouvux964v5okfz"
+      ],
+      "cc": [
+        "ouvux8iur1hlz2"
+      ],
+      "status": 2,
+      "priority": 0,
+      "source_chat_id": "",
+      "verified_at": "2026-12-05T15:42:54+09:00",
+      "source": "[本地证据]",
+      "reuse": "本轮语义、去重及普通群隔离任务；复用前核验现有提醒及当前角色。",
+      "registry_snapshot_only": true
+    }
+  ],
+  "snapshot_note": "对象名称和最后核验状态来自当前共享数据集，仅供定位；断言时状态以本文件原始请求/响应和actual为准。",
+  "authentication_evidence": "curl使用当次捕获的真实请求头和token。",
+  "requests": [
+    {
+      "id": "742633bb-6348-4507-9efa-28258203237c",
+      "at": "2026-12-05T15:29:18",
+      "role": "creator",
+      "method": "POST",
+      "host": "saas",
+      "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+      "request": {
+        "projectId": "pro_223584751",
+        "ownerUserIds": [
+          "ouvux80vw1hunq",
+          "ouvux964v5okfz"
+        ],
+        "scene": 1,
+        "text": "2027年2月30日18点提醒anrou16更新任务描述。"
+      },
+      "http": 200,
+      "ms": 4550,
+      "response": {
+        "businessCode": 0,
+        "businessMsg": "success",
+        "code": 0,
+        "data": {
+          "created": [],
+          "defaulted": [
+            {
+              "fields": [
+                "date"
+              ],
+              "index": 0,
+              "reminderId": ""
+            }
+          ],
+          "deletedReminderIds": [],
+          "detail": "",
+          "drafts": [
+            {
+              "ambiguousNames": [],
+              "config": {
+                "completeMode": 2,
+                "firstDueAtMs": "1796461200000",
+                "intervalDays": 0,
+                "itemKeys": [
+                  "description"
+                ],
+                "note": "",
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "2027年2月30日18点提醒anrou16更新任务描述。",
+                "targetUserIds": [
+                  "ouvux80vw1hunq"
+                ]
+              },
+              "missingFields": [],
+              "sourceText": "2027年2月30日18点提醒anrou16更新任务描述。",
+              "unmatchedNames": []
+            }
+          ],
+          "kept": [],
+          "noPermissionNames": [],
+          "reasonCode": "",
+          "result": 2,
+          "timeAdjustments": [],
+          "titleCode": 0
+        },
+        "message": "success"
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "742633bb-6348-4507-9efa-28258203237c",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "742633bb-6348-4507-9efa-28258203237c",
+        "x-timezone": "9"
+      }
+    }
+  ]
+}

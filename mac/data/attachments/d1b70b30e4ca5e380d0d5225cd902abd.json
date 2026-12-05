@@ -1,0 +1,82 @@
+[
+  {
+    "id": "5fb24a96-a090-423f-af73-597e7f9a643a",
+    "at": "2026-12-05T15:24:49",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+    "request": {
+      "projectId": "pro_223584751",
+      "ownerUserIds": [
+        "ouvux80vw1hunq",
+        "ouvux964v5okfz"
+      ],
+      "scene": 1,
+      "text": "明天09点提醒anrou16更新任务描述，明天18点再提醒anrou16新增评论。"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "created": [],
+        "defaulted": [],
+        "deletedReminderIds": [],
+        "detail": "",
+        "drafts": [
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796515200000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "description"
+              ],
+              "note": "",
+              "repeatMode": 3,
+              "source": 2,
+              "sourceText": "明天09点提醒anrou16更新任务描述",
+              "targetUserIds": [
+                "ouvux80vw1hunq"
+              ]
+            },
+            "missingFields": [],
+            "sourceText": "明天09点提醒anrou16更新任务描述",
+            "unmatchedNames": []
+          },
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796547600000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "comment"
+              ],
+              "note": "",
+              "repeatMode": 3,
+              "source": 2,
+              "sourceText": "明天18点再提醒anrou16新增评论。",
+              "targetUserIds": [
+                "ouvux80vw1hunq"
+              ]
+            },
+            "missingFields": [],
+            "sourceText": "明天18点再提醒anrou16新增评论。",
+            "unmatchedNames": []
+          }
+        ],
+        "kept": [],
+        "noPermissionNames": [],
+        "reasonCode": "",
+        "result": 2,
+        "timeAdjustments": [],
+        "titleCode": 0
+      },
+      "message": "success"
+    }
+  }
+]

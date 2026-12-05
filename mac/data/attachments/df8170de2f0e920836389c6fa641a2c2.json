@@ -1,0 +1,20 @@
+{
+  "id": "0e89e3b4-4326-4d5b-817e-865aeeacf8f4",
+  "at": "2026-12-05T15:29:50",
+  "role": "observer",
+  "method": "PATCH",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vcufio8pt0wi",
+  "request": {
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to",
+    "description": "普通群权限-observer-2026-12-05T15:29:49.817981+09:00"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "code: 2001022, message: 无更新任务权限",
+    "code": 2,
+    "message": "code: 2001022, message: 无更新任务权限"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "6e2d03f1-8371-4d0c-bc31-efb232d4b83e",
+  "at": "2026-12-05T15:30:15",
+  "role": "admin",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vcufio8pt0wi/update-reminders/ai",
+  "request": {
+    "scene": 1,
+    "text": "明天19点05分提醒我更新任务描述。"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [
+        {
+          "ambiguousNames": [],
+          "config": {
+            "completeMode": 2,
+            "firstDueAtMs": "1796551500000",
+            "intervalDays": 0,
+            "itemKeys": [
+              "description"
+            ],
+            "note": "",
+            "repeatMode": 3,
+            "source": 0,
+            "sourceText": "明天19点05分提醒我更新任务描述。",
+            "targetUserIds": []
+          },
+          "missingFields": [
+            "target"
+          ],
+          "sourceText": "明天19点05分提醒我更新任务描述。",
+          "unmatchedNames": []
+        }
+      ],
+      "kept": [],
+      "noPermissionNames": [
+        "anrou6"
+      ],
+      "reasonCode": "",
+      "result": 2,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR2-NLP-025 不存在的日期不静默改期
+# curl使用当次捕获的真实请求头和token。
+
+# 时间：2026-12-05T15:29:18；角色：creator；原请求ID：742633bb-6348-4507-9efa-28258203237c
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/ai/parse \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGloeGQwY3o2IiwidXNlcl9pZCI6Im91dnV4OGloN2x3dXl5IiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhpaHhkMGN6NiIsImV4cCI6MTc5NjQ1ODY0NiwibmJmIjoxNzk2NDUxNDQ2LCJpYXQiOjE3OTY0NTE0NDZ9.Yvdn2XRIYi1c4b5yQXjoQS_IbplH9IjysECaGS-zmgE' \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.0.434' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 742633bb-6348-4507-9efa-28258203237c' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGloeGQwY3o2IiwidXNlcl9pZCI6Im91dnV4OGloN2x3dXl5IiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhpaHhkMGN6NiIsImV4cCI6MTc5NjQ1ODY0NiwibmJmIjoxNzk2NDUxNDQ2LCJpYXQiOjE3OTY0NTE0NDZ9.Yvdn2XRIYi1c4b5yQXjoQS_IbplH9IjysECaGS-zmgE' \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 742633bb-6348-4507-9efa-28258203237c' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"projectId":"pro_223584751","ownerUserIds":["ouvux80vw1hunq","ouvux964v5okfz"],"scene":1,"text":"2027年2月30日18点提醒anrou16更新任务描述。"}'

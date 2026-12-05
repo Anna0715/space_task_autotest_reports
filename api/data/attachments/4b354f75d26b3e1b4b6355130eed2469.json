@@ -1,0 +1,76 @@
+{
+  "id": "edabb273-967d-452b-931b-7f634153d829",
+  "at": "2026-12-05T15:29:43",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vcufifvwoylh/update-reminders/ai",
+  "request": {
+    "scene": 2,
+    "text": ""
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796547600000",
+          "note": "",
+          "period": null,
+          "reminderId": "urvcuigvtsyoh2",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 3,
+          "sourceText": "请明天18点提醒anrou16更新任务描述。",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcufifvwoylh",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 1
+    },
+    "message": "success"
+  }
+}

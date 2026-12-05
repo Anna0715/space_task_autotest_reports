@@ -1,0 +1,26 @@
+[
+  {
+    "id": "887e48a3-8017-4b81-8095-79dde7e21a13",
+    "at": "2026-12-05T15:24:57",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+    "request": {
+      "projectId": "pro_223584751",
+      "ownerUserIds": [
+        "ouvux80vw1hunq",
+        "ouvux964v5okfz"
+      ],
+      "scene": 1,
+      "text": " \n\t "
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 2001023,
+      "businessMsg": "请输入提醒内容",
+      "code": 3,
+      "message": "[2001023] 请输入提醒内容"
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "524582cc-1ef8-4521-a5e3-42adc7a7bf3e",
+  "at": "2026-12-05T15:33:33",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/group/get_group_members_info",
+  "request": {
+    "groupID": "1844828049",
+    "userIDs": [
+      "ouvux8ilajc38a"
+    ]
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "members": [
+        {
+          "groupID": "1844828049",
+          "userID": "ouvux8ilajc38a",
+          "roleLevel": 60,
+          "joinTime": 1796451570068,
+          "nickname": "anrou6",
+          "faceURL": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VUX8Inzmppfm",
+          "joinSource": 2,
+          "operatorUserID": "ouvux8ih7lwuyy",
+          "inviterUserID": "ouvux8ih7lwuyy",
+          "userTenantID": "T1120BFPA",
+          "userCompanyID": "orvglfbb9yi5to",
+          "updateV": 1796451449431
+        }
+      ]
+    }
+  }
+}

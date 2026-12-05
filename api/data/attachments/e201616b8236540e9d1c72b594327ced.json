@@ -1,0 +1,137 @@
+{
+  "id": "API-UR2-CODE-003",
+  "name": "通知发送失败后的发送状态与去重",
+  "precondition": "本地隔离源码saas-task@e0931305ebddbc64d3160dfcf204259409cf11a8；SQLite、Miniredis与依赖注入，不连接TEST业务库。AI后处理使用backend@91b8d1865逐字源文件及独立依赖。",
+  "expected": "发送成功后才记录成功状态/时间；失败后不能被成功标记阻止恢复，同时保持幂等键。",
+  "actual": {
+    "summary": "重投递的clientMsgID相同；实际发送失败1次后，done_notified_at仍已写入，当前发送函数只记日志，不自动重试。",
+    "verification_level": "代码层",
+    "failed_tests": [
+      "TestCodexFailedNotificationMustNotBeMarkedSent"
+    ],
+    "go_test_cases": [
+      "TestCodexNotificationFailureAndStableDedupeKey",
+      "TestCodexFailedNotificationMustNotBeMarkedSent"
+    ],
+    "assertion_records": [
+      {
+        "Time": "2026-12-05T15:34:44.287545+09:00",
+        "Action": "run",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexNotificationFailureAndStableDedupeKey"
+      },
+      {
+        "Time": "2026-12-05T15:34:44.287548+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexNotificationFailureAndStableDedupeKey",
+        "Output": "=== RUN   TestCodexNotificationFailureAndStableDedupeKey\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:44.922232+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexNotificationFailureAndStableDedupeKey",
+        "Output": "--- PASS: TestCodexNotificationFailureAndStableDedupeKey (0.63s)\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:44.922297+09:00",
+        "Action": "pass",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexNotificationFailureAndStableDedupeKey",
+        "Elapsed": 0.63
+      },
+      {
+        "Time": "2026-12-05T15:34:45.584406+09:00",
+        "Action": "run",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent"
+      },
+      {
+        "Time": "2026-12-05T15:34:45.584416+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "=== RUN   TestCodexFailedNotificationMustNotBeMarkedSent\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.228299+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "    codex_update_reminder_boundaries_test.go:169: failed_send_attempts=1 done_notification_mark_present=true\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.228371+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "    codex_update_reminder_boundaries_test.go:170: \n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.228393+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "        \tError Trace:\t[本地证据]\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.228412+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "        \tError:      \tExpected nil, but got: (*int64)(0x43858360b138)\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.228427+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "        \tTest:       \tTestCodexFailedNotificationMustNotBeMarkedSent\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.228442+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "        \tMessages:   \tnotification delivery failed but completion notification remains marked as sent\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.229102+09:00",
+        "Action": "output",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Output": "--- FAIL: TestCodexFailedNotificationMustNotBeMarkedSent (0.64s)\n"
+      },
+      {
+        "Time": "2026-12-05T15:34:46.22911+09:00",
+        "Action": "fail",
+        "Package": "github.com/zelto-jp/saas-task/cmd/internal/logic",
+        "Test": "TestCodexFailedNotificationMustNotBeMarkedSent",
+        "Elapsed": 0.64
+      }
+    ]
+  },
+  "executed_at": "2026-12-05T15:34:46.22911+09:00",
+  "verification_level": "code",
+  "code_source_sha": "e0931305ebddbc64d3160dfcf204259409cf11a8",
+  "code_test_names": [
+    "TestCodexNotificationFailureAndStableDedupeKey",
+    "TestCodexFailedNotificationMustNotBeMarkedSent"
+  ],
+  "code_test_source_sha256": "6f781b2085dbd0f237b77928436218082c3ea582759898e5f974c4d49abdf577",
+  "code_test_private_url": "https://github.com/Anna0715/space_task_autotest/blob/main/automation/update_reminder/code_boundaries_test.go",
+  "note": "本条实际执行为本地SQLite/依赖注入Go测试，没有HTTP请求或token；未生成虚构curl，亦不代表TEST环境部署行为。",
+  "fixtures": [
+    {
+      "id": "FIXSET-UR-CODE-1205",
+      "kind": "代码测试夹具",
+      "at": "2026-12-05T15:42:54+09:00",
+      "state": "本地SQLite/Miniredis与依赖注入；不作为TEST真实人员/业务数据复用",
+      "related": "",
+      "notes": "合成u_op/u_a/u_b及同名、前缀名单，仅用于源码函数测试；源码与测试执行记录分开保留。",
+      "source": "[本地证据]",
+      "registry_snapshot_only": true
+    }
+  ]
+}

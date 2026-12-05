@@ -1,0 +1,35 @@
+{
+  "id": "dd68a6a6-7a4c-47ff-925b-4a802cbeb026",
+  "at": "2026-12-05T15:29:21",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders",
+  "request": {
+    "taskId": "task_vcufiwwh4krf",
+    "source": 1,
+    "reminders": [
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq",
+          "ouvux8ih7lwuyy"
+        ],
+        "itemKeys": [
+          "comment",
+          "description"
+        ],
+        "completeMode": 2,
+        "repeatMode": 3,
+        "firstDueAtMs": 1796551200000,
+        "note": "边界配置"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "已存在相同的提醒",
+    "code": 2001001,
+    "message": "已存在相同的提醒"
+  }
+}

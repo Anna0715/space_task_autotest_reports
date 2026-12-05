@@ -1,0 +1,37 @@
+{
+  "id": "97ef835e-a842-4e32-91da-3730cbd3ef22",
+  "at": "2026-12-05T15:24:58",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+  "request": {
+    "projectId": "pro_223584751",
+    "ownerUserIds": [
+      "ouvux80vw1hunq",
+      "ouvux964v5okfz"
+    ],
+    "scene": 1,
+    "text": "提醒我一下，创建一个提醒，再提醒我一下。"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "missing_info",
+      "result": 3,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

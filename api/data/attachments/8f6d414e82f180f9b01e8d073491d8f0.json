@@ -1,0 +1,70 @@
+[
+  {
+    "id": "b51152ef-e006-4576-a940-bbeab1a29033",
+    "at": "2026-12-05T15:29:23",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+    "request": {
+      "projectId": "pro_223584751",
+      "ownerUserIds": [
+        "ouvux80vw1hunq",
+        "ouvux964v5okfz"
+      ],
+      "scene": 1,
+      "text": "从明天开始每0天18点提醒anrou16更新任务描述。"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "created": [],
+        "defaulted": [
+          {
+            "fields": [
+              "repeat",
+              "date"
+            ],
+            "index": 0,
+            "reminderId": ""
+          }
+        ],
+        "deletedReminderIds": [],
+        "detail": "",
+        "drafts": [
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796461200000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "description"
+              ],
+              "note": "从明天开始每0天",
+              "repeatMode": 3,
+              "source": 2,
+              "sourceText": "从明天开始每0天18点提醒anrou16更新任务描述。",
+              "targetUserIds": [
+                "ouvux80vw1hunq"
+              ]
+            },
+            "missingFields": [],
+            "sourceText": "从明天开始每0天18点提醒anrou16更新任务描述。",
+            "unmatchedNames": []
+          }
+        ],
+        "kept": [],
+        "noPermissionNames": [],
+        "reasonCode": "",
+        "result": 2,
+        "timeAdjustments": [],
+        "titleCode": 0
+      },
+      "message": "success"
+    }
+  }
+]

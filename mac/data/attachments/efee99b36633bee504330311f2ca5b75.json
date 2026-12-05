@@ -1,0 +1,230 @@
+[
+  {
+    "id": "b0b3f131-9feb-4a8e-99b8-859bf1c630d8",
+    "at": "2026-12-05T15:30:06",
+    "role": "taskcreator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcufio8pt0wi/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": false,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            },
+            "firstDueAtMs": "1796544300000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796544300000",
+            "note": "边界配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796544300000",
+              "periodId": "upvcuikppl6j4c",
+              "startAtMs": "1796452193896",
+              "status": 1,
+              "totalCount": 0,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8j5rzezjd",
+                    "userName": "anrou14"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcuikppjdvon",
+            "reminderStatus": 1,
+            "repeatMode": 3,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8j5rzezjd",
+                "userName": "anrou14"
+              }
+            ],
+            "taskId": "task_vcufio8pt0wi",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "f6ba40a8-c854-4571-b33d-c2618d9d19e1",
+    "at": "2026-12-05T15:30:10",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcufio8pt0wi/update-reminders/ai",
+    "request": {
+      "scene": 1,
+      "text": "明天19点提醒我更新任务描述。"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "created": [],
+        "defaulted": [],
+        "deletedReminderIds": [],
+        "detail": "",
+        "drafts": [
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796551200000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "description"
+              ],
+              "note": "",
+              "repeatMode": 3,
+              "source": 0,
+              "sourceText": "明天19点提醒我更新任务描述。",
+              "targetUserIds": []
+            },
+            "missingFields": [
+              "target"
+            ],
+            "sourceText": "明天19点提醒我更新任务描述。",
+            "unmatchedNames": []
+          }
+        ],
+        "kept": [],
+        "noPermissionNames": [
+          "anrou1"
+        ],
+        "reasonCode": "",
+        "result": 2,
+        "timeAdjustments": [],
+        "titleCode": 0
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "33043db5-9a8d-434e-b6e7-de5a0b00b943",
+    "at": "2026-12-05T15:30:10",
+    "role": "taskcreator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcufio8pt0wi/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": false,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            },
+            "firstDueAtMs": "1796544300000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796544300000",
+            "note": "边界配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796544300000",
+              "periodId": "upvcuikppl6j4c",
+              "startAtMs": "1796452193896",
+              "status": 1,
+              "totalCount": 0,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8j5rzezjd",
+                    "userName": "anrou14"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcuikppjdvon",
+            "reminderStatus": 1,
+            "repeatMode": 3,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8j5rzezjd",
+                "userName": "anrou14"
+              }
+            ],
+            "taskId": "task_vcufio8pt0wi",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  }
+]

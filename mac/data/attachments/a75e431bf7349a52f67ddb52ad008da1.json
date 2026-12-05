@@ -1,0 +1,127 @@
+{
+  "id": "API-UR2-NLP-020",
+  "type": "接口自动化",
+  "module": "AI自然语言与人员边界",
+  "name": "零点下取整",
+  "priority": "P1",
+  "account": "anrou1（creator）",
+  "precondition": "TEST；复用部门空间1214529508与项目pro_223584751；真实执行人名单anrou16/anrou21；原始候选及人员身份见本批回读。",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcufil5avcjm"
+  ],
+  "steps": "1.核对真实账号、项目及草稿执行人名单。\n2.调用AI草稿解析接口，输入：明天00点02分提醒anrou16更新任务描述。\n3.逐项核对：{\"targets\": [\"target\"], \"items\": [\"description\"], \"day\": 1, \"clock\": \"00:00\", \"adjust\": true}。\n4.验证仅返回草稿/错误，没有正式提醒或任务成员写入。",
+  "expected": "{\"targets\": [\"target\"], \"items\": [\"description\"], \"day\": 1, \"clock\": \"00:00\", \"adjust\": true}",
+  "nl_inputs": [
+    {
+      "stage": "parse",
+      "text": "明天00点02分提醒anrou16更新任务描述。"
+    }
+  ],
+  "expected_semantics": {
+    "targets": [
+      "target"
+    ],
+    "items": [
+      "description"
+    ],
+    "day": 1,
+    "clock": "00:00",
+    "adjust": true
+  },
+  "status": "通过",
+  "actual": {
+    "input": "明天00点02分提醒anrou16更新任务描述。",
+    "expected_semantics": {
+      "targets": [
+        "target"
+      ],
+      "items": [
+        "description"
+      ],
+      "day": 1,
+      "clock": "00:00",
+      "adjust": true
+    },
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "created": [],
+        "defaulted": [],
+        "deletedReminderIds": [],
+        "detail": "",
+        "drafts": [
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796482800000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "description"
+              ],
+              "note": "",
+              "repeatMode": 3,
+              "source": 2,
+              "sourceText": "明天00点02分提醒anrou16更新任务描述。",
+              "targetUserIds": [
+                "ouvux80vw1hunq"
+              ]
+            },
+            "missingFields": [],
+            "sourceText": "明天00点02分提醒anrou16更新任务描述。",
+            "unmatchedNames": []
+          }
+        ],
+        "kept": [],
+        "noPermissionNames": [],
+        "reasonCode": "",
+        "result": 2,
+        "timeAdjustments": [
+          {
+            "adjustedMs": "1796482800000",
+            "index": 0,
+            "originalMs": "1796482920000",
+            "reminderId": ""
+          }
+        ],
+        "titleCode": 0
+      },
+      "message": "success"
+    },
+    "request_id": "ffc6a341-e6ad-487b-be29-3e0255aa3463",
+    "draft_only": true
+  },
+  "started_at": "2026-12-05T15:24:29+09:00",
+  "executed_at": "2026-12-05T15:24:33+09:00",
+  "request_ids": [
+    "ffc6a341-e6ad-487b-be29-3e0255aa3463"
+  ],
+  "entry": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "部门空间（新任务草稿解析）",
+  "notes": "来源：PRD第10—16页；用户2026-12-05追加充分的自然语言、语义、人名模糊匹配及边界覆盖。草稿解析与正式创建分别验证，本例未将草稿当作创建成功。",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—16、26页；用户2026-12-05追加语义、重复创建、人名边界及普通群权限澄清。",
+  "verification_level": "http",
+  "evaluation_method": "TEST真实HTTP接口；解析接口、正式创建和UI执行分别记录。",
+  "platform_origin": "explicit",
+  "platform_source": "用户2026-12-03最新口径",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—16、26页；用户2026-12-05追加语义、重复创建、人名边界及普通群权限澄清。\n来源：PRD第10—16页；用户2026-12-05追加充分的自然语言、语义、人名模糊匹配及边界覆盖。草稿解析与正式创建分别验证，本例未将草稿当作创建成功。\n适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-边界-nlp"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

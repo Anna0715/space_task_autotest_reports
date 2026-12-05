@@ -1,0 +1,211 @@
+[
+  {
+    "id": "b1fa49a5-910a-453e-81e6-e0f2d2f7ec02",
+    "at": "2026-12-05T15:29:53",
+    "role": "taskcreator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcufio8pt0wi/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": []
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "cf345189-0764-45b1-adb4-caa681c28c98",
+    "at": "2026-12-05T15:29:53",
+    "role": "admin",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders",
+    "request": {
+      "taskId": "task_vcufio8pt0wi",
+      "source": 1,
+      "reminders": [
+        {
+          "targetUserIds": [
+            "ouvux8j5rzezjd"
+          ],
+          "itemKeys": [
+            "description"
+          ],
+          "completeMode": 2,
+          "repeatMode": 3,
+          "firstDueAtMs": 1796544300000,
+          "note": "边界配置"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "addedAssignees": [],
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            },
+            "firstDueAtMs": "1796544300000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796544300000",
+            "note": "边界配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796544300000",
+              "periodId": "upvcuikppl6j4c",
+              "startAtMs": "1796452193896",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8j5rzezjd",
+                    "userName": "anrou14"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcuikppjdvon",
+            "reminderStatus": 1,
+            "repeatMode": 3,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8j5rzezjd",
+                "userName": "anrou14"
+              }
+            ],
+            "taskId": "task_vcufio8pt0wi",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "851da312-345f-4b1a-b3e7-7394a81560f2",
+    "at": "2026-12-05T15:29:54",
+    "role": "taskcreator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcufio8pt0wi/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": false,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            },
+            "firstDueAtMs": "1796544300000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796544300000",
+            "note": "边界配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796544300000",
+              "periodId": "upvcuikppl6j4c",
+              "startAtMs": "1796452193896",
+              "status": 1,
+              "totalCount": 0,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8j5rzezjd",
+                    "userName": "anrou14"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcuikppjdvon",
+            "reminderStatus": 1,
+            "repeatMode": 3,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8j5rzezjd",
+                "userName": "anrou14"
+              }
+            ],
+            "taskId": "task_vcufio8pt0wi",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  }
+]
