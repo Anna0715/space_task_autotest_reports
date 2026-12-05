@@ -1,0 +1,134 @@
+{
+  "id": "20dce682-0546-428c-acfb-467c0d6690fd",
+  "at": "2026-12-05T20:01:47",
+  "role": "creator",
+  "method": "PUT",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvcvow76syr4z",
+  "request": {
+    "config": {
+      "targetUserIds": [
+        "ouvux80vw1hunq",
+        "ouvux8j5rzezjd"
+      ],
+      "itemKeys": [
+        "description"
+      ],
+      "repeatMode": 1,
+      "completeMode": 2,
+      "intervalDays": 0,
+      "firstDueAtMs": 1796547600000,
+      "note": "合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合"
+    }
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "addedAssignees": [],
+      "newDueAtMs": "1796547600000",
+      "oldDueAtMs": "1796547600000",
+      "reminder": {
+        "canEdit": true,
+        "completeMode": 1,
+        "creator": {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": false,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8ih7lwuyy",
+          "userName": "anrou1"
+        },
+        "firstDueAtMs": "1796547600000",
+        "intervalDays": 0,
+        "items": [
+          {
+            "fieldType": 0,
+            "key": "description",
+            "name": "任务描述",
+            "type": "system"
+          }
+        ],
+        "manualEdited": true,
+        "nextDueAtMs": "1796547600000",
+        "note": "合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合合",
+        "period": {
+          "doneCount": 1,
+          "dueAtMs": "1796547600000",
+          "periodId": "upvcvow76azj5g",
+          "startAtMs": "1796468445156",
+          "status": 2,
+          "totalCount": 2,
+          "users": [
+            {
+              "doneItemKeys": [
+                "description"
+              ],
+              "lastUpdateAtMs": "1796468480409",
+              "status": 2,
+              "summary": [
+                {
+                  "action": "add",
+                  "changedAtMs": "1796468480409",
+                  "key": "description",
+                  "name": "任务描述",
+                  "text": "历史覆盖：合同条款已核对 2026-12-05T20:01:19+09:00"
+                }
+              ],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            },
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8j5rzezjd",
+                "userName": "anrou14"
+              }
+            }
+          ]
+        },
+        "reminderId": "urvcvow76syr4z",
+        "reminderStatus": 1,
+        "repeatMode": 1,
+        "source": 1,
+        "sourceText": "",
+        "targets": [
+          {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          },
+          {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          }
+        ],
+        "taskId": "task_vcvovtzt4e3q",
+        "timezone": "Asia/Tokyo"
+      }
+    },
+    "message": "success"
+  }
+}

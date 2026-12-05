@@ -1,0 +1,86 @@
+{
+  "id": "efcf0192-9eac-43b0-8d94-5abe30c53aaa",
+  "at": "2026-12-05T20:44:46",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vcvzzbrrsv1u/update-reminders",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796547600000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796547600000",
+            "periodId": "upvcvzb6wb4i87",
+            "startAtMs": "1796471085962",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcvzb6wxd1wb",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 3,
+          "sourceText": "明天18点提醒anrou16更新任务描述；",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcvzzbrrsv1u",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

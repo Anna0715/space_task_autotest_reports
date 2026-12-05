@@ -1,0 +1,421 @@
+{
+  "id": "8ee97b4c-3bd5-40f8-90da-a0a171f39154",
+  "at": "2026-12-05T20:12:07",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders",
+  "request": {
+    "taskId": "task_vcvove7lgkdx",
+    "source": 1,
+    "reminders": [
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "repeatMode": 1,
+        "completeMode": 2,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796554800000,
+        "note": "历史与筛选覆盖"
+      },
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "repeatMode": 1,
+        "completeMode": 2,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796555100000,
+        "note": "历史与筛选覆盖"
+      },
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "repeatMode": 1,
+        "completeMode": 2,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796555400000,
+        "note": "历史与筛选覆盖"
+      },
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "repeatMode": 1,
+        "completeMode": 2,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796555700000,
+        "note": "历史与筛选覆盖"
+      },
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "repeatMode": 1,
+        "completeMode": 2,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796556000000,
+        "note": "历史与筛选覆盖"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "addedAssignees": [],
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796554800000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796554800000",
+          "note": "历史与筛选覆盖",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796554800000",
+            "periodId": "upvcvrnatxwrop",
+            "startAtMs": "1796469127401",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcvrnatyyhnw",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcvove7lgkdx",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796555100000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796555100000",
+          "note": "历史与筛选覆盖",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796555100000",
+            "periodId": "upvcvrnat4sz1g",
+            "startAtMs": "1796469127401",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcvrnateqhr4",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcvove7lgkdx",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796555400000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796555400000",
+          "note": "历史与筛选覆盖",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796555400000",
+            "periodId": "upvcvrnatxeku6",
+            "startAtMs": "1796469127401",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcvrnatkywfw",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcvove7lgkdx",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796555700000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796555700000",
+          "note": "历史与筛选覆盖",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796555700000",
+            "periodId": "upvcvrnatv53jl",
+            "startAtMs": "1796469127401",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcvrnateaedj",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcvove7lgkdx",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796556000000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796556000000",
+          "note": "历史与筛选覆盖",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796556000000",
+            "periodId": "upvcvrnatfq2rx",
+            "startAtMs": "1796469127401",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcvrnatmf8ex",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcvove7lgkdx",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

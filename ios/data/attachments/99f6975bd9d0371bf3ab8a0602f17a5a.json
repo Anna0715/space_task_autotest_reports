@@ -1,0 +1,56 @@
+{
+  "id": "8e01e8e0-c80b-48fe-bab2-ae4b18d4e359",
+  "at": "2026-12-05T20:12:15",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvcvrppfbjoes/periods",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "nextCursor": "",
+      "periods": [
+        {
+          "doneCount": 1,
+          "dueAtMs": "1796559300000",
+          "periodId": "upvcvrppfoo5sh",
+          "startAtMs": "1796469134365",
+          "status": 3,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [
+                "cf:cfvctcucutgr5x"
+              ],
+              "lastUpdateAtMs": "1796469134838",
+              "status": 2,
+              "summary": [
+                {
+                  "action": "add",
+                  "changedAtMs": "1796469134838",
+                  "key": "cf:cfvctcucutgr5x",
+                  "name": "更新提醒-改名后的字段",
+                  "text": "合同审批意见已同步"
+                }
+              ],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "message": "success"
+  }
+}

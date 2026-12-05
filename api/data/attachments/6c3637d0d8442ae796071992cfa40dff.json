@@ -1,0 +1,28 @@
+{
+  "id": "1eed88c8-1756-4eec-a2ee-f8d6bf89e468",
+  "at": "2026-12-05T20:27:05",
+  "role": "admin",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/task/edit/check",
+  "request": {
+    "task_id": "task_vcvv8u3rh8u4",
+    "tenant_id": "T1120BFPA",
+    "user_ids": [
+      "ouvux8ilajc38a"
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "can_delete": true,
+      "can_edit": true,
+      "can_remind": false,
+      "transfer_owner": true
+    },
+    "message": "success"
+  }
+}

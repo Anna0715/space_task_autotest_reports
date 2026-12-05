@@ -1,0 +1,142 @@
+{
+  "id": "API-UR2-SUM-004",
+  "type": "接口自动化",
+  "module": "更新摘要与历史一致性",
+  "name": "项目百分比字段摘要保留百分号",
+  "priority": "P1",
+  "precondition": "TEST；复用已核验部门空间1214529508、项目pro_223584751及普通群；使用本批专属任务。提醒安排人/对象按fixtures和preflight回读。",
+  "account": "anrou1（creator）；anrou16（target）",
+  "dataset_ids": [
+    "FIXSET-UR-COVERAGE-1205",
+    "pro_223584751",
+    "task_vcvovtzt4e3q"
+  ],
+  "steps": "1.回读本例任务、真实提醒ID与安排人/对象身份。\n2.项目百分比字段摘要保留百分号，调用公开HTTP接口。\n3.逐项校验：项目百分比字段写25，历史摘要为25%，不显示原始JSON或裸25。\n4.涉及变更时回读配置、历史及任务执行人；不使用数据库造周期、mock或全局时钟。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou1 POST /api/oa/v1/collabbff/update-reminders\n2. anrou16 POST /api/oa/v1/collabbff/tasks/custom-field/values/set\n3. anrou1 GET /api/oa/v1/collabbff/tasks/task_vcvovtzt4e3q/update-reminders\n4. anrou1 GET /api/oa/v1/collabbff/update-reminders/urvcvroy4awwsx/periods",
+  "expected": "项目百分比字段写25，历史摘要为25%，不显示原始JSON或裸25。",
+  "actual": {
+    "summary": [
+      {
+        "action": "add",
+        "changedAtMs": "1796469131554",
+        "key": "cf:cfvctijxwtgjx4",
+        "name": "更新提醒-project_percent",
+        "text": "25%"
+      }
+    ],
+    "period": {
+      "doneCount": 1,
+      "dueAtMs": "1796558700000",
+      "periodId": "upvcvroy48wolk",
+      "startAtMs": "1796469131068",
+      "status": 3,
+      "totalCount": 1,
+      "users": [
+        {
+          "doneItemKeys": [
+            "cf:cfvctijxwtgjx4"
+          ],
+          "lastUpdateAtMs": "1796469131554",
+          "status": 2,
+          "summary": [
+            {
+              "action": "add",
+              "changedAtMs": "1796469131554",
+              "key": "cf:cfvctijxwtgjx4",
+              "name": "更新提醒-project_percent",
+              "text": "25%"
+            }
+          ],
+          "user": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          }
+        }
+      ]
+    },
+    "history": {
+      "nextCursor": "",
+      "periods": [
+        {
+          "doneCount": 1,
+          "dueAtMs": "1796558700000",
+          "periodId": "upvcvroy48wolk",
+          "startAtMs": "1796469131068",
+          "status": 3,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [
+                "cf:cfvctijxwtgjx4"
+              ],
+              "lastUpdateAtMs": "1796469131554",
+              "status": 2,
+              "summary": [
+                {
+                  "action": "add",
+                  "changedAtMs": "1796469131554",
+                  "key": "cf:cfvctijxwtgjx4",
+                  "name": "更新提醒-project_percent",
+                  "text": "25%"
+                }
+              ],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    }
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:12:10+09:00",
+  "executed_at": "2026-12-05T20:12:12+09:00",
+  "request_ids": [
+    "a33c9943-4dc7-4d0c-ba9f-ab12d3076a25",
+    "5eab5754-cae1-40bf-ae8c-7bd5fa92de31",
+    "0becaab5-a659-47be-95a8-a11b691e2463",
+    "5346f599-9a1f-44d9-a1d8-9ac01c89dbc2"
+  ],
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "部门空间/普通群（按具体任务）",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "coverage_ui_cases": [
+    "UI-UR2-267",
+    "UI-UR2-269",
+    "UI-UR2-270",
+    "UI-UR2-272"
+  ],
+  "code_branch_source": "updatereminder_events.go / updatereminder_views.go",
+  "notes": "来源：PRD第22—28页、UI-UR2-267、UI-UR2-269、UI-UR2-270、UI-UR2-272及saas-task/cmd/internal/logic/updatereminder_events.go / updatereminder_views.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "source_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-267、UI-UR2-269、UI-UR2-270、UI-UR2-272；代码分支：updatereminder_events.go / updatereminder_views.go",
+  "verification_level": "http",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-267、UI-UR2-269、UI-UR2-270、UI-UR2-272；代码分支：updatereminder_events.go / updatereminder_views.go\n来源：PRD第22—28页、UI-UR2-267、UI-UR2-269、UI-UR2-270、UI-UR2-272及saas-task/cmd/internal/logic/updatereminder_events.go / updatereminder_views.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-历史筛选补充-project"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

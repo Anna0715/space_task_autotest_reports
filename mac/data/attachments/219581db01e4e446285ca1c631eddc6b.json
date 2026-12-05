@@ -1,0 +1,108 @@
+[
+  {
+    "id": "5eac870a-46f8-43f8-9a48-6b012bda90f7",
+    "at": "2026-12-05T20:01:15",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/urvcvowk3iib22/periods?view=assigned",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "nextCursor": "",
+        "periods": [
+          {
+            "doneCount": 0,
+            "dueAtMs": "1796548200000",
+            "periodId": "upvcvowk3isse2",
+            "startAtMs": "1796468445966",
+            "status": 1,
+            "totalCount": 2,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                }
+              },
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          }
+        ],
+        "total": 1
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "058d81ab-f3b8-44e7-a30e-2e1a2c130b88",
+    "at": "2026-12-05T20:01:16",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/urvcvowk3iib22/periods?view=mine",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "nextCursor": "",
+        "periods": [
+          {
+            "doneCount": 0,
+            "dueAtMs": "1796548200000",
+            "periodId": "upvcvowk3isse2",
+            "startAtMs": "1796468445966",
+            "status": 1,
+            "totalCount": 0,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                }
+              }
+            ]
+          }
+        ],
+        "total": 1
+      },
+      "message": "success"
+    }
+  }
+]

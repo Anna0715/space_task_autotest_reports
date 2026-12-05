@@ -1,0 +1,755 @@
+{
+  "id": "API-UR2-QRY-005",
+  "type": "接口自动化",
+  "module": "提醒列表分组与组合筛选",
+  "name": "任务分组翻页不拆组不丢提醒且统计不变",
+  "priority": "P1",
+  "precondition": "TEST；复用已核验部门空间1214529508、项目pro_223584751及普通群；使用本批专属任务。提醒安排人/对象按fixtures和preflight回读。",
+  "account": "anrou1（creator）",
+  "dataset_ids": [
+    "FIXSET-UR-COVERAGE-1205",
+    "pro_223584751",
+    "task_vcvovtzt4e3q"
+  ],
+  "steps": "1.回读本例任务、真实提醒ID与安排人/对象身份。\n2.任务分组翻页不拆组不丢提醒且统计不变，调用公开HTTP接口。\n3.逐项校验：pageSize按任务组分页，跨页无重复，不拆分同组提醒；total和stats按全量。\n4.涉及变更时回读配置、历史及任务执行人；不使用数据库造周期、mock或全局时钟。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou1 POST /api/oa/v1/collabbff/update-reminders/list\n2. anrou1 POST /api/oa/v1/collabbff/update-reminders/list\n3. anrou1 POST /api/oa/v1/collabbff/update-reminders/list\n4. anrou1 POST /api/oa/v1/collabbff/update-reminders/list",
+  "expected": "pageSize按任务组分页，跨页无重复，不拆分同组提醒；total和stats按全量。",
+  "actual": {
+    "pages": [
+      {
+        "groups": [
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796482800000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796482800000",
+                "note": "",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796482800000",
+                  "periodId": "upvcuvpb5qtp1a",
+                  "startAtMs": "1796461606942",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "description"
+                      ],
+                      "lastUpdateAtMs": "1796461615249",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796461615249",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "UI-UR2-NLP-020-anrou16：合同审核与付款条款核对已完成，本次更新1796461614152"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvcuvpb5s8pgx",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天00点02分提醒anrou16更新任务描述。",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vculjcs1neop",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vculjcs1neop",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-UI自然语言-020",
+              "updatedAtMs": "1796463326000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796483100000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796483100000",
+                "note": "",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796483100000",
+                  "periodId": "upvcuw0raew22f",
+                  "startAtMs": "1796461651838",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "description"
+                      ],
+                      "lastUpdateAtMs": "1796461660341",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796461660341",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "UI-UR2-NLP-021-anrou16：合同审核与付款条款核对已完成，本次更新1796461659125"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvcuw0raosyh3",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天00点03分提醒anrou16更新任务描述。",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vculjxkmgplc",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vculjxkmgplc",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-UI自然语言-021",
+              "updatedAtMs": "1796463326000"
+            }
+          }
+        ],
+        "stats": {
+          "overdue": 0,
+          "partial": 1,
+          "pending": 31,
+          "updated": 46
+        },
+        "total": 58
+      },
+      {
+        "groups": [
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796500200000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796500200000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796500200000",
+                  "periodId": "upvctf4wiiocu0",
+                  "startAtMs": "1796442838008",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctf4wixusqr",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctf4vxadu1p",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 1,
+              "taskId": "task_vctf4vxadu1p",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-原子提交-1796442837666",
+              "updatedAtMs": "1796463326000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796515200000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796515200000",
+                "note": "",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796515200000",
+                  "periodId": "upvctlmotjqdik",
+                  "startAtMs": "1796444338292",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "description"
+                      ],
+                      "lastUpdateAtMs": "1796444339405",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796444339405",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "语义串联实际更新-210-2026-12-05T13:18:59+09:00"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctlmot3tvsv",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天09:00提醒执行人更新任务描述",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctlli33t8ew",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796547600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "comment",
+                    "name": "评论",
+                    "type": "comment"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796547600000",
+                "note": "",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796547600000",
+                  "periodId": "upvctlmotuxdc8",
+                  "startAtMs": "1796444338292",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "comment"
+                      ],
+                      "lastUpdateAtMs": "1796444340619",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "add",
+                          "changedAtMs": "1796444340619",
+                          "key": "comment",
+                          "name": "评论",
+                          "text": "语义串联新增业务进展评论-210"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctlmotxu0iz",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天18:00再提醒执行人新增评论",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctlli33t8ew",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctlli33t8ew",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-语义链-21",
+              "updatedAtMs": "1796463326000"
+            }
+          }
+        ],
+        "stats": {
+          "overdue": 0,
+          "partial": 1,
+          "pending": 31,
+          "updated": 46
+        },
+        "total": 58
+      },
+      {
+        "groups": [
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796515200000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796515200000",
+                "note": "",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796515200000",
+                  "periodId": "upvcuputzsjzm6",
+                  "startAtMs": "1796460198973",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvcuputzmxnsh",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天09点提醒anrou16更新任务描述",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vculm55sa1dz",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796547600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "comment",
+                    "name": "评论",
+                    "type": "comment"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796547600000",
+                "note": "",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796547600000",
+                  "periodId": "upvcuputzpazok",
+                  "startAtMs": "1796460198973",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvcuputzenplx",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天18点再提醒anrou16新增评论。",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vculm55sa1dz",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vculm55sa1dz",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-UI自然语言-030",
+              "updatedAtMs": "1796463326000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ih7lwuyy",
+                  "userName": "anrou1"
+                },
+                "firstDueAtMs": "1796529600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796529600000",
+                "note": "",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796529600000",
+                  "periodId": "upvctlavphcldy",
+                  "startAtMs": "1796444292618",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "description"
+                      ],
+                      "lastUpdateAtMs": "1796444293726",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796444293726",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "语义串联实际更新-140-2026-12-05T13:18:13+09:00"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctlavpxqij4",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天13:02提醒执行人更新任务描述",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctl9qwjrwln",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctl9qwjrwln",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-语义链-14",
+              "updatedAtMs": "1796463326000"
+            }
+          }
+        ],
+        "stats": {
+          "overdue": 0,
+          "partial": 1,
+          "pending": 31,
+          "updated": 46
+        },
+        "total": 58
+      }
+    ],
+    "baseline_total": 58
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:01:34+09:00",
+  "executed_at": "2026-12-05T20:01:36+09:00",
+  "request_ids": [
+    "b33208d5-de6b-4c18-bbe3-0c3bd5f12f0b",
+    "5eb06dd4-1039-4569-aeee-2f8419733f96",
+    "b129e951-b1f8-40df-aba7-c5506b0af9b7",
+    "83f5c472-764f-49e3-8227-f3e03b701a65"
+  ],
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "部门空间/普通群（按具体任务）",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "coverage_ui_cases": [
+    "UI-UR2-221",
+    "UI-UR2-248"
+  ],
+  "code_branch_source": "updatereminder_query_logic.go",
+  "notes": "来源：PRD第22—28页、UI-UR2-221、UI-UR2-248及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "source_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-221、UI-UR2-248；代码分支：updatereminder_query_logic.go",
+  "verification_level": "http",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-221、UI-UR2-248；代码分支：updatereminder_query_logic.go\n来源：PRD第22—28页、UI-UR2-221、UI-UR2-248及saas-task/cmd/internal/logic/updatereminder_query_logic.go；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-历史筛选补充-project"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

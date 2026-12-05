@@ -1,0 +1,130 @@
+{
+  "id": "API-UR2-DESC-003",
+  "type": "接口自动化",
+  "module": "AI创建与描述同步",
+  "name": "底层描述PATCH保存与客户端后续解析请求分工",
+  "priority": "P1",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "taskcreator、target",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbsclp0gjs"
+  ],
+  "steps": "1.按原真实请求回读任务和已有提醒。\n2.仅请求任务PATCH保存描述；本例不发客户端后续scene2请求。\n3.确认PATCH前后提醒版本未被底层保存请求隐式改变。\n4.本例只验证服务端请求分工；完整保存→scene2链路见新增COV-DESC，客户端自动触发仍由UI验证。",
+  "expected": "仅调用底层任务PATCH接口时保存描述，不在该请求中隐式执行AI；正式产品保存/失焦后由客户端自动发起scene2解析，该自动触发由UI用例验证。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n来源：用户2026-12-05明确描述保存/失焦自动解析及Figma11313:131627、11313:133526；原标题将底层PATCH误表述为独立产品分支，现纠正覆盖说明，保留原执行结果、时间和请求，不冒充重跑。",
+  "source_section": "第16页",
+  "started_at": "2026-12-05T12:54:19+09:00",
+  "status": "通过",
+  "actual": {
+    "reminders": [
+      {
+        "canEdit": true,
+        "completeMode": 1,
+        "creator": {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": false,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8j5rzezjd",
+          "userName": "anrou14"
+        },
+        "firstDueAtMs": "1796461200000",
+        "intervalDays": 0,
+        "items": [
+          {
+            "fieldType": 0,
+            "key": "description",
+            "name": "任务描述",
+            "type": "system"
+          }
+        ],
+        "manualEdited": false,
+        "nextDueAtMs": "1796461200000",
+        "note": "重点关注合同进展",
+        "period": {
+          "doneCount": 0,
+          "dueAtMs": "1796461200000",
+          "periodId": "upvctf8rdfgj1f",
+          "startAtMs": "1796442854702",
+          "status": 1,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        "reminderId": "urvctf8rd1lkbe",
+        "reminderStatus": 1,
+        "repeatMode": 1,
+        "source": 3,
+        "sourceText": "请anrou16每天18:00更新任务描述，重点关注合同进展。",
+        "targets": [
+          {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          }
+        ],
+        "taskId": "task_vctbsclp0gjs",
+        "timezone": "Asia/Tokyo"
+      }
+    ]
+  },
+  "executed_at": "2026-12-05T12:54:20+09:00",
+  "request_ids": [
+    "a93a9fa6-d8a7-464a-9b7d-8ecb8aaaf23b",
+    "a0a9c68c-47d3-482f-ac2a-04fbf43e9eef",
+    "caf5e5c3-5ed3-4d0f-962a-a9f540d2f9a2"
+  ],
+  "repro_focus_request_id": "caf5e5c3-5ed3-4d0f-962a-a9f540d2f9a2",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。；来源：用户2026-12-05明确描述保存/失焦自动解析及Figma11313:131627、11313:133526；原标题将底层PATCH误表述为独立产品分支，现纠正覆盖说明，保留原执行结果、时间和请求，不冒充重跑。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。；来源：用户2026-12-05明确描述保存/失焦自动解析及Figma11313:131627、11313:133526；原标题将底层PATCH误表述为独立产品分支，现纠正覆盖说明，保留原执行结果、时间和请求，不冒充重跑。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n来源：用户2026-12-05明确描述保存/失焦自动解析及Figma11313:131627、11313:133526；原标题将底层PATCH误表述为独立产品分支，现纠正覆盖说明，保留原执行结果、时间和请求，不冒充重跑。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-ai_desc"
+  ],
+  "reference_scope": "具体业务对象",
+  "definition_correction": {
+    "source": "来源：用户2026-12-05明确描述保存/失焦自动解析及Figma11313:131627、11313:133526；原标题将底层PATCH误表述为独立产品分支，现纠正覆盖说明，保留原执行结果、时间和请求，不冒充重跑。",
+    "previous_definition": {
+      "name": "仅保存描述不解析不修改提醒",
+      "expected": "无显式智能解析操作时，提醒版本保持原样。",
+      "steps": "1.核验本例账号、任务与角色。\n2.仅保存描述不解析不修改提醒，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。"
+    },
+    "execution_preserved": true
+  },
+  "report_pending_platform": false
+}

@@ -1,0 +1,60 @@
+{
+  "id": "987ef489-e718-4eed-b012-9df482554b37",
+  "at": "2026-12-05T20:01:33",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvcvow76syr4z/periods?fromMs=1796547600000&toMs=1798448400000&order=desc&limit=1",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "nextCursor": "1798448400000",
+      "periods": [
+        {
+          "doneCount": 0,
+          "dueAtMs": "1798448400000",
+          "periodId": "",
+          "startAtMs": "1798362000000",
+          "status": 1,
+          "totalCount": 2,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            },
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8j5rzezjd",
+                "userName": "anrou14"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 23
+    },
+    "message": "success"
+  }
+}

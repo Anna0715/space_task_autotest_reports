@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2cab4050-6fde-4e8c-b3ef-7b1176f00548",
+    "at": "2026-12-05T20:21:00",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/mention-candidates",
+    "request": {
+      "groupId": "1844828049"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "users": []
+      },
+      "message": "success"
+    }
+  }
+]

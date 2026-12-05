@@ -1,0 +1,365 @@
+{
+  "id": "API-UR2-COV-GRP-002",
+  "type": "接口自动化",
+  "module": "普通群资格与权限组合",
+  "name": "唯一兼任对象撤执行人后暂停并在恢复资格时生效",
+  "priority": "P0",
+  "precondition": "TEST；已回读复用项目/部门空间/普通群；只修改side-fixtures中的专属任务。真实角色见preflight和本例请求证据。",
+  "account": "anrou6（admin）；anrou1（creator）；anrou14（second）",
+  "dataset_ids": [
+    "FIXSET-UR-COV-SIDE-1205",
+    "task_vcvv707v0dt0"
+  ],
+  "steps": "1.核对本例专属任务、操作者和执行人集合。\n2.唯一兼任对象撤执行人后暂停并在恢复资格时生效，使用公开HTTP入口。\n3.逐项断言：全部对象失权暂停且nextDue=0；恢复资格后清permissionLost、同ID active、nextDue为有效未来时点；同due未结算周期复用原periodId与startAt，不制造重复当前周期。\n4.回读真实任务/提醒；涉及角色与成员调整时finally恢复并回读。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\n2. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0/update-reminders\n3. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0/update-reminders\n4. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\n5. anrou14 PATCH /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0\n6. anrou6 POST /api/oa/v1/collabbff/task/edit/check\n7. anrou1 POST /api/oa/v1/collabbff/update-reminders/mention-candidates\n8. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0/update-reminders\n9. anrou14 POST /api/oa/v1/collabbff/update-reminders\n10. anrou14 PATCH /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0\n11. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\n12. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0/update-reminders\n13. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to\n14. anrou14 GET /api/oa/v1/collabbff/tasks/task_vcvv707v0dt0/update-reminders",
+  "expected": "全部对象失权暂停且nextDue=0；恢复资格后清permissionLost、同ID active、nextDue为有效未来时点；同due未结算周期复用原periodId与startAt，不制造重复当前周期。",
+  "actual": {
+    "before": {
+      "canEdit": true,
+      "completeMode": 1,
+      "creator": {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "permissionLost": false,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux8j5rzezjd",
+        "userName": "anrou14"
+      },
+      "firstDueAtMs": "1796547600000",
+      "intervalDays": 0,
+      "items": [
+        {
+          "fieldType": 0,
+          "key": "description",
+          "name": "任务描述",
+          "type": "system"
+        }
+      ],
+      "manualEdited": false,
+      "nextDueAtMs": "1796547600000",
+      "note": "侧补充配置",
+      "period": {
+        "doneCount": 0,
+        "dueAtMs": "1796547600000",
+        "periodId": "upvcvv7eree6gf",
+        "startAtMs": "1796470017851",
+        "status": 1,
+        "totalCount": 1,
+        "users": [
+          {
+            "doneItemKeys": [],
+            "lastUpdateAtMs": "0",
+            "status": 1,
+            "summary": [],
+            "user": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            }
+          }
+        ]
+      },
+      "reminderId": "urvcvv7ernd8ml",
+      "reminderStatus": 1,
+      "repeatMode": 1,
+      "source": 1,
+      "sourceText": "",
+      "targets": [
+        {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": false,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8ilajc38a",
+          "userName": "anrou6"
+        }
+      ],
+      "taskId": "task_vcvv707v0dt0",
+      "timezone": "Asia/Tokyo"
+    },
+    "still_can_edit": {
+      "can_delete": true,
+      "can_edit": true,
+      "can_remind": false,
+      "transfer_owner": true
+    },
+    "candidates_after_removal": {
+      "users": [
+        {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "nickname": "anrou16",
+          "orgUnitPathName": "",
+          "source": 1,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux80vw1hunq"
+        },
+        {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "nickname": "anrou14",
+          "orgUnitPathName": "",
+          "source": 1,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8j5rzezjd"
+        }
+      ]
+    },
+    "lost": {
+      "canEdit": true,
+      "completeMode": 1,
+      "creator": {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "permissionLost": false,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux8j5rzezjd",
+        "userName": "anrou14"
+      },
+      "firstDueAtMs": "1796547600000",
+      "intervalDays": 0,
+      "items": [
+        {
+          "fieldType": 0,
+          "key": "description",
+          "name": "任务描述",
+          "type": "system"
+        }
+      ],
+      "manualEdited": false,
+      "nextDueAtMs": "0",
+      "note": "侧补充配置",
+      "period": {
+        "doneCount": 0,
+        "dueAtMs": "1796547600000",
+        "periodId": "upvcvv7eree6gf",
+        "startAtMs": "1796470017851",
+        "status": 1,
+        "totalCount": 1,
+        "users": [
+          {
+            "doneItemKeys": [],
+            "lastUpdateAtMs": "0",
+            "status": 1,
+            "summary": [],
+            "user": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": true,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            }
+          }
+        ]
+      },
+      "reminderId": "urvcvv7ernd8ml",
+      "reminderStatus": 2,
+      "repeatMode": 1,
+      "source": 1,
+      "sourceText": "",
+      "targets": [
+        {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": true,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8ilajc38a",
+          "userName": "anrou6"
+        }
+      ],
+      "taskId": "task_vcvv707v0dt0",
+      "timezone": "Asia/Tokyo"
+    },
+    "invalid_target_rejection": {
+      "response": {
+        "businessCode": 2001001,
+        "businessMsg": "提醒对象需要有当前任务的编辑权限",
+        "code": 2001001,
+        "message": "提醒对象需要有当前任务的编辑权限"
+      },
+      "request_id": "cbf7f194-5fa8-47d9-b853-fbff2235700b",
+      "http": 200
+    },
+    "restored": {
+      "canEdit": true,
+      "completeMode": 1,
+      "creator": {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "permissionLost": false,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux8j5rzezjd",
+        "userName": "anrou14"
+      },
+      "firstDueAtMs": "1796547600000",
+      "intervalDays": 0,
+      "items": [
+        {
+          "fieldType": 0,
+          "key": "description",
+          "name": "任务描述",
+          "type": "system"
+        }
+      ],
+      "manualEdited": false,
+      "nextDueAtMs": "1796547600000",
+      "note": "侧补充配置",
+      "period": {
+        "doneCount": 0,
+        "dueAtMs": "1796547600000",
+        "periodId": "upvcvv7eree6gf",
+        "startAtMs": "1796470017851",
+        "status": 1,
+        "totalCount": 1,
+        "users": [
+          {
+            "doneItemKeys": [],
+            "lastUpdateAtMs": "0",
+            "status": 1,
+            "summary": [],
+            "user": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            }
+          }
+        ]
+      },
+      "reminderId": "urvcvv7ernd8ml",
+      "reminderStatus": 1,
+      "repeatMode": 1,
+      "source": 1,
+      "sourceText": "",
+      "targets": [
+        {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": false,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8ilajc38a",
+          "userName": "anrou6"
+        }
+      ],
+      "taskId": "task_vcvv707v0dt0",
+      "timezone": "Asia/Tokyo"
+    },
+    "period_start_observation": {
+      "before": {
+        "doneCount": 0,
+        "dueAtMs": "1796547600000",
+        "periodId": "upvcvv7eree6gf",
+        "startAtMs": "1796470017851",
+        "status": 1,
+        "totalCount": 1,
+        "users": [
+          {
+            "doneItemKeys": [],
+            "lastUpdateAtMs": "0",
+            "status": 1,
+            "summary": [],
+            "user": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            }
+          }
+        ]
+      },
+      "restored": {
+        "doneCount": 0,
+        "dueAtMs": "1796547600000",
+        "periodId": "upvcvv7eree6gf",
+        "startAtMs": "1796470017851",
+        "status": 1,
+        "totalCount": 1,
+        "users": [
+          {
+            "doneItemKeys": [],
+            "lastUpdateAtMs": "0",
+            "status": 1,
+            "summary": [],
+            "user": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            }
+          }
+        ]
+      },
+      "local_recovery_bound_ms": 1796470237202,
+      "rule": "同due未结算周期允许复用原ID和startAt；不要求startAt>=本地恢复毫秒"
+    }
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:30:32+09:00",
+  "executed_at": "2026-12-05T20:30:39+09:00",
+  "request_ids": [
+    "b3a061d4-e2e8-47c0-8431-5e9e08ee3f15",
+    "8fa6f33e-0978-4270-b25a-51964a94723a",
+    "866713c1-34b0-4ebe-a3d6-5a9a28184154",
+    "76880a1d-ed56-4695-87e3-60b53884ff45",
+    "8ecc27a7-fd5f-4106-accd-abf7a3c7c09a",
+    "448a7504-39f9-4ba6-a3a1-dd0709ed7acf",
+    "68da4907-5c1e-48d9-a3e4-994d77862164",
+    "a43bbaaa-9bbc-49a4-a07e-e74f4dfdb034",
+    "cbf7f194-5fa8-47d9-b853-fbff2235700b",
+    "6474101f-79bb-4b1b-9487-76adf7c3d8af",
+    "bd38e1f9-e765-405f-915b-2a9755f0c66d",
+    "7b9e1b83-81fc-43d2-a52e-77a97295b6c2",
+    "4a2940ff-84d2-4e2c-91a4-13af568fda37",
+    "536f2d59-faff-426f-a18e-5ce4742d9ddb"
+  ],
+  "verification_level": "http",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "普通群/复用部门空间项目，具体见side-fixtures",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "source_notes": "来源：用户2026-12-05最终权限/执行人/描述保存口径；side-audit.json SIDE-GRP-01；公开HTTP与本地源码条件分支。",
+  "notes": "本轮真实HTTP补充，不证明Mac保存/失焦是否自动发送scene=2请求；不使用历史分页、列表、摘要、DB写入、mock或内部tick。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "owners_before": {},
+  "task_names": [
+    "UR1205-COV-SIDE-202054-qual_single"
+  ],
+  "project_names": [],
+  "audit_id": "SIDE-GRP-01",
+  "lifecycle": "有效",
+  "definition_audit": {
+    "original": "archived-cases/API-UR2-COV-GRP-002-original-failure.json",
+    "reason": "原startAt>=本地恢复毫秒过严；PRD第9页未强制，源码urOpenPeriod同due冲突允许复用未结算周期。",
+    "source_file": "[本地证据]",
+    "source_line": 251,
+    "kind": "纠正预期后实际HTTP重跑；原结果和请求证据保留"
+  },
+  "code_branch_source": "[本地证据]；[本地证据]；[本地证据]；[本地证据]",
+  "coverage_ui_cases": [
+    "UI-UR2-GRP-003",
+    "UI-UR2-GRP-004",
+    "UI-UR2-GRP-008",
+    "UI-UR2-183",
+    "UI-UR2-184"
+  ],
+  "coverage_ui_note": "关联对应UI的接口业务前提；UI点击、自动触发、样式及通知展示仍需独立UI执行，不将此例通过覆盖整条UI结果。",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "display_notes": "来源：用户2026-12-05最终权限/执行人/描述保存口径；side-audit.json SIDE-GRP-01；公开HTTP与本地源码条件分支。\n本轮真实HTTP补充，不证明Mac保存/失焦是否自动发送scene=2请求；不使用历史分页、列表、摘要、DB写入、mock或内部tick。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

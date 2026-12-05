@@ -1,0 +1,56 @@
+{
+  "id": "f8b33bed-4066-4a3d-994a-fb2d4991fbad",
+  "at": "2026-12-05T20:31:38",
+  "role": "creator",
+  "method": "POST",
+  "host": "im",
+  "path": "/project/create_space_project",
+  "request": {
+    "projectInfo": {
+      "spaceID": "1214529508",
+      "projectName": "UR1205-COV-SIDE-202054-field-lifecycle-isolated",
+      "description": "SIDE-LIFE04专用项目字段夹具",
+      "ccUserIDs": []
+    },
+    "ownerUserID": "ouvux8ih7lwuyy",
+    "memberUserIDs": [
+      "ouvux80vw1hunq",
+      "ouvux8j5rzezjd"
+    ],
+    "managerUserIDs": [],
+    "sendMessage": false
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "groupInfo": {
+        "groupID": "2140760681",
+        "faceURL": "https://d1ezrxxojs96vd.cloudfront.net/public/oa/setting/group_face/default6.png",
+        "ownerUserID": "ouvux8ih7lwuyy",
+        "createTime": 1796470298282,
+        "memberCount": 3,
+        "creatorUserID": "ouvux8ih7lwuyy",
+        "groupType": 9,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to"
+      },
+      "projectInfo": {
+        "projectID": "pro_2140760681",
+        "spaceID": "1214529508",
+        "projectName": "UR1205-COV-SIDE-202054-field-lifecycle-isolated",
+        "description": "SIDE-LIFE04专用项目字段夹具",
+        "creatorUserID": "ouvux8ih7lwuyy",
+        "groupID": "2140760681",
+        "createTime": 1796470298308,
+        "updateTime": 1796470298308,
+        "tenantID": "T1120BFPA",
+        "companyID": "orvglfbb9yi5to",
+        "projectTenantID": "T1120BFPA",
+        "descriptionUpdateTime": 1796470298308
+      }
+    }
+  }
+}

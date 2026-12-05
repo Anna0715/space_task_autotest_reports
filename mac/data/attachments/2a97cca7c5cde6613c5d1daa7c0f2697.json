@@ -1,0 +1,262 @@
+{
+  "id": "19ab70d9-3e3b-4db9-a215-cd98281eaf06",
+  "at": "2026-12-05T20:01:07",
+  "role": "target",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvcvow76syr4z/periods?fromMs=1796547600000&toMs=1798448400000&order=asc&view=mine&limit=10&cursor=1797066000000",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "nextCursor": "1797930000000",
+      "periods": [
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797152400000",
+          "periodId": "",
+          "startAtMs": "1797066000000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797238800000",
+          "periodId": "",
+          "startAtMs": "1797152400000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797325200000",
+          "periodId": "",
+          "startAtMs": "1797238800000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797411600000",
+          "periodId": "",
+          "startAtMs": "1797325200000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797498000000",
+          "periodId": "",
+          "startAtMs": "1797411600000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797584400000",
+          "periodId": "",
+          "startAtMs": "1797498000000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797670800000",
+          "periodId": "",
+          "startAtMs": "1797584400000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797757200000",
+          "periodId": "",
+          "startAtMs": "1797670800000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797843600000",
+          "periodId": "",
+          "startAtMs": "1797757200000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        {
+          "doneCount": 0,
+          "dueAtMs": "1797930000000",
+          "periodId": "",
+          "startAtMs": "1797843600000",
+          "status": 1,
+          "totalCount": 0,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 23
+    },
+    "message": "success"
+  }
+}

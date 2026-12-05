@@ -1,0 +1,18 @@
+[
+  {
+    "id": "91d1a90f-e493-4176-87d3-afa3214ec4cb",
+    "at": "2026-12-05T20:01:17",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/ur_missing_coverage_1205/periods",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 2001005,
+      "businessMsg": "reminder 不存在或已删除",
+      "code": 2001005,
+      "message": "reminder 不存在或已删除"
+    }
+  }
+]

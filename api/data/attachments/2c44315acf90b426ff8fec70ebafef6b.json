@@ -1,0 +1,35 @@
+{
+  "id": "69cd72f6-3f12-4366-9548-d474dad164ab",
+  "at": "2026-12-05T20:12:03",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders",
+  "request": {
+    "taskId": "task_vcvove7lgkdx",
+    "source": 1,
+    "reminders": [
+      {
+        "targetUserIds": [
+          "",
+          "   "
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "repeatMode": 1,
+        "completeMode": 2,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796550300000,
+        "note": "历史与筛选覆盖"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "请至少添加 1 位提醒对象",
+    "code": 2001001,
+    "message": "请至少添加 1 位提醒对象"
+  }
+}

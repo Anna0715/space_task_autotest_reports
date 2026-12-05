@@ -1,0 +1,26 @@
+{
+  "id": "ce915847-119c-4919-9fa9-35f71ce8fe7e",
+  "at": "2026-12-05T20:12:14",
+  "role": "target",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/custom-field/values/set",
+  "request": {
+    "entityType": 2,
+    "entityId": "task_vcvovtzt4e3q",
+    "values": [
+      {
+        "fieldId": "cfvctcucutgr5x",
+        "text": "合同审批意见已同步"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {},
+    "message": "success"
+  }
+}

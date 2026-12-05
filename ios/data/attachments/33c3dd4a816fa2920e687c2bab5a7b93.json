@@ -1,0 +1,70 @@
+{
+  "id": "95568195-5578-44f8-81f4-ca8770dc7cce",
+  "at": "2026-12-05T20:05:57",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvcvow76syr4z/periods",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "nextCursor": "",
+      "periods": [
+        {
+          "doneCount": 1,
+          "dueAtMs": "1796547600000",
+          "periodId": "upvcvow76azj5g",
+          "startAtMs": "1796468445156",
+          "status": 2,
+          "totalCount": 2,
+          "users": [
+            {
+              "doneItemKeys": [
+                "description"
+              ],
+              "lastUpdateAtMs": "1796468511022",
+              "status": 2,
+              "summary": [
+                {
+                  "action": "update",
+                  "changedAtMs": "1796468511022",
+                  "key": "description",
+                  "name": "任务描述",
+                  "text": "第二次更新：仅保留最近有效内容 2026-12-05T20:01:50+09:00"
+                }
+              ],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            },
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux8j5rzezjd",
+                "userName": "anrou14"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "message": "success"
+  }
+}

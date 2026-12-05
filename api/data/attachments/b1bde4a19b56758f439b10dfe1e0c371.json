@@ -1,0 +1,32 @@
+{
+  "id": "0f465e9c-12b8-4cf2-bb30-cf09974765a7",
+  "at": "2026-12-05T20:01:41",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/list",
+  "request": {
+    "view": "assigned",
+    "page": 1,
+    "pageSize": 100,
+    "frequency": "daily",
+    "status": 4
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "groups": [],
+      "stats": {
+        "overdue": 0,
+        "partial": 1,
+        "pending": 7,
+        "updated": 0
+      },
+      "total": 0
+    },
+    "message": "success"
+  }
+}

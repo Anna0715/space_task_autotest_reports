@@ -1,0 +1,19 @@
+{
+  "id": "8c10a9db-523d-4863-a0a7-ec201303e5dd",
+  "at": "2026-12-05T20:20:59",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/mention-candidates",
+  "request": {
+    "taskId": "task_cov_side_nonexistent_1205",
+    "projectId": "pro_223584751"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001005,
+    "businessMsg": "任务不存在",
+    "code": 5,
+    "message": "[2001005] 任务不存在"
+  }
+}

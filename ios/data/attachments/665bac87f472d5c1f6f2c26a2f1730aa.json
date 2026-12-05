@@ -1,0 +1,32 @@
+{
+  "id": "fa9c96b8-1f3e-4e29-a5d1-0acb48e71982",
+  "at": "2026-12-05T20:42:05",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vcvyuwr8qpj6/update-reminders/ai",
+  "request": {
+    "scene": 2,
+    "text": "明天18点提醒anrou16更新任务描述。"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "no_intent",
+      "result": 3,
+      "timeAdjustments": [],
+      "titleCode": 3
+    },
+    "message": "success"
+  }
+}

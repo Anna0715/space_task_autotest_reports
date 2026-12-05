@@ -1,0 +1,56 @@
+{
+  "id": "fc53236b-f818-4735-975c-d013a51a0150",
+  "at": "2026-12-05T20:16:33",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvcvsumfrt38b/periods",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "nextCursor": "",
+      "periods": [
+        {
+          "doneCount": 1,
+          "dueAtMs": "1796563500000",
+          "periodId": "upvcvsumfxngve",
+          "startAtMs": "1796469391753",
+          "status": 3,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [
+                "priority"
+              ],
+              "lastUpdateAtMs": "1796469392210",
+              "status": 2,
+              "summary": [
+                {
+                  "action": "add",
+                  "changedAtMs": "1796469392210",
+                  "key": "priority",
+                  "name": "优先级",
+                  "text": "高"
+                }
+              ],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "message": "success"
+  }
+}

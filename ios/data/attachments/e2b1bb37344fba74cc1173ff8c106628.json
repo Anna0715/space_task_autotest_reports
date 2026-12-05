@@ -1,0 +1,111 @@
+{
+  "id": "API-UR2-HIS-039",
+  "type": "接口自动化",
+  "module": "历史记录与周期明细",
+  "name": "按Mac详情真实参数查看过去历史",
+  "priority": "P1",
+  "precondition": "TEST；复用已核验部门空间1214529508、项目pro_223584751及普通群；使用本批专属任务。提醒安排人/对象按fixtures和preflight回读。",
+  "account": "anrou14（second）",
+  "dataset_ids": [
+    "FIXSET-UR-COVERAGE-1205",
+    "pro_223584751",
+    "task_vctbqn1qftxv"
+  ],
+  "steps": "1.回读本例任务、真实提醒ID与安排人/对象身份。\n2.按Mac详情真实参数查看过去历史，调用公开HTTP接口。\n3.逐项校验：toMs=当前截止-1、desc、limit10；返回真实旧周期，排除当前周期，倒序。\n4.涉及变更时回读配置、历史及任务执行人；不使用数据库造周期、mock或全局时钟。\n实际请求顺序（原始参数/响应见绑定请求证据）：\n1. anrou14 GET /api/oa/v1/collabbff/tasks/task_vctbqn1qftxv/update-reminders\n2. anrou14 GET /api/oa/v1/collabbff/update-reminders/urvctd4av8pwvq/periods?toMs=1796536799999&order=desc&limit=10",
+  "expected": "toMs=当前截止-1、desc、limit10；返回真实旧周期，排除当前周期，倒序。",
+  "actual": {
+    "current_card": {
+      "doneCount": 0,
+      "dueAtMs": "1796536800000",
+      "periodId": "upvcuany7eqswe",
+      "startAtMs": "1796450400000",
+      "status": 1,
+      "totalCount": 1,
+      "users": [
+        {
+          "doneItemKeys": [],
+          "lastUpdateAtMs": "0",
+          "status": 1,
+          "summary": [],
+          "user": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          }
+        }
+      ]
+    },
+    "request_to_ms": 1796536799999,
+    "past_periods": {
+      "nextCursor": "",
+      "periods": [
+        {
+          "doneCount": 0,
+          "dueAtMs": "1796450400000",
+          "periodId": "upvctd4avw1bhl",
+          "startAtMs": "1796442361611",
+          "status": 4,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 3,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "client_source": "UpdateReminderHistoryModal.vue：toMs=current.dueAtMs-1、order=desc、limit=10"
+  },
+  "status": "通过",
+  "started_at": "2026-12-05T20:05:59+09:00",
+  "executed_at": "2026-12-05T20:06:00+09:00",
+  "request_ids": [
+    "afad7be5-7d61-4e17-a8e7-4bcd42fc1aeb",
+    "25aa3a9f-54a5-4eb9-b089-e29e71b8d592"
+  ],
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "execution_platform": null,
+  "environment": "TEST",
+  "execution_space": "部门空间/普通群（按具体任务）",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "coverage_ui_cases": [
+    "UI-UR2-259",
+    "UI-UR2-260"
+  ],
+  "code_branch_source": "updatereminder_query_logic.go；Mac UpdateReminderHistoryModal.vue/useReminderList.ts",
+  "notes": "来源：PRD第22—28页、UI-UR2-259、UI-UR2-260及saas-task/cmd/internal/logic/updatereminder_query_logic.go；Mac UpdateReminderHistoryModal.vue/useReminderList.ts；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。",
+  "source_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-259、UI-UR2-260；代码分支：updatereminder_query_logic.go；Mac UpdateReminderHistoryModal.vue/useReminderList.ts",
+  "verification_level": "http",
+  "evaluation_method": "真实TEST公开HTTP接口；按本例绑定请求ID和当次请求头核验，不使用mock、数据库造周期或全局时钟；接口结果不代替UI。",
+  "current_state": "本例断言时角色/状态以原请求为准；清理后的最新数据见本轮final-readback。",
+  "platform_source": "用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：任务空间更新提醒PRD第22—28页；对应UI：UI-UR2-259、UI-UR2-260；代码分支：updatereminder_query_logic.go；Mac UpdateReminderHistoryModal.vue/useReminderList.ts\n来源：PRD第22—28页、UI-UR2-259、UI-UR2-260及saas-task/cmd/internal/logic/updatereminder_query_logic.go；Mac UpdateReminderHistoryModal.vue/useReminderList.ts；用户2026-12-05要求结合UI及新增代码补全接口自动化。提醒对象变更不自动改变执行人名单。 本轮严格区分默认历史范围与显式范围；历史保留用真实周期作阳性对照。\n适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：接口补充验证适用mac&ios；无客户端设备实测；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-root"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

@@ -1,0 +1,864 @@
+[
+  {
+    "id": "da5215ca-590b-4b06-af8e-7b12bcddf8b9",
+    "at": "2026-12-05T20:23:34",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/create",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "title": "UR1205-COV-SIDE-202054-delete_parent",
+      "description": "",
+      "status": 2,
+      "priority": 0,
+      "source_type": 1,
+      "owners": [
+        {
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to",
+          "user_id": "ouvux80vw1hunq"
+        }
+      ],
+      "cc": [
+        {
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to",
+          "user_id": "ouvux8iur1hlz2"
+        }
+      ],
+      "space_id": "1214529508",
+      "project_id": "pro_223584751"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task_detail": {
+          "actualStartTime": "1796469814161",
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796469814000",
+          "created_at": "2026-12-05T11:23:34Z",
+          "customFieldValues": [],
+          "description": "",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 1,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            }
+          ],
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_223584751",
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "1214529508",
+          "space_name": "",
+          "start_time": null,
+          "status": 2,
+          "taskStatus": 0,
+          "task_id": "task_vcvugfcovcgn",
+          "task_path": "/",
+          "tenant_id": "T1120BFPA",
+          "title": "UR1205-COV-SIDE-202054-delete_parent",
+          "updateTime": "1796469814000",
+          "updated_at": "2026-12-05T11:23:34Z"
+        },
+        "task_id": "task_vcvugfcovcgn"
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "b1c0b1fc-f61f-43ad-a212-3de3ceae3c7a",
+    "at": "2026-12-05T20:23:34",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/create",
+    "request": {
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "title": "UR1205-COV-SIDE-202054-delete_child",
+      "description": "",
+      "status": 2,
+      "priority": 0,
+      "source_type": 1,
+      "owners": [
+        {
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to",
+          "user_id": "ouvux80vw1hunq"
+        }
+      ],
+      "cc": [
+        {
+          "tenant_id": "T1120BFPA",
+          "company_id": "orvglfbb9yi5to",
+          "user_id": "ouvux8iur1hlz2"
+        }
+      ],
+      "space_id": "1214529508",
+      "project_id": "pro_223584751",
+      "parent_task_id": "task_vcvugfcovcgn",
+      "parent_tenant_id": "T1120BFPA",
+      "parent_company_id": "orvglfbb9yi5to"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "task_detail": {
+          "actualStartTime": "1796469814787",
+          "aiReadPermission": 0,
+          "attachments": [],
+          "canChangeAiRead": true,
+          "company_id": "orvglfbb9yi5to",
+          "company_name": "自动化测试公司",
+          "completed_at": null,
+          "completed_child_count": 0,
+          "createTime": "1796469815000",
+          "created_at": "2026-12-05T11:23:35Z",
+          "customFieldValues": [],
+          "description": "",
+          "descriptionRich": "",
+          "descriptionUpdateTime": "0",
+          "end_time": null,
+          "folder_id": "",
+          "isFollow": false,
+          "isNew": false,
+          "isOverdue": false,
+          "level": 2,
+          "members": [
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 1,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux80xyqbvxa",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux80vw1hunq",
+                "user_name": "anrou16"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 3,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8ihxd0cz6",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8ih7lwuyy",
+                "user_name": "anrou1"
+              }
+            },
+            {
+              "added_by_company_id": "orvglfbb9yi5to",
+              "added_by_tenant_id": "T1120BFPA",
+              "added_by_user_id": "",
+              "role": 5,
+              "user": {
+                "company_id": "orvglfbb9yi5to",
+                "reg_user_id": "ruvux8jfaeltlj",
+                "tenant_id": "T1120BFPA",
+                "user_id": "ouvux8iur1hlz2",
+                "user_name": "anrou3"
+              }
+            }
+          ],
+          "parent_task_id": "task_vcvugfcovcgn",
+          "priority": 0,
+          "progress_child_count": 0,
+          "project_id": "pro_223584751",
+          "project_name": "",
+          "related_group_id": "",
+          "remind_time": null,
+          "source_type": 1,
+          "source_unit_id": "ouvglihnpuc2it",
+          "source_unit_name": "自动化一级部门",
+          "space_id": "1214529508",
+          "space_name": "",
+          "start_time": null,
+          "status": 2,
+          "taskStatus": 0,
+          "task_id": "task_vcvugpilmr4x",
+          "task_path": "/task_vcvugfcovcgn/",
+          "tenant_id": "T1120BFPA",
+          "title": "UR1205-COV-SIDE-202054-delete_child",
+          "updateTime": "1796469815000",
+          "updated_at": "2026-12-05T11:23:35Z"
+        },
+        "task_id": "task_vcvugpilmr4x"
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "3e3eb2f9-1c21-400e-ac32-f497dde9cf33",
+    "at": "2026-12-05T20:23:35",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders",
+    "request": {
+      "taskId": "task_vcvugfcovcgn",
+      "source": 1,
+      "reminders": [
+        {
+          "targetUserIds": [
+            "ouvux80vw1hunq"
+          ],
+          "itemKeys": [
+            "description"
+          ],
+          "repeatMode": 1,
+          "completeMode": 2,
+          "intervalDays": 0,
+          "firstDueAtMs": 1796558400000,
+          "note": "侧补充配置"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "addedAssignees": [],
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796558400000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796558400000",
+            "note": "侧补充配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796558400000",
+              "periodId": "upvcvugy6ruhac",
+              "startAtMs": "1796469815307",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvugy6n8s1w",
+            "reminderStatus": 1,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvugfcovcgn",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "7b5e405f-b972-427c-83a8-4dbd32474e86",
+    "at": "2026-12-05T20:23:35",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders",
+    "request": {
+      "taskId": "task_vcvugpilmr4x",
+      "source": 1,
+      "reminders": [
+        {
+          "targetUserIds": [
+            "ouvux80vw1hunq"
+          ],
+          "itemKeys": [
+            "description"
+          ],
+          "repeatMode": 1,
+          "completeMode": 2,
+          "intervalDays": 0,
+          "firstDueAtMs": 1796562000000,
+          "note": "侧补充配置"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "addedAssignees": [],
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796562000000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796562000000",
+            "note": "侧补充配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796562000000",
+              "periodId": "upvcvugerldeho",
+              "startAtMs": "1796469815697",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvuger3nzal",
+            "reminderStatus": 1,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvugpilmr4x",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "5e10a601-b242-4c66-bf34-f402dc3aec61",
+    "at": "2026-12-05T20:23:36",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders",
+    "request": {
+      "taskId": "task_vcvtbmfnrwmk",
+      "source": 1,
+      "reminders": [
+        {
+          "targetUserIds": [
+            "ouvux80vw1hunq"
+          ],
+          "itemKeys": [
+            "description"
+          ],
+          "repeatMode": 1,
+          "completeMode": 2,
+          "intervalDays": 0,
+          "firstDueAtMs": 1796565600000,
+          "note": "侧补充配置"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "addedAssignees": [],
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796565600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796565600000",
+            "note": "侧补充配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796565600000",
+              "periodId": "upvcvuglkv7crc",
+              "startAtMs": "1796469816125",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvuglkqtyh2",
+            "reminderStatus": 1,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvtbmfnrwmk",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "4910d762-f9e9-47ee-b615-b993e63f3e03",
+    "at": "2026-12-05T20:23:36",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvtbmfnrwmk/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796565600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796565600000",
+            "note": "侧补充配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796565600000",
+              "periodId": "upvcvuglkv7crc",
+              "startAtMs": "1796469816125",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvuglkqtyh2",
+            "reminderStatus": 1,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvtbmfnrwmk",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "8381a580-46d7-4ab2-aebd-11d9d40582de",
+    "at": "2026-12-05T20:23:36",
+    "role": "creator",
+    "method": "DELETE",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvugfcovcgn?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {},
+      "message": "success"
+    }
+  },
+  {
+    "id": "5cb01ebb-7ed5-4893-b2ca-bc8ae931e516",
+    "at": "2026-12-05T20:23:37",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvugfcovcgn?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "code: 2001005, message: 任务不存在",
+      "code": 2,
+      "message": "code: 2001005, message: 任务不存在"
+    }
+  },
+  {
+    "id": "7eb232b8-45e1-408d-bd8f-6f4c30ad63a5",
+    "at": "2026-12-05T20:23:37",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvugfcovcgn/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": []
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "fe4d4d31-e9ca-4c08-859f-d649e8604de6",
+    "at": "2026-12-05T20:23:37",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/urvcvugy6n8s1w/resume",
+    "request": {},
+    "http": 200,
+    "response": {
+      "businessCode": 2001005,
+      "businessMsg": "reminder 不存在或已删除",
+      "code": 2001005,
+      "message": "reminder 不存在或已删除"
+    }
+  },
+  {
+    "id": "84687872-2268-4439-a1d6-edf0dee939e6",
+    "at": "2026-12-05T20:23:38",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvugpilmr4x?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "code: 2001005, message: 任务不存在",
+      "code": 2,
+      "message": "code: 2001005, message: 任务不存在"
+    }
+  },
+  {
+    "id": "f8e9c631-6837-440c-b169-3174d8231da5",
+    "at": "2026-12-05T20:23:38",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvugpilmr4x/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": []
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "e8100dfa-216f-4d26-854d-b950b676136c",
+    "at": "2026-12-05T20:23:38",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/urvcvuger3nzal/resume",
+    "request": {},
+    "http": 200,
+    "response": {
+      "businessCode": 2001005,
+      "businessMsg": "reminder 不存在或已删除",
+      "code": 2001005,
+      "message": "reminder 不存在或已删除"
+    }
+  },
+  {
+    "id": "b7964ab1-b5ec-4c3e-b684-ff6d2b3d47e1",
+    "at": "2026-12-05T20:23:39",
+    "role": "creator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vcvtbmfnrwmk/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": [
+          {
+            "canEdit": true,
+            "completeMode": 1,
+            "creator": {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ih7lwuyy",
+              "userName": "anrou1"
+            },
+            "firstDueAtMs": "1796565600000",
+            "intervalDays": 0,
+            "items": [
+              {
+                "fieldType": 0,
+                "key": "description",
+                "name": "任务描述",
+                "type": "system"
+              }
+            ],
+            "manualEdited": false,
+            "nextDueAtMs": "1796565600000",
+            "note": "侧补充配置",
+            "period": {
+              "doneCount": 0,
+              "dueAtMs": "1796565600000",
+              "periodId": "upvcvuglkv7crc",
+              "startAtMs": "1796469816125",
+              "status": 1,
+              "totalCount": 1,
+              "users": [
+                {
+                  "doneItemKeys": [],
+                  "lastUpdateAtMs": "0",
+                  "status": 1,
+                  "summary": [],
+                  "user": {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                }
+              ]
+            },
+            "reminderId": "urvcvuglkqtyh2",
+            "reminderStatus": 1,
+            "repeatMode": 1,
+            "source": 1,
+            "sourceText": "",
+            "targets": [
+              {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            ],
+            "taskId": "task_vcvtbmfnrwmk",
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "message": "success"
+    }
+  }
+]
