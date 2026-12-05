@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T16:11:14+09:00",
+  "generated_at": "2026-12-05T16:49:56+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 535,
+        "passed": 536,
         "skipped": 16,
-        "failed": 20
+        "failed": 19
       },
       "cases": [
         {
@@ -3756,14 +3756,14 @@
         },
         {
           "id": "API-UR2-CRT-015",
-          "name": "创建提醒与新增执行人同时成功",
-          "status": "failed",
+          "name": "提醒对象选择不自动加入或移除任务执行人",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-05T12:46:27+09:00",
+          "executed_at": "2026-12-05T16:41:17+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 3,
+          "step_definition_count": 5,
           "actual_step_count": 0
         },
         {
@@ -19063,7 +19063,7 @@
       "type": "image/png"
     }
   ],
-  "strict_new_ui_contract": false,
+  "strict_new_ui_contract": true,
   "retained_token_attachments": [
     {
       "case_id": "API-UR2-VAL-019",
@@ -19090,20 +19090,6 @@
       "case_id": "API-UR2-VAL-020",
       "file": "api/d878c9b2c25930cb62a98eb5-attachment.txt",
       "sha256": "4f50f798adbe75b8b5e21424c809cac6c650679a259fb6e0930338675e07a53b",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-CRT-015",
-      "file": "api/19c50646f1cb2121dfcd5fdc-attachment.txt",
-      "sha256": "310303fec149556c31232f7cc584ca2f5e336fbc896c4bfe4b6c01173b5b2749",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-CRT-015",
-      "file": "api/949ed31003107e1c284d3cdc-attachment.txt",
-      "sha256": "397dff38d9d2b14c6f26a3ee723b15c8ae8cee6b2271dbdf3093f5c2c073fca3",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
