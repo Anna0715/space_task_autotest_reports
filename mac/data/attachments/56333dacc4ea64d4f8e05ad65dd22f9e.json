@@ -1,0 +1,96 @@
+{
+  "id": "10ce9ebf-94ef-4900-a242-4c93c02a870f",
+  "at": "2026-12-05T13:17:35",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctkzoz7mm3t/update-reminders",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796547600000",
+          "note": "",
+          "period": {
+            "doneCount": 1,
+            "dueAtMs": "1796547600000",
+            "periodId": "upvctl0sxpd4ow",
+            "startAtMs": "1796444253974",
+            "status": 3,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [
+                  "description"
+                ],
+                "lastUpdateAtMs": "1796444255166",
+                "status": 2,
+                "summary": [
+                  {
+                    "action": "update",
+                    "changedAtMs": "1796444255166",
+                    "key": "description",
+                    "name": "任务描述",
+                    "text": "语义串联实际更新-80-2026-12-05T13:17:34+09:00"
+                  }
+                ],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctl0sx1he2t",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明天18:00请anrou16同学更新任务描述",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctkzoz7mm3t",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

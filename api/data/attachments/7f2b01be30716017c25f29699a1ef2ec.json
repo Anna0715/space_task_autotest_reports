@@ -1,0 +1,28 @@
+{
+  "id": "0273d0fe-b0aa-4a24-9105-957223c885ad",
+  "at": "2026-12-05T13:13:44",
+  "role": "taskcreator",
+  "method": "PUT",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvctd4utvifia",
+  "request": {
+    "config": {
+      "targetUserIds": [],
+      "itemKeys": [
+        "description"
+      ],
+      "completeMode": 2,
+      "repeatMode": 3,
+      "intervalDays": 0,
+      "firstDueAtMs": 1796450100000,
+      "note": "更新项目进展"
+    }
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "请至少添加 1 位提醒对象",
+    "code": 2001001,
+    "message": "请至少添加 1 位提醒对象"
+  }
+}

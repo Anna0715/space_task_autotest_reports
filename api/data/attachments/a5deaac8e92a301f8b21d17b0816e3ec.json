@@ -1,0 +1,46 @@
+{
+  "id": "28ebb113-c5b1-4005-9809-88ad5bf56736",
+  "at": "2026-12-05T12:46:25",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders",
+  "request": {
+    "taskId": "task_vctbqn1qftxv",
+    "reminders": [
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "completeMode": 2,
+        "repeatMode": 1,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796463300000,
+        "note": "更新项目进展"
+      },
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "missing"
+        ],
+        "completeMode": 2,
+        "repeatMode": 1,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796449500000,
+        "note": "更新项目进展"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "所选更新项不存在或已失效，请重新选择",
+    "code": 2001001,
+    "message": "所选更新项不存在或已失效，请重新选择"
+  }
+}

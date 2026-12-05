@@ -1,0 +1,18 @@
+[
+  {
+    "id": "410beeb0-cf4d-48b9-9e3b-4db96b7f63af",
+    "at": "2026-12-05T12:46:00",
+    "role": "member",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/field-options?taskId=task_vctbqn1qftxv",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 2001022,
+      "businessMsg": "无权限给该任务设置更新提醒",
+      "code": 2001022,
+      "message": "无权限给该任务设置更新提醒"
+    }
+  }
+]

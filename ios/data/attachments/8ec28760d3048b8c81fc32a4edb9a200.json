@@ -1,0 +1,18 @@
+[
+  {
+    "id": "311cae27-d7ae-4ee6-9f0f-22056eb966dc",
+    "at": "2026-12-05T12:46:30",
+    "role": "hod",
+    "method": "DELETE",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/urvctd4utvifia",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 2001022,
+      "businessMsg": "只有安排人可以修改或删除该提醒",
+      "code": 2001022,
+      "message": "只有安排人可以修改或删除该提醒"
+    }
+  }
+]

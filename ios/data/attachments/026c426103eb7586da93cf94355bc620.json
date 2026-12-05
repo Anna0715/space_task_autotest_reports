@@ -1,0 +1,35 @@
+{
+  "id": "8ab1c9e1-11e9-42d1-b6d8-4edf1015fd0d",
+  "at": "2026-12-05T12:53:52",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/custom-field/update",
+  "request": {
+    "fieldId": "cfvctcucutgr5x",
+    "name": "更新提醒-改名后的字段"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "field": {
+        "config": {
+          "dateFormat": 0,
+          "options": [],
+          "textFormat": 1
+        },
+        "createTime": "1796442322000",
+        "fieldId": "cfvctcucutgr5x",
+        "fieldType": 1,
+        "name": "更新提醒-改名后的字段",
+        "scopeId": "pro_223584751",
+        "scopeType": 1,
+        "updateTime": "1796442322000"
+      }
+    },
+    "message": "success"
+  }
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "4daecc52-5880-4f81-b3c7-06519e2292a5",
+    "at": "2026-12-05T13:04:24",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+    "request": {
+      "projectId": "pro_223584751",
+      "ownerUserIds": [
+        "ouvux80vw1hunq"
+      ],
+      "scene": 1,
+      "text": "从2027年1月4日开始，每周一18:00提醒我更新任务描述"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "created": [],
+        "defaulted": [],
+        "deletedReminderIds": [],
+        "detail": "",
+        "drafts": [
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796634000000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "description"
+              ],
+              "note": "从2027年1月4日开始",
+              "repeatMode": 2,
+              "source": 2,
+              "sourceText": "从2027年1月4日开始，每周一18:00提醒我更新任务描述",
+              "targetUserIds": [
+                "ouvux8ih7lwuyy"
+              ]
+            },
+            "missingFields": [],
+            "sourceText": "从2027年1月4日开始，每周一18:00提醒我更新任务描述",
+            "unmatchedNames": []
+          }
+        ],
+        "kept": [],
+        "noPermissionNames": [],
+        "reasonCode": "",
+        "result": 2,
+        "timeAdjustments": [],
+        "titleCode": 0
+      },
+      "message": "success"
+    }
+  }
+]

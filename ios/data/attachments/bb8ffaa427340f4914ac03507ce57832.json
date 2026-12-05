@@ -1,0 +1,19 @@
+{
+  "id": "57809b6e-79e5-450f-aed1-463b8465402d",
+  "at": "2026-12-05T12:53:50",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/custom-field/delete",
+  "request": {
+    "fieldId": "cfvctcuyyo7wvy"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {},
+    "message": "success"
+  }
+}

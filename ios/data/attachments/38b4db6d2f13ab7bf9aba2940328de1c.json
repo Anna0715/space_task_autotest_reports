@@ -1,0 +1,105 @@
+{
+  "id": "c9ff5f6a-d80d-4bda-be51-051ff2104b27",
+  "at": "2026-12-05T13:17:47",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctl35bd4g0a/update-reminders/ai",
+  "request": {
+    "scene": 1,
+    "text": "明天18:00提醒执行人更新任务描述和优先级，两项都要完成"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [
+        {
+          "canEdit": true,
+          "completeMode": 2,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            },
+            {
+              "fieldType": 0,
+              "key": "priority",
+              "name": "优先级",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796547600000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796547600000",
+            "periodId": "upvctl4i24egdd",
+            "startAtMs": "1796444267085",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctl4i2bsmyt",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明天18:00提醒执行人更新任务描述和优先级，两项都要完成",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctl35bd4g0a",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

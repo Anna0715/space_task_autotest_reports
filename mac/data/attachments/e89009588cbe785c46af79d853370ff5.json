@@ -1,0 +1,82 @@
+{
+  "id": "a20c1099-4654-48fd-8eac-4f109a2894c6",
+  "at": "2026-12-05T12:46:05",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders",
+  "request": {
+    "taskId": "task_vctbrpkxabtn",
+    "source": 1,
+    "reminders": [
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "completeMode": 2,
+        "repeatMode": 1,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796457600000,
+        "note": "更新项目进展"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "addedAssignees": [],
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          },
+          "firstDueAtMs": "1796457600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "0",
+          "note": "更新项目进展",
+          "period": null,
+          "reminderId": "urvctd5vkjhegu",
+          "reminderStatus": 2,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctbrpkxabtn",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

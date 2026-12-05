@@ -1,0 +1,47 @@
+{
+  "id": "b5ac142b-b387-4bdd-ad85-c82678afdffe",
+  "at": "2026-12-05T12:53:59",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/create",
+  "request": {
+    "tenant_id": "T1120BFPA",
+    "company_id": "orvglfbb9yi5to",
+    "title": "UR1205-原子提交-1796442839070",
+    "status": 1,
+    "priority": 0,
+    "source_type": 1,
+    "space_id": "1214529508",
+    "project_id": "pro_223584751",
+    "owners": [
+      {
+        "tenant_id": "T1120BFPA",
+        "company_id": "orvglfbb9yi5to",
+        "user_id": "ouvux80vw1hunq"
+      }
+    ],
+    "updateReminders": [
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "invalid-field"
+        ],
+        "completeMode": 2,
+        "repeatMode": 1,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796500200000,
+        "note": "更新项目进展"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "所选更新项不存在或已失效，请重新选择",
+    "code": 2001001,
+    "message": "所选更新项不存在或已失效，请重新选择"
+  }
+}

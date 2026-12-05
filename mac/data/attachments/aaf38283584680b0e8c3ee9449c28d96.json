@@ -1,0 +1,247 @@
+{
+  "id": "API-UR2-SEM-017",
+  "type": "接口自动化",
+  "module": "自然语言语义到创建更新串联",
+  "name": "显式开始日期每17天",
+  "priority": "P1",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "anrou1、anrou16",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctlehzbvcnc"
+  ],
+  "steps": "1.在本租户创建本例独立任务，并回读真实角色。\n2.提交自然语言：从2027年1月10日开始每17天18:00提醒执行人更新任务描述。\n3.调用真实AI创建入口，验证解析、创建条数、对象、字段、周期、时间与说明。\n4.回读任务提醒卡片数据，确认已持久化。\n5.以实际提醒对象账号更新每个选中字段或新增评论；只完成部分时仍待更新，全部完成后已更新。\n6.保留原请求ID及真实输入、输出和持久化证据。",
+  "expected": "按PRD语义解析并真实创建，回读配置和目标身份，再由对应账号实际更新全部选中字段；{\"items\": [\"description\"], \"mode\": 5, \"interval\": 17, \"min_date\": \"2027-01-10\"}",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。 用户2026-12-05追加backend/test及自然语言串联；源码SHA91b8d1865用于设计，未将源码SHA当作已部署版本证明。",
+  "source_section": "第10—19、25页",
+  "started_at": "2026-12-05T13:18:26+09:00",
+  "status": "通过",
+  "actual": {
+    "input": "从2027年1月10日开始每17天18:00提醒执行人更新任务描述",
+    "response": {
+      "created": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1799571600000",
+          "intervalDays": 17,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1799571600000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1799571600000",
+            "periodId": "upvctlflrcwldf",
+            "startAtMs": "1796444311221",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctlflrlcagr",
+          "reminderStatus": 1,
+          "repeatMode": 5,
+          "source": 2,
+          "sourceText": "从2027年1月10日开始每17天18:00提醒执行人更新任务描述",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctlehzbvcnc",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "persisted": [
+      {
+        "canEdit": true,
+        "completeMode": 1,
+        "creator": {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": false,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8ih7lwuyy",
+          "userName": "anrou1"
+        },
+        "firstDueAtMs": "1799571600000",
+        "intervalDays": 17,
+        "items": [
+          {
+            "fieldType": 0,
+            "key": "description",
+            "name": "任务描述",
+            "type": "system"
+          }
+        ],
+        "manualEdited": false,
+        "nextDueAtMs": "1799571600000",
+        "note": "",
+        "period": {
+          "doneCount": 0,
+          "dueAtMs": "1799571600000",
+          "periodId": "upvctlflrcwldf",
+          "startAtMs": "1796444311221",
+          "status": 1,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 1,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        "reminderId": "urvctlflrlcagr",
+        "reminderStatus": 1,
+        "repeatMode": 5,
+        "source": 2,
+        "sourceText": "从2027年1月10日开始每17天18:00提醒执行人更新任务描述",
+        "targets": [
+          {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          }
+        ],
+        "taskId": "task_vctlehzbvcnc",
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "actual_updated_periods": [
+      {
+        "reminder_id": "urvctlflrlcagr",
+        "period": {
+          "doneCount": 1,
+          "dueAtMs": "1799571600000",
+          "periodId": "upvctlflrcwldf",
+          "startAtMs": "1796444311221",
+          "status": 3,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [
+                "description"
+              ],
+              "lastUpdateAtMs": "1796444312313",
+              "status": 2,
+              "summary": [
+                {
+                  "action": "update",
+                  "changedAtMs": "1796444312313",
+                  "key": "description",
+                  "name": "任务描述",
+                  "text": "语义串联实际更新-170-2026-12-05T13:18:31+09:00"
+                }
+              ],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        },
+        "notice_before_seq": 2547
+      }
+    ],
+    "backend_source_sha": "91b8d1865",
+    "deployment_sha_verified": false
+  },
+  "executed_at": "2026-12-05T13:18:32+09:00",
+  "request_ids": [
+    "a9a40e74-16b2-439d-8479-6083d298cdee",
+    "af4c9fe5-d4fd-480f-aac7-0a3d4ef24593",
+    "f37c0fc5-9195-4c81-9fc1-0f834efe8e99",
+    "9f43d167-fc24-4ead-b848-0b3d39a2686e",
+    "9d541d8e-5b9b-407b-b145-5dad28630434",
+    "9d56872b-a328-4169-b1de-83c0f12928f0"
+  ],
+  "repro_focus_request_id": "9d56872b-a328-4169-b1de-83c0f12928f0",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。 用户2026-12-05追加backend/test及自然语言串联；源码SHA91b8d1865用于设计，未将源码SHA当作已部署版本证明。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-语义链-17"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

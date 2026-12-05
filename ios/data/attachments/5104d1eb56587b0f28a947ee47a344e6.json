@@ -1,0 +1,59 @@
+{
+  "id": "392a4a18-1c5c-4182-a8ac-a1dce2391412",
+  "at": "2026-12-05T12:51:47",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+  "request": {
+    "projectId": "pro_223584751",
+    "ownerUserIds": [
+      "ouvux80vw1hunq",
+      "ouvux8j5rzezjd"
+    ],
+    "scene": 1,
+    "text": "明天18:00提醒anrou21更新任务描述"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [
+        {
+          "ambiguousNames": [],
+          "config": {
+            "completeMode": 2,
+            "firstDueAtMs": "1796547600000",
+            "intervalDays": 0,
+            "itemKeys": [
+              "description"
+            ],
+            "note": "",
+            "repeatMode": 3,
+            "source": 2,
+            "sourceText": "明天18:00提醒anrou21更新任务描述",
+            "targetUserIds": []
+          },
+          "missingFields": [],
+          "sourceText": "明天18:00提醒anrou21更新任务描述",
+          "unmatchedNames": [
+            "anrou21"
+          ]
+        }
+      ],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 2,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

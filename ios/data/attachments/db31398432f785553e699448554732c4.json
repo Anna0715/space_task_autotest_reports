@@ -1,0 +1,20 @@
+{
+  "id": "3393d884-afa5-46eb-a133-7bc416fcf515",
+  "at": "2026-12-05T12:50:14",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/list",
+  "request": {
+    "view": "assigned",
+    "dateFromMs": 1796442614543,
+    "dateToMs": 1796442612543
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "日期范围不合法：最多可筛选未来 3 个月，跨度不超过 1 年",
+    "code": 2001001,
+    "message": "日期范围不合法：最多可筛选未来 3 个月，跨度不超过 1 年"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "31ef6e9d-4613-4056-8535-eef2a8acda4f",
+  "at": "2026-12-05T12:57:31",
+  "role": "outsider",
+  "method": "POST",
+  "host": "im",
+  "path": "/msg/newest_seq",
+  "request": {
+    "userID": "ouvux8iur1hlz2"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "maxSeqs": {
+        "n_ouvux8iur1hlz2_ouvux8iur1hlz2": 31,
+        "sg_2174015056": 1,
+        "sg_2351658737": 1,
+        "sg_2373153637": 107,
+        "sg_2517207075": 1,
+        "sg_2591493779": 107,
+        "sg_3155268939": 1,
+        "sg_3484112775": 1,
+        "sg_3807707704": 6,
+        "sg_4078899105": 1,
+        "sg_822770589": 2,
+        "sg_904236816": 1,
+        "sg_919786629": 1,
+        "si_BotSpaceAssistant_ouvux8iur1hlz2": 3433
+      }
+    }
+  }
+}

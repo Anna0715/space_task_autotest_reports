@@ -1,0 +1,35 @@
+[
+  {
+    "id": "70cc986b-0222-4e52-b2e3-62763da10d9b",
+    "at": "2026-12-05T13:04:12",
+    "role": "line",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders",
+    "request": {
+      "taskId": "task_vctbqn1qftxv",
+      "reminders": [
+        {
+          "targetUserIds": [
+            "ouvux80vw1hunq"
+          ],
+          "itemKeys": [
+            "description"
+          ],
+          "completeMode": 2,
+          "repeatMode": 1,
+          "intervalDays": 0,
+          "firstDueAtMs": 1796515800000,
+          "note": "更新项目进展"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 2001022,
+      "businessMsg": "无权限给该任务设置更新提醒",
+      "code": 2001022,
+      "message": "无权限给该任务设置更新提醒"
+    }
+  }
+]

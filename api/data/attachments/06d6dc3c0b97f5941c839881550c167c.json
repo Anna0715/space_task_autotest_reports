@@ -1,0 +1,32 @@
+{
+  "id": "0d4842ce-df05-496c-b64f-824963eaa4eb",
+  "at": "2026-12-05T13:19:05",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctlndnubagx/update-reminders/ai",
+  "request": {
+    "scene": 1,
+    "text": "提醒我一下"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "missing_info",
+      "result": 3,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

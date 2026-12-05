@@ -1,0 +1,32 @@
+{
+  "id": "da5d538c-c1c2-498f-b12e-0e1cd95638f7",
+  "at": "2026-12-05T13:19:20",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctlrwnjej3g/update-reminders/ai",
+  "request": {
+    "scene": 1,
+    "text": "明天18:00提醒执行人更新不存在的工资核算字段"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "no_items",
+      "result": 3,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

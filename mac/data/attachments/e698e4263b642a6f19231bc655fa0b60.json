@@ -1,0 +1,26 @@
+{
+  "id": "3a04cc3f-6919-4650-8663-a66b4825499c",
+  "at": "2026-12-05T13:07:10",
+  "role": "target",
+  "method": "POST",
+  "host": "im",
+  "path": "/msg/newest_seq",
+  "request": {
+    "userID": "ouvux80vw1hunq"
+  },
+  "http": 200,
+  "response": {
+    "errCode": 0,
+    "errMsg": "",
+    "errDlt": "",
+    "data": {
+      "maxSeqs": {
+        "sg_2591493779": 107,
+        "sg_2897101496": 1,
+        "sg_293318509": 1,
+        "sg_3714335442": 2,
+        "si_BotSpaceAssistant_ouvux80vw1hunq": 3208
+      }
+    }
+  }
+}

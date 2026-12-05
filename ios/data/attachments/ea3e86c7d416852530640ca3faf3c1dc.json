@@ -1,0 +1,19 @@
+{
+  "id": "aee60629-e53a-44fb-b813-759bf9129087",
+  "at": "2026-12-05T12:50:14",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/list",
+  "request": {
+    "view": "assigned",
+    "frequency": "invalid"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "频率筛选不合法: \"invalid\"",
+    "code": 2001001,
+    "message": "频率筛选不合法: \"invalid\""
+  }
+}

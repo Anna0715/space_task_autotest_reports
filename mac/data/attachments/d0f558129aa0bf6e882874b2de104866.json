@@ -1,0 +1,99 @@
+{
+  "id": "af47f6a8-83ea-4480-b729-0c7daaccbf36",
+  "at": "2026-12-05T12:54:03",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctbsttkckvu/update-reminders/ai",
+  "request": {
+    "scene": 1,
+    "text": "明天18:00提醒我更新任务描述"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          },
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796547600000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796547600000",
+            "periodId": "upvctf6209yagm",
+            "startAtMs": "1796442843809",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctf620ui4dr",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明天18:00提醒我更新任务描述",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8j5rzezjd",
+              "userName": "anrou14"
+            }
+          ],
+          "taskId": "task_vctbsttkckvu",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

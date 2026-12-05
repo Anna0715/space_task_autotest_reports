@@ -1,0 +1,33 @@
+{
+  "id": "6e0615c6-6823-4acf-af59-732f98e275e0",
+  "at": "2026-12-05T12:46:12",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders",
+  "request": {
+    "taskId": "task_vctbqn1qftxv",
+    "reminders": [
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "completeMode": 2,
+        "repeatMode": 99,
+        "intervalDays": 0,
+        "firstDueAtMs": 1796449500000,
+        "note": "更新项目进展"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "周期类型不合法",
+    "code": 2001001,
+    "message": "周期类型不合法"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "9cec211b-a4d8-446b-9427-a61d24b5ec56",
+  "at": "2026-12-05T12:46:27",
+  "role": "target",
+  "method": "PUT",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvctd4utvifia",
+  "request": {
+    "config": {
+      "targetUserIds": [
+        "ouvux80vw1hunq"
+      ],
+      "itemKeys": [
+        "description"
+      ],
+      "completeMode": 2,
+      "repeatMode": 1,
+      "intervalDays": 0,
+      "firstDueAtMs": 1796449500000,
+      "note": "更新项目进展"
+    }
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001022,
+    "businessMsg": "只有安排人可以修改或删除该提醒",
+    "code": 2001022,
+    "message": "只有安排人可以修改或删除该提醒"
+  }
+}

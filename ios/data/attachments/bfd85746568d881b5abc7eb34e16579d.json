@@ -1,0 +1,62 @@
+{
+  "id": "API-UR2-VAL-015",
+  "type": "接口自动化",
+  "module": "手动创建与校验",
+  "name": "拒绝-普通项目成员无编辑权",
+  "priority": "P1",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "taskcreator、target",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbqn1qftxv"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.拒绝-普通项目成员无编辑权，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "拒绝非法配置；提醒、执行人及通知不应留下部分成功结果。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第3—6页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。",
+  "source_section": "第3—6页",
+  "started_at": "2026-12-05T12:46:21+09:00",
+  "status": "通过",
+  "actual": {
+    "http": 200,
+    "response": {
+      "businessCode": 2001001,
+      "businessMsg": "提醒对象需要有当前任务的编辑权限",
+      "code": 2001001,
+      "message": "提醒对象需要有当前任务的编辑权限"
+    },
+    "request_id": "a06a3bfd-a019-4afb-8547-ba9bfc3660d7",
+    "record_set_unchanged": true
+  },
+  "executed_at": "2026-12-05T12:46:22+09:00",
+  "request_ids": [
+    "8b6b1b96-8c3c-4b06-b9c6-c179cc1f57bb",
+    "a06a3bfd-a019-4afb-8547-ba9bfc3660d7",
+    "3ace23ff-839f-4787-849b-6be4fbf8a33c"
+  ],
+  "repro_focus_request_id": "3ace23ff-839f-4787-849b-6be4fbf8a33c",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第3—6页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第3—6页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第3—6页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-root"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

@@ -1,0 +1,99 @@
+{
+  "id": "081353c5-370b-44f0-9c93-b556f1a1ca47",
+  "at": "2026-12-05T12:54:35",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctbsclp0gjs/update-reminders/ai",
+  "request": {
+    "scene": 2,
+    "text": ""
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          },
+          "firstDueAtMs": "1796454000000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796454000000",
+          "note": "重点关注合同进展",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796454000000",
+            "periodId": "upvctfejyogdzp",
+            "startAtMs": "1796442875652",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctfejysnlgu",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 3,
+          "sourceText": "请anrou16每天16:00更新任务描述，重点关注合同进展。",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctbsclp0gjs",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 1
+    },
+    "message": "success"
+  }
+}

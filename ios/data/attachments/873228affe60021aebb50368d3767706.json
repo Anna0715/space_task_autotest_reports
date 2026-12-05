@@ -1,0 +1,248 @@
+{
+  "id": "48e2f0e0-dc7b-4d81-8b69-e031754866c2",
+  "at": "2026-12-05T13:00:18",
+  "role": "taskcreator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctgeu2rspwi/update-reminders",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          },
+          "firstDueAtMs": "1796507100000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "startTime",
+              "name": "开始时间",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796507100000",
+          "note": "更新项目进展",
+          "period": {
+            "doneCount": 1,
+            "dueAtMs": "1796507100000",
+            "periodId": "upvctgfgcdqdea",
+            "startAtMs": "1796443217582",
+            "status": 3,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [
+                  "startTime"
+                ],
+                "lastUpdateAtMs": "1796443218002",
+                "status": 2,
+                "summary": [
+                  {
+                    "action": "add",
+                    "changedAtMs": "1796443218002",
+                    "key": "startTime",
+                    "name": "开始时间",
+                    "text": "2026-12-05 13:00"
+                  }
+                ],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctgfgc5bygw",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctgeu2rspwi",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          },
+          "firstDueAtMs": "1796506800000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "title",
+              "name": "任务标题",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796506800000",
+          "note": "更新项目进展",
+          "period": {
+            "doneCount": 1,
+            "dueAtMs": "1796506800000",
+            "periodId": "upvctgewxbzlru",
+            "startAtMs": "1796443216344",
+            "status": 3,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [
+                  "title"
+                ],
+                "lastUpdateAtMs": "1796443216761",
+                "status": 2,
+                "summary": [
+                  {
+                    "action": "update",
+                    "changedAtMs": "1796443216761",
+                    "key": "title",
+                    "name": "任务标题",
+                    "text": "UR1205-字段更新后标题"
+                  }
+                ],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctgewxh3ujj",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctgeu2rspwi",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          },
+          "firstDueAtMs": "1796506500000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "status",
+              "name": "任务状态",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796506500000",
+          "note": "更新项目进展",
+          "period": {
+            "doneCount": 1,
+            "dueAtMs": "1796506500000",
+            "periodId": "upvctgebvgap82",
+            "startAtMs": "1796443215065",
+            "status": 3,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [
+                  "status"
+                ],
+                "lastUpdateAtMs": "1796443215528",
+                "status": 2,
+                "summary": [
+                  {
+                    "action": "update",
+                    "changedAtMs": "1796443215528",
+                    "key": "status",
+                    "name": "任务状态",
+                    "text": "待启动"
+                  }
+                ],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctgebvngnqv",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctgeu2rspwi",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

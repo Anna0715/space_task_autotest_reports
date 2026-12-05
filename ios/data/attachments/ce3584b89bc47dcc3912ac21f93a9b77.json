@@ -1,0 +1,61 @@
+{
+  "id": "045349d2-8426-4f03-97d0-eac86a3424c5",
+  "at": "2026-12-05T13:13:55",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvctk4pqsr2g8/resume",
+  "request": {},
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "reminder": {
+        "canEdit": true,
+        "completeMode": 1,
+        "creator": {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": false,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8j5rzezjd",
+          "userName": "anrou14"
+        },
+        "firstDueAtMs": "1796476800000",
+        "intervalDays": 0,
+        "items": [
+          {
+            "fieldType": 0,
+            "key": "description",
+            "name": "任务描述",
+            "type": "system"
+          }
+        ],
+        "manualEdited": false,
+        "nextDueAtMs": "1796476800000",
+        "note": "更新项目进展",
+        "period": null,
+        "reminderId": "urvctk4pqsr2g8",
+        "reminderStatus": 1,
+        "repeatMode": 1,
+        "source": 1,
+        "sourceText": "",
+        "targets": [
+          {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          }
+        ],
+        "taskId": "task_vctbs23pwbq9",
+        "timezone": "Asia/Tokyo"
+      }
+    },
+    "message": "success"
+  }
+}

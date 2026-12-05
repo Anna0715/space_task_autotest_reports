@@ -1,0 +1,198 @@
+{
+  "case_id": "API-UR2-AI-023",
+  "name": "AI未来开始日期-每月15号",
+  "executed_at": "2026-12-05T13:04:28+09:00",
+  "expected": "不早于用户明确指定的未来开始日，周期时刻与5分钟刻度正确。",
+  "actual": {
+    "reason": "AI丢失明确未来开始日期：2026-12-15T18:00:00+09:00"
+  },
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "actors": {
+    "creator": {
+      "user_name": "anrou1",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to"
+    }
+  },
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbsttkckvu"
+  ],
+  "registry_objects": [
+    {
+      "id": "1214529508",
+      "type": "空间",
+      "name": "OBS1202-173738-权限空间",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "ouvglihnpuc2it",
+      "owner_name": "自动化一级部门",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [],
+      "verified_at": "2026-12-05T13:29:34+09:00",
+      "reuse": "真实部门空间；空间类型2与组织归属已回读。",
+      "source": "[本地证据]",
+      "notes": "原公司空间已于2026-12-02 21:07:56原位改为部门空间，ID未变",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "FIXSET-UR-1205",
+      "kind": "测试数据组",
+      "at": "2026-12-05T13:29:34+09:00",
+      "state": "本轮真实构造、账号登录及当前对象回读完成；可复用",
+      "related": "task_vctbqn1qftxv、task_vctbqwvrd6cc、task_vctbr6jfkmty、task_vctbrg6ouqzi、task_vctbrpkxabtn、task_vctbryhmqpfu、task_vctbri4sxqup、task_vctbrqrhfdqu、task_vctbs23pwbq9、task_vctbsbevpx2z、task_vctbsks4iruq、task_vctbsttkckvu、task_vctbsclp0gjs、task_vctbsl0ievcc、task_vctc3fxsw7uk、task_vctc3o76zoab、task_vctf4vxadu1p、task_vctfx3tazr66、task_vctge9pyerac、task_vctgeu2rspwi、task_vcthewzlfw1k、task_vctkot8tuynz、task_vctkq5dqiwhh、task_vctkrnrhyzdc、task_vctktms8nuq1、task_vctkv0kwehhb、task_vctkwyl6czow、task_vctkyfp7dasj、task_vctkzoz7mm3t、task_vctl1rjldvf3、task_vctl35bd4g0a、task_vctl53mhpthi、task_vctl6bey5mgy、task_vctl8gb3vthp、task_vctl9qwjrwln、task_vctlbtluruuy、task_vctld4cgelhb、task_vctlehzbvcnc、task_vctlgjkxtzjo、task_vctlhvio5j3t、task_vctljz1dlzr7、task_vctlli33t8ew、task_vctlndnubagx、task_vctloilcbswz、task_vctlpskpxrjw、task_vctlqlrdp4dn、task_vctlrwnjej3g、task_vctmsigx80dt、task_vctmtqw1fdqh、task_vctn05dw7wdc、task_vctnpqzgb2j2",
+      "notes": "{\"spaces\": {\"1214529508\": \"OBS1202-173738-权限空间\", \"688590528\": \"UR1205-部门空间-UI角色隔离\"}, \"projects\": {\"pro_223584751\": \"UR1205-任务更新提醒\", \"pro_2542468338\": \"UR1205-UI纯角色项目\", \"pro_461598502\": \"UR1205-UI纯项目创建人\"}, \"task_aliases\": {\"root\": \"task_vctbqn1qftxv\", \"child\": \"task_vctbqwvrd6cc\", \"pending\": \"task_vctbr6jfkmty\", \"running\": \"task_vctbrg6ouqzi\", \"paused\": \"task_vctbrpkxabtn\", \"completed\": \"task_vctbryhmqpfu\", \"events\": \"task_vctbri4sxqup\", \"multi\": \"task_vctbrqrhfdqu\", \"lifecycle\": \"task_vctbs23pwbq9\", \"permission\": \"task_vctbsbevpx2z\", \"config_error\": \"task_vctbsks4iruq\", \"ai\": \"task_vctbsttkckvu\", \"ai_desc\": \"task_vctbsclp0gjs\", \"schedule\": \"task_vctbsl0ievcc\", \"ordinary\": \"task_vctc3fxsw7uk\", \"personal\": \"task_vctc3o76zoab\", \"atomic_valid\": \"task_vctf4vxadu1p\", \"notification\": \"task_vctfx3tazr66\", \"pre_due\": \"task_vctge9pyerac\", \"field_events\": \"task_vctgeu2rspwi\", \"cross_tenant\": \"task_vcthewzlfw1k\", \"semantic_1\": \"task_vctkot8tuynz\", \"semantic_2\": \"task_vctkq5dqiwhh\", \"semantic_3\": \"task_vctkrnrhyzdc\", \"semantic_4\": \"task_vctktms8nuq1\", \"semantic_5\": \"task_vctkv0kwehhb\", \"semantic_6\": \"task_vctkwyl6czow\", \"semantic_7\": \"task_vctkyfp7dasj\", \"semantic_8\": \"task_vctkzoz7mm3t\", \"semantic_9\": \"task_vctl1rjldvf3\", \"semantic_10\": \"task_vctl35bd4g0a\", \"semantic_11\": \"task_vctl53mhpthi\", \"semantic_12\": \"task_vctl6bey5mgy\", \"semantic_13\": \"task_vctl8gb3vthp\", \"semantic_14\": \"task_vctl9qwjrwln\", \"semantic_15\": \"task_vctlbtluruuy\", \"semantic_16\": \"task_vctld4cgelhb\", \"semantic_17\": \"task_vctlehzbvcnc\", \"semantic_18\": \"task_vctlgjkxtzjo\", \"semantic_19\": \"task_vctlhvio5j3t\", \"semantic_20\": \"task_vctljz1dlzr7\", \"semantic_21\": \"task_vctlli33t8ew\", \"semantic_22\": \"task_vctlndnubagx\", \"semantic_23\": \"task_vctloilcbswz\", \"semantic_24\": \"task_vctlpskpxrjw\", \"semantic_25\": \"task_vctlqlrdp4dn\", \"semantic_26\": \"task_vctlrwnjej3g\", \"semantic_draft\": \"task_vctmsigx80dt\", \"semantic_batch_atomic\": \"task_vctmtqw1fdqh\", \"ui_role_root\": \"task_vctn05dw7wdc\", \"ui_pure_project_root\": \"task_vctnpqzgb2j2\"}, \"role_source\": \"真实快照；组织关系复用data.xlsx及2026-12-03回读，本轮ORG-001未获得重新读取权限\"}",
+      "source": "[本地证据]",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "pro_223584751",
+      "type": "项目",
+      "name": "UR1205-任务更新提醒",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "owner_id": "ouvglihnpuc2it",
+      "owner_name": "自动化一级部门",
+      "creator": "ouvux8ih7lwuyy",
+      "group_id": "223584751",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "cc": [
+        "ouvux8il9lkk69"
+      ],
+      "verified_at": "2026-12-05T13:29:34+09:00",
+      "source": "[本地证据]",
+      "reuse": "更新提醒独立项目；复用前核对本例目标角色和提醒配置。",
+      "registry_snapshot_only": true
+    },
+    {
+      "id": "task_vctbsttkckvu",
+      "name": "UR1205-ai",
+      "aliases": [
+        "ai"
+      ],
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "space_id": "1214529508",
+      "space_type": 2,
+      "project_id": "pro_223584751",
+      "parent_id": "",
+      "level": 1,
+      "creator": [
+        "ouvux8j5rzezjd"
+      ],
+      "owners": [
+        "ouvux80vw1hunq"
+      ],
+      "cc": [
+        "ouvux8iur1hlz2"
+      ],
+      "status": 2,
+      "priority": 0,
+      "source_chat_id": "",
+      "verified_at": "2026-12-05T13:29:34+09:00",
+      "reuse": "本轮真实API创建并最终回读；先按本例前置检查状态、角色与已有提醒，避免重复配置。",
+      "source": "[本地证据]",
+      "registry_snapshot_only": true
+    }
+  ],
+  "snapshot_note": "对象名称和最后核验状态来自当前共享数据集，仅供定位；断言时状态以本文件原始请求/响应和actual为准。",
+  "authentication_evidence": "curl使用当次捕获的真实请求头和token。",
+  "requests": [
+    {
+      "id": "153f0c6b-eb7c-4d01-b513-732859be25f5",
+      "at": "2026-12-05T13:04:28",
+      "role": "creator",
+      "method": "POST",
+      "host": "saas",
+      "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+      "request": {
+        "projectId": "pro_223584751",
+        "ownerUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "scene": 1,
+        "text": "从2027年1月4日开始，每月15号18:00提醒我更新任务描述"
+      },
+      "http": 200,
+      "ms": 3999,
+      "response": {
+        "businessCode": 0,
+        "businessMsg": "success",
+        "code": 0,
+        "data": {
+          "created": [],
+          "defaulted": [],
+          "deletedReminderIds": [],
+          "detail": "",
+          "drafts": [
+            {
+              "ambiguousNames": [],
+              "config": {
+                "completeMode": 2,
+                "firstDueAtMs": "1797325200000",
+                "intervalDays": 0,
+                "itemKeys": [
+                  "description"
+                ],
+                "note": "从2027年1月4日开始",
+                "repeatMode": 4,
+                "source": 2,
+                "sourceText": "从2027年1月4日开始，每月15号18:00提醒我更新任务描述",
+                "targetUserIds": [
+                  "ouvux8ih7lwuyy"
+                ]
+              },
+              "missingFields": [],
+              "sourceText": "从2027年1月4日开始，每月15号18:00提醒我更新任务描述",
+              "unmatchedNames": []
+            }
+          ],
+          "kept": [],
+          "noPermissionNames": [],
+          "reasonCode": "",
+          "result": 2,
+          "timeAdjustments": [],
+          "titleCode": 0
+        },
+        "message": "success"
+      },
+      "request_headers": {
+        "accept": "application/json",
+        "accept-language": "zh-CN",
+        "authorization": "[REDACTED]",
+        "cache-control": "no-cache",
+        "client-version": "1.0.434",
+        "company-id": "orvglfbb9yi5to",
+        "content-type": "application/json",
+        "device-id": "8CC88A47-6FAE-5F8B-A3A5-4E4536614029",
+        "device-name": "Anna's%20%20macbook%20(MacBook%20Pro)",
+        "device-os": "macOS 26.5.1",
+        "operationid": "153f0c6b-eb7c-4d01-b513-732859be25f5",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not_A Brand\";v=\"99\", \"Chromium\";v=\"142\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site",
+        "tenant-id": "T1120BFPA",
+        "timezone": "9",
+        "token": "[REDACTED]",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36",
+        "user-id": "ouvux8ih7lwuyy",
+        "x-device-arch": "arm64",
+        "x-iana-timezone": "Asia/Tokyo",
+        "x-request-id": "153f0c6b-eb7c-4d01-b513-732859be25f5",
+        "x-timezone": "9"
+      }
+    }
+  ]
+}

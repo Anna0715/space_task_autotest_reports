@@ -1,0 +1,3022 @@
+[
+  {
+    "id": "d95413a5-d1bb-4700-8209-baff0b4663fe",
+    "at": "2026-12-05T13:04:33",
+    "role": "taskcreator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/list",
+    "request": {
+      "view": "assigned",
+      "page": 1,
+      "pageSize": 100
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "groups": [
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796447100000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796447100000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796447100000",
+                  "periodId": "upvctgeo0jjgal",
+                  "startAtMs": "1796443214206",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgeo0qdxj3",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctge9pyerac",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "",
+              "status": 2,
+              "taskId": "task_vctge9pyerac",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-pre_due",
+              "updatedAtMs": "1796443213000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796450100000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796450100000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796450100000",
+                  "periodId": "upvctd4utjbfuu",
+                  "startAtMs": "1796442361237",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd4utvifia",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796450400000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796450400000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796450400000",
+                  "periodId": "upvcthepjwuqmt",
+                  "startAtMs": "1796443454234",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvfgkbnd26yv7",
+                        "permissionLost": false,
+                        "tenantId": "T1120BGCN",
+                        "userId": "ouvfhdgghjp37n",
+                        "userName": "智本_anrou"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvcthepjfkgec",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvfgkbnd26yv7",
+                    "permissionLost": false,
+                    "tenantId": "T1120BGCN",
+                    "userId": "ouvfhdgghjp37n",
+                    "userName": "智本_anrou"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796450400000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": true,
+                "nextDueAtMs": "1796450400000",
+                "note": "更新后的说明，仅正文保存",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796450400000",
+                  "periodId": "upvctd4avw1bhl",
+                  "startAtMs": "1796442361611",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd4av8pwvq",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796451000000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796451000000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796451000000",
+                  "periodId": "upvctd4nmysbz9",
+                  "startAtMs": "1796442362409",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd4nmkyd9j",
+                "reminderStatus": 1,
+                "repeatMode": 4,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796451300000",
+                "intervalDays": 1,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796451300000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796451300000",
+                  "periodId": "upvctd4tygyjiz",
+                  "startAtMs": "1796442362790",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd4tyvzkfc",
+                "reminderStatus": 1,
+                "repeatMode": 5,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796451600000",
+                "intervalDays": 2,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796451600000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796451600000",
+                  "periodId": "upvctd4zqhvsma",
+                  "startAtMs": "1796442363177",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd4zq7gbps",
+                "reminderStatus": 1,
+                "repeatMode": 5,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796451900000",
+                "intervalDays": 3,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796451900000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796451900000",
+                  "periodId": "upvctd567e4wjk",
+                  "startAtMs": "1796442363566",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd56745mpw",
+                "reminderStatus": 1,
+                "repeatMode": 5,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796452200000",
+                "intervalDays": 17,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796452200000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796452200000",
+                  "periodId": "upvctd5czdnhkq",
+                  "startAtMs": "1796442363965",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd5cz3ycgq",
+                "reminderStatus": 1,
+                "repeatMode": 5,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796469300000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "status",
+                    "name": "任务状态",
+                    "type": "system"
+                  },
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796469300000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796469300000",
+                  "periodId": "upvctdb1fnx518",
+                  "startAtMs": "1796442386329",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctdb1f6vmiw",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796469600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "priority",
+                    "name": "优先级",
+                    "type": "system"
+                  },
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796469600000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796469600000",
+                  "periodId": "upvctdb7tzojg6",
+                  "startAtMs": "1796442386741",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctdb7txw1jw",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796470800000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796470800000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796470800000",
+                  "periodId": "upvctdbecnqiyy",
+                  "startAtMs": "1796442387147",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux8ilajc38a",
+                        "userName": "anrou6"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctdbecmtei9",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8ilajc38a",
+                    "userName": "anrou6"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796499000000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 1,
+                    "key": "cf:cfvctcucutgr5x",
+                    "name": "更新提醒-project_text",
+                    "type": "projectCustomField"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796499000000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796499000000",
+                  "periodId": "upvctf2uvdvas2",
+                  "startAtMs": "1796442831814",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctf2uv4cwk2",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796499600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796499600000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796499600000",
+                  "periodId": "upvctf3ton749v",
+                  "startAtMs": "1796442835613",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux8j5rzezjd",
+                        "userName": "anrou14"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctf3to5t7bk",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8j5rzezjd",
+                    "userName": "anrou14"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796509200000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 2,
+                    "key": "cf:cfvctcuohbbdtq",
+                    "name": "更新提醒-project_number",
+                    "type": "projectCustomField"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796509200000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796509200000",
+                  "periodId": "upvctggf9fmnmq",
+                  "startAtMs": "1796443222949",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctggf95ehh1",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796513100000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796513100000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796513100000",
+                  "periodId": "upvctglfeznmgq",
+                  "startAtMs": "1796443240585",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctglfest6go",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Shanghai"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796513400000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796513400000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796513400000",
+                  "periodId": "upvctglmnlc2lh",
+                  "startAtMs": "1796443241002",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctglmnvplvg",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "America/New_York"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796396400000",
+                "intervalDays": 17,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1797865200000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1797865200000",
+                  "periodId": "upvctgkwrxiego",
+                  "startAtMs": "1796443239398",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgkwrwzokd",
+                "reminderStatus": 1,
+                "repeatMode": 5,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1798189200000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": true,
+                "nextDueAtMs": "1798189200000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1798189200000",
+                  "periodId": "upvctd4gx9nl8r",
+                  "startAtMs": "1796442362012",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd4gxcwidw",
+                "reminderStatus": 1,
+                "repeatMode": 4,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1801386000000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1801386000000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1801386000000",
+                  "periodId": "upvctgl3jwap18",
+                  "startAtMs": "1796443239824",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgl3jjpjv7",
+                "reminderStatus": 1,
+                "repeatMode": 4,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqn1qftxv",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 1,
+              "taskId": "task_vctbqn1qftxv",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-root",
+              "updatedAtMs": "1796443223000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796450400000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": true,
+                "nextDueAtMs": "1796450400000",
+                "note": "人工确认的说明",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796450400000",
+                  "periodId": "upvctfbsdsoj3i",
+                  "startAtMs": "1796442864657",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctfbsdcy6xd",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 3,
+                "sourceText": "请anrou16每天15:00更新任务描述，重点关注诉讼进展。",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbsclp0gjs",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctbsclp0gjs",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-ai_desc",
+              "updatedAtMs": "1796442876000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796457000000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796457000000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796457000000",
+                  "periodId": "upvctd5j2xcfqx",
+                  "startAtMs": "1796442364369",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd5j2z0mwx",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbr6jfkmty",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 1,
+              "taskId": "task_vctbr6jfkmty",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-pending",
+              "updatedAtMs": "1796442832000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796457300000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796457300000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796457300000",
+                  "periodId": "upvctd5painmmz",
+                  "startAtMs": "1796442364750",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd5pa8j9bq",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbrg6ouqzi",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctbrg6ouqzi",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-running",
+              "updatedAtMs": "1796442832000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796458200000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796458200000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796458200000",
+                  "periodId": "upvctd5gzcmpbc",
+                  "startAtMs": "1796442365832",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd5gzznzo2",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctc3fxsw7uk",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "",
+              "status": 2,
+              "taskId": "task_vctc3fxsw7uk",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-ordinary",
+              "updatedAtMs": "1796442120000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796458500000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796458500000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796458500000",
+                  "periodId": "upvctd5n2kldiu",
+                  "startAtMs": "1796442366230",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctd5n1lxh8x",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbqwvrd6cc",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 1,
+              "taskId": "task_vctbqwvrd6cc",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-child",
+              "updatedAtMs": "1796442832000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796472300000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": true,
+                "nextDueAtMs": "1796472300000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796472300000",
+                  "periodId": "upvctdd6v3rk5p",
+                  "startAtMs": "1796442394345",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "description"
+                      ],
+                      "lastUpdateAtMs": "1796442604622",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796442604622",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "anrou16多字段-2026-12-05T12:50:04+09:00"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctdd6vebxfi",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbrqrhfdqu",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796472600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796472600000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796472600000",
+                  "periodId": "upvctdukrxytnq",
+                  "startAtMs": "1796442562118",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "description"
+                      ],
+                      "lastUpdateAtMs": "1796442604622",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796442604622",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "anrou16多字段-2026-12-05T12:50:04+09:00"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctdukrzshy2",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbrqrhfdqu",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 2,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796490600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  },
+                  {
+                    "fieldType": 0,
+                    "key": "priority",
+                    "name": "优先级",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796490600000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 2,
+                  "dueAtMs": "1796490600000",
+                  "periodId": "upvcte5gddjand",
+                  "startAtMs": "1796442604133",
+                  "status": 3,
+                  "totalCount": 2,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "description",
+                        "priority"
+                      ],
+                      "lastUpdateAtMs": "1796442605198",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796442604622",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "anrou16多字段-2026-12-05T12:50:04+09:00"
+                        },
+                        {
+                          "action": "add",
+                          "changedAtMs": "1796442605198",
+                          "key": "priority",
+                          "name": "优先级",
+                          "text": "低"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    },
+                    {
+                      "doneItemKeys": [
+                        "description",
+                        "priority"
+                      ],
+                      "lastUpdateAtMs": "1796442606684",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796442606131",
+                          "key": "description",
+                          "name": "任务描述",
+                          "text": "anrou5多字段-2026-12-05T12:50:05+09:00"
+                        },
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796442606684",
+                          "key": "priority",
+                          "name": "优先级",
+                          "text": "3"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux8ivvd0nkr",
+                        "userName": "anrou5"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvcte5gdruu8w",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  },
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8ivvd0nkr",
+                    "userName": "anrou5"
+                  }
+                ],
+                "taskId": "task_vctbrqrhfdqu",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 3,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctbrqrhfdqu",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-multi",
+              "updatedAtMs": "1796442832000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796487300000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "priority",
+                    "name": "优先级",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": true,
+                "nextDueAtMs": "1796487300000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796487300000",
+                  "periodId": "upvcte3mvwythm",
+                  "startAtMs": "1796442596865",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "priority"
+                      ],
+                      "lastUpdateAtMs": "1796442907640",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796442907640",
+                          "key": "priority",
+                          "name": "优先级",
+                          "text": "3"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvcte3mv7laba",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbri4sxqup",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 3,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctbri4sxqup",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-events",
+              "updatedAtMs": "1796442908000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796496600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796496600000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796496600000",
+                  "periodId": "upvctf1ehqfv1i",
+                  "startAtMs": "1796442826991",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctf1ehecaok",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbsbevpx2z",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctbsbevpx2z",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-permission",
+              "updatedAtMs": "1796443050000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796498100000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": true,
+                "nextDueAtMs": "1796498100000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796498100000",
+                  "periodId": "upvctf2jlqfwt8",
+                  "startAtMs": "1796442829540",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctf2jl8bmbe",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbsks4iruq",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctbsks4iruq",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-config_error",
+              "updatedAtMs": "1796442832000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796506500000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "status",
+                    "name": "任务状态",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796506500000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796506500000",
+                  "periodId": "upvctgebvgap82",
+                  "startAtMs": "1796443215065",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "status"
+                      ],
+                      "lastUpdateAtMs": "1796443215528",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796443215528",
+                          "key": "status",
+                          "name": "任务状态",
+                          "text": "待启动"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgebvngnqv",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctgeu2rspwi",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796506800000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "title",
+                    "name": "任务标题",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796506800000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796506800000",
+                  "periodId": "upvctgewxbzlru",
+                  "startAtMs": "1796443216344",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "title"
+                      ],
+                      "lastUpdateAtMs": "1796443216761",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796443216761",
+                          "key": "title",
+                          "name": "任务标题",
+                          "text": "UR1205-字段更新后标题"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgewxh3ujj",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctgeu2rspwi",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796507100000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "startTime",
+                    "name": "开始时间",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796507100000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796507100000",
+                  "periodId": "upvctgfgcdqdea",
+                  "startAtMs": "1796443217582",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "startTime"
+                      ],
+                      "lastUpdateAtMs": "1796443218002",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "add",
+                          "changedAtMs": "1796443218002",
+                          "key": "startTime",
+                          "name": "开始时间",
+                          "text": "2026-12-05 13:00"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgfgc5bygw",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctgeu2rspwi",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796507400000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "endTime",
+                    "name": "结束时间",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796507400000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796507400000",
+                  "periodId": "upvctgfdfadcsw",
+                  "startAtMs": "1796443218979",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "endTime"
+                      ],
+                      "lastUpdateAtMs": "1796443219423",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "add",
+                          "changedAtMs": "1796443219423",
+                          "key": "endTime",
+                          "name": "结束时间",
+                          "text": "2026-12-06 14:00"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgfdfqr64s",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctgeu2rspwi",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796507700000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "assignee",
+                    "name": "执行人",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796507700000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796507700000",
+                  "periodId": "upvctgfxwkjpsr",
+                  "startAtMs": "1796443220268",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "assignee"
+                      ],
+                      "lastUpdateAtMs": "1796443220769",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796443220769",
+                          "key": "assignee",
+                          "name": "执行人",
+                          "text": "ouvux8ivvd0nkr"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgfxw50xcy",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctgeu2rspwi",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796508000000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "cc",
+                    "name": "观察者",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796508000000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796508000000",
+                  "periodId": "upvctggksxaywf",
+                  "startAtMs": "1796443221645",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "cc"
+                      ],
+                      "lastUpdateAtMs": "1796443222147",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796443222147",
+                          "key": "cc",
+                          "name": "观察者",
+                          "text": "ouvux8iur1hlz2"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctggksod2ix",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctgeu2rspwi",
+                "timezone": "Asia/Tokyo"
+              },
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796509500000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "attachment",
+                    "name": "附件",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796509500000",
+                "note": "更新项目进展",
+                "period": {
+                  "doneCount": 1,
+                  "dueAtMs": "1796509500000",
+                  "periodId": "upvctgkalhrgdz",
+                  "startAtMs": "1796443238056",
+                  "status": 3,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [
+                        "attachment"
+                      ],
+                      "lastUpdateAtMs": "1796443238481",
+                      "status": 2,
+                      "summary": [
+                        {
+                          "action": "update",
+                          "changedAtMs": "1796443238481",
+                          "key": "attachment",
+                          "name": "附件",
+                          "text": "UR1205-附件数据.txt"
+                        }
+                      ],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux80vw1hunq",
+                        "userName": "anrou16"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctgkalmqvbc",
+                "reminderStatus": 1,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctgeu2rspwi",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "",
+              "status": 1,
+              "taskId": "task_vctgeu2rspwi",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-字段更新后标题",
+              "updatedAtMs": "1796443238000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796547600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "1796547600000",
+                "note": "",
+                "period": {
+                  "doneCount": 0,
+                  "dueAtMs": "1796547600000",
+                  "periodId": "upvctf6209yagm",
+                  "startAtMs": "1796442843809",
+                  "status": 1,
+                  "totalCount": 1,
+                  "users": [
+                    {
+                      "doneItemKeys": [],
+                      "lastUpdateAtMs": "0",
+                      "status": 1,
+                      "summary": [],
+                      "user": {
+                        "avatarUrl": "",
+                        "companyId": "orvglfbb9yi5to",
+                        "permissionLost": false,
+                        "tenantId": "T1120BFPA",
+                        "userId": "ouvux8j5rzezjd",
+                        "userName": "anrou14"
+                      }
+                    }
+                  ]
+                },
+                "reminderId": "urvctf620ui4dr",
+                "reminderStatus": 1,
+                "repeatMode": 3,
+                "source": 2,
+                "sourceText": "明天18:00提醒我更新任务描述",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux8j5rzezjd",
+                    "userName": "anrou14"
+                  }
+                ],
+                "taskId": "task_vctbsttkckvu",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 2,
+              "taskId": "task_vctbsttkckvu",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-ai",
+              "updatedAtMs": "1796442832000"
+            }
+          },
+          {
+            "reminders": [
+              {
+                "canEdit": true,
+                "completeMode": 1,
+                "creator": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                },
+                "firstDueAtMs": "1796457600000",
+                "intervalDays": 0,
+                "items": [
+                  {
+                    "fieldType": 0,
+                    "key": "description",
+                    "name": "任务描述",
+                    "type": "system"
+                  }
+                ],
+                "manualEdited": false,
+                "nextDueAtMs": "0",
+                "note": "更新项目进展",
+                "period": null,
+                "reminderId": "urvctd5vkjhegu",
+                "reminderStatus": 2,
+                "repeatMode": 1,
+                "source": 1,
+                "sourceText": "",
+                "targets": [
+                  {
+                    "avatarUrl": "",
+                    "companyId": "orvglfbb9yi5to",
+                    "permissionLost": false,
+                    "tenantId": "T1120BFPA",
+                    "userId": "ouvux80vw1hunq",
+                    "userName": "anrou16"
+                  }
+                ],
+                "taskId": "task_vctbrpkxabtn",
+                "timezone": "Asia/Tokyo"
+              }
+            ],
+            "task": {
+              "companyId": "orvglfbb9yi5to",
+              "priority": 0,
+              "projectId": "pro_223584751",
+              "status": 4,
+              "taskId": "task_vctbrpkxabtn",
+              "tenantId": "T1120BFPA",
+              "title": "UR1205-paused",
+              "updatedAtMs": "1796442832000"
+            }
+          }
+        ],
+        "stats": {
+          "overdue": 0,
+          "partial": 0,
+          "pending": 29,
+          "updated": 11
+        },
+        "total": 14
+      },
+      "message": "success"
+    }
+  }
+]

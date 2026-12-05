@@ -1,0 +1,27 @@
+[
+  {
+    "id": "5eb78103-039a-474b-8478-0406decc40eb",
+    "at": "2026-12-05T13:12:17",
+    "role": "ceo",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/org/employee/list",
+    "request": {
+      "page": 1,
+      "page_size": 100,
+      "account_status": 3,
+      "skip_group_owner": true
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "list": [],
+        "total": "0"
+      },
+      "message": "success"
+    }
+  }
+]

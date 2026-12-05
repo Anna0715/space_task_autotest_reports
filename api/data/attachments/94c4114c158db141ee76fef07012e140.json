@@ -1,0 +1,109 @@
+{
+  "id": "API-UR2-DESC-005",
+  "type": "接口自动化",
+  "module": "AI创建与描述同步",
+  "name": "描述仅说明变化原地更新",
+  "priority": "P1",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "taskcreator、target",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbsclp0gjs"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.描述仅说明变化原地更新，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "只更新原说明，不删除新建、不重置当前周期和历史。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。",
+  "source_section": "第16页",
+  "started_at": "2026-12-05T12:54:25+09:00",
+  "status": "通过",
+  "actual": {
+    "created": [],
+    "defaulted": [],
+    "deletedReminderIds": [],
+    "detail": "",
+    "drafts": [],
+    "kept": [
+      {
+        "canEdit": true,
+        "completeMode": 1,
+        "creator": {
+          "avatarUrl": "",
+          "companyId": "orvglfbb9yi5to",
+          "permissionLost": false,
+          "tenantId": "T1120BFPA",
+          "userId": "ouvux8j5rzezjd",
+          "userName": "anrou14"
+        },
+        "firstDueAtMs": "1796450400000",
+        "intervalDays": 0,
+        "items": [
+          {
+            "fieldType": 0,
+            "key": "description",
+            "name": "任务描述",
+            "type": "system"
+          }
+        ],
+        "manualEdited": false,
+        "nextDueAtMs": "1796450400000",
+        "note": "重点关注诉讼进展",
+        "period": null,
+        "reminderId": "urvctfbsdcy6xd",
+        "reminderStatus": 1,
+        "repeatMode": 1,
+        "source": 3,
+        "sourceText": "请anrou16每天15:00更新任务描述，重点关注诉讼进展。",
+        "targets": [
+          {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          }
+        ],
+        "taskId": "task_vctbsclp0gjs",
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "noPermissionNames": [],
+    "reasonCode": "",
+    "result": 1,
+    "timeAdjustments": [],
+    "titleCode": 1
+  },
+  "executed_at": "2026-12-05T12:54:30+09:00",
+  "request_ids": [
+    "db0e169b-5f13-4b06-93c8-b76dee4c0d20",
+    "7fd6dbf3-acf9-44b3-ae16-246ae39cd7b0",
+    "6e76b1a2-4595-4472-ad5a-eca0ff8a0974",
+    "7f44fa03-6040-490d-aac1-82ede752ebad"
+  ],
+  "repro_focus_request_id": "7f44fa03-6040-490d-aac1-82ede752ebad",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第16页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-ai_desc"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

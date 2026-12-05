@@ -1,0 +1,26 @@
+{
+  "id": "7bfe924a-58a2-4995-9f7e-4722cbedc920",
+  "at": "2026-12-05T13:06:57",
+  "role": "target",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/custom-field/values/set",
+  "request": {
+    "entityType": 2,
+    "entityId": "task_vctbqn1qftxv",
+    "values": [
+      {
+        "fieldId": "cfvctcucutgr5x",
+        "text": "新增项目文本内容-2026-12-05T13:06:56+09:00"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {},
+    "message": "success"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "6836802e-8a9c-4489-976e-f7d5f3600aa0",
+  "at": "2026-12-05T12:57:52",
+  "role": "taskcreator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctfx3tazr66/update-reminders",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8j5rzezjd",
+            "userName": "anrou14"
+          },
+          "firstDueAtMs": "1796501400000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "priority",
+              "name": "优先级",
+              "type": "system"
+            }
+          ],
+          "manualEdited": true,
+          "nextDueAtMs": "1796501400000",
+          "note": "仅说明修改也应通知",
+          "period": {
+            "doneCount": 1,
+            "dueAtMs": "1796501400000",
+            "periodId": "upvctfy8rse5eq",
+            "startAtMs": "1796443051819",
+            "status": 3,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [
+                  "priority"
+                ],
+                "lastUpdateAtMs": "1796443072456",
+                "status": 2,
+                "summary": [
+                  {
+                    "action": "add",
+                    "changedAtMs": "1796443072456",
+                    "key": "priority",
+                    "name": "优先级",
+                    "text": "高"
+                  }
+                ],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctfy8rxzkdb",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctfx3tazr66",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

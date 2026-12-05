@@ -1,0 +1,28 @@
+{
+  "id": "da08c423-a214-42cd-b1d4-e2d68c3ea6cf",
+  "at": "2026-12-05T13:07:02",
+  "role": "target",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/custom-field/values/set",
+  "request": {
+    "entityType": 2,
+    "entityId": "task_vctbqn1qftxv",
+    "values": [
+      {
+        "fieldId": "cfvctik7e8tjea",
+        "values": [
+          "optvctik7e1klad"
+        ]
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {},
+    "message": "success"
+  }
+}

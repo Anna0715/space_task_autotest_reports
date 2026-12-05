@@ -1,0 +1,123 @@
+{
+  "id": "API-UR2-FIELD-EVT-003",
+  "type": "接口自动化",
+  "module": "更新识别与完成状态",
+  "name": "系统字段实际更新-startTime",
+  "priority": "P1",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "taskcreator、target",
+  "dataset_ids": [
+    "FIXSET-UR-1205",
+    "task_vctgeu2rspwi"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.系统字段实际更新-startTime，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "目标本人实际改变选中字段后个人和整体已更新，摘要保留对应字段和实际保存值。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第5、18、21、25页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。",
+  "source_section": "第5、18、21、25页",
+  "started_at": "2026-12-05T13:00:17+09:00",
+  "status": "通过",
+  "actual": {
+    "canEdit": true,
+    "completeMode": 1,
+    "creator": {
+      "avatarUrl": "",
+      "companyId": "orvglfbb9yi5to",
+      "permissionLost": false,
+      "tenantId": "T1120BFPA",
+      "userId": "ouvux8j5rzezjd",
+      "userName": "anrou14"
+    },
+    "firstDueAtMs": "1796507100000",
+    "intervalDays": 0,
+    "items": [
+      {
+        "fieldType": 0,
+        "key": "startTime",
+        "name": "开始时间",
+        "type": "system"
+      }
+    ],
+    "manualEdited": false,
+    "nextDueAtMs": "1796507100000",
+    "note": "更新项目进展",
+    "period": {
+      "doneCount": 1,
+      "dueAtMs": "1796507100000",
+      "periodId": "upvctgfgcdqdea",
+      "startAtMs": "1796443217582",
+      "status": 3,
+      "totalCount": 1,
+      "users": [
+        {
+          "doneItemKeys": [
+            "startTime"
+          ],
+          "lastUpdateAtMs": "1796443218002",
+          "status": 2,
+          "summary": [
+            {
+              "action": "add",
+              "changedAtMs": "1796443218002",
+              "key": "startTime",
+              "name": "开始时间",
+              "text": "2026-12-05 13:00"
+            }
+          ],
+          "user": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux80vw1hunq",
+            "userName": "anrou16"
+          }
+        }
+      ]
+    },
+    "reminderId": "urvctgfgc5bygw",
+    "reminderStatus": 1,
+    "repeatMode": 1,
+    "source": 1,
+    "sourceText": "",
+    "targets": [
+      {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "permissionLost": false,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux80vw1hunq",
+        "userName": "anrou16"
+      }
+    ],
+    "taskId": "task_vctgeu2rspwi",
+    "timezone": "Asia/Tokyo"
+  },
+  "executed_at": "2026-12-05T13:00:18+09:00",
+  "request_ids": [
+    "07a5fb75-5642-4b40-8afb-7ff60c214585",
+    "d8ac98f2-fdfb-48b1-b719-0601cbe6538f",
+    "48e2f0e0-dc7b-4d81-8b69-e031754866c2"
+  ],
+  "repro_focus_request_id": "48e2f0e0-dc7b-4d81-8b69-e031754866c2",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第5、18、21、25页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第5、18、21、25页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第5、18、21、25页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [],
+  "task_names": [
+    "UR1205-字段更新后标题"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

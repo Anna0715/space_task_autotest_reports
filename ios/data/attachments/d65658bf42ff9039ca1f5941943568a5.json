@@ -1,0 +1,18 @@
+{
+  "id": "47aa40ec-6db1-4b65-92d4-ea856739cf92",
+  "at": "2026-12-05T12:50:13",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/list",
+  "request": {
+    "view": "everyone"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "view 必须是 assigned 或 mine",
+    "code": 2001001,
+    "message": "view 必须是 assigned 或 mine"
+  }
+}

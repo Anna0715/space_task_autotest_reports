@@ -1,0 +1,35 @@
+[
+  {
+    "id": "b8c6e816-ff70-4bc2-a156-d572f51310ae",
+    "at": "2026-12-05T13:04:13",
+    "role": "taskcreator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders",
+    "request": {
+      "taskId": "task_vctbqn1qftxv",
+      "reminders": [
+        {
+          "targetUserIds": [
+            "ouvux8ilxqmbpc"
+          ],
+          "itemKeys": [
+            "description"
+          ],
+          "completeMode": 2,
+          "repeatMode": 1,
+          "intervalDays": 0,
+          "firstDueAtMs": 1796450400000,
+          "note": "更新项目进展"
+        }
+      ]
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 2001001,
+      "businessMsg": "提醒对象需要有当前任务的编辑权限",
+      "code": 2001001,
+      "message": "提醒对象需要有当前任务的编辑权限"
+    }
+  }
+]

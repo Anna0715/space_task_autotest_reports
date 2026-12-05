@@ -1,0 +1,99 @@
+[
+  {
+    "id": "6d55a6e6-ad5e-4ee8-9a5a-18b6e29a55b3",
+    "at": "2026-12-05T12:51:04",
+    "role": "taskcreator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vctbsttkckvu/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": []
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "709dbf3d-c3a1-45bc-a034-7c888a962e32",
+    "at": "2026-12-05T12:51:08",
+    "role": "creator",
+    "method": "POST",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+    "request": {
+      "projectId": "pro_223584751",
+      "ownerUserIds": [
+        "ouvux80vw1hunq",
+        "ouvux8j5rzezjd"
+      ],
+      "scene": 1,
+      "text": "明天下午提醒我更新任务描述"
+    },
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "created": [],
+        "defaulted": [],
+        "deletedReminderIds": [],
+        "detail": "",
+        "drafts": [
+          {
+            "ambiguousNames": [],
+            "config": {
+              "completeMode": 2,
+              "firstDueAtMs": "1796536800000",
+              "intervalDays": 0,
+              "itemKeys": [
+                "description"
+              ],
+              "note": "",
+              "repeatMode": 3,
+              "source": 2,
+              "sourceText": "明天下午提醒我更新任务描述",
+              "targetUserIds": [
+                "ouvux8ih7lwuyy"
+              ]
+            },
+            "missingFields": [],
+            "sourceText": "明天下午提醒我更新任务描述",
+            "unmatchedNames": []
+          }
+        ],
+        "kept": [],
+        "noPermissionNames": [],
+        "reasonCode": "",
+        "result": 2,
+        "timeAdjustments": [],
+        "titleCode": 0
+      },
+      "message": "success"
+    }
+  },
+  {
+    "id": "e92b06bb-085c-4d8e-b4bd-68d75132af05",
+    "at": "2026-12-05T12:51:09",
+    "role": "taskcreator",
+    "method": "GET",
+    "host": "saas",
+    "path": "/api/oa/v1/collabbff/tasks/task_vctbsttkckvu/update-reminders",
+    "request": null,
+    "http": 200,
+    "response": {
+      "businessCode": 0,
+      "businessMsg": "success",
+      "code": 0,
+      "data": {
+        "reminders": []
+      },
+      "message": "success"
+    }
+  }
+]

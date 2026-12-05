@@ -1,0 +1,96 @@
+{
+  "id": "e495de04-b5bd-41a3-af05-8a365dbf1bc4",
+  "at": "2026-12-05T13:17:23",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctkwyl6czow/update-reminders",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796547600000",
+          "note": "",
+          "period": {
+            "doneCount": 1,
+            "dueAtMs": "1796547600000",
+            "periodId": "upvctkxi05zyhg",
+            "startAtMs": "1796444241790",
+            "status": 3,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [
+                  "description"
+                ],
+                "lastUpdateAtMs": "1796444242893",
+                "status": 2,
+                "summary": [
+                  {
+                    "action": "update",
+                    "changedAtMs": "1796444242893",
+                    "key": "description",
+                    "name": "任务描述",
+                    "text": "语义串联实际更新-60-2026-12-05T13:17:22+09:00"
+                  }
+                ],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctkxi0ni0ft",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明日の午後6時に担当者にタスクの説明を更新するようリマインドしてください",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctkwyl6czow",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

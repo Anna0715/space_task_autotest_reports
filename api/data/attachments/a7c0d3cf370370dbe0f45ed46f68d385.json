@@ -1,0 +1,49 @@
+{
+  "id": "UI-UR2-099",
+  "type": "UI自动化",
+  "module": "AI智能设置",
+  "name": "AI时间23:58取最近5分钟刻度为00:00",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：ai=UR1205-ai（task_vctbsttkckvu）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n输入日期选明天；A合法；不改变实际时钟。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "dataset_ids": [
+    "1214529508",
+    "DATA-UI-UR2-099",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctbsttkckvu"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 输入「提醒anrou4明天23:58更新任务描述」并创建。\n4. 检查卡片完整日期时间及成功Toast。\n5. 从通知打开详情核对同一实际截止时间。",
+  "expected": "1. 保存时间为00:00，日期同步进到后天。\n2. 只展示一条「提醒创建成功，时间仅支持5分钟间隔，已由23:58调整为00:00」，不再叠加普通成功Toast。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "待执行",
+  "execution_platform": null,
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第11、12页「Story 1.2 智能设置／5分钟取整」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）",
+  "source_section": "Story 1.2 智能设置／5分钟取整",
+  "fixture_aliases": [
+    "ai"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": null,
+  "actual": "本轮仅设计UI用例，接口验证及数据准备不代表UI执行结果。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "真实基础数据已构造并回读；本轮UI未执行，逐例按完整步骤设置对应配置。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.2 智能设置／5分钟取整；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.2 智能设置／5分钟取整；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第11、12页「Story 1.2 智能设置／5分钟取整」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。本用例尚无设备端执行记录。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-ai"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": true
+}

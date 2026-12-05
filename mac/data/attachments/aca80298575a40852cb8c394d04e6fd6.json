@@ -1,0 +1,66 @@
+{
+  "id": "643ef8fd-635f-41d8-91fd-2af8d8689149",
+  "at": "2026-12-05T12:51:22",
+  "role": "creator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/ai/parse",
+  "request": {
+    "projectId": "pro_223584751",
+    "ownerUserIds": [
+      "ouvux80vw1hunq",
+      "ouvux8j5rzezjd"
+    ],
+    "scene": 1,
+    "text": "明天13:02提醒我更新任务描述"
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [
+        {
+          "ambiguousNames": [],
+          "config": {
+            "completeMode": 2,
+            "firstDueAtMs": "1796529600000",
+            "intervalDays": 0,
+            "itemKeys": [
+              "description"
+            ],
+            "note": "",
+            "repeatMode": 3,
+            "source": 2,
+            "sourceText": "明天13:02提醒我更新任务描述",
+            "targetUserIds": [
+              "ouvux8ih7lwuyy"
+            ]
+          },
+          "missingFields": [],
+          "sourceText": "明天13:02提醒我更新任务描述",
+          "unmatchedNames": []
+        }
+      ],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 2,
+      "timeAdjustments": [
+        {
+          "adjustedMs": "1796529600000",
+          "index": 0,
+          "originalMs": "1796529720000",
+          "reminderId": ""
+        }
+      ],
+      "titleCode": 0
+    },
+    "message": "success"
+  }
+}

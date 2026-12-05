@@ -1,0 +1,119 @@
+{
+  "id": "API-UR2-CAND-003",
+  "type": "接口自动化",
+  "module": "字段与候选",
+  "name": "部门负责人在有任务访问权的上下文取候选",
+  "priority": "P1",
+  "precondition": "Auto_Hod为复用项目pro_4078899105创建人；接口实时核验可读任务task_vcj9jmhtsde3，不能假设其有权读取新建UR1205项目。",
+  "account": "hod",
+  "dataset_ids": [
+    "FIXSET-OBS-AT-1203",
+    "pro_4078899105",
+    "task_vcj9jmhtsde3"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.部门负责人在有任务访问权的上下文取候选，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "基于实际任务权限获取候选；不因部门负责人身份扩大到未授权项目。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。",
+  "source_section": "第2—4页",
+  "started_at": "2026-12-05T12:58:14+09:00",
+  "status": "通过",
+  "actual": {
+    "project_id": "pro_4078899105",
+    "task_id": "task_vcj9jmhtsde3",
+    "users": [
+      {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "nickname": "anrou16",
+        "orgUnitPathName": "",
+        "source": 1,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux80vw1hunq"
+      },
+      {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "nickname": "anrou14",
+        "orgUnitPathName": "",
+        "source": 1,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux8j5rzezjd"
+      },
+      {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "nickname": "anrou6",
+        "orgUnitPathName": "",
+        "source": 1,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux8ilajc38a"
+      },
+      {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "nickname": "Auto_Hod",
+        "orgUnitPathName": "",
+        "source": 1,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvglipwh5wpi9"
+      },
+      {
+        "avatarUrl": "",
+        "companyId": "orvglfbb9yi5to",
+        "nickname": "anrou9",
+        "orgUnitPathName": "",
+        "source": 1,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvux8j2ze0zkk"
+      },
+      {
+        "avatarUrl": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVToxkqel5q",
+        "companyId": "orvglfbb9yi5to",
+        "nickname": "CEO",
+        "orgUnitPathName": "",
+        "source": 1,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvglfbcbndhqu"
+      },
+      {
+        "avatarUrl": "https://test-saas-api.oa-test.org/api/oa/v1/file/fl09TqR8RUxXUPs90VHVWS8ynljm6",
+        "companyId": "orvglfbb9yi5to",
+        "nickname": "CFO",
+        "orgUnitPathName": "",
+        "source": 1,
+        "tenantId": "T1120BFPA",
+        "userId": "ouvgllrjy9w5yw"
+      }
+    ],
+    "precondition": "已验证Auto_Hod为本项目创建人且可访问任务"
+  },
+  "executed_at": "2026-12-05T12:58:15+09:00",
+  "request_ids": [
+    "a346a1ca-37ee-4cc1-9744-9c3b0d06c660",
+    "3a3452a2-01ca-43e2-a723-8718d741e258"
+  ],
+  "repro_focus_request_id": "3a3452a2-01ca-43e2-a723-8718d741e258",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第2—4页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "OAT1203-174606-dual"
+  ],
+  "task_names": [
+    "OAT1203-174606-dual"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

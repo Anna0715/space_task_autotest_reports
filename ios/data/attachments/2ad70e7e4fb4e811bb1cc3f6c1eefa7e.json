@@ -1,0 +1,109 @@
+{
+  "id": "API-UR2-SEM-027",
+  "type": "接口自动化",
+  "module": "自然语言语义到创建更新串联",
+  "name": "AI创建并实际更新后的完成通知闭环",
+  "priority": "P0",
+  "precondition": "TEST/自动化测试公司；真实部门空间1214529508；独立UR1205数据，角色由setup-readback核验。",
+  "account": "anrou1、anrou16",
+  "dataset_ids": [
+    "1214529508",
+    "FIXSET-UR-1205",
+    "pro_223584751",
+    "task_vctkot8tuynz"
+  ],
+  "steps": "1.核验本例账号、任务与角色。\n2.AI创建并实际更新后的完成通知闭环，按原协议调用公开接口。\n3.回读提醒、当前周期、任务或通知增量，与预期逐项比对。",
+  "expected": "从真实自然语言到创建、配置回读、对象更新全部字段，最终安排人收到1条完成通知。",
+  "entry": "/api/oa/v1/collabbff/update-reminders",
+  "platform": "mac&ios",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。 用户2026-12-05追加backend/test及自然语言串联；源码SHA91b8d1865用于设计，未将源码SHA当作已部署版本证明。",
+  "source_section": "第10—19、25页",
+  "started_at": "2026-12-05T13:23:13+09:00",
+  "status": "通过",
+  "actual": {
+    "input": "明天下午六点提醒执行人把任务描述补充一下",
+    "task_id": "task_vctkot8tuynz",
+    "reminder_id": "urvctkpwzfk0fp",
+    "cards": [
+      {
+        "seq": 2529,
+        "serverMsgID": "cd7b442e230dc942b8a7f90ceca44104",
+        "sendTime": 1796444211569,
+        "card": {
+          "title": "任务今日已更新",
+          "titleBackground": "green",
+          "body": [
+            {
+              "type": "placeholder_text",
+              "text": "任务名称：UR1205-语义链-01"
+            },
+            {
+              "type": "placeholder_text",
+              "text": "提醒对象：{{user:ouvux80vw1hunq}}",
+              "users": [
+                {
+                  "userID": "ouvux80vw1hunq",
+                  "userName": ""
+                }
+              ]
+            },
+            {
+              "type": "placeholder_text",
+              "text": "更新内容：{{time:1796444211502}} 更新任务描述「语义串联实际更新-10-2026-12-05T13:16:51+09:00」"
+            },
+            {
+              "type": "button",
+              "label": "查看详情",
+              "jumpTo": "ihive://space/task?type=task&parameters={\"projectId\":\"pro_223584751\",\"spaceId\":\"1214529508\",\"taskId\":\"task_vctkot8tuynz\",\"tenantId\":\"T1120BFPA\"}",
+              "options": [
+                {
+                  "label": "查看详情"
+                }
+              ]
+            }
+          ],
+          "status": 0,
+          "extra": {
+            "entityId": "task_vctkot8tuynz",
+            "entityType": "task_update_reminder_done",
+            "frameColor": "green",
+            "styleVersion": 1,
+            "titleTag": {
+              "color": "blue",
+              "text": "我安排的"
+            }
+          }
+        },
+        "task_id": "task_vctkot8tuynz"
+      }
+    ],
+    "before_seq": 2528
+  },
+  "executed_at": "2026-12-05T13:23:14+09:00",
+  "request_ids": [
+    "cb5206c0-5eb3-42d5-a728-ed46c1e6cc8c",
+    "bd16b15a-5d54-4930-a752-8c7b7c689a74"
+  ],
+  "repro_focus_request_id": "bd16b15a-5d54-4930-a752-8c7b7c689a74",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05：本轮接口级验证；UI全部Mac",
+  "execution_platform": null,
+  "evaluation_method": "真实TEST公开HTTP接口执行；原请求ID与当次请求头绑定留存。未将代码单测、解析草稿或数据准备当作UI通过。",
+  "current_state": "本轮接口最新结果；数据最终角色与配置见同批真实回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；补充口径：用户2026-12-05明确提醒与新增执行人原子成功，移除对象/删除提醒保留执行人。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，第10—19、25页；提醒与新增执行人原子成功、移除对象或删除提醒保留执行人：用户2026-12-05明确补充。 本轮网关502影响的编辑/删除/生命周期12例已再次重跑，报告仅采用最新结果。 用户2026-12-05追加backend/test及自然语言串联；源码SHA91b8d1865用于设计，未将源码SHA当作已部署版本证明。\n适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "platform_note": "适用端来源：用户2026-12-05：本轮接口级验证；UI全部Mac；端=mac&ios；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。API为接口级验证，无设备端实测，不等同iOS已实测。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-语义链-01"
+  ],
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2969195f-35e0-44a3-a97f-894e614942c4",
+  "at": "2026-12-05T12:54:38",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctbsclp0gjs/update-reminders/ai",
+  "request": {
+    "scene": 2,
+    "text": ""
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [],
+      "defaulted": [],
+      "deletedReminderIds": [
+        "urvctfejysnlgu"
+      ],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 1
+    },
+    "message": "success"
+  }
+}

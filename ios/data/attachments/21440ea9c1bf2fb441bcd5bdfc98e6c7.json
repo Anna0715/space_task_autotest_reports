@@ -1,0 +1,110 @@
+{
+  "id": "3014a466-33ee-4642-bf71-615fa806e879",
+  "at": "2026-12-05T13:23:21",
+  "role": "creator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/tasks/task_vctmsigx80dt/update-reminders",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 2,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796547600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            },
+            {
+              "fieldType": 0,
+              "key": "priority",
+              "name": "优先级",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796547600000",
+          "note": "",
+          "period": {
+            "doneCount": 1,
+            "dueAtMs": "1796547600000",
+            "periodId": "upvctmsj272tig",
+            "startAtMs": "1796444599349",
+            "status": 3,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [
+                  "description",
+                  "priority"
+                ],
+                "lastUpdateAtMs": "1796444601115",
+                "status": 2,
+                "summary": [
+                  {
+                    "action": "update",
+                    "changedAtMs": "1796444600268",
+                    "key": "description",
+                    "name": "任务描述",
+                    "text": "草稿链路实际完成描述"
+                  },
+                  {
+                    "action": "add",
+                    "changedAtMs": "1796444601115",
+                    "key": "priority",
+                    "name": "优先级",
+                    "text": "高"
+                  }
+                ],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvctmsj2jvwtt",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明天18:00提醒执行人更新任务描述和优先级，两项都要完成",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vctmsigx80dt",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  }
+}

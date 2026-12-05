@@ -1,0 +1,33 @@
+{
+  "id": "64a930f1-db49-4fb4-b17f-5ec52a0f72dc",
+  "at": "2026-12-05T12:46:17",
+  "role": "taskcreator",
+  "method": "POST",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders",
+  "request": {
+    "taskId": "task_vctbqn1qftxv",
+    "reminders": [
+      {
+        "targetUserIds": [
+          "ouvux80vw1hunq"
+        ],
+        "itemKeys": [
+          "description"
+        ],
+        "completeMode": 2,
+        "repeatMode": 5,
+        "intervalDays": -1,
+        "firstDueAtMs": 1796449500000,
+        "note": "更新项目进展"
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "businessCode": 2001001,
+    "businessMsg": "请输入大于 0 的整数",
+    "code": 2001001,
+    "message": "请输入大于 0 的整数"
+  }
+}

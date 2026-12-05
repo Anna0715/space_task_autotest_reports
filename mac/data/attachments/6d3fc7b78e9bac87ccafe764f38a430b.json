@@ -1,0 +1,46 @@
+{
+  "id": "bdfcc43c-e547-4cca-9321-ca834ea8b1f7",
+  "at": "2026-12-05T12:58:09",
+  "role": "taskcreator",
+  "method": "GET",
+  "host": "saas",
+  "path": "/api/oa/v1/collabbff/update-reminders/urvcte3fuhl9nq/periods?",
+  "request": null,
+  "http": 200,
+  "response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "nextCursor": "",
+      "periods": [
+        {
+          "doneCount": 0,
+          "dueAtMs": "1796442600000",
+          "periodId": "upvcte3fujzncg",
+          "startAtMs": "1796442596430",
+          "status": 4,
+          "totalCount": 1,
+          "users": [
+            {
+              "doneItemKeys": [],
+              "lastUpdateAtMs": "0",
+              "status": 3,
+              "summary": [],
+              "user": {
+                "avatarUrl": "",
+                "companyId": "orvglfbb9yi5to",
+                "permissionLost": false,
+                "tenantId": "T1120BFPA",
+                "userId": "ouvux80vw1hunq",
+                "userName": "anrou16"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "message": "success"
+  }
+}
