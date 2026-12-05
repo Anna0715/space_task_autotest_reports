@@ -1,0 +1,208 @@
+{
+  "id": "UI-UR2-194",
+  "type": "UI自动化",
+  "module": "更新识别与通知",
+  "name": "删除本周期新增评论不抵消已产生的更新",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：events=UR1205-events（task_vctbri4sxqup）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\nR1仅要求A新增评论；A已在当前周期新增C1完成。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou6、anrou16（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcurhyasrdf5"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. A通过正常评论菜单删除C1。\n4. 查看提醒个人状态、历史和C通知。",
+  "expected": "1. 已产生的更新记录保留，A仍已更新；不会撤销完成或重复通知。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第25页「Story 2/4 更新识别与通知／评论删除」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 2/4 更新识别与通知／评论删除",
+  "fixture_aliases": [
+    "events"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T18:06:18.106Z",
+  "actual": "Error: 删除C1后个人未保持正确已更新状态：部分更新",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：失败；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 2/4 更新识别与通知／评论删除；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 2/4 更新识别与通知／评论删除；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第25页「Story 2/4 更新识别与通知／评论删除」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-UI事件-194"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou6",
+    "anrou16"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "正常任务列表打开隔离任务并接入本人会话，创建真实评论或AI辅助编辑前置",
+      "status": "passed",
+      "start": 1796493924299,
+      "stop": 1796493953294
+    },
+    {
+      "name": "本人通过真实评论输入控件新增C1，核对实际评论ID和唯一完成通知",
+      "status": "passed",
+      "start": 1796493953361,
+      "stop": 1796493960343
+    },
+    {
+      "name": "本人正常评论菜单删除本期C1，核对删除确认及真实删除结果",
+      "status": "passed",
+      "start": 1796493960401,
+      "stop": 1796493969528
+    },
+    {
+      "name": "本人提醒我的与真实历史核对更新仍成立，安排人原完成通知保留且不重复",
+      "status": "failed",
+      "start": 1796493969602,
+      "stop": 1796493978042,
+      "actual": "Error: 删除C1后个人未保持正确已更新状态：部分更新"
+    }
+  ],
+  "started_at": "2026-12-05T18:05:24.247Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou6",
+      "verified_ui_session_at": "2026-12-05T18:05:24.298Z",
+      "profile": "[本地证据]",
+      "port": 9396,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou16",
+      "ui_session_attached_at": "2026-12-05T18:05:32.355Z",
+      "profile": "[本地证据]",
+      "port": 9392,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "id": "task_vcurhyasrdf5",
+    "name": "UR1205-UI事件-194",
+    "creator": "anrou6",
+    "owners": [
+      "anrou16",
+      "anrou21"
+    ],
+    "ordinary": false,
+    "prepared_at": "2026-12-05T17:50:27.282373",
+    "prepared_by": "真实数据准备，无UI结果推断"
+  },
+  "observed_ui_response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "addedAssignees": [],
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ilajc38a",
+            "userName": "anrou6"
+          },
+          "firstDueAtMs": "1796568900000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "comment",
+              "name": "评论",
+              "type": "comment"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796568900000",
+          "note": "UI-UR2-194-本人真实事件",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796568900000",
+            "periodId": "upvcx7xqxwdt31",
+            "startAtMs": "1796493952928",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcx7xqx6bjyh",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcurhyasrdf5",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  },
+  "completion_notifications": [
+    {
+      "id": "41e4607fe623e15413b0808ebc807b5d",
+      "text": "任务今日已更新\n我安排的\n任务名称：UR1205-UI事件-194\n提醒对象：anrou16\n更新内容：2026年12月6日 凌晨 03:05 新增评论「[{\"text\":{\"text\":\"UI-UR2-194-本期新增评论-1796493924298\"}}]」\n查看详情\n凌晨 03:05"
+    }
+  ],
+  "stopped_at": "2026-12-05T18:06:18.106Z",
+  "console_errors": [],
+  "issue_domain": "任务",
+  "issue_domain_reason": "Error: 删除C1后个人未保持正确已更新状态：部分更新",
+  "problem_screenshots": [
+    "[本地证据]",
+    "[本地证据]"
+  ],
+  "issue_domain_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/ui-results.json#UI-UR2-194；依据本条实际失败原因、操作日志及原执行时间 2026-12-05T18:06:18.106Z",
+  "report_pending_platform": false
+}

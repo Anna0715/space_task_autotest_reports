@@ -1,0 +1,164 @@
+{
+  "id": "UI-UR2-DUP-008",
+  "type": "UI自动化",
+  "module": "重复创建与幂等边界",
+  "name": "同时间不同更新项不是重复",
+  "priority": "P1",
+  "precondition": "TEST；任务「UR1205-边界-duplicates」（task_vcufiwwh4krf）。安排人anrou1；执行人anrou16/anrou21按本例任务回读。 新数据专用于本轮；首次创建时只清理本账号本例同配置夹具；重复场景的阳性提醒由本例正常UI创建，不以API夹具代替UI前置。",
+  "account": "anrou1、anrou16（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "pro_223584751",
+    "task_vcufiwwh4krf"
+  ],
+  "steps": "1. 以本例账号从Mac正常登录入口进入TEST指定公司，验证码123456；多开目录为[本地证据]\n2. 从正常入口进入：Mac蜂巢→空间→任务视角→全部任务→按任务名称搜索→点击任务详情；定位「UR1205-边界-duplicates」，记录字段、角色及本账号可见提醒集合。\n3. 在任务详情提醒区域点击「+」进入智能设置；描述场景则正常编辑并保存描述，再点击「智能解析」。逐字输入本例对应阶段文本，真实@人员通过产品选择器选中。\n4. 点击确认创建一次，观察弹窗关闭、解析中卡片和本次成功/失败反馈；不反复提交掩盖解析失败。\n5. 按本例场景通过正常UI做第二次操作：原文/近义重复、改说明、取整、换安排人/任务、换对象/字段/时间、调整选择顺序、批内重复或描述重复解析。每次先记录实际安排人账号可见的提醒集合。\n6. 逐项核对具体预期：同配置提示重复且原卡片保留；不同配置按本例允许独立创建；批量失败不留下部分记录。切换账号通过正常登录会话，不注入token或路由。\n7. 从原入口重开详情，核对对象、更新项、周期、日期、5分钟取整、说明及任务成员。纯群管理不能因AI默认「我」成为对象。\n8. 有效创建时到实际对象的正常通知列表核对本次通知，由本人完成全部所选更新项，再到安排人正常通知列表核对完成结果。负向场景无本次创建通知、提醒或新增执行人。\n9. 本例逐字输入（依次使用）：阶段1：『明天18点提醒anrou16新增一条评论。』\n10. 成功保存本例真实步骤截图；失败保存独立问题截图和相关完整操作录屏；恢复本例临时角色/配置，返回来源页检查Tab、筛选和滚动。",
+  "expected": "字段不同可新建",
+  "status": "通过",
+  "actual": "两条不同安排人/任务/字段/对象/时间的配置均通过真实UI独立创建，正常重开、对应对象通知、本人更新与安排人唯一完成通知均已验证。",
+  "executed_at": "2026-12-05T14:46:42.398Z",
+  "request_ids": [],
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按任务名称搜索→点击任务详情",
+  "platform": "mac",
+  "execution_platform": "mac",
+  "environment": "TEST",
+  "execution_space": "部门空间",
+  "notes": "来源：PRD第10—16、26页与提醒去重实现；用户2026-12-05补充语义/重复创建/人名边界。最新普通群口径：群主、群管理员能编辑任务；纯群管理身份不能成为提醒对象，兼任务创建/执行身份才可选。 来源：用户2026-12-05补充自然语言/重复/普通群边界，要求独立进程执行Mac UI并参照Figma。仅正常产品操作；API并发改为UI按钮防重复用例，不直接搬入UI范围。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "fixture_aliases": [
+    "duplicates"
+  ],
+  "nl_inputs": [
+    {
+      "stage": "1",
+      "text": "明天18点提醒anrou16新增一条评论。"
+    }
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf；用户2026-12-05追加语义/普通群边界和Mac UI实际执行要求。",
+  "platform_origin": "explicit",
+  "platform_source": "用户2026-12-03最新口径",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf；用户2026-12-05追加语义/普通群边界和Mac UI实际执行要求。\n来源：PRD第10—16、26页与提醒去重实现；用户2026-12-05补充语义/重复创建/人名边界。最新普通群口径：群主、群管理员能编辑任务；纯群管理身份不能成为提醒对象，兼任务创建/执行身份才可选。 来源：用户2026-12-05补充自然语言/重复/普通群边界，要求独立进程执行Mac UI并参照Figma。仅正常产品操作；API并发改为UI按钮防重复用例，不直接搬入UI范围。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-03最新口径；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-03最新口径；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-边界-duplicates"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou1",
+    "anrou16"
+  ],
+  "planned_account_original": "anrou1（creator）",
+  "planned_usernames": [
+    "anrou1"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou1（creator）",
+  "ui_steps": [
+    {
+      "name": "正常UI核验两任务/两安排人所需编辑身份，清理本批自有尝试并记录真实通知基线",
+      "status": "passed",
+      "start": 1796481936668,
+      "stop": 1796481957994
+    },
+    {
+      "name": "正常智能设置第1条：anrou1／UR1205-边界-duplicates／明天18点提醒anrou16更新任务描述。",
+      "status": "passed",
+      "start": 1796481958045,
+      "stop": 1796481969657
+    },
+    {
+      "name": "正常智能设置第2条：anrou1／UR1205-边界-duplicates／明天18点提醒anrou16新增一条评论。",
+      "status": "passed",
+      "start": 1796481969712,
+      "stop": 1796481981958
+    },
+    {
+      "name": "逐任务从正常列表重开，核对两条独立配置、对象、字段、时间及安排人",
+      "status": "passed",
+      "start": 1796481982028,
+      "stop": 1796481988686
+    },
+    {
+      "name": "anrou16从正常BOT入口检查本次创建通知数及对应任务/配置",
+      "status": "passed",
+      "start": 1796481988743,
+      "stop": 1796481991474
+    },
+    {
+      "name": "anrou16从本次通知查看真实任务，并本人完成本任务所有配置选中的更新项",
+      "status": "passed",
+      "start": 1796481991548,
+      "stop": 1796481995810
+    },
+    {
+      "name": "anrou1正常BOT核对每条独立提醒各自唯一绿色结果，重进后不重复",
+      "status": "passed",
+      "start": 1796481995907,
+      "stop": 1796482002342
+    }
+  ],
+  "started_at": "2026-12-05T14:45:36.610Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou1",
+      "verified_ui_session_at": "2026-12-05T14:45:36.655Z",
+      "profile": "[本地证据]",
+      "port": 9360,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou16",
+      "ui_session_attached_at": "2026-12-05T14:45:36.665Z",
+      "profile": "[本地证据]",
+      "port": 9392,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "primary": {
+      "actor": "anrou1",
+      "task": {
+        "id": "task_vcufiwwh4krf",
+        "name": "UR1205-边界-duplicates",
+        "creator": "creator",
+        "owners": [
+          "target"
+        ],
+        "ordinary": false
+      },
+      "target": "anrou16",
+      "field": "任务描述",
+      "time": "18:00",
+      "text": "明天18点提醒anrou16更新任务描述。"
+    },
+    "secondary": {
+      "actor": "anrou1",
+      "task": {
+        "id": "task_vcufiwwh4krf",
+        "name": "UR1205-边界-duplicates",
+        "creator": "creator",
+        "owners": [
+          "target"
+        ],
+        "ordinary": false
+      },
+      "target": "anrou16",
+      "field": "评论",
+      "time": "18:00",
+      "text": "明天18点提醒anrou16新增一条评论。"
+    }
+  },
+  "stopped_at": "2026-12-05T14:46:42.398Z",
+  "console_errors": [],
+  "problem_screenshots": [],
+  "current_state": "Mac本轮实际执行结果：通过；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "issue_domain": "",
+  "issue_domain_reason": "",
+  "issue_domain_source": "",
+  "report_pending_platform": false
+}

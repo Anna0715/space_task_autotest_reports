@@ -1,0 +1,127 @@
+{
+  "id": "UI-UR2-076",
+  "type": "UI自动化",
+  "module": "手动创建与时间控件",
+  "name": "无项目普通消息任务仅系统字段及评论",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：ordinary=UR1205-ordinary（task_vctc3fxsw7uk）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n普通群内本例任务无所属项目；C为合法任务编辑者，A为合法对象。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou6（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcuzmakw7thm"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→消息→UR1205-普通消息任务→群任务→按绑定任务标题定位→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 从群任务详情点击提醒「+」并切手动。\n4. 打开字段与人员选择器，再配置评论、每天18:00创建。",
+  "expected": "1. 不要求先选择项目；字段仅系统内置及评论，不包含项目字段或项目角色候选。\n2. 普通群只读成员不能因群成员身份成为提醒对象。",
+  "entry": "Mac蜂巢→消息→UR1205-普通消息任务→群任务→按绑定任务标题定位→点击任务详情",
+  "platform": "mac",
+  "status": "通过",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第4、5页「Story 1.1 手动创建／普通消息任务字段」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 1.1 手动创建／普通消息任务字段",
+  "fixture_aliases": [
+    "ordinary"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T09:35:48.537Z",
+  "actual": "无项目普通消息任务只包含系统字段和评论；正常选中并正式保存。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：通过；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 手动创建／普通消息任务字段；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 手动创建／普通消息任务字段；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第4、5页「Story 1.1 手动创建／普通消息任务字段」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-续跑-076"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou6"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "正常列表进入隔离任务并核对本例真实前置",
+      "status": "passed",
+      "start": 1796463335984,
+      "stop": 1796463340586,
+      "actual": {
+        "id": "task_vcuzmakw7thm",
+        "name": "UR1205-续跑-076",
+        "creator": "anrou6",
+        "owners": [
+          "anrou16",
+          "anrou21"
+        ],
+        "ordinary": true,
+        "prepared_at": "2026-12-05T18:20:49.213950+09:00",
+        "source": "[本地证据]"
+      }
+    },
+    {
+      "name": "普通消息任务正常打开字段下拉并完整滚动收集",
+      "status": "passed",
+      "start": 1796463340612,
+      "stop": 1796463344434
+    },
+    {
+      "name": "仅选系统字段及评论完整创建",
+      "status": "passed",
+      "start": 1796463344459,
+      "stop": 1796463348513
+    }
+  ],
+  "started_at": "2026-12-05T09:35:35.965Z",
+  "execution_fixture": {
+    "id": "task_vcuzmakw7thm",
+    "name": "UR1205-续跑-076",
+    "creator": "anrou6",
+    "owners": [
+      "anrou16",
+      "anrou21"
+    ],
+    "ordinary": true,
+    "prepared_at": "2026-12-05T18:20:49.213950+09:00",
+    "source": "[本地证据]"
+  },
+  "console_errors": [],
+  "stopped_at": "2026-12-05T09:35:48.537Z",
+  "problem_screenshots": [],
+  "execution_account_evidence": [
+    {
+      "username": "anrou6",
+      "kind": "username_in_actual_ui_header",
+      "source": "[本地证据]",
+      "source_sha256": "ea83ee67e78be1ae220aa8d70f594e18f403a72c775a241264010238ba2f81b5",
+      "captured_at": "2026-12-05T09:35:48.537Z",
+      "user_id": "ouvux8ilajc38a",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "actor_snapshot_source": "[本地证据]",
+      "actor_snapshot_sha256": "7ee5ee6ab846f739a93bdb9e9dd8154646b89367b092356bd3759bcefec0449c",
+      "original_source": "[本地证据]",
+      "original_actor_snapshot_source": "[本地证据]",
+      "identity_reviewed_at": "2026-12-06T04:50:25.777279+09:00",
+      "identity_audit_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/historical-ui-identities.json",
+      "not_reexecuted": true
+    }
+  ],
+  "issue_domain": "",
+  "issue_domain_reason": "",
+  "issue_domain_source": "",
+  "report_pending_platform": false
+}

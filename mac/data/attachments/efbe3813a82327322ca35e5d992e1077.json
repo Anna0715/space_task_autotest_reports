@@ -1,0 +1,356 @@
+{
+  "id": "UI-UR2-200",
+  "type": "UI自动化",
+  "module": "更新识别与通知",
+  "name": "5人全部完成通知人数与最近5人排序",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：multi=UR1205-multi（task_vctbrqrhfdqu）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\nR1含5名合法对象；使用隔离账号池按既有数据绑定身份，均已具备任务编辑权；每人有效更新时间可区分。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou6、anrou16、anrou21、anrou14、anrou5、anrou3（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcurkni2v4am"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 逐人通过各自正常任务UI完成全部选中项，最后一人完成前检查C通知。\n4. 最后一人完成后C查看绿色汇总卡片。\n5. 逐条核对姓名、实际时间、更新后值及排序。",
+  "expected": "1. 中途部分完成不发送绿色完成通知；全部完成后只发1条汇总。\n2. 5人全部展示，按各人最近一次有效更新时间倒序。\n3. 同人同字段多次取最后一次，多条新增评论取最近一条；内容必须对应实际事件。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第18、19、25页「Story 2/4 更新识别与通知／多人完成卡片」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 2/4 更新识别与通知／多人完成卡片",
+  "fixture_aliases": [
+    "multi"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T16:33:43.015Z",
+  "actual": "Error: 多人通知未展示本例真实完成总数 5；任务今日已更新\n我安排的\n任务名称：UR1205-UI事件-200\n提醒对象：anrou3、anrou5、anrou14、anrou21、anrou16\n更新内容：\nanrou3 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou3 合同复核进展-1796488410318」\nanrou5 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou5 合同复核进展-1796488397780」\nanrou14 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou14 合同复核进展-1796488384074」\nanrou21 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou21 合同复核进展-1796488370959」\nanrou16 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou16 合同复核进展-1796488357658」\n查看详情\n凌晨 01:33",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：失败；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 2/4 更新识别与通知／多人完成卡片；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 2/4 更新识别与通知／多人完成卡片；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第18、19、25页「Story 2/4 更新识别与通知／多人完成卡片」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-UI事件-200"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou6",
+    "anrou16",
+    "anrou21",
+    "anrou14",
+    "anrou5",
+    "anrou3"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "正常任务列表进入隔离多人任务，清理本例旧提醒并记录安排人通知基线",
+      "status": "passed",
+      "start": 1796488327187,
+      "stop": 1796488348199
+    },
+    {
+      "name": "真实手动选择全部5位已显式配置执行人，创建唯一当前周期提醒",
+      "status": "passed",
+      "start": 1796488348247,
+      "stop": 1796488354270
+    },
+    {
+      "name": "anrou16正常登录会话从任务列表进入，本人完成描述有效更新；仅最后一人前不发送整体绿色通知",
+      "status": "passed",
+      "start": 1796488354321,
+      "stop": 1796488368147
+    },
+    {
+      "name": "anrou21正常登录会话从任务列表进入，本人完成描述有效更新；仅最后一人前不发送整体绿色通知",
+      "status": "passed",
+      "start": 1796488368192,
+      "stop": 1796488381116
+    },
+    {
+      "name": "anrou14正常登录会话从任务列表进入，本人完成描述有效更新；仅最后一人前不发送整体绿色通知",
+      "status": "passed",
+      "start": 1796488381161,
+      "stop": 1796488395091
+    },
+    {
+      "name": "anrou5正常登录会话从任务列表进入，本人完成描述有效更新；仅最后一人前不发送整体绿色通知",
+      "status": "passed",
+      "start": 1796488395138,
+      "stop": 1796488407574
+    },
+    {
+      "name": "anrou3正常登录会话从任务列表进入，本人完成描述有效更新；仅最后一人前不发送整体绿色通知",
+      "status": "passed",
+      "start": 1796488407617,
+      "stop": 1796488419841
+    },
+    {
+      "name": "安排人正常BOT读取唯一多人完成通知，核对真实总人数及最近至多5人的实际倒序",
+      "status": "failed",
+      "start": 1796488419886,
+      "stop": 1796488422953,
+      "actual": "Error: 多人通知未展示本例真实完成总数 5；任务今日已更新\n我安排的\n任务名称：UR1205-UI事件-200\n提醒对象：anrou3、anrou5、anrou14、anrou21、anrou16\n更新内容：\nanrou3 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou3 合同复核进展-1796488410318」\nanrou5 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou5 合同复核进展-1796488397780」\nanrou14 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou14 合同复核进展-1796488384074」\nanrou21 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou21 合同复核进展-1796488370959」\nanrou16 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou16 合同复核进展-1796488357658」\n查看详情\n凌晨 01:33"
+    }
+  ],
+  "started_at": "2026-12-05T16:32:07.131Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou6",
+      "verified_ui_session_at": "2026-12-05T16:32:07.187Z",
+      "profile": "[本地证据]",
+      "port": 9396,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou16",
+      "ui_session_attached_at": "2026-12-05T16:32:37.658Z",
+      "profile": "[本地证据]",
+      "port": 9392,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou21",
+      "ui_session_attached_at": "2026-12-05T16:32:50.959Z",
+      "profile": "[本地证据]",
+      "port": 9366,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou14",
+      "ui_session_attached_at": "2026-12-05T16:33:04.074Z",
+      "profile": "[本地证据]",
+      "port": 9361,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou5",
+      "ui_session_attached_at": "2026-12-05T16:33:17.780Z",
+      "profile": "[本地证据]",
+      "port": 9364,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou3",
+      "ui_session_attached_at": "2026-12-05T16:33:30.318Z",
+      "profile": "[本地证据]",
+      "port": 9365,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "id": "task_vcurkni2v4am",
+    "name": "UR1205-UI事件-200",
+    "creator": "anrou6",
+    "owners": [
+      "anrou16",
+      "anrou21"
+    ],
+    "ordinary": false,
+    "prepared_at": "2026-12-05T17:50:37.591931",
+    "prepared_by": "真实数据准备，无UI结果推断"
+  },
+  "observed_ui_response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "addedAssignees": [],
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ilajc38a",
+            "userName": "anrou6"
+          },
+          "firstDueAtMs": "1796568600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796568600000",
+          "note": "UI-UR2-200-多人完成最近五人",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796568600000",
+            "periodId": "upvcwk38guolvd",
+            "startAtMs": "1796488353316",
+            "status": 1,
+            "totalCount": 5,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              },
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux964v5okfz",
+                  "userName": "anrou21"
+                }
+              },
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8j5rzezjd",
+                  "userName": "anrou14"
+                }
+              },
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ivvd0nkr",
+                  "userName": "anrou5"
+                }
+              },
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8iur1hlz2",
+                  "userName": "anrou3"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcwk38gy1nmn",
+          "reminderStatus": 1,
+          "repeatMode": 1,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            },
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux964v5okfz",
+              "userName": "anrou21"
+            },
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8j5rzezjd",
+              "userName": "anrou14"
+            },
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ivvd0nkr",
+              "userName": "anrou5"
+            },
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8iur1hlz2",
+              "userName": "anrou3"
+            }
+          ],
+          "taskId": "task_vcurkni2v4am",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  },
+  "completion_notifications": [
+    {
+      "id": "1ca69a6425ed588c3d9e057774a57c3f",
+      "text": "任务今日已更新\n我安排的\n任务名称：UR1205-UI事件-200\n提醒对象：anrou3、anrou5、anrou14、anrou21、anrou16\n更新内容：\nanrou3 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou3 合同复核进展-1796488410318」\nanrou5 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou5 合同复核进展-1796488397780」\nanrou14 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou14 合同复核进展-1796488384074」\nanrou21 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou21 合同复核进展-1796488370959」\nanrou16 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou16 合同复核进展-1796488357658」\n查看详情\n凌晨 01:33"
+    }
+  ],
+  "stopped_at": "2026-12-05T16:33:43.015Z",
+  "console_errors": [],
+  "issue_domain": "任务",
+  "issue_domain_reason": "Error: 多人通知未展示本例真实完成总数 5；任务今日已更新\n我安排的\n任务名称：UR1205-UI事件-200\n提醒对象：anrou3、anrou5、anrou14、anrou21、anrou16\n更新内容：\nanrou3 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou3 合同复核进展-1796488410318」\nanrou5 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou5 合同复核进展-1796488397780」\nanrou14 2026年12月6日 凌晨 01:33 更新任务描述「UI-UR2-200 anrou14 合同复核进展-1796488384074」\nanrou21 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou21 合同复核进展-1796488370959」\nanrou16 2026年12月6日 凌晨 01:32 更新任务描述「UI-UR2-200 anrou16 合同复核进展-1796488357658」\n查看详情\n凌晨 01:33",
+  "problem_screenshots": [
+    "[本地证据]",
+    "[本地证据]"
+  ],
+  "issue_domain_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/ui-results.json#UI-UR2-200；依据本条实际失败原因、操作日志及原执行时间 2026-12-05T16:33:43.015Z",
+  "report_pending_platform": false
+}

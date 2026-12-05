@@ -1,0 +1,274 @@
+{
+  "id": "UI-UR2-125",
+  "type": "UI自动化",
+  "module": "AI智能设置",
+  "name": "不同时间自然拆分多提醒且无二次摘要确认",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：ai=UR1205-ai（task_vctbsttkckvu）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\nA合法，输入明天09:00更新任务描述、18:00新增评论两条。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou6、anrou4（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcunkj36wxog",
+    "urvcwpdmcdtq9c",
+    "urvcwpdmco1flm"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 输入两条完整意图后一次点击确认创建。\n4. 观察loading至结果，展开其余提醒。\n5. 核对两条配置、Toast及创建人。",
+  "expected": "1. 按不同时间创建2条，不出现多条摘要确认或分别创建按钮。\n2. Toast「已创建2条提醒」，创建人为C，卡片默认只展开1条。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第14页「Story 1.2 智能设置／多条拆分」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 1.2 智能设置／多条拆分",
+  "fixture_aliases": [
+    "ai"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T16:53:08.456Z",
+  "actual": "Error: 缺少批量创建汇总Toast",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：失败；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.2 智能设置／多条拆分；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.2 智能设置／多条拆分；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第14页「Story 1.2 智能设置／多条拆分」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-UI功能-125"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou6",
+    "anrou4"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "正常BOT入口记录目标通知，普通任务列表打开本例真实任务",
+      "status": "passed",
+      "start": 1796489568591,
+      "stop": 1796489579743
+    },
+    {
+      "name": "逐字输入并仅一次智能提交，观察真实反馈及正式配置",
+      "status": "passed",
+      "start": 1796489579820,
+      "stop": 1796489588232
+    },
+    {
+      "name": "核对拆分/合法对象过滤、时刻及汇总反馈",
+      "status": "failed",
+      "start": 1796489588282,
+      "stop": 1796489588342,
+      "actual": "Error: 缺少批量创建汇总Toast"
+    }
+  ],
+  "started_at": "2026-12-05T16:52:48.528Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou6",
+      "verified_ui_session_at": "2026-12-05T16:52:48.590Z",
+      "profile": "[本地证据]",
+      "port": 9396,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou4",
+      "ui_session_attached_at": "2026-12-05T16:52:51.344Z",
+      "profile": "[本地证据]",
+      "port": 9397,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "id": "task_vcunkj36wxog",
+    "name": "UR1205-UI功能-125",
+    "creator": "anrou6",
+    "owners": [
+      "anrou16",
+      "anrou21"
+    ],
+    "ordinary": false,
+    "prepared_at": "2026-12-05T17:34:43.822628",
+    "prepared_by": "真实数据准备，无UI结果推断"
+  },
+  "input_expanded": "分别创建两条提醒：明天09:00提醒anrou4更新任务描述；明天18:00提醒anrou4新增评论",
+  "observed_ui_response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ilajc38a",
+            "userName": "anrou6"
+          },
+          "firstDueAtMs": "1796601600000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796601600000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796601600000",
+            "periodId": "upvcwpdmcttaet",
+            "startAtMs": "1796489585885",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ius3zcz7",
+                  "userName": "anrou4"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcwpdmco1flm",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明天09:00提醒anrou4更新任务描述",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ius3zcz7",
+              "userName": "anrou4"
+            }
+          ],
+          "taskId": "task_vcunkj36wxog",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ilajc38a",
+            "userName": "anrou6"
+          },
+          "firstDueAtMs": "1796634000000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "comment",
+              "name": "评论",
+              "type": "comment"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796634000000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796634000000",
+            "periodId": "upvcwpdmcalw6v",
+            "startAtMs": "1796489585885",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ius3zcz7",
+                  "userName": "anrou4"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcwpdmcdtq9c",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "明天18:00提醒anrou4新增评论",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ius3zcz7",
+              "userName": "anrou4"
+            }
+          ],
+          "taskId": "task_vcunkj36wxog",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  },
+  "stopped_at": "2026-12-05T16:53:08.456Z",
+  "console_errors": [],
+  "issue_domain": "任务",
+  "issue_domain_reason": "响应created已返回2条正式提醒、result=1；实际失败为客户端缺少批量创建汇总Toast，归属任务UI反馈。",
+  "problem_screenshots": [
+    "[本地证据]",
+    "[本地证据]"
+  ],
+  "issue_domain_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/issue-domain-review.json#UI-UR2-125；基于同一执行证据复核，保留原执行时间；复核时间 2026-12-06T02:54:09.740508+09:00",
+  "report_pending_platform": false
+}

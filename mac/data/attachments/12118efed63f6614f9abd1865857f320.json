@@ -1,0 +1,204 @@
+{
+  "id": "UI-UR2-049",
+  "type": "UI自动化",
+  "module": "手动创建与时间控件",
+  "name": "一次性提醒默认今天为合法日期且可显式改期",
+  "priority": "P1",
+  "precondition": "TEST；本例绑定：schedule=UR1205-schedule（task_vctbsl0ievcc）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n周期选择「不重复，仅提醒一次」，对象、字段及未来时间有效；先保留并核对界面真实默认的今天日期，只有界面支持真正清空时才测试空日期。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou6（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcuzks1cr8i4"
+  ],
+  "steps": "1. 正常任务列表进入本例任务，完整填写对象、更新字段、未来时间。\n2. 选择一次性频率，读取真实默认开始日期；默认今天属于已填写的合法值。\n3. 保留默认日期正常创建一次性提醒并核对保存日期和时间。\n4. 正常重开并编辑开始日期为明天，保存后核对同一条配置。\n5. 仅在界面实际支持清空日期时校验真正空值；不得把未主动修改合法默认日期等同缺失关联值。",
+  "expected": "1. 默认当天日期真实非空，完整的一次性未来时刻允许保存。\n2. 显式改期正常持久化，不重复生成配置。\n3. 缺值校验只基于真实可清空状态，不臆造无日期前置。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "通过",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第4、6页「Story 1.1 手动创建／周期关联必填」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-REQUIRED-EMPTY，详见coverage-ui.json。；来源：用户2026-12-05要求对照UI稿修正不一致用例；本轮真实界面确认一次性提醒默认今天，旧失败源于未将默认日期视为已填值的测试前置错误。定义纠正不等同本条业务已通过，实际状态以本次执行记录为准。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 1.1 手动创建／周期关联必填",
+  "fixture_aliases": [
+    "schedule"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T11:50:40.832Z",
+  "actual": "已纠正旧测试假设：默认今天为合法关联日期，真实保存一次性23:50成功；正常改明天并重开仍为同一条。界面未提供清空日期入口时不虚造缺值场景。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：通过；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 手动创建／周期关联必填；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 手动创建／周期关联必填；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第4、6页「Story 1.1 手动创建／周期关联必填」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-REQUIRED-EMPTY，详见coverage-ui.json。；来源：用户2026-12-05要求对照UI稿修正不一致用例；本轮真实界面确认一次性提醒默认今天，旧失败源于未将默认日期视为已填值的测试前置错误。定义纠正不等同本条业务已通过，实际状态以本次执行记录为准。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-续跑-049"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou6"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "definition_correction": {
+    "at": "2026-12-05T22:55:35.093343+09:00",
+    "source": "[本地证据]",
+    "before_snapshot": "[本地证据]",
+    "reason": "一次性提醒已有合法默认日期，原缺失日期的UI前置假设错误；定义纠错与执行分开记录。"
+  },
+  "ui_steps": [
+    {
+      "name": "正常任务列表进入并清理本例旧尝试，完整填写对象、字段和未来时间",
+      "status": "passed",
+      "start": 1796471399739,
+      "stop": 1796471413292
+    },
+    {
+      "name": "正常选择一次性频率，读取真实默认开始日期，不把默认值当空值",
+      "status": "passed",
+      "start": 1796471413329,
+      "stop": 1796471416541
+    },
+    {
+      "name": "保留默认今天，正常确认创建并核对一次性正式保存",
+      "status": "passed",
+      "start": 1796471416571,
+      "stop": 1796471417067
+    },
+    {
+      "name": "从正常任务列表重开，再编辑真实开始日期为明天并正常保存核对",
+      "status": "passed",
+      "start": 1796471417090,
+      "stop": 1796471440799
+    }
+  ],
+  "started_at": "2026-12-05T11:49:59.698Z",
+  "execution_fixture": {
+    "id": "task_vcuzks1cr8i4",
+    "name": "UR1205-续跑-049",
+    "creator": "anrou6",
+    "owners": [
+      "anrou16",
+      "anrou21"
+    ],
+    "ordinary": false,
+    "prepared_at": "2026-12-05T18:20:42.703392+09:00",
+    "source": "[本地证据]"
+  },
+  "observed_ui_response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "addedAssignees": [],
+      "reminders": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ilajc38a",
+            "userName": "anrou6"
+          },
+          "firstDueAtMs": "1796482200000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796482200000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796482200000",
+            "periodId": "upvcvaz9kp2luu",
+            "startAtMs": "1796471416719",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux8ilajc38a",
+                  "userName": "anrou6"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcvaz9kvvdp7",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 1,
+          "sourceText": "",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux8ilajc38a",
+              "userName": "anrou6"
+            }
+          ],
+          "taskId": "task_vcuzks1cr8i4",
+          "timezone": "Asia/Tokyo"
+        }
+      ]
+    },
+    "message": "success"
+  },
+  "console_errors": [],
+  "stopped_at": "2026-12-05T11:50:40.832Z",
+  "problem_screenshots": [],
+  "execution_account_evidence": [
+    {
+      "username": "anrou6",
+      "kind": "username_in_actual_ui_header",
+      "source": "[本地证据]",
+      "source_sha256": "aa6ebbd3a91b0a054cee0055e8a64e419e1808bc1862904357e60fa7d0301b55",
+      "captured_at": "2026-12-05T11:50:40.832Z",
+      "user_id": "ouvux8ilajc38a",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "actor_snapshot_source": "[本地证据]",
+      "actor_snapshot_sha256": "7ee5ee6ab846f739a93bdb9e9dd8154646b89367b092356bd3759bcefec0449c",
+      "original_source": "[本地证据]",
+      "original_actor_snapshot_source": "[本地证据]",
+      "identity_reviewed_at": "2026-12-06T04:50:25.777279+09:00",
+      "identity_audit_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/historical-ui-identities.json",
+      "not_reexecuted": true
+    }
+  ],
+  "issue_domain": "",
+  "issue_domain_reason": "",
+  "issue_domain_source": "",
+  "report_pending_platform": false
+}

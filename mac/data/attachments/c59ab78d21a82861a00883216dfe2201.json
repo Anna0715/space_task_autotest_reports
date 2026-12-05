@@ -1,0 +1,137 @@
+{
+  "id": "UI-UR2-166",
+  "type": "UI自动化",
+  "module": "编辑删除与任务联动",
+  "name": "新增对象只从加入时间参与当前周期",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：multi=UR1205-multi（task_vctbrqrhfdqu）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\nR1已有本周期；合法X在加入前更新过所选字段，但尚非提醒对象。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou6、anrou21（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcunr3dwxy5s"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 编辑新增X并保存。\n4. 检查X个人状态及本周期截止。\n5. 以X加入后实际修改选中字段，再查看状态。",
+  "expected": "1. X从加入时间参与，加入前事件不使其自动完成；原周期及其他人员结果保留。\n2. 加入后本人有效更新满足条件才变已更新。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第8页「Story 1.1 编辑与生命周期／对象加入生效」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；来源用户2026-12-05明确补充：创建提醒时新增执行人与提醒必须同时成功，任一步失败全部失败；成功后移除提醒对象或删除提醒不移除执行人；候选仍须当前用户可见且具有当前任务编辑角色。PRD p4「分别保存、不自动加入」旧句已被替代，p9移除保留执行人及p10原子性沿用。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 1.1 编辑与生命周期／对象加入生效",
+  "fixture_aliases": [
+    "multi"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T15:57:18.953Z",
+  "actual": "Error: X加入后满足所选项却未正确显示个人已更新：@anrou6\n\t\n更新任务描述\n\t\n每天\n\t\n部分更新\n\t\n12-06 23:30\n\t\n更新任务描述「UI-UR2-166-加入后事件-1796486234077」\n\t",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：失败；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 编辑与生命周期／对象加入生效；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.1 编辑与生命周期／对象加入生效；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第8页「Story 1.1 编辑与生命周期／对象加入生效」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；来源用户2026-12-05明确补充：创建提醒时新增执行人与提醒必须同时成功，任一步失败全部失败；成功后移除提醒对象或删除提醒不移除执行人；候选仍须当前用户可见且具有当前任务编辑角色。PRD p4「分别保存、不自动加入」旧句已被替代，p9移除保留执行人及p10原子性沿用。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-UI功能-166"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou6",
+    "anrou21"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "正常进入隔离任务并记录实际角色、各接收人通知基线；所有连接均纳入真实步骤",
+      "status": "passed",
+      "start": 1796486176770,
+      "stop": 1796486188465
+    },
+    {
+      "name": "通过完整正常手动表单创建本例R1，逐项核对真实配置并保存原历史",
+      "status": "passed",
+      "start": 1796486188516,
+      "stop": 1796486201617
+    },
+    {
+      "name": "合法X加入前先真实更新已选描述字段，再记录待加入前置",
+      "status": "passed",
+      "start": 1796486201689,
+      "stop": 1796486208324
+    },
+    {
+      "name": "正常编辑R1并完成本例说明/多项/对象集合的真实变化",
+      "status": "passed",
+      "start": 1796486211533,
+      "stop": 1796486219155
+    },
+    {
+      "name": "正常任务列表重开，核对提醒未新增、执行人完整集合不自动增删",
+      "status": "passed",
+      "start": 1796486219204,
+      "stop": 1796486226339
+    },
+    {
+      "name": "X正常提醒我的进入当前周期，加入前事件不能完成；加入后本人再更新才完成",
+      "status": "failed",
+      "start": 1796486226435,
+      "stop": 1796486238881,
+      "actual": "Error: X加入后满足所选项却未正确显示个人已更新：@anrou6\n\t\n更新任务描述\n\t\n每天\n\t\n部分更新\n\t\n12-06 23:30\n\t\n更新任务描述「UI-UR2-166-加入后事件-1796486234077」\n\t"
+    }
+  ],
+  "started_at": "2026-12-05T15:56:16.727Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou6",
+      "verified_ui_session_at": "2026-12-05T15:56:16.767Z",
+      "profile": "[本地证据]",
+      "port": 9396,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou21",
+      "ui_session_attached_at": "2026-12-05T15:56:24.487Z",
+      "profile": "[本地证据]",
+      "port": 9366,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "id": "task_vcunr3dwxy5s",
+    "name": "UR1205-UI功能-166",
+    "creator": "anrou6",
+    "owners": [
+      "anrou16",
+      "anrou21"
+    ],
+    "ordinary": false,
+    "prepared_at": "2026-12-05T17:35:08.045458",
+    "prepared_by": "真实数据准备，无UI结果推断"
+  },
+  "stopped_at": "2026-12-05T15:57:18.953Z",
+  "console_errors": [],
+  "issue_domain": "任务",
+  "issue_domain_reason": "Error: X加入后满足所选项却未正确显示个人已更新：@anrou6\n\t\n更新任务描述\n\t\n每天\n\t\n部分更新\n\t\n12-06 23:30\n\t\n更新任务描述「UI-UR2-166-加入后事件-1796486234077」\n\t",
+  "problem_screenshots": [
+    "[本地证据]",
+    "[本地证据]"
+  ],
+  "issue_domain_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/ui-results.json#UI-UR2-166；依据本条实际失败原因、操作日志及原执行时间 2026-12-05T15:57:18.953Z",
+  "report_pending_platform": false
+}

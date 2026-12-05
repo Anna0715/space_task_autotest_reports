@@ -1,0 +1,193 @@
+{
+  "id": "UI-UR2-121",
+  "type": "UI自动化",
+  "module": "AI智能设置",
+  "name": "AI真实服务不可用保留错误卡片和原文",
+  "priority": "P1",
+  "precondition": "TEST；本例绑定：ai=UR1205-ai（task_vctbsttkckvu）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n隔离TEST真实AI服务不可用窗口可复现；不mock服务响应。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou6、anrou16（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcunjzbttidz",
+    "urvcwj2kck2vi1"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 输入完整配置确认，等待服务失败。\n4. 离开卡片区域后检查错误仍存在，点击重新编辑核对原输入。\n5. 依赖恢复后再次提交。",
+  "expected": "1. 返回详情并显示对应异常卡片，失败不创建、不通知。\n2. 错误持续至用户操作；重编辑保留输入，重试重新loading，成功不重复生成。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "阻塞",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第14页「Story 1.2 智能设置／AI服务异常」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-FAULT-FIXTURE，详见coverage-ui.json。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 1.2 智能设置／AI服务异常",
+  "fixture_aliases": [
+    "ai"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T14:45:15.986Z",
+  "actual": "Error: 本次完整输入未遇到AI服务不可用前置，实际reasonCode=，created=1；保留本次真实响应，不沿用“本轮一直可用”旧原因，也不将其他用例失败当本例通过。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：阻塞；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.2 智能设置／AI服务异常；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.2 智能设置／AI服务异常；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第14页「Story 1.2 智能设置／AI服务异常」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-FAULT-FIXTURE，详见coverage-ui.json。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-UI功能-121"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou6",
+    "anrou16"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "真实对象正常BOT入口记录通知基线，正常列表打开隔离任务并清理本例自有旧尝试",
+      "status": "passed",
+      "start": 1796481901905,
+      "stop": 1796481909909
+    },
+    {
+      "name": "从真实智能设置提交完整有效配置，记录本次实际服务响应",
+      "status": "blocked",
+      "start": 1796481909946,
+      "stop": 1796481915947,
+      "actual": "Error: 本次完整输入未遇到AI服务不可用前置，实际reasonCode=，created=1；保留本次真实响应，不沿用“本轮一直可用”旧原因，也不将其他用例失败当本例通过。"
+    }
+  ],
+  "started_at": "2026-12-05T14:45:01.820Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou6",
+      "verified_ui_session_at": "2026-12-05T14:45:01.888Z",
+      "profile": "[本地证据]",
+      "port": 9396,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou16",
+      "ui_session_attached_at": "2026-12-05T14:45:01.904Z",
+      "profile": "[本地证据]",
+      "port": 9392,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "input_expanded": "提醒anrou16明天18:25更新任务描述，说明为本次合同核对。",
+  "observed_ui_response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ilajc38a",
+            "userName": "anrou6"
+          },
+          "firstDueAtMs": "1796549100000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796549100000",
+          "note": "说明为本次合同核对",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796549100000",
+            "periodId": "upvcwj2kcujepi",
+            "startAtMs": "1796481915385",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcwj2kck2vi1",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 2,
+          "sourceText": "提醒anrou16明天18:25更新任务描述，说明为本次合同核对。",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcunjzbttidz",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 0
+    },
+    "message": "success"
+  },
+  "stopped_at": "2026-12-05T14:45:15.986Z",
+  "console_errors": [
+    "❌ IM 登录失败: Error: [IMSDK] initSDK 方法不可用：ihiveIMRenderApi 不可用且 SDK 实例未导出 initSDK\n    at file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46179:27\n    at initializeSDK (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46205:4)\n    at async ensureInitSDKInternal (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46254:2)\n    at async ensureInitSDK (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46273:2)\n    at async loginWithTenants (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46692:2)\n    at async EnterpriseManager.loginToIMTenant (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:9123:5)\n    at async executeAutoLogin (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:39470:9)\n    at async file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:39538:5",
+    "❌ IM 自动登录失败: {}",
+    "[帮助气泡] 读取已展示状态失败，本次不弹出: Error: electronAPI.getPersistentConfig 不可用\n    at readShownGuides (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/guideStore-lHcdvXtT.js:40:39)\n    at isGuideShown (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/guideStore-lHcdvXtT.js:89:13)\n    at openGuideIfNeeded (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/HelpButton-LzmRRUmk.js:137:26)\n    at watch.immediate (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/HelpButton-LzmRRUmk.js:156:4)\n    at callWithErrorHandling (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2007:17)\n    at callWithAsyncErrorHandling (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2014:15)\n    at baseWatchOptions.call (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2337:46)\n    at job (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:1274:13)\n    at watch$1 (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:1295:18)\n    at doWatch (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2360:22)",
+    "[帮助气泡] 读取已展示状态失败，本次不弹出: Error: electronAPI.getPersistentConfig 不可用\n    at readShownGuides (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/guideStore-lHcdvXtT.js:40:39)\n    at isGuideShown (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/guideStore-lHcdvXtT.js:89:13)\n    at openGuideIfNeeded (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/HelpButton-LzmRRUmk.js:137:26)\n    at file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/HelpButton-LzmRRUmk.js:159:4\n    at hook.__wdc.hook.__wdc (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:3202:10)\n    at callWithErrorHandling (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2007:17)\n    at callWithAsyncErrorHandling (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2014:15)\n    at hook.__weh.hook.__weh (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:3231:16)\n    at flushPostFlushCbs (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2131:25)\n    at flushJobs (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/vue.runtime.esm-bundler-CobHecjU.js:2170:3)",
+    "❌ IM 登录失败: Error: [IMSDK] initSDK 方法不可用：ihiveIMRenderApi 不可用且 SDK 实例未导出 initSDK\n    at file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46179:27\n    at initializeSDK (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46205:4)\n    at async ensureInitSDKInternal (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46254:2)\n    at async ensureInitSDK (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46273:2)\n    at async loginWithTenants (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:46692:2)\n    at async EnterpriseManager.loginToIMTenant (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:9123:5)\n    at async executeAutoLogin (file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:39470:9)\n    at async file:///Applications/%E8%9C%82%E5%B7%A2-%E5%BC%80%E5%8F%91%E7%89%88.app/Contents/Resources/app.asar/.vite/renderer/main_window/assets/imageCacheService-DOSeKJ6E.js:39538:5",
+    "❌ IM 自动登录失败: {}"
+  ],
+  "problem_screenshots": [],
+  "issue_domain": "",
+  "issue_domain_reason": "",
+  "issue_domain_source": "",
+  "report_pending_platform": false
+}

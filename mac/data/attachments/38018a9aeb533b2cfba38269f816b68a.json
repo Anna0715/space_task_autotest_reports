@@ -1,0 +1,101 @@
+{
+  "id": "UI-UR2-268",
+  "type": "UI自动化",
+  "module": "详情历史hover与小屏",
+  "name": "更新摘要格式：已有数字值变化",
+  "priority": "P1",
+  "precondition": "TEST；本例绑定：events=UR1205-events（task_vctbri4sxqup）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\nR1单对象A，唯一选中相应可用字段/评论；已有数字值变化所需原值已准备，当前周期无更新。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou1（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "pro_223584751",
+    "task_vctbsks4iruq"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. A通过正常任务详情完成已有数字值变化并保存，使唯一更新项完成。\n4. 在两个视角查看摘要及hover详情。",
+  "expected": "1. 动作与内容取本次保存后值及字段类型格式化；应展示更新数量「12」（字段名按创建快照）。\n2. 无有效更新时显示「―」，超列宽省略，完整更新内容可hover或详情查看；不把安排要求hover规则套到更新内容。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "阻塞",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第21、27页「Story 3/5 详情历史与展示／摘要字段值」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 3/5 详情历史与展示／摘要字段值",
+  "fixture_aliases": [
+    "events"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T18:38:30.245Z",
+  "actual": "Error: 正常新增字段目前只提供 文本、单选、多选、人员、日期、百分比，没有本例所需普通数值类型；不把文本数字或百分比当数量字段。原定义数量=12需由PRD/产品范围确认或真实类型支持后执行，两视角摘要格式链路尚未执行业务验证。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：阻塞；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 3/5 详情历史与展示／摘要字段值；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 3/5 详情历史与展示／摘要字段值；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第21、27页「Story 3/5 详情历史与展示／摘要字段值」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-config_error"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou1"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "从正常项目字段设置打开新增字段类型下拉，核对真实可构造类型并取消",
+      "status": "blocked",
+      "start": 1796495897404,
+      "stop": 1796495910161,
+      "actual": "Error: 正常新增字段目前只提供 文本、单选、多选、人员、日期、百分比，没有本例所需普通数值类型；不把文本数字或百分比当数量字段。原定义数量=12需由PRD/产品范围确认或真实类型支持后执行，两视角摘要格式链路尚未执行业务验证。"
+    }
+  ],
+  "started_at": "2026-12-05T18:38:17.343Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou1",
+      "verified_ui_session_at": "2026-12-05T18:38:17.400Z",
+      "profile": "[本地证据]",
+      "port": 9360,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "tasks": [
+      {
+        "id": "task_vctbsks4iruq",
+        "name": "UR1205-config_error",
+        "kind": "project",
+        "creator": "taskcreator",
+        "owners": [
+          "target"
+        ],
+        "cc": [
+          "outsider"
+        ],
+        "status": 2,
+        "parent": ""
+      }
+    ],
+    "source": "原定义普通数值字段数量=12，正常UI核验可创建字段类型；不拿百分比12%或文本12冒充普通数值字段"
+  },
+  "stopped_at": "2026-12-05T18:38:30.245Z",
+  "console_errors": [],
+  "problem_screenshots": [],
+  "issue_domain": "",
+  "issue_domain_reason": "",
+  "issue_domain_source": "",
+  "report_pending_platform": false
+}

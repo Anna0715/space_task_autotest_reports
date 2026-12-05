@@ -1,0 +1,139 @@
+{
+  "id": "UI-UR2-254",
+  "type": "UI自动化",
+  "module": "两视角列表筛选统计",
+  "name": "两视角失去任务权限的空态异常及范围处理",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：permission=UR1205-permission（task_vctbsbevpx2z）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n用户当前有列表及已打开详情；协同管理员通过正常权限操作撤销全部任务访问授权。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou14、anrou6（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "task_vcvisx5rabyq"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 依前置通过正常UI进入或触发本状态，分别检查两个视角列表与统计。\n4. 观察已打开详情是否关闭，再在正常列表查任务。",
+  "expected": "1. 任务及提醒移除、详情关闭，Toast「暂无权限查看该任务」；不泄漏缓存内容。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第24、28页「Story 3/5 提醒页面／空状态与异常」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 3/5 提醒页面／空状态与异常",
+  "fixture_aliases": [
+    "permission"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T17:17:05.050Z",
+  "actual": "Error: 撤销全部任务权限后已开详情仍保留缓存内容",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：失败；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 3/5 提醒页面／空状态与异常；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 3/5 提醒页面／空状态与异常；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第24、28页「Story 3/5 提醒页面／空状态与异常」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [],
+  "task_names": [
+    "UR1205-UI关系-提醒不保留查看权"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou14",
+    "anrou6"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "创建人从普通消息任务列表进入，记录原完整执行人并显式授权接收人anrou6",
+      "status": "passed",
+      "start": 1796490954190,
+      "stop": 1796490968476
+    },
+    {
+      "name": "正常手动创建本例真实通知并由接收人正常BOT核对原创建通知",
+      "status": "passed",
+      "start": 1796490968580,
+      "stop": 1796490986614
+    },
+    {
+      "name": "接收人正常提醒我的列表打开本例详情，保持授权阳性来源",
+      "status": "passed",
+      "start": 1796490986707,
+      "stop": 1796490991723
+    },
+    {
+      "name": "创建人从任务执行人控件撤销接收人唯一授权，记录角色已移除且不改变其他人",
+      "status": "passed",
+      "start": 1796490991813,
+      "stop": 1796491001302
+    },
+    {
+      "name": "原已开详情观察实时关闭与准确无权限提示，并正常重进两视角核对移除及统计",
+      "status": "failed",
+      "start": 1796491001363,
+      "stop": 1796491011992,
+      "actual": "Error: 撤销全部任务权限后已开详情仍保留缓存内容"
+    },
+    {
+      "name": "创建人通过原执行人控件精确恢复执行前角色集合并记录最终UI",
+      "status": "blocked",
+      "start": 1796491012058,
+      "stop": 1796491024978,
+      "actual": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.ant-modal-content:visible').filter({ has: locator('.selected-member-wrapper') }).last() to be visible\u001b[22m\n"
+    }
+  ],
+  "started_at": "2026-12-05T17:15:54.139Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou14",
+      "verified_ui_session_at": "2026-12-05T17:15:54.190Z",
+      "profile": "[本地证据]",
+      "port": 9361,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    },
+    {
+      "username": "anrou6",
+      "ui_session_attached_at": "2026-12-05T17:16:02.890Z",
+      "profile": "[本地证据]",
+      "port": 9396,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "tasks": [
+      {
+        "id": "task_vcvisx5rabyq",
+        "name": "UR1205-UI关系-提醒不保留查看权",
+        "creator": "anrou14",
+        "owners": [
+          "anrou6",
+          "anrou16"
+        ],
+        "ordinary": true,
+        "space_id": "",
+        "project_id": ""
+      }
+    ],
+    "source": "当次两实际会话，普通任务创建人anrou14和临时执行人anrou6"
+  },
+  "stopped_at": "2026-12-05T17:17:05.050Z",
+  "console_errors": [],
+  "issue_domain": "任务",
+  "issue_domain_reason": "Error: 撤销全部任务权限后已开详情仍保留缓存内容",
+  "problem_screenshots": [
+    "[本地证据]",
+    "[本地证据]"
+  ],
+  "issue_domain_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/ui-results.json#UI-UR2-254；依据本条实际失败原因、操作日志及原执行时间 2026-12-05T17:17:05.050Z",
+  "report_pending_platform": false
+}

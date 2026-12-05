@@ -1,0 +1,116 @@
+{
+  "id": "UI-UR2-288",
+  "type": "UI自动化",
+  "module": "中日英多语言",
+  "name": "日本語系统字段字典在选择器卡片详情一致",
+  "priority": "P1",
+  "precondition": "TEST；本例绑定：root=UR1205-root（task_vctbqn1qftxv）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\nC可正常切语言；本例任务含全部系统字段、已创建对应提醒；不改本地存储或直接设置语言接口。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou14（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "pro_223584751",
+    "task_vcvxf053jtf7"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 从个人语言设置选择日本語并按产品要求应用。\n4. 回任务详情，打开提醒字段选择器，查看卡片和任务基本字段。\n5. 逐项比对PRD字典，重开列表及详情核对相同字段语义。",
+  "expected": "1. 除结束时间的原文疑点待确认外，逐项使用PRD日文字典：任务状态→ステータス；任务→タスク名；任务描述→説明；优先级→優先度；开始时间→開始時刻；附件→添付ファイル；执行人→執行者；观察者→オブザーバー；评论→コメント。\n2. 用户输入的任务名、说明及评论原文不被当作标签翻译；切语言不改配置字段身份或完成状态。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第29页「多语言／系统字段字典」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-I18N-ENDTIME，详见coverage-ui.json。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "多语言／系统字段字典",
+  "fixture_aliases": [
+    "root"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T19:39:56.449Z",
+  "actual": "Error: 同一字段在实际位置未按正式PRD字典一致显示：[{\"location\":\"task_basic_detail\",\"field_key\":\"observer\",\"actual\":\"CC\",\"expected\":\"オブザーバー\",\"source\":\"正常详情字段DOM身份（含owner之后真实cc控件），按当前正式定义步骤4/字典一致性单列；不把未出现字段强加到该位置\",\"match\":false}]",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：失败；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，多语言／系统字段字典；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，多语言／系统字段字典；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第29页「多语言／系统字段字典」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；待确认/执行准备：Q-I18N-ENDTIME，详见coverage-ui.json。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-UI合法角色选择-无自动授权"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou14"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "通过正常任务列表打开本例任务，准备真实既有配置并观测切换前用户原文",
+      "start": 1796499571002,
+      "status": "passed",
+      "screenshot": "[本地证据]",
+      "stop": 1796499576303
+    },
+    {
+      "name": "通过个人设置真实选择语言并按产品确认重启，不直接改本地存储或调用语言接口",
+      "start": 1796499576303,
+      "status": "passed",
+      "stop": 1796499579654
+    },
+    {
+      "name": "正常任务详情核对用户原文和通过真实UI请求观测到的配置身份保持",
+      "status": "passed",
+      "start": 1796499585298,
+      "stop": 1796499585478
+    },
+    {
+      "name": "真实字段选择器、卡片、任务基本字段及列表逐项核对PRD所给字典",
+      "status": "failed",
+      "start": 1796499585528,
+      "stop": 1796499595624,
+      "actual": "Error: 同一字段在实际位置未按正式PRD字典一致显示：[{\"location\":\"task_basic_detail\",\"field_key\":\"observer\",\"actual\":\"CC\",\"expected\":\"オブザーバー\",\"source\":\"正常详情字段DOM身份（含owner之后真实cc控件），按当前正式定义步骤4/字典一致性单列；不把未出现字段强加到该位置\",\"match\":false}]"
+    }
+  ],
+  "started_at": "2026-12-05T19:39:31.002Z",
+  "execution_account_evidence": [
+    {
+      "username": "anrou14",
+      "verified_ui_session_at": "2026-12-05T19:39:39.763Z",
+      "profile": "[本地证据]",
+      "port": 9361,
+      "normal_login_audit": "[本地证据]",
+      "original_normal_login_audit": "[本地证据]"
+    }
+  ],
+  "execution_fixture": {
+    "tasks": [
+      {
+        "id": "task_vcvxf053jtf7",
+        "name": "UR1205-UI合法角色选择-无自动授权",
+        "creator": "anrou14",
+        "owners": [
+          "anrou16"
+        ]
+      }
+    ],
+    "source": "role-policy-ui-fixtures.json#root；语言切换只作用实际账号profile，不修改字段或原文"
+  },
+  "stopped_at": "2026-12-05T19:39:56.449Z",
+  "console_errors": [],
+  "issue_domain": "任务",
+  "issue_domain_reason": "Error: 同一字段在实际位置未按正式PRD字典一致显示：[{\"location\":\"task_basic_detail\",\"field_key\":\"observer\",\"actual\":\"CC\",\"expected\":\"オブザーバー\",\"source\":\"正常详情字段DOM身份（含owner之后真实cc控件），按当前正式定义步骤4/字典一致性单列；不把未出现字段强加到该位置\",\"match\":false}]",
+  "problem_screenshots": [
+    "[本地证据]"
+  ],
+  "issue_domain_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/ui-results.json#UI-UR2-288；依据本条实际失败原因、操作日志及原执行时间 2026-12-05T19:39:56.449Z",
+  "report_pending_platform": false
+}

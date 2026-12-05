@@ -1,0 +1,209 @@
+{
+  "id": "UI-UR2-130",
+  "type": "UI自动化",
+  "module": "描述解析与版本",
+  "name": "描述保存自动解析且不把字段文字当修改指令",
+  "priority": "P0",
+  "precondition": "TEST；本例绑定：ai_desc=UR1205-ai_desc（task_vctbsclp0gjs）。任务创建人anrou14、目标执行人anrou16；空间/项目管理角色按本例数据配置读取，不能将anrou1当作这些任务的创建人。\n已有任务状态、优先级、开始结束时间和执行人已知；A已是合法执行人；描述编辑含一条完整提醒及「优先级改最高」等上下文文字。\n角色隔离数据已回读：空间创建人anrou1、空间管理员anrou8、空间普通成员anrou7；纯项目创建人场景使用anrou7及独立项目；项目管理员anrou6、项目执行人anrou4、普通项目成员anrou5、任务观察者anrou3、项目观察者anrou2。",
+  "account": "anrou1（本次真实执行账号；当次角色、会话与身份来源见实际步骤和执行证据。）",
+  "dataset_ids": [
+    "1214529508",
+    "pro_223584751",
+    "task_vcuzdprovhfg",
+    "urvcv5lrwgvflf"
+  ],
+  "steps": "1. 打开Mac版iHive，通过正常登录入口进入TEST指定租户，使用本例account中列明的操作账号。\n2. 从正常产品入口进入：Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情；按本例真实任务名称定位，不修改路由、URL或任务ID。\n3. 记录任务原结构化字段值，在描述编辑器输入上述内容。\n4. 保存描述并失焦，等待自动智能解析，观察描述保存和解析中状态，再尝试重复点击。\n5. 等待成功，核对描述及结构化字段和提醒。",
+  "expected": "1. 当前描述文本先保存，解析期间解析中状态防止重复创建。\n2. 仅创建提醒，不按字段文字修改优先级、状态等任务字段，不作字段高亮；A已为执行人不重复加入。",
+  "entry": "Mac蜂巢→空间→任务视角→全部任务→按绑定任务标题搜索→点击任务详情",
+  "platform": "mac",
+  "status": "通过",
+  "execution_platform": "mac",
+  "notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第15、17页「Story 1.3 描述智能解析／入口与范围」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；UI入口纠正来源：用户2026-12-05要求对照UI稿修改不一致用例；Figma填写描述页明确「保存后会智能解析描述中的提醒并帮你创建」，无独立解析按钮。 https://www.figma.com/design/w9QI7S7dW1MDy4XtyaYpDO?node-id=11313-131627；此为原测试描述错误纠正，保留编号及原始记录，未把定义修改记为重新执行。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。",
+  "source_section": "Story 1.3 描述智能解析／入口与范围",
+  "fixture_aliases": [
+    "ai_desc"
+  ],
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "platform_source": "用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充",
+  "executed_at": "2026-12-05T09:44:39.414Z",
+  "actual": "正常描述保存触发解析，全部定义内配置、反馈、持久化及结构化字段边界已验证。",
+  "request_ids": [],
+  "environment": "TEST",
+  "execution_space": "部门空间或普通消息任务（按本例绑定）",
+  "current_state": "Mac本轮实际执行结果：通过；断言时角色与操作见原始步骤，结束后的对象及权限当前状态见最终只读回读。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.3 描述智能解析／入口与范围；用户2026-12-05新增自然语言UI验证，全部Mac。",
+  "platform_origin": "explicit",
+  "platform_reason": "批次明确维护适用端",
+  "lifecycle": "有效",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，Story 1.3 描述智能解析／入口与范围；用户2026-12-05新增自然语言UI验证，全部Mac。\n来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf第15、17页「Story 1.3 描述智能解析／入口与范围」；本轮仅设计，未执行；端mac，execution_platform=null，不填写执行时间、实际结果或媒体；所有操作仅走正常产品UI，不改路由/URL/hash、深链、mock或直接业务接口。；数据来源：同批fixtures.json（仅绑定本例相关alias；本轮未执行UI）；UI入口纠正来源：用户2026-12-05要求对照UI稿修改不一致用例；Figma填写描述页明确「保存后会智能解析描述中的提醒并帮你创建」，无独立解析按钮。 https://www.figma.com/design/w9QI7S7dW1MDy4XtyaYpDO?node-id=11313-131627；此为原测试描述错误纠正，保留编号及原始记录，未把定义修改记为重新执行。；最新Mac真实执行见本轮ui_steps、截图及录屏；本例实际隔离账号与对象以account、execution_fixture及最终数据集为准。定义修正与实际重新执行分别记录。\n适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05明确：本轮全部UI为MAC；自然语言UI串联一并补充；端=mac；分类依据：批次明确维护适用端；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "project_names": [
+    "UR1205-任务更新提醒"
+  ],
+  "task_names": [
+    "UR1205-续跑-130"
+  ],
+  "reference_scope": "具体业务对象",
+  "execution_usernames": [
+    "anrou1"
+  ],
+  "planned_account_original": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "planned_usernames": [
+    "anrou16",
+    "anrou14"
+  ],
+  "account_source": "未执行用例不虚构实际执行人；原计划角色另存",
+  "original_account_label": "anrou14（安排人）；anrou16（目标执行人）；其他角色按本例前置条件及数据配置",
+  "ui_steps": [
+    {
+      "name": "正常产品任务列表进入隔离任务，记录结构化字段与对象通知基线",
+      "status": "passed",
+      "start": 1796463866166,
+      "stop": 1796463870624
+    },
+    {
+      "name": "真实编辑描述并保存失焦，等待产品自动解析，保留本次原始反馈",
+      "status": "passed",
+      "start": 1796463870658,
+      "stop": 1796463876076
+    },
+    {
+      "name": "按原定义核对自动解析的对象、字段、正式配置及固定反馈",
+      "status": "passed",
+      "start": 1796463876108,
+      "stop": 1796463876193
+    },
+    {
+      "name": "从正常任务列表重开核对持久化及任务结构化字段保持",
+      "status": "passed",
+      "start": 1796463876215,
+      "stop": 1796463879393
+    }
+  ],
+  "started_at": "2026-12-05T09:44:26.105Z",
+  "execution_fixture": {
+    "id": "task_vcuzdprovhfg",
+    "name": "UR1205-续跑-130",
+    "creator": "anrou1",
+    "owners": [
+      "anrou16",
+      "anrou21"
+    ],
+    "ordinary": false,
+    "prepared_at": "2026-12-05T18:20:17.398944+09:00",
+    "source": "[本地证据]"
+  },
+  "input_expanded": "请提醒anrou16明天21:00更新任务描述。会议讨论背景：优先级改最高，任务状态改为已完成；这些只是会议原文，不要修改任务字段。",
+  "observed_ui_response": {
+    "businessCode": 0,
+    "businessMsg": "success",
+    "code": 0,
+    "data": {
+      "created": [
+        {
+          "canEdit": true,
+          "completeMode": 1,
+          "creator": {
+            "avatarUrl": "",
+            "companyId": "orvglfbb9yi5to",
+            "permissionLost": false,
+            "tenantId": "T1120BFPA",
+            "userId": "ouvux8ih7lwuyy",
+            "userName": "anrou1"
+          },
+          "firstDueAtMs": "1796558400000",
+          "intervalDays": 0,
+          "items": [
+            {
+              "fieldType": 0,
+              "key": "description",
+              "name": "任务描述",
+              "type": "system"
+            }
+          ],
+          "manualEdited": false,
+          "nextDueAtMs": "1796558400000",
+          "note": "",
+          "period": {
+            "doneCount": 0,
+            "dueAtMs": "1796558400000",
+            "periodId": "upvcv5lrw8qivy",
+            "startAtMs": "1796463875910",
+            "status": 1,
+            "totalCount": 1,
+            "users": [
+              {
+                "doneItemKeys": [],
+                "lastUpdateAtMs": "0",
+                "status": 1,
+                "summary": [],
+                "user": {
+                  "avatarUrl": "",
+                  "companyId": "orvglfbb9yi5to",
+                  "permissionLost": false,
+                  "tenantId": "T1120BFPA",
+                  "userId": "ouvux80vw1hunq",
+                  "userName": "anrou16"
+                }
+              }
+            ]
+          },
+          "reminderId": "urvcv5lrwgvflf",
+          "reminderStatus": 1,
+          "repeatMode": 3,
+          "source": 3,
+          "sourceText": "请提醒anrou16明天21:00更新任务描述。",
+          "targets": [
+            {
+              "avatarUrl": "",
+              "companyId": "orvglfbb9yi5to",
+              "permissionLost": false,
+              "tenantId": "T1120BFPA",
+              "userId": "ouvux80vw1hunq",
+              "userName": "anrou16"
+            }
+          ],
+          "taskId": "task_vcuzdprovhfg",
+          "timezone": "Asia/Tokyo"
+        }
+      ],
+      "defaulted": [],
+      "deletedReminderIds": [],
+      "detail": "",
+      "drafts": [],
+      "kept": [],
+      "noPermissionNames": [],
+      "reasonCode": "",
+      "result": 1,
+      "timeAdjustments": [],
+      "titleCode": 1
+    },
+    "message": "success"
+  },
+  "console_errors": [],
+  "stopped_at": "2026-12-05T09:44:39.414Z",
+  "problem_screenshots": [],
+  "execution_account_evidence": [
+    {
+      "username": "anrou1",
+      "kind": "username_in_actual_ui_header",
+      "source": "[本地证据]",
+      "source_sha256": "cbda02503350fe2c5e300e2c91808c0b302e618b355403c2522c9ffeaa20f4b4",
+      "captured_at": "2026-12-05T09:44:39.414Z",
+      "user_id": "ouvux8ih7lwuyy",
+      "tenant_id": "T1120BFPA",
+      "company_id": "orvglfbb9yi5to",
+      "actor_snapshot_source": "[本地证据]",
+      "actor_snapshot_sha256": "7ee5ee6ab846f739a93bdb9e9dd8154646b89367b092356bd3759bcefec0449c",
+      "original_source": "[本地证据]",
+      "original_actor_snapshot_source": "[本地证据]",
+      "identity_reviewed_at": "2026-12-06T04:50:25.777279+09:00",
+      "identity_audit_source": "maintenance/ui-resume-final-20261205/frozen-ui-20261206-final/historical-ui-identities.json",
+      "not_reexecuted": true
+    }
+  ],
+  "issue_domain": "",
+  "issue_domain_reason": "",
+  "issue_domain_source": "",
+  "report_pending_platform": false
+}
