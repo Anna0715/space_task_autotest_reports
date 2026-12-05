@@ -1,0 +1,314 @@
+{
+  "id": "UI-UR2-WIN-006",
+  "type": "UI自动化",
+  "module": "独立窗口缩放与布局适配",
+  "name": "最小独立窗口手动提醒表单完整显示",
+  "priority": "P1",
+  "precondition": "TEST；自动化测试公司；anrou8作为任务执行人；任务「支付白名单联调 [AEFIX:T-A-002:v1]」（task_vvh8ku4vpmj6）已暂停，任务正常列表可见。使用独立Electron进程[本地证据]；不使用全局鼠标键盘或构造路由。",
+  "account": "anrou8（任务执行人）",
+  "dataset_ids": [
+    "1737627372",
+    "ACC-TEST-T1120BFPA-ouvux8iurjdw2m",
+    "ENV-MAC-WINDOW-20261205",
+    "pro_293318509",
+    "task_vvh8ku4vpmj6"
+  ],
+  "steps": "1. 从主窗口任务详情正常打开独立任务窗口。\n2. 缩至原生最小窗口后首次打开手动提醒，测量表单、关闭、时间及确认按钮并截图。\n3. 在980×753窗口重新打开手动表单，再实时缩小到最小窗口，测量相同控件。\n4. 对两种进入方式分别核对边界及遮挡；保留问题截图、尺寸日志和录屏。",
+  "expected": "最小原生窗口中，首次打开和实时缩放后的表单、关闭、提醒时间及确认创建均应完整显示且可操作；不能越过窗口边界。",
+  "entry": "Mac蜂巢→任务空间→任务视角→任务详情→独立窗口",
+  "platform": "mac",
+  "platform_source": "用户2026-12-05要求补充独立窗口缩放效果和适配",
+  "platform_reason": "Mac原生独立窗口尺寸及桌面弹层布局",
+  "platform_origin": "explicit",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：用户2026-12-05补充「UI的要补上独立窗口的窗口缩放的用例，看下一些效果和适配」；在任务更新提醒PRD基础上补充；原生窗口尺寸通过指定进程的macOS窗口属性调整，无全局输入或焦点切换；请求尺寸与屏幕约束后的实际尺寸分开记录。",
+  "source_section": "用户补充：独立窗口缩放与布局适配",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "lifecycle": "有效",
+  "environment": "TEST",
+  "started_at": "2026-12-05T08:24:19.590Z",
+  "ui_steps": [
+    {
+      "name": "先缩至原生最小尺寸，再从正常提醒加号新开手动表单",
+      "status": "passed",
+      "start": 1796459059595,
+      "stop": 1796459061585,
+      "actual": [
+        "首次最小窗口表单越界/遮挡：{\"x\":0,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":500,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}",
+        "首次最小窗口关闭按钮越界/遮挡：{\"x\":464,\"y\":224,\"width\":20,\"height\":20,\"right\":484,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}",
+        "首次最小窗口提醒时间越界/遮挡：{\"x\":253,\"y\":412,\"width\":231,\"height\":32,\"right\":484,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}",
+        "首次最小窗口确认按钮越界/遮挡：{\"x\":396,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":484,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}",
+        "实时缩放表单越界/遮挡：{\"x\":445,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":945,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}",
+        "实时缩放关闭按钮越界/遮挡：{\"x\":909,\"y\":224,\"width\":20,\"height\":20,\"right\":929,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}",
+        "实时缩放时间输入越界/遮挡：{\"x\":698,\"y\":412,\"width\":231,\"height\":32,\"right\":929,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}",
+        "实时缩放确认按钮越界/遮挡：{\"x\":841,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":929,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}"
+      ]
+    },
+    {
+      "name": "在宽窗口重新打开手动表单，然后实时缩小并检查定位",
+      "status": "passed",
+      "start": 1796459061586,
+      "stop": 1796459063655,
+      "actual": [
+        "首次最小窗口表单越界/遮挡：{\"x\":0,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":500,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}",
+        "首次最小窗口关闭按钮越界/遮挡：{\"x\":464,\"y\":224,\"width\":20,\"height\":20,\"right\":484,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}",
+        "首次最小窗口提醒时间越界/遮挡：{\"x\":253,\"y\":412,\"width\":231,\"height\":32,\"right\":484,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}",
+        "首次最小窗口确认按钮越界/遮挡：{\"x\":396,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":484,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}",
+        "实时缩放表单越界/遮挡：{\"x\":445,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":945,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}",
+        "实时缩放关闭按钮越界/遮挡：{\"x\":909,\"y\":224,\"width\":20,\"height\":20,\"right\":929,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}",
+        "实时缩放时间输入越界/遮挡：{\"x\":698,\"y\":412,\"width\":231,\"height\":32,\"right\":929,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}",
+        "实时缩放确认按钮越界/遮挡：{\"x\":841,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":929,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}"
+      ]
+    },
+    {
+      "name": "校验两种进入方式的所有关键表单控件均可见",
+      "status": "failed",
+      "start": 1796459063655,
+      "stop": 1796459063655,
+      "actual": "Error: 首次最小窗口表单越界/遮挡：{\"x\":0,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":500,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}；首次最小窗口关闭按钮越界/遮挡：{\"x\":464,\"y\":224,\"width\":20,\"height\":20,\"right\":484,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}；首次最小窗口提醒时间越界/遮挡：{\"x\":253,\"y\":412,\"width\":231,\"height\":32,\"right\":484,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}；首次最小窗口确认按钮越界/遮挡：{\"x\":396,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":484,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}；实时缩放表单越界/遮挡：{\"x\":445,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":945,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}；实时缩放关闭按钮越界/遮挡：{\"x\":909,\"y\":224,\"width\":20,\"height\":20,\"right\":929,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}；实时缩放时间输入越界/遮挡：{\"x\":698,\"y\":412,\"width\":231,\"height\":32,\"right\":929,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}；实时缩放确认按钮越界/遮挡：{\"x\":841,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":929,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}"
+    }
+  ],
+  "request_ids": [],
+  "geometry": [
+    {
+      "requested": {
+        "width": 980,
+        "height": 753
+      },
+      "actual": {
+        "innerWidth": 980,
+        "innerHeight": 753,
+        "outerWidth": 980,
+        "outerHeight": 753,
+        "devicePixelRatio": 1,
+        "scrollWidth": 980,
+        "clientWidth": 980
+      },
+      "at": "2026-12-05T08:24:20.189Z"
+    },
+    {
+      "requested": {
+        "width": 320,
+        "height": 320
+      },
+      "actual": {
+        "innerWidth": 456,
+        "innerHeight": 620,
+        "outerWidth": 456,
+        "outerHeight": 620,
+        "devicePixelRatio": 1,
+        "scrollWidth": 456,
+        "clientWidth": 456
+      },
+      "at": "2026-12-05T08:24:20.899Z"
+    },
+    {
+      "requested": {
+        "width": 980,
+        "height": 753
+      },
+      "actual": {
+        "innerWidth": 980,
+        "innerHeight": 753,
+        "outerWidth": 980,
+        "outerHeight": 753,
+        "devicePixelRatio": 1,
+        "scrollWidth": 980,
+        "clientWidth": 980
+      },
+      "at": "2026-12-05T08:24:22.331Z"
+    },
+    {
+      "requested": {
+        "width": 320,
+        "height": 320
+      },
+      "actual": {
+        "innerWidth": 456,
+        "innerHeight": 620,
+        "outerWidth": 456,
+        "outerHeight": 620,
+        "devicePixelRatio": 1,
+        "scrollWidth": 945,
+        "clientWidth": 456
+      },
+      "at": "2026-12-05T08:24:23.616Z"
+    }
+  ],
+  "measurements": [
+    {
+      "label": "首次最小窗口表单",
+      "x": 0,
+      "y": 206,
+      "width": 500,
+      "height": 367.421875,
+      "right": 500,
+      "bottom": 573.421875,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": true,
+      "overflowX": "visible",
+      "scrollWidth": 500,
+      "clientWidth": 500,
+      "text": "新建提醒\n任务已暂停，恢复前将不发送周期提醒\n提醒对象\n请选择提醒对象\n需要更新的字段\n请选择需要更新的字段\n更新时间\n请选择提醒周期\n请选择提醒时间\n开始日期 2026/12/5\n添加说明\n返回AI创建\n确认创建"
+    },
+    {
+      "label": "首次最小窗口关闭按钮",
+      "x": 464,
+      "y": 224,
+      "width": 20,
+      "height": 20,
+      "right": 484,
+      "bottom": 244,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": false,
+      "overflowX": "visible",
+      "scrollWidth": 20,
+      "clientWidth": 20,
+      "text": ""
+    },
+    {
+      "label": "首次最小窗口提醒时间",
+      "x": 253,
+      "y": 412,
+      "width": 231,
+      "height": 32,
+      "right": 484,
+      "bottom": 444,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": true,
+      "overflowX": "visible",
+      "scrollWidth": 231,
+      "clientWidth": 231,
+      "text": "请选择提醒时间"
+    },
+    {
+      "label": "首次最小窗口确认按钮",
+      "x": 396,
+      "y": 525.421875,
+      "width": 88,
+      "height": 32,
+      "right": 484,
+      "bottom": 557.421875,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": true,
+      "overflowX": "visible",
+      "scrollWidth": 88,
+      "clientWidth": 88,
+      "text": "确认创建"
+    },
+    {
+      "label": "实时缩放表单",
+      "x": 445,
+      "y": 206,
+      "width": 500,
+      "height": 367.421875,
+      "right": 945,
+      "bottom": 573.421875,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": true,
+      "overflowX": "visible",
+      "scrollWidth": 500,
+      "clientWidth": 500,
+      "text": "新建提醒\n任务已暂停，恢复前将不发送周期提醒\n提醒对象\n请选择提醒对象\n需要更新的字段\n请选择需要更新的字段\n更新时间\n请选择提醒周期\n请选择提醒时间\n开始日期 2026/12/5\n添加说明\n返回AI创建\n确认创建"
+    },
+    {
+      "label": "实时缩放关闭按钮",
+      "x": 909,
+      "y": 224,
+      "width": 20,
+      "height": 20,
+      "right": 929,
+      "bottom": 244,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": false,
+      "overflowX": "visible",
+      "scrollWidth": 20,
+      "clientWidth": 20,
+      "text": ""
+    },
+    {
+      "label": "实时缩放时间输入",
+      "x": 698,
+      "y": 412,
+      "width": 231,
+      "height": 32,
+      "right": 929,
+      "bottom": 444,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": false,
+      "overflowX": "visible",
+      "scrollWidth": 231,
+      "clientWidth": 231,
+      "text": "请选择提醒时间"
+    },
+    {
+      "label": "实时缩放确认按钮",
+      "x": 841,
+      "y": 525.421875,
+      "width": 88,
+      "height": 32,
+      "right": 929,
+      "bottom": 557.421875,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": false,
+      "overflowX": "visible",
+      "scrollWidth": 88,
+      "clientWidth": 88,
+      "text": "确认创建"
+    }
+  ],
+  "actual": "Error: 首次最小窗口表单越界/遮挡：{\"x\":0,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":500,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}；首次最小窗口关闭按钮越界/遮挡：{\"x\":464,\"y\":224,\"width\":20,\"height\":20,\"right\":484,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}；首次最小窗口提醒时间越界/遮挡：{\"x\":253,\"y\":412,\"width\":231,\"height\":32,\"right\":484,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}；首次最小窗口确认按钮越界/遮挡：{\"x\":396,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":484,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}；实时缩放表单越界/遮挡：{\"x\":445,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":945,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}；实时缩放关闭按钮越界/遮挡：{\"x\":909,\"y\":224,\"width\":20,\"height\":20,\"right\":929,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}；实时缩放时间输入越界/遮挡：{\"x\":698,\"y\":412,\"width\":231,\"height\":32,\"right\":929,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}；实时缩放确认按钮越界/遮挡：{\"x\":841,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":929,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}",
+  "executed_at": "2026-12-05T08:24:23.655Z",
+  "stopped_at": "2026-12-05T08:24:23.655Z",
+  "issue_domain": "任务",
+  "issue_domain_reason": "Mac原生独立窗口布局/控件适配：Error: 首次最小窗口表单越界/遮挡：{\"x\":0,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":500,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}；首次最小窗口关闭按钮越界/遮挡：{\"x\":464,\"y\":224,\"width\":20,\"height\":20,\"right\":484,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}；首次最小窗口提醒时间越界/遮挡：{\"x\":253,\"y\":412,\"width\":231,\"height\":32,\"right\":484,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}；首次最小窗口确认按钮越界/遮挡：{\"x\":396,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":484,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}；实时缩放表单越界/遮挡：{\"x\":445,\"y\":206,\"width\":500,\"height\":367.421875,\"right\":945,\"bottom\":573.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":true,\"overflowX\":\"visible\",\"scrollWidth\":500,\"clientWidth\":500,\"text\":\"新建提醒\\n任务已暂停，恢复前将不发送周期提醒\\n提醒对象\\n请选择提醒对象\\n需要更新的字段\\n请选择需要更新的字段\\n更新时间\\n请选择提醒周期\\n请选择提醒时间\\n开始日期 2026/12/5\\n添加说明\\n返回AI创建\\n确认创建\"}；实时缩放关闭按钮越界/遮挡：{\"x\":909,\"y\":224,\"width\":20,\"height\":20,\"right\":929,\"bottom\":244,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":20,\"clientWidth\":20,\"text\":\"\"}；实时缩放时间输入越界/遮挡：{\"x\":698,\"y\":412,\"width\":231,\"height\":32,\"right\":929,\"bottom\":444,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":231,\"clientWidth\":231,\"text\":\"请选择提醒时间\"}；实时缩放确认按钮越界/遮挡：{\"x\":841,\"y\":525.421875,\"width\":88,\"height\":32,\"right\":929,\"bottom\":557.421875,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"visible\",\"scrollWidth\":88,\"clientWidth\":88,\"text\":\"确认创建\"}",
+  "problem_screenshots": [
+    "[本地证据]"
+  ],
+  "project_names": [
+    "Gamma 支付升级 [AEFIX:P-A-GAMMA:v1]"
+  ],
+  "task_names": [
+    "支付白名单联调 [AEFIX:T-A-002:v1]"
+  ],
+  "execution_space": "AI助手业务协作测试空间-20260915 [AEFIX:S-A-BUSINESS-20260915:v1]",
+  "current_state": "仅填写未提交的提醒草稿；结束恢复520×620并关闭草稿。正常UI回读任务更新时间仍为2026-09-15，执行人仅anrou8，未修改业务任务。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，用户补充：独立窗口缩放与布局适配；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，用户补充：独立窗口缩放与布局适配；执行来源：[本地证据]\n来源：用户2026-12-05补充「UI的要补上独立窗口的窗口缩放的用例，看下一些效果和适配」；在任务更新提醒PRD基础上补充；原生窗口尺寸通过指定进程的macOS窗口属性调整，无全局输入或焦点切换；请求尺寸与屏幕约束后的实际尺寸分开记录。\n适用端来源：用户2026-12-05要求补充独立窗口缩放效果和适配；端=mac；分类依据：Mac原生独立窗口尺寸及桌面弹层布局；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05要求补充独立窗口缩放效果和适配；端=mac；分类依据：Mac原生独立窗口尺寸及桌面弹层布局；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}

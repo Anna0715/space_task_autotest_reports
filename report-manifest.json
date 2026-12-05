@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:49:56+09:00",
+  "generated_at": "2026-12-05T17:29:44+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -6866,8 +6866,9 @@
     },
     "ui": {
       "counts": {
-        "passed": 156,
-        "skipped": 396
+        "passed": 163,
+        "skipped": 396,
+        "failed": 6
       },
       "cases": [
         {
@@ -13493,6 +13494,162 @@
           "source_screenshot_count": 0,
           "step_definition_count": 16,
           "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR2-WIN-001",
+          "name": "正常入口打开独立任务窗口并核对默认布局",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:21:25.913Z",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 6,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR2-WIN-002",
+          "name": "独立窗口原生最小尺寸限制与详情入口",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:21:28.452Z",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 6,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-UR2-WIN-003",
+          "name": "窄长独立窗口长标题与描述适配",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:21:30.982Z",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-UR2-WIN-004",
+          "name": "宽短独立窗口详情纵向滚动",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:21:32.324Z",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR2-WIN-005",
+          "name": "大窗口放大及恢复默认尺寸",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:21:34.728Z",
+          "recording_count": 0,
+          "screenshot_count": 3,
+          "source_screenshot_count": 4,
+          "step_definition_count": 6,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-UR2-WIN-008",
+          "name": "提醒对象下拉随独立窗口缩放适配",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:22:35.908Z",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 6,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-UR2-WIN-009",
+          "name": "更新字段下拉随独立窗口缩放适配",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:22:37.997Z",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 6,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-UR2-WIN-010",
+          "name": "开始日期日历在最小独立窗口内可操作",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:22:41.010Z",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 6,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR2-WIN-012",
+          "name": "智能提醒多行输入与按钮缩放适配",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:22:48.491Z",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 7,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR2-WIN-007",
+          "name": "连续缩放保留提醒表单填写值",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:23:34.552Z",
+          "recording_count": 0,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
+          "step_definition_count": 6,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR2-WIN-011",
+          "name": "长说明提醒表单缩小后操作可达",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:23:39.306Z",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 6,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-UR2-WIN-006",
+          "name": "最小独立窗口手动提醒表单完整显示",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:24:23.655Z",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 5,
+          "actual_step_count": 3
+        },
+        {
+          "id": "UI-UR2-WIN-013",
+          "name": "独立窗口连续缩放不影响主窗口并恢复",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-05T08:25:28.911Z",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 7,
+          "actual_step_count": 2
         }
       ]
     }
@@ -15587,6 +15744,71 @@
     },
     {
       "id": "UI-UR2-GRP-018",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-003",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-004",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-005",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-008",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-009",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-010",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-012",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-007",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-011",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-006",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR2-WIN-013",
       "client": "ios",
       "reason": "不适用本报告客户端"
     }
@@ -19060,6 +19282,240 @@
       "file": "a61b940ba36955c7eadc7821-attachment.png",
       "sha256": "7d26cf7b8b615e3b42e15f7cdd70b35d697fd77b9538da2e29685d6454a9a259",
       "bytes": 675224,
+      "type": "image/png"
+    },
+    {
+      "file": "99d0d8ef6371e5df8f994781-attachment.png",
+      "sha256": "c31c41614c29e70e677cf9143e6ef3bc394fa0d72486c98477165b80c7facd71",
+      "bytes": 140142,
+      "type": "image/png"
+    },
+    {
+      "file": "8eb7652acf57f784deba2c65-attachment.png",
+      "sha256": "c31c41614c29e70e677cf9143e6ef3bc394fa0d72486c98477165b80c7facd71",
+      "bytes": 140142,
+      "type": "image/png"
+    },
+    {
+      "file": "d94e908b1127c676e8be5758-attachment.png",
+      "sha256": "5490d648c9698e7a79d8a6fc0dd6aecd79f698d0af232c0d408e9d874b5ac9a8",
+      "bytes": 57301,
+      "type": "image/png"
+    },
+    {
+      "file": "a10ea89f05485b723d90b366-attachment.png",
+      "sha256": "5490d648c9698e7a79d8a6fc0dd6aecd79f698d0af232c0d408e9d874b5ac9a8",
+      "bytes": 57301,
+      "type": "image/png"
+    },
+    {
+      "file": "bb5c4c104e4f85cc43ee3867-attachment.png",
+      "sha256": "203ed8aea9e44831535ba47c29c3153381ddc64f91874295e7fde4913ddd7647",
+      "bytes": 73400,
+      "type": "image/png"
+    },
+    {
+      "file": "1fa703f52ce29ffa7d5f70c9-attachment.png",
+      "sha256": "203ed8aea9e44831535ba47c29c3153381ddc64f91874295e7fde4913ddd7647",
+      "bytes": 73400,
+      "type": "image/png"
+    },
+    {
+      "file": "d120dcca564ddaf7e2387ce6-attachment.png",
+      "sha256": "655e0430aecb8ba88caea5f704f5c3a4ed915f45d3c45efded9520abf0d0cc11",
+      "bytes": 32790,
+      "type": "image/png"
+    },
+    {
+      "file": "c3ee134cf03ecf4276ee9a58-attachment.png",
+      "sha256": "3070599eafa3bd3afa2e8395de297fbf628403063cc745f70f2974f0c5c170b6",
+      "bytes": 69231,
+      "type": "image/png"
+    },
+    {
+      "file": "e04e3587f367c06262e98881-attachment.png",
+      "sha256": "39628589ebf6030b68db3636467da63afc1e4a03f459fe38de2169560fd8f9c5",
+      "bytes": 62511,
+      "type": "image/png"
+    },
+    {
+      "file": "117bb54153c7169c65597724-attachment.png",
+      "sha256": "8ee76814166c06d0534450dec91d534285b1bb0c43e9f8a1e61cf9ad9e1219a2",
+      "bytes": 83217,
+      "type": "image/png"
+    },
+    {
+      "file": "5586165e8b12c936cb7e62bc-attachment.png",
+      "sha256": "39628589ebf6030b68db3636467da63afc1e4a03f459fe38de2169560fd8f9c5",
+      "bytes": 62511,
+      "type": "image/png"
+    },
+    {
+      "file": "596c022d74acb45e83736a25-attachment.png",
+      "sha256": "3ef953004ddb1cfdc8fd0ff5ff2eb3241018e7afb617cef15c83bcee8c26f484",
+      "bytes": 59196,
+      "type": "image/png"
+    },
+    {
+      "file": "d5e4cff1ae382fa3aaf652c6-attachment.png",
+      "sha256": "3ef953004ddb1cfdc8fd0ff5ff2eb3241018e7afb617cef15c83bcee8c26f484",
+      "bytes": 59196,
+      "type": "image/png"
+    },
+    {
+      "file": "016de6fe15f4902e080d5f57-attachment.mp4",
+      "sha256": "a5ce95639d4c643933aed4068f037e056e63d82ba671004ffe805664a4945d2f",
+      "bytes": 116930,
+      "type": "video/mp4"
+    },
+    {
+      "file": "1683b1e07613f836844d57db-attachment.png",
+      "sha256": "430f13ec7b7f9423a8c1c491645ba1c4c73267b067146007edd90d4c23481e72",
+      "bytes": 58961,
+      "type": "image/png"
+    },
+    {
+      "file": "4d66c43822490c5a2467628f-attachment.png",
+      "sha256": "430f13ec7b7f9423a8c1c491645ba1c4c73267b067146007edd90d4c23481e72",
+      "bytes": 58961,
+      "type": "image/png"
+    },
+    {
+      "file": "bfa751ed872f9e36449af604-attachment.mp4",
+      "sha256": "3786afc80a6dee735c7057b9fbf55fba1456e9847dd798fbc9a5dfbaaa1ae900",
+      "bytes": 120746,
+      "type": "video/mp4"
+    },
+    {
+      "file": "ef34d3bd6558785f4217194b-attachment.png",
+      "sha256": "0c7e898db8c8c239e8c60411565fce1667830d7998276030186c938b590c7a59",
+      "bytes": 58783,
+      "type": "image/png"
+    },
+    {
+      "file": "dce62327c53abc657b713b53-attachment.png",
+      "sha256": "0c7e898db8c8c239e8c60411565fce1667830d7998276030186c938b590c7a59",
+      "bytes": 58783,
+      "type": "image/png"
+    },
+    {
+      "file": "dfea069a5d6558e1b2c792a3-attachment.mp4",
+      "sha256": "f669a22bee2e783f2790f25adce67857b47cdf0a62ede06e560e7eb49984bdb7",
+      "bytes": 136887,
+      "type": "video/mp4"
+    },
+    {
+      "file": "ddea884a08f66bc74ad34505-attachment.png",
+      "sha256": "9486b9bd90929a27f5ffdc1b1bb13a16c26cc0010bd87b518bd83870af98d65f",
+      "bytes": 58684,
+      "type": "image/png"
+    },
+    {
+      "file": "cb450b2c605d3d946ae8244b-attachment.png",
+      "sha256": "9486b9bd90929a27f5ffdc1b1bb13a16c26cc0010bd87b518bd83870af98d65f",
+      "bytes": 58684,
+      "type": "image/png"
+    },
+    {
+      "file": "464c0cc288b0820be0c10cd7-attachment.mp4",
+      "sha256": "0a46af3c7c2b540bb87210dac03beb83094bf3fcaa8fb4c7587debcba35797be",
+      "bytes": 103582,
+      "type": "video/mp4"
+    },
+    {
+      "file": "daecdb7f12bb77522cd55162-attachment.png",
+      "sha256": "baef7b19428c7973c0b0c4fbcff11aeb5d6c1099ed905466a5a75bc18ba553d1",
+      "bytes": 99057,
+      "type": "image/png"
+    },
+    {
+      "file": "56e2a7ea7d64482990ed94ee-attachment.png",
+      "sha256": "f9842fe7001e0cbcee517008af7782566cb4faca83b74a936e173eac9d244f67",
+      "bytes": 58445,
+      "type": "image/png"
+    },
+    {
+      "file": "53bed8d48c763a74838a5c7c-attachment.png",
+      "sha256": "f0ae17b344c2e9065385e558e847a2311fe47e6b16c0edb30248c02b29f89f36",
+      "bytes": 87899,
+      "type": "image/png"
+    },
+    {
+      "file": "695e92f5f200375fc84f4588-attachment.png",
+      "sha256": "7b42cc6f7c92259738d3beef67ca7155d1199714f4870fcce6b720f5ea912f06",
+      "bytes": 102251,
+      "type": "image/png"
+    },
+    {
+      "file": "13d1ada57b484c36ce6da27a-attachment.png",
+      "sha256": "5fab29ad21b4fac6395383ac2e2c75e30e1c2f3bf60eea159c000c457c879c55",
+      "bytes": 76032,
+      "type": "image/png"
+    },
+    {
+      "file": "451aa471ae329b839a2ac27a-attachment.png",
+      "sha256": "5fab29ad21b4fac6395383ac2e2c75e30e1c2f3bf60eea159c000c457c879c55",
+      "bytes": 76032,
+      "type": "image/png"
+    },
+    {
+      "file": "3ade41fda297b8d902fe3d9e-attachment.png",
+      "sha256": "f9842fe7001e0cbcee517008af7782566cb4faca83b74a936e173eac9d244f67",
+      "bytes": 58445,
+      "type": "image/png"
+    },
+    {
+      "file": "ba007c57f91c3fed726d479e-attachment.png",
+      "sha256": "f9842fe7001e0cbcee517008af7782566cb4faca83b74a936e173eac9d244f67",
+      "bytes": 58445,
+      "type": "image/png"
+    },
+    {
+      "file": "2e8e7ef201f287e457c60adf-attachment.png",
+      "sha256": "f9842fe7001e0cbcee517008af7782566cb4faca83b74a936e173eac9d244f67",
+      "bytes": 58445,
+      "type": "image/png"
+    },
+    {
+      "file": "8dc365fa9d913514591a6050-attachment.mp4",
+      "sha256": "b1b6838f77decc23207a0eba736c8aaf813e9888acbcb9590232c0314ecb3780",
+      "bytes": 232963,
+      "type": "video/mp4"
+    },
+    {
+      "file": "c5e5f5035cca187122d95de8-attachment.png",
+      "sha256": "bb5206affb31e036e2cea8bb40c8a1f47130dcac73765b9f272752b2a5b5c2cc",
+      "bytes": 43886,
+      "type": "image/png"
+    },
+    {
+      "file": "d0ec279acaf1b4c924f77cf4-attachment.png",
+      "sha256": "39f48b997cbd5020ece8bc8c4aab8f5ade7a6b6dd39f04d1405f7e5f7a952c4b",
+      "bytes": 58724,
+      "type": "image/png"
+    },
+    {
+      "file": "36f9829db323e31987a3f082-attachment.png",
+      "sha256": "39f48b997cbd5020ece8bc8c4aab8f5ade7a6b6dd39f04d1405f7e5f7a952c4b",
+      "bytes": 58724,
+      "type": "image/png"
+    },
+    {
+      "file": "49d00138c779ff227df7db92-attachment.mp4",
+      "sha256": "f233d39997d5df0fdce60f4d211a4ffe10ae82484837503ec0b3d1e773826912",
+      "bytes": 191120,
+      "type": "video/mp4"
+    },
+    {
+      "file": "20fa073f6d67a305d71a4f5b-attachment.png",
+      "sha256": "544d5d6776115c8a3acec4d95568996841b7111454ce862f77b29f442978ecb4",
+      "bytes": 62413,
+      "type": "image/png"
+    },
+    {
+      "file": "76b1b698ecd910bb7dba83d3-attachment.png",
+      "sha256": "544d5d6776115c8a3acec4d95568996841b7111454ce862f77b29f442978ecb4",
+      "bytes": 62413,
       "type": "image/png"
     }
   ],

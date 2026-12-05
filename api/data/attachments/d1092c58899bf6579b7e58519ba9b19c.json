@@ -1,0 +1,117 @@
+{
+  "id": "UI-UR2-WIN-008",
+  "type": "UI自动化",
+  "module": "独立窗口缩放与布局适配",
+  "name": "提醒对象下拉随独立窗口缩放适配",
+  "priority": "P1",
+  "precondition": "TEST；自动化测试公司；anrou8作为任务执行人；任务「支付白名单联调 [AEFIX:T-A-002:v1]」（task_vvh8ku4vpmj6）已暂停，任务正常列表可见。使用独立Electron进程[本地证据]；不使用全局鼠标键盘或构造路由。",
+  "account": "anrou8（任务执行人）",
+  "dataset_ids": [
+    "1737627372",
+    "ACC-TEST-T1120BFPA-ouvux8iurjdw2m",
+    "ENV-MAC-WINDOW-20261205",
+    "pro_293318509",
+    "task_vvh8ku4vpmj6"
+  ],
+  "steps": "1. 通过Mac蜂巢正常任务空间列表打开任务详情，点击右上角独立窗口按钮。\n2. 宽窗口打开提醒对象下拉；缩至原生最小；检查弹层边界，正常选择anrou8并核对回填。\n3. 留存真实尺寸、操作日志、截图；失败另存问题截图及本次录屏。",
+  "expected": "对象下拉及本人候选完整位于窗口内，无遮挡；可正常选择回填。",
+  "entry": "Mac蜂巢→任务空间→任务视角→任务详情→独立窗口",
+  "platform": "mac",
+  "platform_source": "用户2026-12-05要求补充独立窗口缩放效果和适配",
+  "platform_reason": "Mac原生独立窗口尺寸及桌面弹层布局",
+  "platform_origin": "explicit",
+  "status": "失败",
+  "execution_platform": "mac",
+  "notes": "来源：用户2026-12-05补充「UI的要补上独立窗口的窗口缩放的用例，看下一些效果和适配」；在任务更新提醒PRD基础上补充；原生窗口尺寸通过指定进程的macOS窗口属性调整，无全局输入或焦点切换；请求尺寸与屏幕约束后的实际尺寸分开记录。",
+  "source_section": "用户补充：独立窗口缩放与布局适配",
+  "prd": "[本地证据] Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf",
+  "lifecycle": "有效",
+  "environment": "TEST",
+  "started_at": "2026-12-05T08:22:33.991Z",
+  "ui_steps": [
+    {
+      "name": "打开提醒对象选择器后缩小窗口，记录弹层边界",
+      "status": "failed",
+      "start": 1796458953992,
+      "stop": 1796458955908,
+      "actual": "Error: 提醒对象下拉弹层超出窗口边界：{\"x\":461,\"y\":316,\"width\":468,\"height\":204,\"right\":929,\"bottom\":520,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"hidden\",\"scrollWidth\":468,\"clientWidth\":468,\"text\":\"可能@的人\\nouvux8iurjdw2m\\nouvgllrjy9w5yw\\nanrou8\\nCF\\nCFO\\nCEO\\nTech_Hod\\nAuto_Hod\"}"
+    }
+  ],
+  "request_ids": [],
+  "geometry": [
+    {
+      "requested": {
+        "width": 980,
+        "height": 753
+      },
+      "actual": {
+        "innerWidth": 980,
+        "innerHeight": 753,
+        "outerWidth": 980,
+        "outerHeight": 753,
+        "devicePixelRatio": 1,
+        "scrollWidth": 980,
+        "clientWidth": 980
+      },
+      "at": "2026-12-05T08:22:34.527Z"
+    },
+    {
+      "requested": {
+        "width": 320,
+        "height": 320
+      },
+      "actual": {
+        "innerWidth": 456,
+        "innerHeight": 620,
+        "outerWidth": 456,
+        "outerHeight": 620,
+        "devicePixelRatio": 1,
+        "scrollWidth": 945,
+        "clientWidth": 456
+      },
+      "at": "2026-12-05T08:22:35.852Z"
+    }
+  ],
+  "measurements": [
+    {
+      "label": "提醒对象下拉弹层",
+      "x": 461,
+      "y": 316,
+      "width": 468,
+      "height": 204,
+      "right": 929,
+      "bottom": 520,
+      "viewport": {
+        "width": 456,
+        "height": 620
+      },
+      "within": false,
+      "centerHit": false,
+      "overflowX": "hidden",
+      "scrollWidth": 468,
+      "clientWidth": 468,
+      "text": "可能@的人\nouvux8iurjdw2m\nouvgllrjy9w5yw\nanrou8\nCF\nCFO\nCEO\nTech_Hod\nAuto_Hod"
+    }
+  ],
+  "actual": "Error: 提醒对象下拉弹层超出窗口边界：{\"x\":461,\"y\":316,\"width\":468,\"height\":204,\"right\":929,\"bottom\":520,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"hidden\",\"scrollWidth\":468,\"clientWidth\":468,\"text\":\"可能@的人\\nouvux8iurjdw2m\\nouvgllrjy9w5yw\\nanrou8\\nCF\\nCFO\\nCEO\\nTech_Hod\\nAuto_Hod\"}",
+  "executed_at": "2026-12-05T08:22:35.908Z",
+  "stopped_at": "2026-12-05T08:22:35.908Z",
+  "issue_domain": "任务",
+  "issue_domain_reason": "Mac原生独立窗口布局/控件适配：Error: 提醒对象下拉弹层超出窗口边界：{\"x\":461,\"y\":316,\"width\":468,\"height\":204,\"right\":929,\"bottom\":520,\"viewport\":{\"width\":456,\"height\":620},\"within\":false,\"centerHit\":false,\"overflowX\":\"hidden\",\"scrollWidth\":468,\"clientWidth\":468,\"text\":\"可能@的人\\nouvux8iurjdw2m\\nouvgllrjy9w5yw\\nanrou8\\nCF\\nCFO\\nCEO\\nTech_Hod\\nAuto_Hod\"}",
+  "problem_screenshots": [
+    "[本地证据]"
+  ],
+  "project_names": [
+    "Gamma 支付升级 [AEFIX:P-A-GAMMA:v1]"
+  ],
+  "task_names": [
+    "支付白名单联调 [AEFIX:T-A-002:v1]"
+  ],
+  "execution_space": "AI助手业务协作测试空间-20260915 [AEFIX:S-A-BUSINESS-20260915:v1]",
+  "current_state": "仅填写未提交的提醒草稿；结束恢复520×620并关闭草稿。正常UI回读任务更新时间仍为2026-09-15，执行人仅anrou8，未修改业务任务。",
+  "source_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，用户补充：独立窗口缩放与布局适配；执行来源：[本地证据]",
+  "display_notes": "来源：【PRD- Mac端】任务空间更新提醒（含 AI 辅助创建） (2).pdf，用户补充：独立窗口缩放与布局适配；执行来源：[本地证据]\n来源：用户2026-12-05补充「UI的要补上独立窗口的窗口缩放的用例，看下一些效果和适配」；在任务更新提醒PRD基础上补充；原生窗口尺寸通过指定进程的macOS窗口属性调整，无全局输入或焦点切换；请求尺寸与屏幕约束后的实际尺寸分开记录。\n适用端来源：用户2026-12-05要求补充独立窗口缩放效果和适配；端=mac；分类依据：Mac原生独立窗口尺寸及桌面弹层布局；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "platform_note": "适用端来源：用户2026-12-05要求补充独立窗口缩放效果和适配；端=mac；分类依据：Mac原生独立窗口尺寸及桌面弹层布局；端为适用范围，不代表两端已执行。最近UI实际执行端：mac。",
+  "reference_scope": "具体业务对象",
+  "report_pending_platform": false
+}
