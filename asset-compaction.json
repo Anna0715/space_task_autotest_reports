@@ -1,20 +1,23 @@
 {
-  "method": "PNG IDAT zlib recompression; exact scanline and non-IDAT equality",
+  "method": "Lossless PNG IDAT recompression and JSON whitespace removal; exact decoded equality",
   "panels": {
     "api": {
-      "referenced_attachments": 3574,
-      "unreferenced_bytes_removed": 959485407,
-      "lossless_png_bytes_saved": 0
+      "referenced_attachments": 3609,
+      "unreferenced_bytes_removed": 959074838,
+      "lossless_png_bytes_saved": 0,
+      "json_whitespace_bytes_saved": 24851702
     },
     "mac": {
-      "referenced_attachments": 2817,
-      "unreferenced_bytes_removed": 257292532,
-      "lossless_png_bytes_saved": 10642278
+      "referenced_attachments": 2815,
+      "unreferenced_bytes_removed": 258930868,
+      "lossless_png_bytes_saved": 10642278,
+      "json_whitespace_bytes_saved": 642907
     },
     "ios": {
       "referenced_attachments": 344,
-      "unreferenced_bytes_removed": 812832819,
-      "lossless_png_bytes_saved": 81211586
+      "unreferenced_bytes_removed": 814060586,
+      "lossless_png_bytes_saved": 81211586,
+      "json_whitespace_bytes_saved": 20478
     }
   },
   "pngs": [

@@ -1,17 +1,1 @@
-{
-  "id": "75d8c90e-8fe6-465b-8257-66c1c6c519d9",
-  "at": "2026-12-02T17:42:26",
-  "role": "outsider",
-  "method": "POST",
-  "host": "im",
-  "path": "/project/get_project",
-  "request": {
-    "projectID": "pro_1069460575"
-  },
-  "http": 200,
-  "response": {
-    "errCode": 1002,
-    "errMsg": "NoPermissionError",
-    "errDlt": "没有项目权限"
-  }
-}
+{"id":"75d8c90e-8fe6-465b-8257-66c1c6c519d9","at":"2026-12-02T17:42:26","role":"outsider","method":"POST","host":"im","path":"/project/get_project","request":{"projectID":"pro_1069460575"},"http":200,"response":{"errCode":1002,"errMsg":"NoPermissionError","errDlt":"没有项目权限"}}

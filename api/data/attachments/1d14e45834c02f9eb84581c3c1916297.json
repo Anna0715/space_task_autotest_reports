@@ -1,18 +1,1 @@
-[
-  {
-    "id": "9f30a424-6898-4c75-b564-d3fb2c32323f",
-    "at": "2026-12-02T17:42:49",
-    "role": "outsider",
-    "method": "DELETE",
-    "host": "saas",
-    "path": "/api/oa/v1/collabbff/comments/cmtvcdid8ghgi89?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
-    "request": null,
-    "http": 200,
-    "response": {
-      "businessCode": 2001022,
-      "businessMsg": "只能删除自己的评论",
-      "code": 7,
-      "message": "[2001022] 只能删除自己的评论"
-    }
-  }
-]
+[{"id":"9f30a424-6898-4c75-b564-d3fb2c32323f","at":"2026-12-02T17:42:49","role":"outsider","method":"DELETE","host":"saas","path":"/api/oa/v1/collabbff/comments/cmtvcdid8ghgi89?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to","request":null,"http":200,"response":{"businessCode":2001022,"businessMsg":"只能删除自己的评论","code":7,"message":"[2001022] 只能删除自己的评论"}}]

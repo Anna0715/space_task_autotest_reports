@@ -1,16 +1,1 @@
-{
-  "id": "cdfc5495-5e54-4435-b14a-de87440a0f2d",
-  "at": "2026-12-02T18:03:53",
-  "role": "outsider",
-  "method": "GET",
-  "host": "saas",
-  "path": "/api/oa/v1/collabbff/tasks/task_vcdnu6ohrgpq?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to",
-  "request": null,
-  "http": 200,
-  "response": {
-    "businessCode": 2001022,
-    "businessMsg": "无权限查看任务",
-    "code": 2001022,
-    "message": "无权限查看任务"
-  }
-}
+{"id":"cdfc5495-5e54-4435-b14a-de87440a0f2d","at":"2026-12-02T18:03:53","role":"outsider","method":"GET","host":"saas","path":"/api/oa/v1/collabbff/tasks/task_vcdnu6ohrgpq?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to","request":null,"http":200,"response":{"businessCode":2001022,"businessMsg":"无权限查看任务","code":2001022,"message":"无权限查看任务"}}
