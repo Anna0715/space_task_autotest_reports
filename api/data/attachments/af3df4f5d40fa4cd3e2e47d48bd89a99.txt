@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# 时间：2026-12-07T20:24:09.594+09:00；账号：anrou6；内部角色：anrou6；原请求ID：5acdfd73-0c4b-439e-ad5f-82544c91dcfa
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vd7bsnfscqtn/update-reminders/ai \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGluYTc1Ymh0IiwidXNlcl9pZCI6Im91dnV4OGlsYWpjMzhhIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhpbmE3NWJodCIsImV4cCI6MTc5NjY0OTQ1NywibmJmIjoxNzk2NjQyMjU3LCJpYXQiOjE3OTY2NDIyNTd9.C2dS36YNb77QXc-J_991y70-T18UZ3lEtYEGJRb9Xho' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGluYTc1Ymh0IiwidXNlcl9pZCI6Im91dnV4OGlsYWpjMzhhIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhpbmE3NWJodCIsImV4cCI6MTc5NjY0OTQ1NywibmJmIjoxNzk2NjQyMjU3LCJpYXQiOjE3OTY2NDIyNTd9.C2dS36YNb77QXc-J_991y70-T18UZ3lEtYEGJRb9Xho' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 5acdfd73-0c4b-439e-ad5f-82544c91dcfa' \
+  --header 'operationid: 5acdfd73-0c4b-439e-ad5f-82544c91dcfa' \
+  --header 'cache-control: no-cache' \
+  --data-raw '{"scene":1,"text":"从2027年2月30日开始每天18:00提醒anrou16更新任务描述"}'
