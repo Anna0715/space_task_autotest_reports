@@ -14,6 +14,9 @@ export function validOverride(value) {
     && new Set(value.failure_categories).size === value.failure_categories.length
     && (['fail', 'pending_fix'].includes(value.business_status) || !value.failure_categories.length);
 }
+const validSourceEvent = event => /^review-[a-f0-9]{24}$/.test(event.source_report_id || '')
+  && integer(event.source_revision) && event.source_revision > 0 && validOverride(event.source_before)
+  && !same(event.source_before, event.after);
 export function validateSnapshot(value, base, userId) {
   if (!value || value.schema !== 'ai_assistant.cloud_review.v1' || !integer(value.revision)
     || !['report_id', 'run_id', 'environment', 'source_digest'].every(key => value.identity?.[key] === base.identity[key])
@@ -29,7 +32,7 @@ export function validateSnapshot(value, base, userId) {
   for (const [index, event] of value.history.entries()) {
     const old = replay.get(event.case_id) || { override: null, version: 0 };
     if (event.revision !== index + 1 || !ids.has(event.case_id) || !validOverride(event.before) || !validOverride(event.after)
-      || !same(event.before, old.override) || same(event.before, event.after) || typeof event.actor !== 'string'
+      || !same(event.before, old.override) || same(event.before, event.after) && !validSourceEvent(event) || typeof event.actor !== 'string'
       || typeof event.actor_name !== 'string' || !Number.isFinite(Date.parse(event.at))) throw Error('云端审计不连续，未应用更改。');
     replay.set(event.case_id, { override: event.after, version: old.version + 1, updated_by: event.actor, updated_at: event.at });
   }

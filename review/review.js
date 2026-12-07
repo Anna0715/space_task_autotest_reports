@@ -2,6 +2,7 @@ const asset=name=>{const url=new URL(name,import.meta.url);url.search=new URL(im
 await import(asset('./session.js'));
 await import(asset('./test-browser.js'));
 const {labels,validOverride,validateSnapshot,currentRows,summarize}=await import(asset('./review-core.mjs'));
+const {installProjection}=await import(asset('./review-projection.mjs'));
 const {createReviewUI,statusOptions}=await import(asset('./review-ui.mjs'));
 const script=document.querySelector('script[data-review-panel]'),panel=script.dataset.reviewPanel,homeMode=script.dataset.reviewHome==='true';
 const base=await fetch(new URL(`./${panel}.json`,import.meta.url),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('无法读取复核报告。');return r.json()});
@@ -17,6 +18,7 @@ caseShadow.innerHTML=`<link rel="stylesheet" href="${asset('./review-shared.css'
 const inlineStatus=caseShadow.getElementById('current-status');
 let snapshot=null,stale=false,busy=false,syncing=false,edit=null,pendingReview=null,generation=0,inlineFrame=0;
 const drafts=new Map();
+const projection=homeMode?null:installProjection(base,()=>currentRows(base,snapshot),error=>notice('用例统计同步失败：'+error.message,true),()=>!['edit','account-dialog','dialog'].some(id=>$(id).open));
 const auth=new window.AIReviewSession(base.config,{onInvalidated(message){generation++;snapshot=null;stale=false;edit=null;drafts.clear();if($('edit').open)$('edit').close();notice(message);render()}});
 const writable=()=>auth.authenticated&&snapshot?.current_actor.role==='reviewer'&&!stale&&!busy;
 function notice(message,error=false){for(const id of ['notice','auth-message']){$(id).textContent=message;$(id).classList.toggle('error',error)}}
@@ -52,8 +54,8 @@ function render(){
   const term=$('search').value.trim().toLowerCase(),filter=$('filter').value;
   $('cases').innerHTML=rows.filter(r=>(!caseIdFilter.selected.size||caseIdFilter.selected.has(r.case_id))&&(!term||`${r.case_id} ${r.title} ${r.module}`.toLowerCase().includes(term))&&(!filter||(filter==='reviewed'?r.reviewed:r.current_status===filter))).map(r=>`<tr><td class="id">${esc(r.case_id)}</td><td class="title">${esc(r.title)}<br><small>${esc(r.module)}</small></td><td class="${r.status}">${esc(r.original_status==='skipped'?'阻塞 / 未执行':labels[r.status])}</td><td class="rb-detail-meta"><select data-case-status-select="${esc(r.case_id)}" aria-label="复核结果" class="rb-review-status rb-status ${statusGroup(r)}" ${busy?'disabled':''}>${statusOptions(labels,r.current_status)}</select><br><small>${r.reviewed?'人工复核':'原始判定'}</small></td><td>${esc(r.saved?.updated_by?[...(snapshot?.history||[])].reverse().find(e=>e.case_id===r.case_id)?.actor_name:'')}<br><small>${esc(time(r.saved?.updated_at))}</small></td><td><button data-edit="${esc(r.case_id)}" ${busy?'disabled':''}>复核</button> <a href="#${esc(r.result_id)}" data-original>原始详情</a></td></tr>`).join('');
   $('bar-state').textContent=snapshot?`人工覆盖 ${rows.filter(r=>r.reviewed).length}`:'原始执行结果';$('revision').textContent=snapshot?`r${snapshot.revision}`:'';
-  $('audit').innerHTML=snapshot?snapshot.history.slice().reverse().map(e=>`<li><button data-edit="${esc(e.case_id)}" ${busy?'disabled':''}>${esc(e.case_id)}</button>　${esc(e.actor_name)}　${esc(time(e.at))}　r${e.revision}<br>${esc(e.before?labels[e.before.business_status]:'原始判定')} → ${esc(e.after?labels[e.after.business_status]:'恢复原判')}<br>${esc(e.after?.business_reason||'恢复原始执行判定')}</li>`).join('')||'<li>尚无人工修改。</li>':'<li>登录后查看修改记录。</li>';
-  renderInline();
+  $('audit').innerHTML=snapshot?snapshot.history.slice().reverse().map(e=>`<li><button data-edit="${esc(e.case_id)}" ${busy?'disabled':''}>${esc(e.case_id)}</button>　${esc(e.actor_name)}　${esc(time(e.at))}　r${e.revision}${e.source_report_id&&e.source_report_id!==base.identity.report_id?'（历史报告人工复核）':''}<br>${esc((Object.hasOwn(e,'source_before')?e.source_before:e.before)?labels[(Object.hasOwn(e,'source_before')?e.source_before:e.before).business_status]:'原始判定')} → ${esc(e.after?labels[e.after.business_status]:'恢复原判')}<br>${esc(e.after?.business_reason||'恢复原始执行判定')}</li>`).join('')||'<li>尚无人工修改。</li>':'<li>登录后查看修改记录。</li>';
+  renderInline();projection?.update(rows);
 }
 async function sync(){
   if(homeMode||!auth.authenticated||syncing||busy)return false;const epoch=generation;syncing=true;
@@ -107,7 +109,7 @@ for(const type of ['pointerdown','click','keydown']){
 inlineStatus.onchange=()=>{const row=currentCase();if(row)requestReview(row.case_id,inlineStatus.value)};
 $('audit').addEventListener('click',e=>{const b=e.target.closest('[data-edit]');if(b)requestReview(b.dataset.edit)});
 $('open').onclick=()=>open();$('account').onclick=$('workspace-account').onclick=()=>showDialog('account-dialog');$('close').onclick=()=>{if(!busy)$('dialog').close()};$('account-close').onclick=()=>{if(!busy)$('account-dialog').close()};$('edit-close').onclick=closeEdit;$('cancel-edit').onclick=closeEdit;
-for(const id of ['dialog','account-dialog','edit']){$(id).addEventListener('keydown',e=>{if(e.key==='Escape')e.stopPropagation()});$(id).addEventListener('cancel',e=>{if(busy)e.preventDefault()});$(id).addEventListener('close',()=>{if(id==='edit'){remember();edit=null;render()}if(id==='account-dialog'){pendingReview=null;renderInline()}if(!$('edit').open&&!$('account-dialog').open)delete $('dialog').dataset.covered})}
+for(const id of ['dialog','account-dialog','edit']){$(id).addEventListener('keydown',e=>{if(e.key==='Escape')e.stopPropagation()});$(id).addEventListener('cancel',e=>{if(busy)e.preventDefault()});$(id).addEventListener('close',()=>{if(id==='edit'){remember();edit=null;render()}if(id==='account-dialog'&&!$('account-dialog').open){pendingReview=null;renderInline()}if(!$('edit').open&&!$('account-dialog').open)delete $('dialog').dataset.covered})}
 $('search').oninput=render;$('filter').onchange=render;$('edit-status').onchange=()=>{formMode();remember()};$('reason').oninput=remember;$('categories').oninput=remember;
 $('login').onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;$('login-button').disabled=true;render();const password=$('password').value;$('password').value='';let signedIn=false;
   try{await auth.login($('email').value.trim(),password);signedIn=true}catch(error){notice(error.message,true)}finally{busy=false;$('login-button').disabled=false;render()}
