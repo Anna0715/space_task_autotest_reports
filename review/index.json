@@ -1,0 +1,35 @@
+[
+  {
+    "panel": "api",
+    "identity": {
+      "report_id": "review-f7595b4ec4ea808cb8e2f491",
+      "run_id": "space-task-api-477df1e1dbada9356c6f",
+      "environment": "test",
+      "source_digest": "477df1e1dbada9356c6f75a874265d2cb444803d47b912b3c2bdee13c74fa43f"
+    },
+    "cases": 748,
+    "file": "api.json"
+  },
+  {
+    "panel": "mac",
+    "identity": {
+      "report_id": "review-91bee7f9a09928bd0a58e6fd",
+      "run_id": "space-task-mac-8cf122aa6e7a82389b9c",
+      "environment": "test",
+      "source_digest": "8cf122aa6e7a82389b9c2d3f95d256c89ac547f1cd1803fd1833be3579a56076"
+    },
+    "cases": 516,
+    "file": "mac.json"
+  },
+  {
+    "panel": "ios",
+    "identity": {
+      "report_id": "review-0e719cba40746316f5bdc470",
+      "run_id": "space-task-ios-50fec19b7a35a533f8c4",
+      "environment": "test",
+      "source_digest": "50fec19b7a35a533f8c45e568291ff433019c391777d9ba48a8dcef2e99f8e42"
+    },
+    "cases": 85,
+    "file": "ios.json"
+  }
+]

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T12:51:49+09:00",
+  "generated_at": "2026-12-07T14:25:51+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 707,
+        "passed": 709,
         "skipped": 19,
         "failed": 20
       },
@@ -8956,6 +8956,30 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-07T12:10:52.812+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR2-HIS-042",
+          "name": "Mac真实过去历史数量与数据库逐条一致",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-07T14:17:32.717+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR2-HIS-043",
+          "name": "固定每页10条的完整分页请求链路与数量",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-07T14:17:46.189+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
