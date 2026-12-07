@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# 时间：2026-12-07T11:04:34.279+09:00；账号：anrou6；内部角色：admin；原请求ID：90f72095-2b29-46c1-870c-5da3d9c034f1
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vd4uzxz3fpyd/update-reminders/ai \
+  --header ':authority: test-saas-api.oa-test.org' \
+  --header ':method: POST' \
+  --header ':path: /api/oa/v1/collabbff/update-reminders/mention-candidates' \
+  --header ':scheme: https' \
+  --header 'accept: application/json, text/plain, */*' \
+  --header 'accept-encoding: gzip, deflate, br, zstd' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGluYTc1Ymh0IiwidXNlcl9pZCI6Im91dnV4OGlsYWpjMzhhIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiODE5QUU3RUQtMDA2QS01RkIwLUJBQTUtNzEwM0IyNTk0OThGIiwicGxhdGZvcm0iOjQsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhpbmE3NWJodCIsImV4cCI6MTc5NjYxNDYzNSwibmJmIjoxNzk2NjA3NDM1LCJpYXQiOjE3OTY2MDc0MzV9.v4bizUvz8CvsorDt2GeJrxiA-mUwwnSMr82ERfM-HVE' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 819AE7ED-006A-5FB0-BAA5-7103B259498F' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 90f72095-2b29-46c1-870c-5da3d9c034f1' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not:A-Brand";v="8", "Chromium";v="156"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGluYTc1Ymh0IiwidXNlcl9pZCI6Im91dnV4OGlsYWpjMzhhIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiODE5QUU3RUQtMDA2QS01RkIwLUJBQTUtNzEwM0IyNTk0OThGIiwicGxhdGZvcm0iOjQsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhpbmE3NWJodCIsImV4cCI6MTc5NjYxNDYzNSwibmJmIjoxNzk2NjA3NDM1LCJpYXQiOjE3OTY2MDc0MzV9.v4bizUvz8CvsorDt2GeJrxiA-mUwwnSMr82ERfM-HVE' \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.1.107 Chrome/156.0.8078.109 Electron/45.5.0 Safari/537.36' \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 90f72095-2b29-46c1-870c-5da3d9c034f1' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"scene":1,"text":"提醒anrou4明天18:00更新任务描述"}'
