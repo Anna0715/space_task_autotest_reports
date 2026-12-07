@@ -1,1 +1,9 @@
-#space-task-review-host{position:fixed;right:24px;top:10px;z-index:9999}@media(max-width:650px){#space-task-review-host{right:14px}}
+/* Reserve real toolbar space; fixed overlays covered Allure's native controls. */
+#space-task-review-host{position:static;display:block;flex:none;margin-left:12px}
+#space-task-review-host:not([data-mounted]){display:none}
+[data-report-review-tools]{flex-shrink:0;gap:12px!important}
+[data-report-review-toolbar]{min-width:0}
+[data-report-review-toolbar]>:not([data-report-review-tools]):not(#space-task-review-host){min-width:0}
+#space-task-case-review{display:inline-flex;max-width:100%;vertical-align:middle}
+[data-space-task-original-status]{display:none!important}
+@media(max-width:650px){#space-task-review-host{margin-left:4px}[data-report-review-tools]{gap:6px!important}}

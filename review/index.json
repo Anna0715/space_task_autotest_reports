@@ -2,40 +2,40 @@
   {
     "panel": "api",
     "identity": {
-      "report_id": "review-5b896100b1b435ec1b425d38",
-      "run_id": "space-task-api-6224f31a3c2fe1411085",
+      "report_id": "review-d0246c601a88e179db1c10d6",
+      "run_id": "space-task-api-3759904c7cf87d20ac5f",
       "environment": "test",
-      "source_digest": "6224f31a3c2fe141108592fe9116b1e8730759419900f84a4c1786caa8086a93"
+      "source_digest": "3759904c7cf87d20ac5f6896299aa0ae3944bf1e175c8d93dc0f9d6222a9dc84"
     },
-    "cases": 791,
+    "cases": 817,
     "file": "api.json",
-    "standard_version": "2026-12-07.2",
-    "reference_style_sha256": "5bb62ca2424f208926419e60c2062031c861a173d3c16f5bac7463ac7c35c2fd"
+    "standard_version": "2026-12-07.3",
+    "reference_style_sha256": "d76d71e5aa9f67cf722c365bed3d8bd41c5f8842b214f3c317eb0d6e8743ce79"
   },
   {
     "panel": "mac",
     "identity": {
-      "report_id": "review-4539684ca7babdccdee8b071",
-      "run_id": "space-task-mac-a488d827ab1d96229dcf",
+      "report_id": "review-65e3d0c63051ab1b98f0e783",
+      "run_id": "space-task-mac-0e473e8a2e0292e99680",
       "environment": "test",
-      "source_digest": "a488d827ab1d96229dcf66f4306940b425cf9d3067e5556599851251a94cd735"
+      "source_digest": "0e473e8a2e0292e996805c63c4fe40dd4e701573b3b0db4e9d65b3a7e8aa52ac"
     },
-    "cases": 512,
+    "cases": 526,
     "file": "mac.json",
-    "standard_version": "2026-12-07.2",
-    "reference_style_sha256": "5bb62ca2424f208926419e60c2062031c861a173d3c16f5bac7463ac7c35c2fd"
+    "standard_version": "2026-12-07.3",
+    "reference_style_sha256": "d76d71e5aa9f67cf722c365bed3d8bd41c5f8842b214f3c317eb0d6e8743ce79"
   },
   {
     "panel": "ios",
     "identity": {
-      "report_id": "review-0e719cba40746316f5bdc470",
-      "run_id": "space-task-ios-50fec19b7a35a533f8c4",
+      "report_id": "review-c5be2ad01271e2ba110c2a6c",
+      "run_id": "space-task-ios-45ec82a5041bd7272596",
       "environment": "test",
-      "source_digest": "50fec19b7a35a533f8c45e568291ff433019c391777d9ba48a8dcef2e99f8e42"
+      "source_digest": "45ec82a5041bd727259680dfbe6e81b884dd02acc3db69b53d7d96e3cc33ffa3"
     },
-    "cases": 85,
+    "cases": 95,
     "file": "ios.json",
-    "standard_version": "2026-12-07.2",
-    "reference_style_sha256": "5bb62ca2424f208926419e60c2062031c861a173d3c16f5bac7463ac7c35c2fd"
+    "standard_version": "2026-12-07.3",
+    "reference_style_sha256": "d76d71e5aa9f67cf722c365bed3d8bd41c5f8842b214f3c317eb0d6e8743ce79"
   }
 ]

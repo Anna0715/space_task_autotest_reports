@@ -3,7 +3,7 @@ export const statusOptions=(labels,current)=>Object.entries({...labels,reset:'�
 export function createReviewUI(shadow,base,labels){
   const css=name=>{const url=new URL(name,import.meta.url);url.search=new URL(import.meta.url).search;return url.href};
   shadow.innerHTML=`<link rel="stylesheet" href="${css('./review-shared.css')}"><link rel="stylesheet" href="${css('./review-panel.css')}">
-  <nav class="bar" aria-label="人工复核"><span id="bar-state" class="bar-state" hidden></span><button id="open" class="review-account-button" type="button">人工复核</button><button id="account" class="review-account-button" type="button">复核登录</button></nav>
+  <nav class="bar report-review-actions" aria-label="人工复核"><span id="bar-state" class="bar-state" hidden></span><button id="open" class="review-account-button" type="button">人工复核</button><button id="account" class="review-account-button" type="button">复核登录</button></nav>
   <dialog id="dialog" class="inline-review-host workspace-dialog" aria-labelledby="workspace-title"><header class="inline-review-heading"><h2 id="workspace-title">${esc(base.title)}</h2><div class="heading-actions"><button id="workspace-account" class="review-account-button" type="button">复核登录</button><button id="close" aria-label="关闭复核工作区" type="button">×</button></div></header><div class="workspace-body">
   <p class="muted">查看当前复核结果和修改记录。原始执行结果、完整步骤及证据保留。</p>
   <p id="notice" class="notice" role="status">未登录，当前显示原始执行结果。</p><div id="metrics" class="metrics"></div>
