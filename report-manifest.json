@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T20:54:36+09:00",
+  "generated_at": "2026-12-07T22:13:30+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 789,
+        "passed": 814,
         "skipped": 21,
-        "failed": 37
+        "failed": 12
       },
       "cases": [
         {
@@ -6807,7 +6807,7 @@
           "name": "事件连续落库失败后的持久化保障",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:02:00.955356+09:00",
+          "executed_at": "2026-12-07T21:47:39.011889+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -6817,9 +6817,9 @@
         {
           "id": "API-UR2-CODE-003",
           "name": "通知发送失败后的发送状态与去重",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:02:30.695599+09:00",
+          "executed_at": "2026-12-07T21:47:47.819190+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -6831,7 +6831,7 @@
           "name": "提交前操作者和提醒对象撤权复核",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:02:57.846587+09:00",
+          "executed_at": "2026-12-07T21:47:56.601901+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8223,7 +8223,7 @@
           "name": "跨时区创建通知保留安排人城市及时区显示信息",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T11:50:54.742+09:00",
+          "executed_at": "2026-12-07T21:57:10.016+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8233,9 +8233,9 @@
         {
           "id": "API-UR3-NAME-003",
           "name": "项目创建人非提醒参与人可读取全部已设对象姓名",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:12:01.041+09:00",
+          "executed_at": "2026-12-07T21:45:05.576+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8245,9 +8245,9 @@
         {
           "id": "API-UR3-NAME-004",
           "name": "项目管理员非提醒参与人可读取全部已设对象姓名",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:12:08.690+09:00",
+          "executed_at": "2026-12-07T21:45:12.307+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8257,9 +8257,9 @@
         {
           "id": "API-UR3-NAME-005",
           "name": "项目执行人非提醒参与人可读取全部已设对象姓名",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:12:16.702+09:00",
+          "executed_at": "2026-12-07T21:45:18.992+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8269,9 +8269,9 @@
         {
           "id": "API-UR3-NAME-006",
           "name": "任务创建人非提醒参与人可读取全部已设对象姓名",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:12:25.980+09:00",
+          "executed_at": "2026-12-07T21:45:25.657+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8281,9 +8281,9 @@
         {
           "id": "API-UR3-NAME-007",
           "name": "任务执行人非提醒参与人可读取全部已设对象姓名",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:12:33.485+09:00",
+          "executed_at": "2026-12-07T21:45:32.189+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8293,9 +8293,9 @@
         {
           "id": "API-UR3-NAME-008",
           "name": "已设对象姓名可读不扩大新增候选和修改权限",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:03:57.176+09:00",
+          "executed_at": "2026-12-07T21:46:57.949+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8329,9 +8329,9 @@
         {
           "id": "API-UR3-LOSS-001",
           "name": "未完成对象失权后按剩余1/1完成并通知",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:14:13.701+09:00",
+          "executed_at": "2026-12-07T21:47:13.090+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8341,9 +8341,9 @@
         {
           "id": "API-UR3-LOSS-002",
           "name": "已完成人员失权后不计入完成分子",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:14:34.984+09:00",
+          "executed_at": "2026-12-07T21:47:31.517+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8353,9 +8353,9 @@
         {
           "id": "API-UR3-LOSS-003",
           "name": "部分字段完成的失权对象不阻塞剩余对象",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:14:57.888+09:00",
+          "executed_at": "2026-12-07T21:47:50.712+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8377,9 +8377,9 @@
         {
           "id": "API-UR3-LOSS-005",
           "name": "失权后逾期统计仅计算剩余有效对象",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:24:49.111+09:00",
+          "executed_at": "2026-12-07T21:56:07.273+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8389,9 +8389,9 @@
         {
           "id": "API-UR3-LOSS-006",
           "name": "权限事件和更新事件重复不重复完成通知",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T12:15:52.771+09:00",
+          "executed_at": "2026-12-07T21:48:19.649+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8941,9 +8941,9 @@
         {
           "id": "API-UR2-AIC-007",
           "name": "智能设置缺省开始日期后返回日期默认补全反馈元数据",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T11:04:47.036+09:00",
+          "executed_at": "2026-12-07T21:46:08.172+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8953,9 +8953,9 @@
         {
           "id": "API-UR2-SUM-007",
           "name": "富文本评论事件摘要归一为可展示文本并与纯文本输入对照",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T14:12:55.339+09:00",
+          "executed_at": "2026-12-07T21:46:12.593+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8979,7 +8979,7 @@
           "name": "AIS1拒绝将仅空间创建人设为提醒对象",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:40:19.818+09:00",
+          "executed_at": "2026-12-07T21:44:47.981+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8991,7 +8991,7 @@
           "name": "AIS2拒绝将仅空间创建人设为提醒对象",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:40:33.111+09:00",
+          "executed_at": "2026-12-07T21:44:59.969+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9039,7 +9039,7 @@
           "name": "手动创建不得指定无任务编辑权的仅空间创建人",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:41:10.442+09:00",
+          "executed_at": "2026-12-07T21:45:08.755+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9063,7 +9063,7 @@
           "name": "AIS1拒绝将仅空间管理员设为提醒对象",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:50:39.556+09:00",
+          "executed_at": "2026-12-07T21:45:20.376+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9075,7 +9075,7 @@
           "name": "AIS2拒绝将仅空间管理员设为提醒对象",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:50:55.408+09:00",
+          "executed_at": "2026-12-07T21:45:32.515+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9123,7 +9123,7 @@
           "name": "手动创建不得指定无任务编辑权的仅空间管理员",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:51:35.912+09:00",
+          "executed_at": "2026-12-07T21:45:40.251+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9241,9 +9241,9 @@
         {
           "id": "API-UR3-EDIT-ALL-001",
           "name": "当前项目创建人可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:52:26.338+09:00",
+          "executed_at": "2026-12-07T21:45:54.889+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9253,9 +9253,9 @@
         {
           "id": "API-UR3-EDIT-ALL-002",
           "name": "当前项目管理员可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:44:19.958+09:00",
+          "executed_at": "2026-12-07T21:46:09.918+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9265,9 +9265,9 @@
         {
           "id": "API-UR3-EDIT-ALL-003",
           "name": "当前项目执行负责人可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:36:26.813+09:00",
+          "executed_at": "2026-12-07T21:44:36.536+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9277,9 +9277,9 @@
         {
           "id": "API-UR3-EDIT-ALL-004",
           "name": "项目任务当前创建人可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:36:53.458+09:00",
+          "executed_at": "2026-12-07T21:46:25.525+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9289,9 +9289,9 @@
         {
           "id": "API-UR3-EDIT-ALL-005",
           "name": "项目任务当前执行人可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:37:07.522+09:00",
+          "executed_at": "2026-12-07T21:46:40.509+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9301,9 +9301,9 @@
         {
           "id": "API-UR3-EDIT-ALL-006",
           "name": "普通群任务来源群主可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:52:40.500+09:00",
+          "executed_at": "2026-12-07T21:46:52.223+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9313,9 +9313,9 @@
         {
           "id": "API-UR3-EDIT-ALL-007",
           "name": "普通群任务来源群管理员可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:52:54.424+09:00",
+          "executed_at": "2026-12-07T21:47:04.376+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9325,9 +9325,9 @@
         {
           "id": "API-UR3-EDIT-ALL-008",
           "name": "无项目无群任务创建人可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:37:19.598+09:00",
+          "executed_at": "2026-12-07T21:47:15.608+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9337,9 +9337,9 @@
         {
           "id": "API-UR3-EDIT-ALL-009",
           "name": "无项目无群任务执行人可读取任务下全部提醒及完整配置",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:37:30.909+09:00",
+          "executed_at": "2026-12-07T21:47:26.879+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9373,9 +9373,9 @@
         {
           "id": "API-UR3-EDIT-DUAL-001",
           "name": "空间创建人叠加当前任务执行人按仍有效授权判断创建和全提醒可见性",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:41:34.620+09:00",
+          "executed_at": "2026-12-07T21:47:49.473+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9385,9 +9385,9 @@
         {
           "id": "API-UR3-EDIT-DUAL-002",
           "name": "空间管理员叠加当前项目管理员按仍有效授权判断创建和全提醒可见性",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-07T15:53:25.444+09:00",
+          "executed_at": "2026-12-07T21:48:10.330+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9843,7 +9843,7 @@
           "name": "明确非法日期或零周期不被默认值悄悄纠正",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-07T20:24:20.538+09:00",
+          "executed_at": "2026-12-07T21:45:05.762+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -37027,99 +37027,15 @@
   "retained_token_attachments": [
     {
       "case_id": "API-UR2-NOTI-011",
-      "file": "api/c2a83304489d730dc07ab6b1-attachment.txt",
-      "sha256": "b43634e32172c9253a69b08c6f7d91df606af4a4b5d3871f9ce16eec7417f61a",
+      "file": "api/37d1de1dadf3bccc4fbcac35-attachment.txt",
+      "sha256": "8196862821e0bc3313294cd697bc7e55810c7ccfba267e483cee455d78a567a5",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR2-NOTI-011",
-      "file": "api/42d3a6d1af8ad26e5d4f9a7d-attachment.txt",
-      "sha256": "6c6f8477027ddccffbee3c68776379e6e99f4ae6046455afecf8ae6bd51f9192",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-003",
-      "file": "api/2c9888d4eb365fc391ead51d-attachment.txt",
-      "sha256": "a41383a022b2ea953c566adfc788f9b30f50e1a9fd7e93081d0a771c147c1afb",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-003",
-      "file": "api/e809ee971badd330f4c3ff79-attachment.txt",
-      "sha256": "87928e8bb613c13c41bff7a77b99bbe1a2444ab654438fce8ed15392d80d9d91",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-004",
-      "file": "api/1fdb4a77e6b00c4b745d549d-attachment.txt",
-      "sha256": "41b0e3d0cead44473b4799965693747748762e3e734e5f5c901a617c3e9cd198",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-004",
-      "file": "api/e6da10ee3a308f6c1ce97fe2-attachment.txt",
-      "sha256": "d931a069fd68db655067f99b1302550faa683ff1bd5cc79f561c0fc937c89306",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-005",
-      "file": "api/933e7a69ace5e36f10937eb7-attachment.txt",
-      "sha256": "453cbb608222fe420c5f4f657226f11e1512094620e30a6fd8c96abb700490ec",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-005",
-      "file": "api/92177750f090f25da825e177-attachment.txt",
-      "sha256": "ba6204d4683abb7666fc657d0ec395c1d32c1cf680a4c4ab1bc0ef0f26f8f780",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-006",
-      "file": "api/b2706e483f650b1e4ab53af9-attachment.txt",
-      "sha256": "3b019e105267c5a747df3d9bbd6fe3c9781706a7019037553a43a7563a92fdfc",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-006",
-      "file": "api/292441a1fde310235ee6d2a3-attachment.txt",
-      "sha256": "a52c07c6cceb036b709b984da7973cc7160894121eac86f87839eff8758b7393",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-007",
-      "file": "api/61d398ff518a02a36b7fbb19-attachment.txt",
-      "sha256": "304c072551c4117c5f429029cd4ad416166fe38e13993daa6d54585f253b8245",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-007",
-      "file": "api/258aa0e861946439f89cefc3-attachment.txt",
-      "sha256": "020df97106b3870ca179851f6aa6a13763cf883ca97c12ffbfab23cfc3363e23",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-008",
-      "file": "api/63ad4f66a7b7d508b7734934-attachment.txt",
-      "sha256": "76d750c265b1ae5864f0c858071f0f366ca68d35c5bd0082231338ffb6f0e29a",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-NAME-008",
-      "file": "api/2bdf10c4f1905239d205b65e-attachment.txt",
-      "sha256": "ef44cdd8770f4ad9bd3f95c5972e4c1f36c34d212cd9119e49f5382d460786aa",
+      "file": "api/9d02bdc5086a446c8729f850-attachment.txt",
+      "sha256": "f68463ec84448bd555ec6ebe3ee385d54c58f0acb6c51a9e472336a2b7499cc4",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
@@ -37152,352 +37068,100 @@
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-UR3-LOSS-001",
-      "file": "api/865b709f67932dc90d56830b-attachment.txt",
-      "sha256": "1ef32e3ae47cefa0decf716f62b0dc63d087d1d9e24f8c8f0a083a6f7df00476",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-001",
-      "file": "api/a6ee76b9793545bb0df50899-attachment.txt",
-      "sha256": "f46342742a2de783ccc7876c3ff8bf14093862d38339c253fbf1bc00c6af345a",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-002",
-      "file": "api/fa4c29fd5495e21eb1f08f94-attachment.txt",
-      "sha256": "2791afa9ead4a9013f4c7c910c940448ae2d0297ec047ff91b6b939d5ab3206f",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-002",
-      "file": "api/86607735feacb947fa13d167-attachment.txt",
-      "sha256": "b81458207cce4c3d6ac0b74dd301c7354014c23f57709c5b3c9b62ce8b6a27ea",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-003",
-      "file": "api/02d9798994f6c6fc647438ec-attachment.txt",
-      "sha256": "ece162a5fbcdd7a63fab2e97ca3e3f2df59bf2422e739cb5dc88662ce6f1caf8",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-003",
-      "file": "api/3434393b834907013b1376ba-attachment.txt",
-      "sha256": "ec905fc1ac93d8e80bcf740d6b41bae7979a40554877cf93f64b2b26ed254e55",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-005",
-      "file": "api/26c9e42b5dc00ef5843bd16d-attachment.txt",
-      "sha256": "5c464de6012887e207b63ac762fdbc76b5daa0f6967e2e1ceaf37b84e1d44f0d",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-005",
-      "file": "api/c19da0c4a68e704c8c669517-attachment.txt",
-      "sha256": "75ee5c8a3f37b9a64939e1619997218e170ae9e96a218e8914535427ba979666",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-006",
-      "file": "api/4fcec8039e826ba488e87738-attachment.txt",
-      "sha256": "04e7d2bfe672f83fbdbd0c77520315800fea4b6e2d7c80d2b4704db6c8f5327c",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-LOSS-006",
-      "file": "api/c51f07572d34b3bd4259662d-attachment.txt",
-      "sha256": "3227f1c12682cba87304be0d05b36de08caf40cac2b560ca02f9c3e47d51a33d",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-007",
-      "file": "api/075c5b99ed58c0d5894085b3-attachment.txt",
-      "sha256": "059fadfde1415306288f142cfa8762ad09e47a9377ab1254d95e0e7e47d6532b",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-007",
-      "file": "api/2b4375591a508e24819bd9ab-attachment.txt",
-      "sha256": "2b412623e0334a24dbdc663039ec3cd599ccb46c98917817f8a2c303876d4e51",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-SUM-007",
-      "file": "api/5ba5a3b7d3122b2a87ea2090-attachment.txt",
-      "sha256": "0e5cb56aed31ef9031e84791a2e34664e6fb4db89cb9a183686942f2f39160dd",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-SUM-007",
-      "file": "api/6fcdfd6be326afaf1492f695-attachment.txt",
-      "sha256": "4067b9637a5c049bcbeb3d9e6742298759466ff0809e48922aadbbab6317dacc",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-001-S1",
-      "file": "api/6bec3307c6cbaca39d6505c3-attachment.txt",
-      "sha256": "d974a106e144ce9f4877cae9974061b7c5a82177fdd99c56e48d87d037c985de",
+      "file": "api/23f15e5cbdd4408c0342c3c1-attachment.txt",
+      "sha256": "1c7ecdd145ef54e72f3406df1a86ebbe41fd285bcff8cb91515d99d14a423e9d",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-001-S1",
-      "file": "api/61ff147a551ad7c400b3a1c4-attachment.txt",
-      "sha256": "06f72d50c9fcb55c3d0dcc281e0efe4e404f0876984d8fb26c55614167819ae8",
+      "file": "api/f6d9019f3dd7fa2856f64101-attachment.txt",
+      "sha256": "3340d67d3a7ea56542a5d7b1addb74b5335a16d5923d20619cf35b58070e22dc",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-001-S2",
-      "file": "api/61e068fa1201d6e70f890324-attachment.txt",
-      "sha256": "5077dfdcbf013ea54ad57018cf58310376f38be66dc6df9dcb758e9d9711a308",
+      "file": "api/a3878dfc1b0346816228f073-attachment.txt",
+      "sha256": "c9eab636b02dbd3879fb3a10b2f45cff8f5667d7fa3f46456cd18b2488751755",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-001-S2",
-      "file": "api/6648d223e69647dc71b8f976-attachment.txt",
-      "sha256": "2444063268dc2f93acdb2b4517b0f8a3975f6324faf515e3eface680f33eb07c",
+      "file": "api/8f249c0e8d32538a875f2913-attachment.txt",
+      "sha256": "4d0492ab57b1435d94c50994ca59a95e5b29f16ac8a00cc258e27e3a14f83675",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-001-MANUAL",
-      "file": "api/e5d47904f5b07e0543fecde4-attachment.txt",
-      "sha256": "0ae8f84d8ad6f657f42e1f854612ebe4c716a3d1ae9a72c6b3231b8cbc947aa5",
+      "file": "api/3d57427475f405e5674938d4-attachment.txt",
+      "sha256": "48ab3b49b7dfd500232ba727005a723cfa59440bfb5d6cee8b118d8066deb45b",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-001-MANUAL",
-      "file": "api/3a744b5a25cbec07ae753afa-attachment.txt",
-      "sha256": "a65a6ef178b9c30ba97433b89f0935b836f7f2f3b6c5b542b3ed1b9eee28932b",
+      "file": "api/f81f83e8ff16b4ff83ed4a29-attachment.txt",
+      "sha256": "75b8d5be7cc6dc718a06e5f40fc84ff96c7c627f8324692c8780f96f7fece6d0",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-002-S1",
-      "file": "api/07d19d1c717ad5ebd1215708-attachment.txt",
-      "sha256": "829ae7f973c3ead444399930c4008352a8330285b31cfabf5f91069473695d84",
+      "file": "api/ebf8cbcc80f3252dce93aa18-attachment.txt",
+      "sha256": "9e74aad805c2f404f503847f32c10b93301c6ffdf4a8393e6b3c0c0bc5685517",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-002-S1",
-      "file": "api/c40d8a6e80a95f0bc6aeae11-attachment.txt",
-      "sha256": "fbcb48addf4497141f49d9fcb85700d11b34de9ba1aa2c3ff215f2770b801902",
+      "file": "api/60d862119862844471cc6f4b-attachment.txt",
+      "sha256": "ffad83189b3a3f481a9075d9cc27755465219f9fe5ed950ef9580772d8be76f3",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-002-S2",
-      "file": "api/864a77f40dad8bb0d5d00a31-attachment.txt",
-      "sha256": "d6d6c64bac497393f2861e814db268fa525699df3d767489e30604fc2ae8b759",
+      "file": "api/baaa6a58af2376aeeb89e5dc-attachment.txt",
+      "sha256": "28e3f9fd90b3d3fb6abb00390e9aacfe659d252c01b22585037e99bf90a8a6f3",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-002-S2",
-      "file": "api/c32daa55cb2403342b1d2b90-attachment.txt",
-      "sha256": "ac882db2f800706b99b52a9cc90cdf863b905c74eda76485e233f674f09c9812",
+      "file": "api/c662fd421d9d977ef4a8e610-attachment.txt",
+      "sha256": "a7f02df597b27387527b36978ee854d549a108cc8c0337a1c503db8d9a34a6a4",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-002-MANUAL",
-      "file": "api/e1cdcf546323f28e3c0313eb-attachment.txt",
-      "sha256": "bf7a4c62e91579652c05d25d8f4216fa162f107d49b36d063de05a45391c1231",
+      "file": "api/527e7fa8256087e63ff313ae-attachment.txt",
+      "sha256": "66c93a7ecf4bae7d99e8dfd22704e5e3e7238a67e523eb4575ff6b296d06d1b4",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR3-EDIT-TARGET-SPACE-002-MANUAL",
-      "file": "api/4151d1fdc6cc5d9cb6f30d57-attachment.txt",
-      "sha256": "55f11a30d7fe3970885aba7688a8c0ccbf4b504be8a02dbcb826c8a72a779006",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-001",
-      "file": "api/86d7d76d4a12c04e55c53751-attachment.txt",
-      "sha256": "36360592edf004d415f0db629e12471db2195d6165d3dec4559a6b7e48f320c8",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-001",
-      "file": "api/a349822a6970697f85cb3239-attachment.txt",
-      "sha256": "96b5c64c0b40bec6b3020540d453dccac11a7bbb35e346e32cf2f0d0785fda6d",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-002",
-      "file": "api/d41f6188b29f4f53f1e00fd3-attachment.txt",
-      "sha256": "dbc8db30286b411e00dbfd81efdb8f13d69d239dbaa6463e9ab7eb9277a93903",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-002",
-      "file": "api/4dfa1995e9aebc582d1d5a71-attachment.txt",
-      "sha256": "08cc807c0910d72648cd1274a756978510cc70c081a860361558d3f07723dd4a",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-003",
-      "file": "api/e438af18f5f17a303262db47-attachment.txt",
-      "sha256": "e6a6d7a74bceb7a2163fba4d3061669b49e6129576ed2d2aa8b4d0d83eaabc6a",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-003",
-      "file": "api/7e1f119731ec4076ced6706e-attachment.txt",
-      "sha256": "e08097a050cf348927424ddd7a1cdc1e399b4ffc92b6faf6f7ed85074cf9441d",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-004",
-      "file": "api/8fe196d6f38ce4e45a7fc6a1-attachment.txt",
-      "sha256": "f0ca5e38cf27e8b51c8ba3f3c78a88362487a57598aeebce20c63fa3391e7b38",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-004",
-      "file": "api/aad8f8596c371629abaf0f83-attachment.txt",
-      "sha256": "cd64cfffe765d0185c755c2bf8bce841cd0a76ca61cad39eee86ea0dd8e021d0",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-005",
-      "file": "api/80fc4dadf4db54655de60220-attachment.txt",
-      "sha256": "a2f1852f919ed5cefa0c113158a6bbb8b73fac3bddeb82fb48fe0d601b1311d1",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-005",
-      "file": "api/e9ee19c0d389fbceb09e9e6d-attachment.txt",
-      "sha256": "1f5adf3ce60a9fc52387d82e595ebc19d5a6854c4d6d2ed89643aa8573851a08",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-006",
-      "file": "api/8b2acdedbb88e056b9d42091-attachment.txt",
-      "sha256": "8a52a6fc6dfc0397c0da9fe65f7e1ca65ed5159198b50d4d59d204062ac30be7",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-006",
-      "file": "api/dc8a9b3c04506944bd95b373-attachment.txt",
-      "sha256": "1d14ffe0dbce11f8d49cbf7a7fddac6ad1d965be3df25fa7044530c88e9e5645",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-007",
-      "file": "api/a469754346928108a5b3b6ea-attachment.txt",
-      "sha256": "a4d7a297a6512288376214d79724ccaaf45319c1deb3b1e36f16d96c66edb13a",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-007",
-      "file": "api/f1798249ce4218e59714a3f5-attachment.txt",
-      "sha256": "3a3089682dd4193a1b8dcec0f84e48b1f1ba77243f0b8f280c2f86f7d3bd9e00",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-008",
-      "file": "api/e5564f9e1a0e043d6581fcfd-attachment.txt",
-      "sha256": "e8dcd70ba1d7283001f6e3033d51765ba99dbc357b1bdaed51e152a9b627cc11",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-008",
-      "file": "api/bad4a5d909a7ffd23f99dc94-attachment.txt",
-      "sha256": "cb46abcd854ceb2005f42eddca3d6cb585f020d690f25f4aa4435a62d64ec8c0",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-009",
-      "file": "api/8a34c77d25e0fa62d7bcebff-attachment.txt",
-      "sha256": "5f94a3e0ce5227b5377fbfe87f190c4f9c2ce2468b05b8b869093851b7da7fe2",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-ALL-009",
-      "file": "api/a7212347cd9871b98d78ed3c-attachment.txt",
-      "sha256": "74ce1ac9953915a08fdc1bed4789c17fa9434ffc78fc1ad10f19c0359f0c6865",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-DUAL-001",
-      "file": "api/5084b61e13f292c28f746a1d-attachment.txt",
-      "sha256": "73d1d89f5ab862d7c5e0377fd1571d7061f99e2dd9ec886b3520fe3439b39366",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-DUAL-001",
-      "file": "api/d0a4c9d4b7af0d3843cb2918-attachment.txt",
-      "sha256": "e30fa59645887203433bb675d7b51e845e3dc47428e29a2986292d40b7ee9584",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-DUAL-002",
-      "file": "api/a32c9bee34097e1f0305aa41-attachment.txt",
-      "sha256": "a287b09f3e080512c47f32215946ac61a0f2a2f670393c1ab4d5bec6759acc4a",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR3-EDIT-DUAL-002",
-      "file": "api/8f6ff0eed717c12c43949c39-attachment.txt",
-      "sha256": "2e5e1e89b365efe31b22bd2c399b62f7f9d46fa4190d5447ea40b09ec3a04f7c",
+      "file": "api/6553f5a6b7551cdbace35929-attachment.txt",
+      "sha256": "ab970160dea51211d8ab789254cb0537265fe540a2855a8bb392d1d4087f9c26",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR4-START-012",
-      "file": "api/56464fda81cb4d1699d50f67-attachment.txt",
-      "sha256": "b8f1ca56287fa7be450733743181a2ec3272eeeaf5a4ea47962e3334992366d1",
+      "file": "api/90a4c1688fb7fc7e6319adc9-attachment.txt",
+      "sha256": "37fbc9942cf093bd6b58d7cedf59e473ae9817b1fd20a9e7c437c79b8c01a815",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR4-START-012",
-      "file": "api/b42fe57727abc27ac34d1ba7-attachment.txt",
-      "sha256": "7d82b4138fc5db9a5f6b2a8cb0d15efb994dff90456725696527aeea30052f70",
+      "file": "api/7b079d366de2e6173e032efe-attachment.txt",
+      "sha256": "eb1feec8a79aa33a069bff147f92bda2a52e32a254182d00714b594b821c0968",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     }

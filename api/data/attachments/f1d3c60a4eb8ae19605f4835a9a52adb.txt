@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# 时间：2026-12-07T21:45:05.876+09:00；账号：anrou14；内部角色：taskcreator；原请求ID：453977e3-bbaf-4758-9031-3f27494e98b1
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpua3F1cDFwIiwidXNlcl9pZCI6Im91dnV4OGo1cnplempkIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqbmtxdXAxcCIsImV4cCI6MTc5NjY1NDYyNywibmJmIjoxNzk2NjQ3NDI3LCJpYXQiOjE3OTY2NDc0Mjd9.-fHmNqOHimJaGfBzVwBfulkzvdWLzomOOQ329aXsP3o' \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.0.434' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 453977e3-bbaf-4758-9031-3f27494e98b1' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpua3F1cDFwIiwidXNlcl9pZCI6Im91dnV4OGo1cnplempkIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqbmtxdXAxcCIsImV4cCI6MTc5NjY1NDYyNywibmJmIjoxNzk2NjQ3NDI3LCJpYXQiOjE3OTY2NDc0Mjd9.-fHmNqOHimJaGfBzVwBfulkzvdWLzomOOQ329aXsP3o' \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 453977e3-bbaf-4758-9031-3f27494e98b1' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"taskId":"task_vd7voz6kr82n","source":1,"reminders":[{"targetUserIds":["ouvux8ih7lwuyy"],"itemKeys":["description"],"completeMode":2,"repeatMode":3,"intervalDays":0,"firstDueAtMs":1796720400000,"note":"合同进展"}]}'
