@@ -7,7 +7,7 @@ export function createReviewUI(shadow,base,labels){
   <dialog id="dialog" class="inline-review-host workspace-dialog" aria-labelledby="workspace-title"><header class="inline-review-heading"><h2 id="workspace-title">${esc(base.title)}</h2><div class="heading-actions"><button id="workspace-account" class="review-account-button" type="button">复核登录</button><button id="close" aria-label="关闭复核工作区" type="button">×</button></div></header><div class="workspace-body">
   <p class="muted">查看当前复核结果和修改记录。原始执行结果、完整步骤及证据保留。</p>
   <p id="notice" class="notice" role="status">未登录，当前显示原始执行结果。</p><div id="metrics" class="metrics"></div>
-  <div class="actions filters"><input id="search" type="search" placeholder="搜索用例编号或名称" aria-label="搜索用例"><select id="filter" aria-label="筛选复核状态"><option value="">全部状态</option>${Object.entries(labels).map(([v,l])=>`<option value="${v}">${esc(l)}</option>`).join('')}<option value="reviewed">已人工复核</option></select><button id="refresh" type="button">拉取最新复核</button></div>
+  <div class="actions filters"><input id="search" type="search" placeholder="搜索用例编号或名称" aria-label="搜索用例"><details id="case-number-filter"></details><select id="filter" aria-label="筛选复核状态"><option value="">全部状态</option>${Object.entries(labels).map(([v,l])=>`<option value="${v}">${esc(l)}</option>`).join('')}<option value="reviewed">已人工复核</option></select><button id="refresh" type="button">拉取最新复核</button></div>
   <div class="table-wrap"><table><thead><tr><th>用例编号</th><th>用例名称</th><th>原始执行</th><th>当前复核</th><th>修改人 / 时间</th><th>操作</th></tr></thead><tbody id="cases"></tbody></table></div>
   <details id="audit-section"><summary>复核修改记录 <span id="revision"></span></summary><ol id="audit" class="audit"><li>登录后查看修改记录。</li></ol></details>
   </div></dialog>

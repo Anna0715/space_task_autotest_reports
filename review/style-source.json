@@ -1,15 +1,19 @@
 {
-  "standard_version": "2026-12-07.3",
-  "standard_sha256": "bad2400f70c1c425852ff7b659d46f4b4e06ed6128f76b81d6209d445bd6ba68",
+  "standard_version": "2026-12-07.4",
+  "standard_sha256": "fb32119c2f4330e1d2ddc22c55b17eb983e0a44621f558621cd56d558c57dff9",
   "sources": [
     {
       "name": "review-controls.css",
-      "sha256": "d76d71e5aa9f67cf722c365bed3d8bd41c5f8842b214f3c317eb0d6e8743ce79"
+      "sha256": "d972107049ca61a624210e3f07ef2a69b2f0ee13d5b42cd68dfdad8ec703a2f3"
     },
     {
       "name": "test-browser.css",
-      "sha256": "5f5004b7fc9029cf28bd71ca64abf6862b0d76b05a700c78ec4d151bbd01466d"
+      "sha256": "16a994411d9859b39175caf5bf06cb7c2d8869a3269f9defc1712759762282be"
+    },
+    {
+      "name": "test-browser.js",
+      "sha256": "0a14fb7da05e1195dfff4195e5660a092059fdad1acdde45fabba84e9fca2179"
     }
   ],
-  "generated_sha256": "dc89d51ac85d2ea863ca060f8176d46e649e4eb7af70418c7d4205d4dcff9c7e"
+  "generated_sha256": "6110371d05ce0da7e75d83454e0ba6a84928e0c71f1bf0790b391ce880770654"
 }

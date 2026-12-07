@@ -1,5 +1,6 @@
 const asset=name=>{const url=new URL(name,import.meta.url);url.search=new URL(import.meta.url).search;return url};
 await import(asset('./session.js'));
+await import(asset('./test-browser.js'));
 const {labels,validOverride,validateSnapshot,currentRows,summarize}=await import(asset('./review-core.mjs'));
 const {createReviewUI,statusOptions}=await import(asset('./review-ui.mjs'));
 const script=document.querySelector('script[data-review-panel]'),panel=script.dataset.reviewPanel,homeMode=script.dataset.reviewHome==='true';
@@ -9,6 +10,7 @@ const time=v=>v?new Date(v).toLocaleString('sv-SE',{timeZone:'Asia/Tokyo',hour12
 const statusGroup=row=>row.current_status==='pass'?'pass':['fail','pending_fix'].includes(row.current_status)?'fail':row.current_status==='skip'&&!row.executed_at_ms?'unexecuted':'pending';
 const host=document.createElement('div');host.id='space-task-review-host';document.body.append(host);
 const shadow=host.attachShadow({mode:'open'});createReviewUI(shadow,base,labels);const $=id=>shadow.getElementById(id);
+const caseIdFilter=new window.AgentTestBrowser.CaseIdFilter($('case-number-filter'),()=>render());
 const caseHost=document.createElement('span');caseHost.id='space-task-case-review';
 const caseShadow=caseHost.attachShadow({mode:'open'});
 caseShadow.innerHTML=`<link rel="stylesheet" href="${asset('./review-shared.css')}"><link rel="stylesheet" href="${asset('./review-panel.css')}"><div class="inline-result rb-detail-meta"><select id="current-status" class="rb-review-status rb-status" aria-label="复核当前用例结果"></select></div>`;
@@ -45,10 +47,10 @@ function render(){
   $('actor').textContent=snapshot?`${snapshot.current_actor.name}（${snapshot.current_actor.role==='reviewer'?'复核员':'只读'}）`:homeMode&&auth.authenticated?'已登录复核账号，进入报告后可查看复核权限。':'正在核验报告授权';
   $('expiry').textContent=auth.deadline?`登录至 ${time(auth.deadline)}`:'';$('save').disabled=!writable()||!edit;$('save').textContent=busy&&edit?'正在提交…':'提交更新';$('refresh').disabled=busy||syncing;
   for(const id of ['edit-status','categories','logout','rebase','cancel-edit','edit-close','account-close','close'])$(id).disabled=busy;
-  formMode();const rows=currentRows(base,snapshot),counts=summarize(rows);
+  formMode();const rows=currentRows(base,snapshot),counts=summarize(rows);caseIdFilter.setRows(rows);
   $('metrics').innerHTML=`<span>共 ${rows.length} 条</span>`+Object.entries(labels).map(([key,label])=>`<span class="${key}">${label} ${counts[key]||0}</span>`).join('')+`<span>人工覆盖 ${rows.filter(r=>r.reviewed).length}</span>`;
   const term=$('search').value.trim().toLowerCase(),filter=$('filter').value;
-  $('cases').innerHTML=rows.filter(r=>(!term||`${r.case_id} ${r.title} ${r.module}`.toLowerCase().includes(term))&&(!filter||(filter==='reviewed'?r.reviewed:r.current_status===filter))).map(r=>`<tr><td class="id">${esc(r.case_id)}</td><td class="title">${esc(r.title)}<br><small>${esc(r.module)}</small></td><td class="${r.status}">${esc(r.original_status==='skipped'?'阻塞 / 未执行':labels[r.status])}</td><td class="rb-detail-meta"><select data-case-status-select="${esc(r.case_id)}" aria-label="复核结果" class="rb-review-status rb-status ${statusGroup(r)}" ${busy?'disabled':''}>${statusOptions(labels,r.current_status)}</select><br><small>${r.reviewed?'人工复核':'原始判定'}</small></td><td>${esc(r.saved?.updated_by?[...(snapshot?.history||[])].reverse().find(e=>e.case_id===r.case_id)?.actor_name:'')}<br><small>${esc(time(r.saved?.updated_at))}</small></td><td><button data-edit="${esc(r.case_id)}" ${busy?'disabled':''}>复核</button> <a href="#${esc(r.result_id)}" data-original>原始详情</a></td></tr>`).join('');
+  $('cases').innerHTML=rows.filter(r=>(!caseIdFilter.selected.size||caseIdFilter.selected.has(r.case_id))&&(!term||`${r.case_id} ${r.title} ${r.module}`.toLowerCase().includes(term))&&(!filter||(filter==='reviewed'?r.reviewed:r.current_status===filter))).map(r=>`<tr><td class="id">${esc(r.case_id)}</td><td class="title">${esc(r.title)}<br><small>${esc(r.module)}</small></td><td class="${r.status}">${esc(r.original_status==='skipped'?'阻塞 / 未执行':labels[r.status])}</td><td class="rb-detail-meta"><select data-case-status-select="${esc(r.case_id)}" aria-label="复核结果" class="rb-review-status rb-status ${statusGroup(r)}" ${busy?'disabled':''}>${statusOptions(labels,r.current_status)}</select><br><small>${r.reviewed?'人工复核':'原始判定'}</small></td><td>${esc(r.saved?.updated_by?[...(snapshot?.history||[])].reverse().find(e=>e.case_id===r.case_id)?.actor_name:'')}<br><small>${esc(time(r.saved?.updated_at))}</small></td><td><button data-edit="${esc(r.case_id)}" ${busy?'disabled':''}>复核</button> <a href="#${esc(r.result_id)}" data-original>原始详情</a></td></tr>`).join('');
   $('bar-state').textContent=snapshot?`人工覆盖 ${rows.filter(r=>r.reviewed).length}`:'原始执行结果';$('revision').textContent=snapshot?`r${snapshot.revision}`:'';
   $('audit').innerHTML=snapshot?snapshot.history.slice().reverse().map(e=>`<li><button data-edit="${esc(e.case_id)}" ${busy?'disabled':''}>${esc(e.case_id)}</button>　${esc(e.actor_name)}　${esc(time(e.at))}　r${e.revision}<br>${esc(e.before?labels[e.before.business_status]:'原始判定')} → ${esc(e.after?labels[e.after.business_status]:'恢复原判')}<br>${esc(e.after?.business_reason||'恢复原始执行判定')}</li>`).join('')||'<li>尚无人工修改。</li>':'<li>登录后查看修改记录。</li>';
   renderInline();
@@ -63,7 +65,7 @@ function resizeEditor(){if(!$('edit').open)return;const fields=shadow.querySelec
 new ResizeObserver(()=>requestAnimationFrame(resizeEditor)).observe(shadow.querySelector('.inline-review-fields'));
 new ResizeObserver(()=>requestAnimationFrame(resizeEditor)).observe(shadow.querySelector('.dialog-actions'));
 function showDialog(id){if(id!=='dialog'&&$('dialog').open)$('dialog').dataset.covered='true';if(!$(id).open)$(id).showModal();if(id==='edit')requestAnimationFrame(resizeEditor)}
-function open(caseId){showDialog('dialog');if(caseId){$('search').value=caseId;$('filter').value='';render();if(writable())editCase(caseId)}}
+function open(caseId){showDialog('dialog');if(caseId){$('search').value=caseId;$('filter').value='';caseIdFilter.reset();render();if(writable())editCase(caseId)}}
 async function requestReview(caseId,selected){
   if(busy)return;
   if(!auth.authenticated){pendingReview={caseId,selected};render();notice('请先登录复核账号，登录后继续所选用例的复核。');showDialog('account-dialog');return}
