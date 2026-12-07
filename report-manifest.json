@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T16:25:33+09:00",
+  "generated_at": "2026-12-07T17:54:34+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 734,
+        "passed": 735,
         "skipped": 20,
-        "failed": 37
+        "failed": 36
       },
       "cases": [
         {
@@ -8928,14 +8928,14 @@
         },
         {
           "id": "API-UR2-AIC-006",
-          "name": "智能设置缺省周期后返回周期默认补全反馈元数据",
-          "status": "failed",
+          "name": "智能设置明确明天18:00时创建单次提醒，不补全周期",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-07T11:04:39.151+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 4,
+          "step_definition_count": 8,
           "actual_step_count": 0
         },
         {
@@ -35508,20 +35508,6 @@
       "case_id": "API-UR3-LOSS-006",
       "file": "api/c51f07572d34b3bd4259662d-attachment.txt",
       "sha256": "3227f1c12682cba87304be0d05b36de08caf40cac2b560ca02f9c3e47d51a33d",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-006",
-      "file": "api/03de3e4090e8dd98d3c3b48a-attachment.txt",
-      "sha256": "93e37359ec82f174dcfbb0cb3b36287737b1991f7b2301b69725d24552366d5d",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-006",
-      "file": "api/3d305843cb722aa9d567c64d-attachment.txt",
-      "sha256": "cedcbe8a7a96270d546b038c39f7ef49b683316c6091ed8ca7823f1a88b4a18a",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
