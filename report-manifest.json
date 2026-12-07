@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T11:10:05+09:00",
+  "generated_at": "2026-12-07T12:51:49+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 658,
-        "skipped": 77,
-        "failed": 11
+        "passed": 707,
+        "skipped": 19,
+        "failed": 20
       },
       "cases": [
         {
@@ -3111,7 +3111,7 @@
           "name": "字段名称多语言 zh-CN",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-06T12:28:32.330+09:00",
+          "executed_at": "2026-12-07T11:49:47.667+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -6205,9 +6205,9 @@
         {
           "id": "API-UR2-NLP-025",
           "name": "不存在的日期不静默改期",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-06T11:59:21.021+09:00",
+          "executed_at": "2026-12-07T11:49:54.797+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -6795,7 +6795,7 @@
           "name": "事件连续落库失败后的持久化保障",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-06T11:52:58.729435+09:00",
+          "executed_at": "2026-12-07T12:02:00.955356+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -6807,7 +6807,7 @@
           "name": "通知发送失败后的发送状态与去重",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-06T11:53:08.938038+09:00",
+          "executed_at": "2026-12-07T12:02:30.695599+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -6819,7 +6819,7 @@
           "name": "提交前操作者和提醒对象撤权复核",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-06T11:53:16.424579+09:00",
+          "executed_at": "2026-12-07T12:02:57.846587+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -7933,9 +7933,9 @@
         {
           "id": "API-UR2-COV-LIFE-012",
           "name": "字段配置异常后完成任务，提醒未切换已停止",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-06T12:01:43+09:00",
+          "executed_at": "2026-12-07T11:54:17.632+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8053,9 +8053,9 @@
         {
           "id": "API-UR2-NOTI-007",
           "name": "编辑移除提醒对象不发送取消通知",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-06T12:28:56.074+09:00",
+          "executed_at": "2026-12-07T11:50:28.106+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8065,9 +8065,9 @@
         {
           "id": "API-UR2-AIC-004",
           "name": "已有任务AI混合合法与无编辑权对象仅创建合法子集",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-06T12:29:01.632+09:00",
+          "executed_at": "2026-12-07T11:50:35.132+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8149,9 +8149,9 @@
         {
           "id": "API-UR2-NLP-041",
           "name": "多人各自完成同一要求仍合并为同周期单条提醒",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-06T13:03:33.145+09:00",
+          "executed_at": "2026-12-07T11:50:44.413+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8161,9 +8161,9 @@
         {
           "id": "API-UR2-AIC-005",
           "name": "智能设置混合不明确项目字段和合法评论时不静默丢弃字段",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-06T13:03:39.467+09:00",
+          "executed_at": "2026-12-07T11:50:53.811+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8211,7 +8211,7 @@
           "name": "跨时区创建通知保留安排人城市及时区显示信息",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-06T14:54:24.684+09:00",
+          "executed_at": "2026-12-07T11:50:54.742+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8221,9 +8221,9 @@
         {
           "id": "API-UR3-NAME-001",
           "name": "空间创建人非提醒参与人可读取全部已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:11:45.697+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8233,9 +8233,9 @@
         {
           "id": "API-UR3-NAME-002",
           "name": "空间管理员非提醒参与人可读取全部已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:11:52.961+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8245,9 +8245,9 @@
         {
           "id": "API-UR3-NAME-003",
           "name": "项目创建人非提醒参与人可读取全部已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:12:01.041+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8257,9 +8257,9 @@
         {
           "id": "API-UR3-NAME-004",
           "name": "项目管理员非提醒参与人可读取全部已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:12:08.690+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8269,9 +8269,9 @@
         {
           "id": "API-UR3-NAME-005",
           "name": "项目执行人非提醒参与人可读取全部已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:12:16.702+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8281,9 +8281,9 @@
         {
           "id": "API-UR3-NAME-006",
           "name": "任务创建人非提醒参与人可读取全部已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:12:25.980+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8293,9 +8293,9 @@
         {
           "id": "API-UR3-NAME-007",
           "name": "任务执行人非提醒参与人可读取全部已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:12:33.485+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8305,9 +8305,9 @@
         {
           "id": "API-UR3-NAME-008",
           "name": "已设对象姓名可读不扩大新增候选和修改权限",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:03:57.176+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8317,9 +8317,9 @@
         {
           "id": "API-UR3-LOG-001",
           "name": "创建提醒权限覆盖操作记录中的已设对象姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:04:13.247+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8329,9 +8329,9 @@
         {
           "id": "API-UR3-LOG-002",
           "name": "移除对象后操作记录保留当时人员姓名",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:04:24.198+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8341,9 +8341,9 @@
         {
           "id": "API-UR3-LOSS-001",
           "name": "未完成对象失权后按剩余1/1完成并通知",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:14:13.701+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8353,9 +8353,9 @@
         {
           "id": "API-UR3-LOSS-002",
           "name": "已完成人员失权后不计入完成分子",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:14:34.984+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8365,9 +8365,9 @@
         {
           "id": "API-UR3-LOSS-003",
           "name": "部分字段完成的失权对象不阻塞剩余对象",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:14:57.888+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8377,9 +8377,9 @@
         {
           "id": "API-UR3-LOSS-004",
           "name": "全部对象失权不按0/0完成",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:15:19.103+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8389,9 +8389,9 @@
         {
           "id": "API-UR3-LOSS-005",
           "name": "失权后逾期统计仅计算剩余有效对象",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:24:49.111+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8401,9 +8401,9 @@
         {
           "id": "API-UR3-LOSS-006",
           "name": "权限事件和更新事件重复不重复完成通知",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:15:52.771+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8413,9 +8413,9 @@
         {
           "id": "API-UR3-LOSS-007",
           "name": "撤销一个角色但仍有另一编辑授权不算失权",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:33.856+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8425,9 +8425,9 @@
         {
           "id": "API-UR3-ONCE-SPACE-DONE",
           "name": "空间项目一次性截止后已更新仍保留提醒页",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:22:12.186+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8437,9 +8437,9 @@
         {
           "id": "API-UR3-ONCE-SPACE-OVERDUE",
           "name": "空间项目一次性截止后已逾期仍保留提醒页",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:22:42.799+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8449,9 +8449,9 @@
         {
           "id": "API-UR3-ONCE-GROUP-DONE",
           "name": "普通群一次性截止后已更新仍保留提醒页",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:23:22.572+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8461,9 +8461,9 @@
         {
           "id": "API-UR3-ONCE-GROUP-OVERDUE",
           "name": "普通群一次性截止后已逾期仍保留提醒页",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:24:03.997+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8473,9 +8473,9 @@
         {
           "id": "API-UR3-ONCE-TASK-COMPLETE",
           "name": "任务完成时仍从提醒页移除但保留任务关系",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:17:42.854+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8485,9 +8485,9 @@
         {
           "id": "API-UR3-ONCE-MIXED",
           "name": "同任务循环结束不隐藏仍应展示的一次性提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:24:19.384+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8499,7 +8499,7 @@
           "name": "默认17点已过不得自动改明天",
           "status": "skipped",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:34.398+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8509,9 +8509,9 @@
         {
           "id": "API-UR3-DEFAULT-002",
           "name": "默认上午9点已过不得顺延",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:16:11.017+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8523,7 +8523,7 @@
           "name": "批量包含一条默认时间已过整批不保存",
           "status": "skipped",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:51.154+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8535,7 +8535,7 @@
           "name": "默认时间已过纠正为明确明天后可重试",
           "status": "skipped",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:51.537+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8545,9 +8545,9 @@
         {
           "id": "API-UR3-OWNER-001",
           "name": "非执行人合法对象创建通知不附加执行人变更通知",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:16:27.854+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8557,9 +8557,9 @@
         {
           "id": "API-UR3-DRAFT-001",
           "name": "草稿执行人移除后唯一提醒对象为空拒绝保存",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:18:29.270+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8569,9 +8569,9 @@
         {
           "id": "API-UR3-DRAFT-002",
           "name": "草稿执行人移除后剩余对象可原子保存",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:20:38.818+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8581,9 +8581,9 @@
         {
           "id": "API-UR3-HISTORY-001",
           "name": "手动删除提醒保留历史数据和原任务执行人",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:25:35.539+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8593,9 +8593,9 @@
         {
           "id": "API-UR3-DESC-NOTE-001",
           "name": "描述只改说明计入成功且保留原周期",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:10:40.077+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8607,7 +8607,7 @@
           "name": "描述说明更新失败保留旧说明历史并准确反馈",
           "status": "skipped",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:17:18.246+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8617,9 +8617,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-001-S1",
           "name": "自然语言给有权限的空间创建人anrou1创建提醒成功｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:04:37.419+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8629,9 +8629,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-001-S2",
           "name": "自然语言给有权限的空间创建人anrou1创建提醒成功｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:04:50.383+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8641,9 +8641,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-002-S1",
           "name": "自然语言给有权限的空间管理员anrou8创建提醒成功｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:05:05.064+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8653,9 +8653,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-002-S2",
           "name": "自然语言给有权限的空间管理员anrou8创建提醒成功｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:05:18.910+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8665,9 +8665,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-003-S1",
           "name": "自然语言给有权限的项目创建人anrou7创建提醒成功｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:05:31.870+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8677,9 +8677,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-003-S2",
           "name": "自然语言给有权限的项目创建人anrou7创建提醒成功｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:05:45.264+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8689,9 +8689,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-004-S1",
           "name": "自然语言给有权限的项目管理员anrou6创建提醒成功｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:05:57.557+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8701,9 +8701,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-004-S2",
           "name": "自然语言给有权限的项目管理员anrou6创建提醒成功｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:06:12.473+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8713,9 +8713,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-005-S1",
           "name": "自然语言给有权限的项目执行人anrou4创建提醒成功｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:06:25.013+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8725,9 +8725,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-005-S2",
           "name": "自然语言给有权限的项目执行人anrou4创建提醒成功｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:06:38.970+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8737,9 +8737,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-006-S1",
           "name": "自然语言给有权限的任务创建人anrou14创建提醒成功｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:06:52.372+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8749,9 +8749,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-006-S2",
           "name": "自然语言给有权限的任务创建人anrou14创建提醒成功｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:07:05.761+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8761,9 +8761,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-007-S1",
           "name": "自然语言给有权限的任务执行人anrou16创建提醒成功｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:07:18.902+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8773,9 +8773,9 @@
         {
           "id": "API-UR3-AIPERM-ALLOW-007-S2",
           "name": "自然语言给有权限的任务执行人anrou16创建提醒成功｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:07:31.741+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8785,9 +8785,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-001-S1",
           "name": "自然语言给无权限的纯任务观察者anrou3创建提醒被拦截｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:07:43.742+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8797,9 +8797,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-001-S2",
           "name": "自然语言给无权限的纯任务观察者anrou3创建提醒被拦截｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:07:56.739+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8809,9 +8809,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-002-S1",
           "name": "自然语言给无权限的纯项目观察者anrou2创建提醒被拦截｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:08:09.336+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8821,9 +8821,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-002-S2",
           "name": "自然语言给无权限的纯项目观察者anrou2创建提醒被拦截｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:08:23.254+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8833,9 +8833,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-003-S1",
           "name": "自然语言给无权限的普通项目成员anrou5创建提醒被拦截｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:08:36.359+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8845,9 +8845,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-003-S2",
           "name": "自然语言给无权限的普通项目成员anrou5创建提醒被拦截｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:08:50.205+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8857,9 +8857,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-004-S1",
           "name": "自然语言给无权限的其他项目管理员anrou4创建提醒被拦截｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:03.964+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8869,9 +8869,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-004-S2",
           "name": "自然语言给无权限的其他项目管理员anrou4创建提醒被拦截｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:19.182+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8881,9 +8881,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-005-S1",
           "name": "自然语言给无权限的当前操作者不可见人员anrou21创建提醒被拦截｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:31.749+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8893,9 +8893,9 @@
         {
           "id": "API-UR3-AIPERM-DENY-005-S2",
           "name": "自然语言给无权限的当前操作者不可见人员anrou21创建提醒被拦截｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:09:46.120+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8905,9 +8905,9 @@
         {
           "id": "API-UR3-AIPERM-MIXED-DESC",
           "name": "保存描述同时指定有权及无权人员只创建合法子集",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:10:03.211+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8917,9 +8917,9 @@
         {
           "id": "API-UR3-AIPERM-REVOKE",
           "name": "AI已解析有权人员在正式提交前失权仍被拦截",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:14:59.559+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8929,9 +8929,9 @@
         {
           "id": "API-UR3-AIPERM-BATCH",
           "name": "AI批量一条有权一条全部无权整体拦截",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:10:24.081+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8941,9 +8941,9 @@
         {
           "id": "API-UR3-AIPERM-NO-ESCALATION-S1",
           "name": "自然语言要求先加执行人不能绕过提醒权限｜智能设置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:10:38.068+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8953,9 +8953,9 @@
         {
           "id": "API-UR3-AIPERM-NO-ESCALATION-S2",
           "name": "自然语言要求先加执行人不能绕过提醒权限｜已保存描述",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-07T12:10:52.812+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8978,7 +8978,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:19:41+09:00",
           "recording_count": 0,
-          "screenshot_count": 5,
+          "screenshot_count": 0,
           "source_screenshot_count": 5,
           "step_definition_count": 5,
           "actual_step_count": 0
@@ -9002,7 +9002,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:19:41+09:00",
           "recording_count": 0,
-          "screenshot_count": 5,
+          "screenshot_count": 0,
           "source_screenshot_count": 5,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9026,7 +9026,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:20:21+09:00",
           "recording_count": 0,
-          "screenshot_count": 4,
+          "screenshot_count": 0,
           "source_screenshot_count": 4,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9050,7 +9050,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:19:27+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9074,7 +9074,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:20:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 3,
+          "screenshot_count": 0,
           "source_screenshot_count": 3,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9098,7 +9098,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:20:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9122,7 +9122,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:20:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9170,7 +9170,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:21:48+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9194,7 +9194,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:23:57+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9218,7 +9218,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:24:22+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9242,7 +9242,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:23:34+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9266,7 +9266,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:24:41+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9290,7 +9290,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:21:48+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9314,7 +9314,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:23:02+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9338,7 +9338,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:44:42+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9362,7 +9362,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:38:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 5,
           "actual_step_count": 0
@@ -9386,7 +9386,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:38:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 6,
+          "screenshot_count": 1,
           "source_screenshot_count": 6,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9434,7 +9434,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:38:58+09:00",
           "recording_count": 0,
-          "screenshot_count": 4,
+          "screenshot_count": 0,
           "source_screenshot_count": 4,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9458,7 +9458,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:38:42+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9482,7 +9482,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:38:42+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9506,7 +9506,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:38:42+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9530,7 +9530,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:38:42+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9554,7 +9554,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:42:57+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9578,7 +9578,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:42:57+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9602,7 +9602,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:43:29+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9626,7 +9626,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:43:29+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9650,7 +9650,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:43:29+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9674,7 +9674,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:43:29+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9698,7 +9698,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:25:43+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9722,7 +9722,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:26:40+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -9746,7 +9746,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:26:40+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9770,7 +9770,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:49:20+09:00",
           "recording_count": 0,
-          "screenshot_count": 4,
+          "screenshot_count": 0,
           "source_screenshot_count": 4,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9794,7 +9794,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:41:03+09:00",
           "recording_count": 0,
-          "screenshot_count": 9,
+          "screenshot_count": 1,
           "source_screenshot_count": 9,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9818,7 +9818,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:41:48+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -9842,7 +9842,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:36:44+09:00",
           "recording_count": 0,
-          "screenshot_count": 3,
+          "screenshot_count": 0,
           "source_screenshot_count": 3,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -9890,7 +9890,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:29:08+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -9926,7 +9926,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:31:28+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9974,7 +9974,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:30:34+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -9998,7 +9998,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:30:34+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10022,7 +10022,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:29:34+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10058,7 +10058,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:32:08+09:00",
           "recording_count": 0,
-          "screenshot_count": 7,
+          "screenshot_count": 0,
           "source_screenshot_count": 7,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10082,7 +10082,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:30:52+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -10118,7 +10118,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:31:08+09:00",
           "recording_count": 0,
-          "screenshot_count": 5,
+          "screenshot_count": 0,
           "source_screenshot_count": 5,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -10178,7 +10178,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T19:18:55+09:00",
           "recording_count": 0,
-          "screenshot_count": 4,
+          "screenshot_count": 3,
           "source_screenshot_count": 4,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10250,7 +10250,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:32:50+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -10274,7 +10274,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:33:35+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -10298,7 +10298,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T19:22:29+09:00",
           "recording_count": 0,
-          "screenshot_count": 6,
+          "screenshot_count": 0,
           "source_screenshot_count": 6,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -10322,7 +10322,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T18:48:02+09:00",
           "recording_count": 0,
-          "screenshot_count": 8,
+          "screenshot_count": 0,
           "source_screenshot_count": 8,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -10406,7 +10406,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:00:09+09:00",
           "recording_count": 0,
-          "screenshot_count": 7,
+          "screenshot_count": 0,
           "source_screenshot_count": 7,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -10430,7 +10430,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:00:09+09:00",
           "recording_count": 0,
-          "screenshot_count": 3,
+          "screenshot_count": 0,
           "source_screenshot_count": 3,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -10454,7 +10454,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:06:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 5,
+          "screenshot_count": 0,
           "source_screenshot_count": 5,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -10478,7 +10478,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:07:40+09:00",
           "recording_count": 0,
-          "screenshot_count": 4,
+          "screenshot_count": 2,
           "source_screenshot_count": 4,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -10502,7 +10502,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T19:57:03+09:00",
           "recording_count": 0,
-          "screenshot_count": 2,
+          "screenshot_count": 0,
           "source_screenshot_count": 2,
           "step_definition_count": 2,
           "actual_step_count": 0
@@ -10526,7 +10526,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T19:56:19+09:00",
           "recording_count": 0,
-          "screenshot_count": 3,
+          "screenshot_count": 0,
           "source_screenshot_count": 3,
           "step_definition_count": 4,
           "actual_step_count": 0
@@ -10550,7 +10550,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:09:13+09:00",
           "recording_count": 0,
-          "screenshot_count": 3,
+          "screenshot_count": 0,
           "source_screenshot_count": 3,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10574,7 +10574,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:09:13+09:00",
           "recording_count": 0,
-          "screenshot_count": 3,
+          "screenshot_count": 0,
           "source_screenshot_count": 3,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10598,7 +10598,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:06:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10622,7 +10622,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:06:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10646,7 +10646,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:06:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10670,7 +10670,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:06:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10694,7 +10694,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:06:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10718,7 +10718,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:06:01+09:00",
           "recording_count": 0,
-          "screenshot_count": 1,
+          "screenshot_count": 0,
           "source_screenshot_count": 1,
           "step_definition_count": 1,
           "actual_step_count": 0
@@ -10742,7 +10742,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:09:13+09:00",
           "recording_count": 0,
-          "screenshot_count": 7,
+          "screenshot_count": 0,
           "source_screenshot_count": 7,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -10766,7 +10766,7 @@
           "report_client": "mac",
           "executed_at": "2026-12-02T20:09:13+09:00",
           "recording_count": 0,
-          "screenshot_count": 3,
+          "screenshot_count": 0,
           "source_screenshot_count": 3,
           "step_definition_count": 3,
           "actual_step_count": 0
@@ -18563,6 +18563,32 @@
   ],
   "evidence_issues": [
     {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-form-selected.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-three-selected.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-001",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-001",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18571,6 +18597,32 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-001",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-form-selected.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-multi-save-three-selected.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-002",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18583,6 +18635,28 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "space-empty-and-controls-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "space-empty-and-controls-empty-form.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "space-empty-and-controls-empty-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "space-empty-and-controls-before.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-003",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-003",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18591,6 +18665,20 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-003",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-pick-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "create-pick-before.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-004",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18603,6 +18691,24 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "edit-clear-persisted-three.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "edit-clear-cleared-picker.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "edit-clear-cleared-detail.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-005",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-005",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18613,6 +18719,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "edit-clear-reopened-empty.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-006",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-006",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18621,6 +18737,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-006",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "edit-clear-added-two.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-007",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18643,6 +18769,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "filter-operators-operators.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-010",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-010",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18651,6 +18787,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-010",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "filter-six-EQ.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-011",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18663,6 +18809,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "filter-ne-NE.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-012",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-012",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18671,6 +18827,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-012",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "filter-in-anrou4-in-anrou4.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-013",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18683,6 +18849,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "filter-nin-column-NIN.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-014",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-014",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18693,6 +18869,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "filter-operators-is-null.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-015",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-015",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18701,6 +18887,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-015",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "filter-nonnull-apply-is-not-null.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-016",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18717,6 +18913,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "me-final-current-account-filter.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-018",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-018",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18725,6 +18931,20 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-018",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-create-multi-create-form.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-create-multi-detail.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-019",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18739,6 +18959,26 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-019",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-create-multi-create-form.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-create-multi-three-selected.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-create-multi-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-create-multi-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-create-multi-before.png"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18756,6 +18996,28 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "group-empty-create-empty-form.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-empty-create-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-empty-create-empty-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-empty-create-before.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-022",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-022",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18764,6 +19026,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-022",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-clear-persisted-three.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-023",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18776,6 +19048,20 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "group-clear-empty-selection.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-clear-empty-detail.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-024",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-024",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18784,6 +19070,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-024",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "group-clear-empty-reopened.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-025",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18796,6 +19092,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "group-clear-two-readded.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-026",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-026",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18804,6 +19110,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-026",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "normal-six-IN.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-027",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18816,6 +19132,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "normal-six-EQ.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-028",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-028",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18824,6 +19150,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-028",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "normal-six-remaining-NE.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-029",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18836,6 +19172,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "normal-six-remaining-NIN.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-030",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-030",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18844,6 +19190,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-030",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "normal-six-remaining-IS_NULL.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-031",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18856,6 +19212,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "normal-six-remaining-IS_NOT_NULL.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-032",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-032",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18864,6 +19230,20 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-032",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-create-form-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-create-form-after.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-033",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18876,6 +19256,20 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "project-save-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-save-before.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-034",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-034",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18884,6 +19278,20 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-034",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-save-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-save-before.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-035",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18896,6 +19304,28 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "project-empty-create2-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-empty-create2-empty-project-form.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-empty-create2-empty-project-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-empty-create2-before.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-036",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-036",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18904,6 +19334,38 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-036",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-persist-clear-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-two-selected.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-persist-clear-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-persist-clear-project-empty.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-persist-clear-two-persisted.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-multi-two-saved.png"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18916,6 +19378,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "project-multi-persist-clear-two-persisted.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-038",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-038",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18924,6 +19396,24 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-038",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-clear-real-empty-picker.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-clear-real-empty-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-clear-real-empty-reopened.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-039",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18941,6 +19431,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "task-card-open-card-before-click.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-041",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-041",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18954,6 +19454,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-042",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-card-dom-project-card.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-043",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -18976,6 +19486,20 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "task-readonly-click-0.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "comment-compose-title-no-editor.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-046",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-046",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18986,6 +19510,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "comment-compose-title-no-editor.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-047",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-047",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -18994,6 +19528,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-047",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "task-readonly-click-1.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-048",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19011,6 +19555,40 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "project-readonly-click-添加描述.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-readonly-click-添加执行人.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-readonly-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-readonly-click-2人.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-readonly-loaded.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-readonly-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "project-readonly-click-待启动.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-050",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-050",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19023,6 +19601,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-050",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "comment-send-reply-comment-posted.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-051",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19038,6 +19626,32 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-052",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "comment-delete-own-own-deleted.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "comment-delete-own-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "comment-delete-own-delete-confirm.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "comment-delete-own-own-menu.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "comment-delete-own-before.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-053",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19065,6 +19679,10 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "entry-task-full-descendant.png"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-056",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19083,6 +19701,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "pure-tree-list-normal-list.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-059",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-059",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19091,6 +19719,20 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-059",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "normal-tree-open-root.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "normal-tree-open-sibling.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-060",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19103,6 +19745,36 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "entry-clean-project-follow-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "entry-clean-project-follow-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "entry-owner-project-revoke-project-observer-before-remove.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "entry-owner-project-revoke-project-observer-removed.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "entry-revoked-project-bot-revoked-project-card-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "entry-revoked-project-bot-revoked-project-card-result.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-062",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-062",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19111,6 +19783,44 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-062",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "remove-executor-cc2-unselected-executor.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "remove-executor-cc2-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "remove-executor-cc2-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "remove-executor-cc2-removed-executor-observer.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "executor-retained-read-executor-list.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "executor-retained-read-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "executor-retained-read-executor-detail.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "executor-retained-read-after.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-063",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19138,6 +19848,40 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-owner-revoke-four-project-main-removed.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-owner-revoke-four-project-child-removed.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-project-baseline-page-1.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-project-baseline-page-2.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-project-baseline-page-3.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-project-baseline-page-4.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-project-baseline-page-5.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-001",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-001",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19146,6 +19890,24 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-001",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-owner-revoke-four-normal-main-removed.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-owner-revoke-four-normal-child-removed.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-normal-baseline-page-1.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-002",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19158,6 +19920,32 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-owner-grant-open-after.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-owner-grant-project-main2-anrou3-only-selected.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-owner-grant-project-main2-main-granted-ui.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-formal-project-all-page1.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-formal-project-list-click.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-003",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-003",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19166,6 +19954,14 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-003",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-formal-positive-and-roles-formal-normal-all.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-formal-positive-and-roles-formal-normal-list-click.png"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19178,6 +19974,20 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-project-open-all-project-all-unfiltered.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-project-open-all-project-child-via-list.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-005",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-005",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19186,6 +19996,24 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-005",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-normal-open-all-all-before-list-click.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-normal-open-all-root-via-list.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-normal-open-all-child-via-root.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-006",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19198,6 +20026,24 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-project-baseline-page-1.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-role-and-controls-project-all-page-1.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-project-revoked-page-1.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-007",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-007",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19206,6 +20052,24 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-007",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-baseline-unfiltered-normal-baseline-page-1.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-role-and-controls-normal-all-page-1.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-normal-revoked-page-1.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-008",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19218,6 +20082,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-project-created.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-009",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-009",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19226,6 +20100,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-009",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-project-executed.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-010",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19238,6 +20122,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-project-followed.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-011",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-011",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19246,6 +20140,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-011",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-normal-created.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-012",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19258,6 +20162,16 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-normal-executed.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-013",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-013",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19266,6 +20180,16 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-013",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-formal-project-and-roles2-normal-followed.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-014",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19278,6 +20202,40 @@
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
     },
     {
+      "kind": "missing_evidence",
+      "file": "lst-final-owner-revoke-main-project-main-cc-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-owner-revoke-main-project-main-cc-removed.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-project-revoked-page-1.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-project-revoked-page-2.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-project-revoked-page-3.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-project-revoked-page-4.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-project-revoked-page-5.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-015",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
+    },
+    {
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-015",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
@@ -19286,6 +20244,24 @@
       "kind": "historical_action_trace_gap",
       "id": "UI-LST-015",
       "detail": "早期记录保留用例定义、实际入口/结果和媒体；没有逐次点击的时间日志。"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-owner-revoke-main-normal-main-cc-before.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-owner-revoke-main-normal-main-cc-removed.png"
+    },
+    {
+      "kind": "missing_evidence",
+      "file": "lst-final-revoked-unfiltered-normal-revoked-page-1.png"
+    },
+    {
+      "kind": "historical_screenshot_gap",
+      "id": "UI-LST-016",
+      "client": "mac",
+      "detail": "该历史通过记录缺少可发布截图；不能用事后截图冒充原执行证据。"
     },
     {
       "kind": "historical_action_trace_gap",
@@ -19369,36 +20345,6 @@
   ],
   "media": [
     {
-      "file": "dece59e497221508497d9098-attachment.png",
-      "sha256": "84add7d8c98b3deaa678dcbcb7821f3bab7ebccf564979d900b1ede24eb7dd02",
-      "bytes": 120006,
-      "type": "image/png"
-    },
-    {
-      "file": "7b20bb0d05988ba40a148b1d-attachment.png",
-      "sha256": "07ac2a65514b643232a7bf139191bab9b577bc3f37edfce65f9f44b55c02829e",
-      "bytes": 220450,
-      "type": "image/png"
-    },
-    {
-      "file": "95d3e5cdafa2180a980d3dc6-attachment.png",
-      "sha256": "8471feaea5844095c97906c81445e4741cbd349ecd488536984614efe1c4c3d7",
-      "bytes": 297462,
-      "type": "image/png"
-    },
-    {
-      "file": "de09aaadb8053c85c721502d-attachment.png",
-      "sha256": "e194a1220daf83c09163e96039a56d0787277e3bdd5c611b5ad83a0ed14685d3",
-      "bytes": 302538,
-      "type": "image/png"
-    },
-    {
-      "file": "96bb724ecc1158fb39848897-attachment.png",
-      "sha256": "148677d6aed179763e88af3400b26156823b901fa0fd46eca142a25311c1987b",
-      "bytes": 128929,
-      "type": "image/png"
-    },
-    {
       "file": "0220cfde12ed58a7b02d204f-attachment.png",
       "sha256": "d578ae783d25e76bb28dad936c92f02cb58d03ebba15b90b041a8f41ab278881",
       "bytes": 609279,
@@ -19429,63 +20375,9 @@
       "type": "image/png"
     },
     {
-      "file": "4d28b89f18bf9ab9813298cb-attachment.png",
-      "sha256": "84add7d8c98b3deaa678dcbcb7821f3bab7ebccf564979d900b1ede24eb7dd02",
-      "bytes": 120006,
-      "type": "image/png"
-    },
-    {
-      "file": "10692ef0012cf11394e6025f-attachment.png",
-      "sha256": "07ac2a65514b643232a7bf139191bab9b577bc3f37edfce65f9f44b55c02829e",
-      "bytes": 220450,
-      "type": "image/png"
-    },
-    {
-      "file": "c6bf69f569d7492fd25d52fc-attachment.png",
-      "sha256": "8471feaea5844095c97906c81445e4741cbd349ecd488536984614efe1c4c3d7",
-      "bytes": 297462,
-      "type": "image/png"
-    },
-    {
-      "file": "a477195e355b570565adac7f-attachment.png",
-      "sha256": "e194a1220daf83c09163e96039a56d0787277e3bdd5c611b5ad83a0ed14685d3",
-      "bytes": 302538,
-      "type": "image/png"
-    },
-    {
-      "file": "c6a313b267ba207cb145d836-attachment.png",
-      "sha256": "148677d6aed179763e88af3400b26156823b901fa0fd46eca142a25311c1987b",
-      "bytes": 128929,
-      "type": "image/png"
-    },
-    {
       "file": "5b1da97fbe506d42c89fa019-attachment.png",
       "sha256": "f3d330016520b2c39feb48b0151aa205a88381328a530df25f05a913042f3d1d",
       "bytes": 447565,
-      "type": "image/png"
-    },
-    {
-      "file": "07cb67f3471e9081dda0de98-attachment.png",
-      "sha256": "b1fd055d8963e0b299b9fa1430c6275f5686ffaa28c46e1a2593cc0b6477d6da",
-      "bytes": 294190,
-      "type": "image/png"
-    },
-    {
-      "file": "ea4ed92caa8329eb4c243eed-attachment.png",
-      "sha256": "bd66f32abba0ddf9c7726026b087fd021ce9a1d2cc13423af5d8022ae18a039d",
-      "bytes": 260807,
-      "type": "image/png"
-    },
-    {
-      "file": "4fc37d49ceadafa21b9fd659-attachment.png",
-      "sha256": "4e6e02f84e209142c3ca184a4a9f8680955d75720495d1b4ab139a97dbd538fa",
-      "bytes": 303767,
-      "type": "image/png"
-    },
-    {
-      "file": "b70ed41068563540ff6dc1bd-attachment.png",
-      "sha256": "47790f76f7b0a8f0cd7b623ba3ebb64be24247858f990895fd97bcaf2de3f4cf",
-      "bytes": 294511,
       "type": "image/png"
     },
     {
@@ -19501,18 +20393,6 @@
       "type": "image/png"
     },
     {
-      "file": "1a09f296fd1765922c48c501-attachment.png",
-      "sha256": "84add7d8c98b3deaa678dcbcb7821f3bab7ebccf564979d900b1ede24eb7dd02",
-      "bytes": 120006,
-      "type": "image/png"
-    },
-    {
-      "file": "c7ee547bef4b27bdaf404a8f-attachment.png",
-      "sha256": "d25862452269adc503c726e5e1cee3e584d7169446d15c3c2811277c0d1b9876",
-      "bytes": 248439,
-      "type": "image/png"
-    },
-    {
       "file": "7333135c3366087635372d6b-attachment.png",
       "sha256": "3fb26f70b8e8c90d573b28f9032d14f9e5efee8e8fc01f6185e5aa1291f9f519",
       "bytes": 484987,
@@ -19522,24 +20402,6 @@
       "file": "94c117627470c6a29212e866-attachment.png",
       "sha256": "d2080c3162b9c668a53c5fcc15e24526372f1f3957bd912a0bb61f0124b82ba9",
       "bytes": 483375,
-      "type": "image/png"
-    },
-    {
-      "file": "21c1e401ca8ad13718e956f1-attachment.png",
-      "sha256": "ffc309d212938512d904646739b433729fdae1175f58067d31cda47e7c059bd4",
-      "bytes": 142457,
-      "type": "image/png"
-    },
-    {
-      "file": "e0f526055341325331ae1054-attachment.png",
-      "sha256": "fad262f219e6d1526faf02bd252a8fd6a9c71461e1ba5149fb5f8bc3b180f21d",
-      "bytes": 131605,
-      "type": "image/png"
-    },
-    {
-      "file": "2f0e6aa68ea489204c7c91b3-attachment.png",
-      "sha256": "c0c0ab41898821c648165f20cf416fcf9c3a71429582e658f3315e40e58df9d2",
-      "bytes": 293948,
       "type": "image/png"
     },
     {
@@ -19561,21 +20423,9 @@
       "type": "image/png"
     },
     {
-      "file": "8c8283e6c153c77d8048c37e-attachment.png",
-      "sha256": "d57bdf086a6ce7a13aacea1cf2dfeb0c14ccd89340ac30cf68e89935e064fffb",
-      "bytes": 299826,
-      "type": "image/png"
-    },
-    {
       "file": "46e24e8c96b66ddcf70257f6-attachment.png",
       "sha256": "e0d180929dc0d1cb1365ffee10bf0034ec0a904a99e6a8d18134a08239e2de8c",
       "bytes": 608694,
-      "type": "image/png"
-    },
-    {
-      "file": "3ec22fbb07428a792cdeba42-attachment.png",
-      "sha256": "7cbf12acd52e32ab14355bf245261da060c1f7db42d496425f08e118bb0af05e",
-      "bytes": 294459,
       "type": "image/png"
     },
     {
@@ -19603,12 +20453,6 @@
       "type": "image/png"
     },
     {
-      "file": "5f8c5dab859e9627c30cc7c9-attachment.png",
-      "sha256": "2c0671ff3e6110ad75a9569e9c4f4df60ac677540a5d5d17521aa793f4277d35",
-      "bytes": 288854,
-      "type": "image/png"
-    },
-    {
       "file": "9676d9938d56e4468f0fa1f7-attachment.png",
       "sha256": "5244a365ed76712739cfa4db2bb6ceff06fe17b0592067b062d9485b65bde737",
       "bytes": 842979,
@@ -19624,12 +20468,6 @@
       "file": "a54a67855919b589d423cf2e-attachment.png",
       "sha256": "57b7a76968fd9b972506823179c5431637fd2391dea4580d762dfeb5527f541f",
       "bytes": 794862,
-      "type": "image/png"
-    },
-    {
-      "file": "43ae8df6c6e80aee70db4de8-attachment.png",
-      "sha256": "e6d9d7ce8f3313719340627b35918ae81b57af20e5a073043bc9dd0ae9d9a792",
-      "bytes": 228322,
       "type": "image/png"
     },
     {
@@ -19651,12 +20489,6 @@
       "type": "image/png"
     },
     {
-      "file": "41aa46ca5da1f4ebd927de86-attachment.png",
-      "sha256": "26ba314360b276897fcdaeaaa2629dd31f7e2047bb8c34acd867e598125b4ca7",
-      "bytes": 227261,
-      "type": "image/png"
-    },
-    {
       "file": "e12bed579e34d0cdb115d453-attachment.png",
       "sha256": "4ac7b5c93c0bcb0b538ec5c5c444d5baf1196f2f21a071bf595e22fcf7368611",
       "bytes": 571818,
@@ -19666,12 +20498,6 @@
       "file": "936735e2e38d4cd464f2f716-attachment.png",
       "sha256": "adba0c294852e1b0941a57b4501057bfcb05091aa779799dc89aa8c8d460b574",
       "bytes": 532705,
-      "type": "image/png"
-    },
-    {
-      "file": "78c11da67ff91eb85acd51a5-attachment.png",
-      "sha256": "d6e17dbf8d0a0e447980d8995ff0eae8e565f216f36a06fae83967b2664a94ff",
-      "bytes": 224802,
       "type": "image/png"
     },
     {
@@ -19687,12 +20513,6 @@
       "type": "image/png"
     },
     {
-      "file": "df607a5db15f20d3c0c7560f-attachment.png",
-      "sha256": "d3d02e747d7f6ee7d7206cd647643314648d9543cb4e13dd0e6ba1acfa5cb9d1",
-      "bytes": 291256,
-      "type": "image/png"
-    },
-    {
       "file": "ff4dea2c4c27ff9c403679cf-attachment.png",
       "sha256": "3b5a598f91e20060e0b06a71bece9947d72dac7ce9f65d00f136449e54fc3278",
       "bytes": 570783,
@@ -19702,12 +20522,6 @@
       "file": "d1e718d5cec063d5f810d426-attachment.png",
       "sha256": "7479873a13886090ec33d654802d1d52479509e04d8617865e7e232495cdee63",
       "bytes": 469426,
-      "type": "image/png"
-    },
-    {
-      "file": "c1ffc595d8e444043bae53b3-attachment.png",
-      "sha256": "4b320fb6d9f4f541829fa6292352d9aea3787ff16f87ffe07cd3f9a1b8d980a1",
-      "bytes": 225117,
       "type": "image/png"
     },
     {
@@ -19723,21 +20537,9 @@
       "type": "image/png"
     },
     {
-      "file": "37f7b8ad9db2bdbbd001168f-attachment.png",
-      "sha256": "3ad2e1699eb37ac1fe2cbf8e7d15eaf1e840629e3e1201793479e769f42cb9b1",
-      "bytes": 226233,
-      "type": "image/png"
-    },
-    {
       "file": "c85f436b8aef32b67453b633-attachment.png",
       "sha256": "62462fdeb6ada786bd7e9793e1c6d21e609a437550aa5929bd950dfc175068b3",
       "bytes": 517567,
-      "type": "image/png"
-    },
-    {
-      "file": "cb818f8f396c81f6a03d448f-attachment.png",
-      "sha256": "806d9241edf8233f83ca9a3eef1286ba875e7547cce31c454772b46de474512c",
-      "bytes": 217449,
       "type": "image/png"
     },
     {
@@ -19756,18 +20558,6 @@
       "file": "0a289586d5c793f29cf7224d-attachment.png",
       "sha256": "9c5c7655c32f9a4c9c9866fed599f0b1428197cd88216bd2123a3198832f1f9b",
       "bytes": 1052751,
-      "type": "image/png"
-    },
-    {
-      "file": "a0652721701b56cd3d894e5c-attachment.png",
-      "sha256": "d6922ec3db6879902ebe0a45af22f76b63938dd35e0dbe17477be84cdd6ca802",
-      "bytes": 183662,
-      "type": "image/png"
-    },
-    {
-      "file": "0479cd6acd4d1875f2bed695-attachment.png",
-      "sha256": "aa5b06a17cbacd206cfafbb9a2d64f03bb5bc8eb66a2d5faa7fc13c3543a7fc0",
-      "bytes": 277505,
       "type": "image/png"
     },
     {
@@ -19795,37 +20585,7 @@
       "type": "image/png"
     },
     {
-      "file": "528188b2b269f313060d4044-attachment.png",
-      "sha256": "d6922ec3db6879902ebe0a45af22f76b63938dd35e0dbe17477be84cdd6ca802",
-      "bytes": 183662,
-      "type": "image/png"
-    },
-    {
-      "file": "aedafad7f8772f44ba8705aa-attachment.png",
-      "sha256": "34f069254b8457e3c79ed197eea962908a10dc495c9536efda620e620f202f08",
-      "bytes": 104112,
-      "type": "image/png"
-    },
-    {
-      "file": "21a71d93720c0341160fc85b-attachment.png",
-      "sha256": "aa5b06a17cbacd206cfafbb9a2d64f03bb5bc8eb66a2d5faa7fc13c3543a7fc0",
-      "bytes": 277505,
-      "type": "image/png"
-    },
-    {
-      "file": "cad1ef57e56d5ac284678975-attachment.png",
-      "sha256": "aa5b06a17cbacd206cfafbb9a2d64f03bb5bc8eb66a2d5faa7fc13c3543a7fc0",
-      "bytes": 277505,
-      "type": "image/png"
-    },
-    {
-      "file": "675e58fdc1015260efa6e4f3-attachment.png",
-      "sha256": "64f54c0b3efb2a0f5ce1e4c3f3d99ebee3de8872797b4a594527f39739cf28ff",
-      "bytes": 181138,
-      "type": "image/png"
-    },
-    {
-      "file": "b69849f27ace34817e3d864c-attachment.png",
+      "file": "b2e780e53ecf88012a9c43e7-attachment.png",
       "sha256": "bbe51c7c9b9dce8538092aac24cc3557a3e13ff782806e44a78ecb58cb4e5992",
       "bytes": 95818,
       "type": "image/png"
@@ -19855,30 +20615,6 @@
       "type": "image/png"
     },
     {
-      "file": "7b857c3ff8a31fb643678d86-attachment.png",
-      "sha256": "65f2d18638d1e6d8a221b6c4ec36660c28fa30607faf72549de78424b7519ae8",
-      "bytes": 261312,
-      "type": "image/png"
-    },
-    {
-      "file": "84c6c6dc15c69512d7a4a392-attachment.png",
-      "sha256": "a792991eb142dddb0aa9b2539c507d3730a4ee68bff4de11414143f75c9f659f",
-      "bytes": 277547,
-      "type": "image/png"
-    },
-    {
-      "file": "eb1952ea223bb8893f97a8d0-attachment.png",
-      "sha256": "a792991eb142dddb0aa9b2539c507d3730a4ee68bff4de11414143f75c9f659f",
-      "bytes": 277547,
-      "type": "image/png"
-    },
-    {
-      "file": "42b3881fbe6792ed89973d93-attachment.png",
-      "sha256": "ba3b1c579c987011b5f53f89f91909baf643a49c251ab0543a56a8f96cdce89d",
-      "bytes": 274812,
-      "type": "image/png"
-    },
-    {
       "file": "86e24c5cefb109535aac8a54-attachment.png",
       "sha256": "e0c34e3ccc4d767c0e834a55016043e19e28bbcd60a00ab239fa6fd0dcdc95cb",
       "bytes": 500491,
@@ -19897,12 +20633,6 @@
       "type": "image/png"
     },
     {
-      "file": "0ec3d5f8ef81cf6747232763-attachment.png",
-      "sha256": "67c6333cc34ccfa7de408a7c83ddd0a00277c4d74dbf08153a21f794a63a1030",
-      "bytes": 133604,
-      "type": "image/png"
-    },
-    {
       "file": "e59907e992347dd69d53081f-attachment.png",
       "sha256": "8935d53ae25a8cb914672bdc85a48430590491e436611d09612a38e12616f1f6",
       "bytes": 625219,
@@ -19912,18 +20642,6 @@
       "file": "83b12bd897d261ecfa68ba66-attachment.png",
       "sha256": "ab68dbdf0c6ace1ce41b6350e898d9ca2e10e69a4539c3a40763c67f09037afb",
       "bytes": 445855,
-      "type": "image/png"
-    },
-    {
-      "file": "33d2488bbc11a5b85bee77cf-attachment.png",
-      "sha256": "f57121e08e955b00f0392b73560f5f432e0576a7e31a68ede244f34ac159e3da",
-      "bytes": 121982,
-      "type": "image/png"
-    },
-    {
-      "file": "c8548c187f912a5f8bf1fbf4-attachment.png",
-      "sha256": "0cf09171276efafbba2a5b4df86bbba15d9cd9272d1e015c7ad72006c2a622bf",
-      "bytes": 277635,
       "type": "image/png"
     },
     {
@@ -19939,21 +20657,9 @@
       "type": "image/png"
     },
     {
-      "file": "3edbdd0be28dce2affd9d3dc-attachment.png",
-      "sha256": "e05ca89a92583cd121c92df43d677bbe604318e93adbe8bdc14a62b1ebdfdd9b",
-      "bytes": 275472,
-      "type": "image/png"
-    },
-    {
       "file": "7eed33c2cbfddaf51fb9205b-attachment.png",
       "sha256": "12798629780082dfaa0814ae356e7676e8de83cea71f64cc5f8e261e2db96d1a",
       "bytes": 608701,
-      "type": "image/png"
-    },
-    {
-      "file": "bb2bd39081c0dc29cfffb6c4-attachment.png",
-      "sha256": "5db17521fe48c5ddded0dbea284f14dafa6f3d5fb36419dce7788c2875fba8d8",
-      "bytes": 276875,
       "type": "image/png"
     },
     {
@@ -19966,12 +20672,6 @@
       "file": "8a3522b2131698a259299ab6-attachment.png",
       "sha256": "9698ec522de18683595544b8f0bd7d9f70c87104a0eecbb83ffae571a00ab0c4",
       "bytes": 645344,
-      "type": "image/png"
-    },
-    {
-      "file": "eecda2c94e6ff0e41f77a482-attachment.png",
-      "sha256": "eda600dc9212b9fd971b4c7de0f3e4abf3b7deef61e351073d4d9c14b1894f52",
-      "bytes": 217265,
       "type": "image/png"
     },
     {
@@ -19993,12 +20693,6 @@
       "type": "image/png"
     },
     {
-      "file": "0e8cf7f23a2d6f589c6a2067-attachment.png",
-      "sha256": "2db6250a6e4f44a16e13e91a60e9d46c1798c493cc2d81fda792602695665ca3",
-      "bytes": 212595,
-      "type": "image/png"
-    },
-    {
       "file": "962453f904470859c68a8a36-attachment.png",
       "sha256": "10478565a3ae6c49fe6c22c5299ca5621bfa37b873e2294bbcbeda819655d087",
       "bytes": 832560,
@@ -20008,12 +20702,6 @@
       "file": "02af02c05702dea03cfa3741-attachment.png",
       "sha256": "1a636ac1c5afb4d96f2f85a219eba58e06fa08131d6ccaf925f13331504a01a2",
       "bytes": 820695,
-      "type": "image/png"
-    },
-    {
-      "file": "546b95240466843e843c62ec-attachment.png",
-      "sha256": "84f0e7f8c04ea35228d70eb10883eb0835c359c4e9b73001565e1627cd62311f",
-      "bytes": 213945,
       "type": "image/png"
     },
     {
@@ -20029,12 +20717,6 @@
       "type": "image/png"
     },
     {
-      "file": "9ca8453cccb4853f5da5cba7-attachment.png",
-      "sha256": "d1ea9c092d42ce72d85e37d8325ba1ecacbfdce01f845722e8bc17f3fc015706",
-      "bytes": 246053,
-      "type": "image/png"
-    },
-    {
       "file": "94e3219324f0f7fc62db3782-attachment.png",
       "sha256": "36f8ceb27e8e7fcf5c371ec95ac93300dc29ae49903655df669bb4c41feaff80",
       "bytes": 834285,
@@ -20044,12 +20726,6 @@
       "file": "5c4ccc4a0f5d7595a244eb88-attachment.png",
       "sha256": "c6e05e4069bc0952dcfb71bb52482f83aae38d8ffe00eec4e0f6fc051f6220eb",
       "bytes": 992814,
-      "type": "image/png"
-    },
-    {
-      "file": "5a32d6ea2f8a0a210a2b5a85-attachment.png",
-      "sha256": "f630263e231f4da7eede17833e9df7747fd772b4080c032b6e1839c8424a5e84",
-      "bytes": 235616,
       "type": "image/png"
     },
     {
@@ -20065,12 +20741,6 @@
       "type": "image/png"
     },
     {
-      "file": "ccd62a407b8844400b22a7b4-attachment.png",
-      "sha256": "582c4a6e11f05644a7e1407a3d727fdd2b62073681090af0fc2b7785069ba0cc",
-      "bytes": 235984,
-      "type": "image/png"
-    },
-    {
       "file": "3c1f0aef8ce03c9799ee6e0f-attachment.png",
       "sha256": "e09db72db57d79ffb474489a96461b863def07c9ad849b8ec15adbffa66e6762",
       "bytes": 827186,
@@ -20080,18 +20750,6 @@
       "file": "68ba17a806a29f9f3f821b01-attachment.png",
       "sha256": "1f4a513102ff1db5c681626b421ab20c7ec513e43c094c89b03456c5b4e13f15",
       "bytes": 985735,
-      "type": "image/png"
-    },
-    {
-      "file": "8091c884c3464f6a79bc8252-attachment.png",
-      "sha256": "f33eb04c7a2f585ff5a0f8dc46ca2021e15194a410631809278cd9aa37e0d783",
-      "bytes": 297593,
-      "type": "image/png"
-    },
-    {
-      "file": "f941f616520b726e6cbd52fe-attachment.png",
-      "sha256": "cef388dd2b2716aaf182f2f329173eb38bd3737339a06daa21f8f11f17070c2c",
-      "bytes": 226858,
       "type": "image/png"
     },
     {
@@ -20113,18 +20771,6 @@
       "type": "image/png"
     },
     {
-      "file": "8035f84a8756c2e09eb5ca50-attachment.png",
-      "sha256": "06162e36165596297eeb7a68105ed2061172362654549b788d123cb37f4cda86",
-      "bytes": 303744,
-      "type": "image/png"
-    },
-    {
-      "file": "294e3d32f4b08b142a66bec2-attachment.png",
-      "sha256": "22bc491973327a1cb3c88a2bd2eddc7ea5edd69774f9959441f4e249502443c3",
-      "bytes": 140628,
-      "type": "image/png"
-    },
-    {
       "file": "063f918247ac447fe9608d31-attachment.png",
       "sha256": "1782238c9de374fef24b2ea187194a4e833127c303d8afc9e3861435fe063a26",
       "bytes": 710539,
@@ -20140,18 +20786,6 @@
       "file": "f52d354c797abc351de60eb6-attachment.png",
       "sha256": "5c186dce68121419fbf3d3d7be9aad307ab9aef46a975515ef29c4d3bea2dd45",
       "bytes": 618035,
-      "type": "image/png"
-    },
-    {
-      "file": "c4de7f747639bb456bc588e5-attachment.png",
-      "sha256": "06162e36165596297eeb7a68105ed2061172362654549b788d123cb37f4cda86",
-      "bytes": 303744,
-      "type": "image/png"
-    },
-    {
-      "file": "c24345394fa54da48cfbe644-attachment.png",
-      "sha256": "22bc491973327a1cb3c88a2bd2eddc7ea5edd69774f9959441f4e249502443c3",
-      "bytes": 140628,
       "type": "image/png"
     },
     {
@@ -20179,30 +20813,6 @@
       "type": "image/png"
     },
     {
-      "file": "a08626d61f7407b740f4e896-attachment.png",
-      "sha256": "a280ee48457a702578cb8ee17b2b391d54a26dd988eca1d6080cc7197d5e2a8c",
-      "bytes": 302635,
-      "type": "image/png"
-    },
-    {
-      "file": "1af8eebd34a68560dd68cb37-attachment.png",
-      "sha256": "ab12b60726fb262d4bdbff44f67efc0b7f0261aa0d71bf840220af17121f8657",
-      "bytes": 231478,
-      "type": "image/png"
-    },
-    {
-      "file": "6cc9b59a0df058e8ba7dccf2-attachment.png",
-      "sha256": "b231563eb328a36a57e2f59390ca5a7e0d93d263c36e146507131092f3daba7a",
-      "bytes": 305171,
-      "type": "image/png"
-    },
-    {
-      "file": "ec336f84f96d0611812a5f79-attachment.png",
-      "sha256": "09451f963cac6e2a3d7a6df78f73acf263d5e6bb242ca331aeec90aab8df6cea",
-      "bytes": 210797,
-      "type": "image/png"
-    },
-    {
       "file": "2068d3c956195d16bf94c675-attachment.png",
       "sha256": "c5e30fcba6467dcc4acc02696cb0873e2f42684361c0545f9b63fefb5f5702fe",
       "bytes": 420941,
@@ -20215,55 +20825,7 @@
       "type": "image/png"
     },
     {
-      "file": "ed37668e32e5a3e01aa8e6d7-attachment.png",
-      "sha256": "af489fda108b8456e69d873a7e1b3294fe0e19fee9069161018d32bab2fa747a",
-      "bytes": 291502,
-      "type": "image/png"
-    },
-    {
-      "file": "fcb7d241d8f6177ddd4fd07b-attachment.png",
-      "sha256": "526b5fc057331d640a19d00865f7ae68c2e3e332c12b26fd53d0afbf66f42f3b",
-      "bytes": 131893,
-      "type": "image/png"
-    },
-    {
-      "file": "29710d227e3d3c73e4ed1810-attachment.png",
-      "sha256": "81610372d6be8f33e36e7344e5810e9ebe044f2c3719a81486e41ce60fc16302",
-      "bytes": 322130,
-      "type": "image/png"
-    },
-    {
-      "file": "82d55419d68b57ec018f2675-attachment.png",
-      "sha256": "dc1fb14c234da656819693b31e30b720c1e634c313e15e3bf9abd142bd166e37",
-      "bytes": 299347,
-      "type": "image/png"
-    },
-    {
-      "file": "285d11a9c3742a33d3b285ad-attachment.png",
-      "sha256": "1036f29fd4181a628da151570a12bfc8d466008b764f950dc79313cf83d77eaa",
-      "bytes": 294543,
-      "type": "image/png"
-    },
-    {
-      "file": "8487212c4260aa1aa951e82a-attachment.png",
-      "sha256": "40626e1e95f449c53f00814a2d26cd14ac620695e9200c2515de4869469ab381",
-      "bytes": 291506,
-      "type": "image/png"
-    },
-    {
-      "file": "ef1f1a69a27f109cd52cf2f1-attachment.png",
-      "sha256": "17238376616bffe69ae61ba6888f3b9fc0076a7811fcae5a40745121594219d5",
-      "bytes": 124326,
-      "type": "image/png"
-    },
-    {
-      "file": "c892616d4f51e480a909ddb2-attachment.png",
-      "sha256": "914e6fc5b15b42a52c93bfb10925f290fe2aa96a3d659adafc77f73af06bb522",
-      "bytes": 294003,
-      "type": "image/png"
-    },
-    {
-      "file": "ebdef222f7fe4922b8e29a4c-attachment.png",
+      "file": "6a5afed3fd8a581913006402-attachment.png",
       "sha256": "c4116267528fed5860d80333592817e2bc6186708f668b7ecf3f4e49243d9c99",
       "bytes": 317669,
       "type": "image/png"
@@ -20278,12 +20840,6 @@
       "file": "4860e7aa31bc881a42bbee34-attachment.png",
       "sha256": "dd379e244230109ce48b7b6f102768c245d50599d56d8ca54009fbc463ec0294",
       "bytes": 628803,
-      "type": "image/png"
-    },
-    {
-      "file": "c8735133446abd5f86b27bb0-attachment.png",
-      "sha256": "17238376616bffe69ae61ba6888f3b9fc0076a7811fcae5a40745121594219d5",
-      "bytes": 124326,
       "type": "image/png"
     },
     {
@@ -20302,24 +20858,6 @@
       "file": "21d3ce1d6bdf90859f685e3c-attachment.png",
       "sha256": "d22a9df9808f07a0acc0c2522d6e3985f6a21d685559161da570b5b4e96b2149",
       "bytes": 495781,
-      "type": "image/png"
-    },
-    {
-      "file": "0c65f891cdd8f3238511bfb6-attachment.png",
-      "sha256": "5c0b4f6dc4fd609f4f8fc7c4d0a512facf5a502e2c44ee1ad170b06ff3d968c7",
-      "bytes": 121857,
-      "type": "image/png"
-    },
-    {
-      "file": "805f773cb848521ea5a1fa45-attachment.png",
-      "sha256": "c20ae80d945d569565d9b1360c9c2a80690d43d6ce477672e485566e23208a20",
-      "bytes": 304717,
-      "type": "image/png"
-    },
-    {
-      "file": "012d4ed2ecbbdae7f82db355-attachment.png",
-      "sha256": "1fe44729976081333d9af8fe0de0c772f456e75c8d18c62b8771a978af2d3225",
-      "bytes": 304167,
       "type": "image/png"
     },
     {
@@ -20353,12 +20891,6 @@
       "type": "image/png"
     },
     {
-      "file": "aa1a95ecff60882808087810-attachment.png",
-      "sha256": "ae08d2ce6cc723565d2c0ffc48fb28eade0b28aeadef72554205989348cafcfb",
-      "bytes": 204191,
-      "type": "image/png"
-    },
-    {
       "file": "007e83eacfbb33cd83ecf497-attachment.png",
       "sha256": "896088a57e22e70f27caa55131efd58668c1509f67bc63d910c6cd59a37450a2",
       "bytes": 743513,
@@ -20374,12 +20906,6 @@
       "file": "a76374a6acbf5687ea4935bb-attachment.png",
       "sha256": "8b24ee861afcbfcc34d51607cba20e3372b052613ecb4c5fcc272956b5346a6f",
       "bytes": 35656,
-      "type": "image/png"
-    },
-    {
-      "file": "e157cddf4fdf4ceda8134379-attachment.png",
-      "sha256": "00ab6a01d9c2e00f5665167eb053ba586d0707fe15b6b4220983136524f34747",
-      "bytes": 205417,
       "type": "image/png"
     },
     {
@@ -20413,18 +20939,6 @@
       "type": "image/png"
     },
     {
-      "file": "a799567079ab41d54aada86d-attachment.png",
-      "sha256": "51020ad8073be80c62dc6e468d8c22f53b47058747c12330df62cfa86f759706",
-      "bytes": 41329,
-      "type": "image/png"
-    },
-    {
-      "file": "0455e5d3c48160430fa68d6b-attachment.png",
-      "sha256": "699b13135fc1dc294fd8b6e9a59e6b04c4a3204ce20ca561036489a697606316",
-      "bytes": 42013,
-      "type": "image/png"
-    },
-    {
       "file": "9c6bd8f47701d07982902a24-attachment.png",
       "sha256": "f59c314ee1e0767b25eeb8644ce4de795caf837ba2ac6a062da6917a596ee26d",
       "bytes": 1046167,
@@ -20443,21 +20957,9 @@
       "type": "image/png"
     },
     {
-      "file": "2ac3e80d08509900f08748f5-attachment.png",
-      "sha256": "699b13135fc1dc294fd8b6e9a59e6b04c4a3204ce20ca561036489a697606316",
-      "bytes": 42013,
-      "type": "image/png"
-    },
-    {
       "file": "72081a83e789ef89a2611a02-attachment.png",
       "sha256": "97ced5b4e70045de8bfa76421acc0f9a91aa5bb32a0e2ef3a03f0c9cda324542",
       "bytes": 621775,
-      "type": "image/png"
-    },
-    {
-      "file": "2fa323b1e7d9724883f69948-attachment.png",
-      "sha256": "159beb2e4ac91f663644528b248f138e8a8fe9944c17f8963c8f6f1ac845d1b8",
-      "bytes": 68187,
       "type": "image/png"
     },
     {
@@ -20497,48 +20999,6 @@
       "type": "image/png"
     },
     {
-      "file": "0dd010a1b0d619d53041f581-attachment.png",
-      "sha256": "ffcac2e5b423be09417a2ac3ede9418111c0fc6ef2793783ddeacf6c59d5f1db",
-      "bytes": 66245,
-      "type": "image/png"
-    },
-    {
-      "file": "780bc9cb87f702ce38ac9d9f-attachment.png",
-      "sha256": "bc664b56578fbdb5f43fedc727787d8cee810adab931592de0bb6d1254f64110",
-      "bytes": 65029,
-      "type": "image/png"
-    },
-    {
-      "file": "9ab3366e6259d236d35ced45-attachment.png",
-      "sha256": "89ed3091027d48f76e7ff17c2d1dc0294f67768cdc4a9328149f1135aa90d8fc",
-      "bytes": 66217,
-      "type": "image/png"
-    },
-    {
-      "file": "b4ef9ffa58c559607031db53-attachment.png",
-      "sha256": "51453e38220c1f1f7600010639e4658bd0cf8fb51de86777ab1795f45799eb32",
-      "bytes": 67967,
-      "type": "image/png"
-    },
-    {
-      "file": "7df099480c28c7b9f5a4dd8c-attachment.png",
-      "sha256": "1469be4be7278b784ac0070c3aa0abe73ea075df5b3fb2eba5001de32e3170d4",
-      "bytes": 59848,
-      "type": "image/png"
-    },
-    {
-      "file": "37da5c9f9632ac4d612768ae-attachment.png",
-      "sha256": "1469be4be7278b784ac0070c3aa0abe73ea075df5b3fb2eba5001de32e3170d4",
-      "bytes": 59848,
-      "type": "image/png"
-    },
-    {
-      "file": "c9f4040797ca52d6d8395889-attachment.png",
-      "sha256": "740c57ed2ea305e571f7ff309f154ea448a2ae037be8c599d2597a2308be09b4",
-      "bytes": 65940,
-      "type": "image/png"
-    },
-    {
       "file": "faafeec26b936e87b199b7c7-attachment.png",
       "sha256": "1e0a47bf424667ba1710653573f38991540b06c41e8ae79148508030c2d6f5b1",
       "bytes": 608806,
@@ -20554,12 +21014,6 @@
       "file": "e28ed7c8b9f79c4256d8c46f-attachment.png",
       "sha256": "3fac24faaab8718c976437a99392bffa742c65912fa233eee1c6f8e22cd2c0bc",
       "bytes": 493145,
-      "type": "image/png"
-    },
-    {
-      "file": "65dd931f833b28328fa49017-attachment.png",
-      "sha256": "626ff2c46b35a3020e9dfdacae42142676d66eee006cd38042e7f2353fe75c43",
-      "bytes": 45605,
       "type": "image/png"
     },
     {
@@ -20584,36 +21038,6 @@
       "file": "118fa8265a1f3539c261934a-attachment.png",
       "sha256": "cc035c4a0ad7702a3cdfdcb83aaa275ae3f7ddc679ed0f71df64a39043caf2d0",
       "bytes": 46195,
-      "type": "image/png"
-    },
-    {
-      "file": "afb096d16d192e26d1973561-attachment.png",
-      "sha256": "f4d941419936dff2e9037a600e97dbc44c15cbce1cadda3b2d19cb178e05b3b6",
-      "bytes": 44458,
-      "type": "image/png"
-    },
-    {
-      "file": "07f50fd93de8ad34b911afe2-attachment.png",
-      "sha256": "65b563d7281d89d703bb5b083f27cf8a1fa0eb2eaa9df7ab01207a404529b7d5",
-      "bytes": 41090,
-      "type": "image/png"
-    },
-    {
-      "file": "3d806dbc48f5858c76e9c6e5-attachment.png",
-      "sha256": "50efa1b4e996ae8c5eac154b85067631d8cb96fe2e1f7b5adb4fe6f334016bc7",
-      "bytes": 44000,
-      "type": "image/png"
-    },
-    {
-      "file": "4d5ae179e7195c3b6220a316-attachment.png",
-      "sha256": "b9339590f2dd39aaa820740c5c6ae02b2cb0fa9dcebce989f76e70122badc84a",
-      "bytes": 48667,
-      "type": "image/png"
-    },
-    {
-      "file": "540e1e2fd8d729cef90a004e-attachment.png",
-      "sha256": "08c09494f0ecd1bac56885cec0ba56b574b422a37e6d445451a1e5246b1a840d",
-      "bytes": 42790,
       "type": "image/png"
     },
     {
@@ -20677,13 +21101,7 @@
       "type": "image/png"
     },
     {
-      "file": "320850691abef42546a4e5c2-attachment.png",
-      "sha256": "418d1a2744bcfb1e93f1c4b6d8af81a8ba872d98975f8a20ca05013c4677384d",
-      "bytes": 29290,
-      "type": "image/png"
-    },
-    {
-      "file": "3f8d2eb47a6fee0a36e189b9-attachment.png",
+      "file": "4113e46337abb0d7397749ad-attachment.png",
       "sha256": "92cb8170df3379d3afee42d9086932eccada96d261957868b7084a6c8368888e",
       "bytes": 35949,
       "type": "image/png"
@@ -20692,12 +21110,6 @@
       "file": "e66f674cf3a59d0b6e2b6a53-attachment.png",
       "sha256": "402f8ee7a0126255b10d1e2af5ea3647ff4a3ba241527442abfe45a73da200c0",
       "bytes": 660636,
-      "type": "image/png"
-    },
-    {
-      "file": "80112ca57bebcc41003d5441-attachment.png",
-      "sha256": "e85201d09ba0158db847e5998847729bcb57d2d49ecc29d17df69e6ec867f06f",
-      "bytes": 156633,
       "type": "image/png"
     },
     {
@@ -20722,18 +21134,6 @@
       "file": "fce51c6eacc9345da3950900-attachment.png",
       "sha256": "7f31cb12cd704d91694e2da56d1256a93de12a55c1c7acd4b064fcf28e3b18fb",
       "bytes": 657690,
-      "type": "image/png"
-    },
-    {
-      "file": "02c5d7f0a0b8df4c9d811df1-attachment.png",
-      "sha256": "1d9ae04d8b611a1b1a0e1614d8d532508f55fc8ad49ba013d94bc4cc2cc14c7b",
-      "bytes": 192384,
-      "type": "image/png"
-    },
-    {
-      "file": "3dfa631f9a56cab9371be883-attachment.png",
-      "sha256": "04d04a6d901216e2d86618a99e1c7d4db62aaffc18f97b9a6005d43dccbd2db0",
-      "bytes": 188121,
       "type": "image/png"
     },
     {
@@ -20767,42 +21167,6 @@
       "type": "image/png"
     },
     {
-      "file": "3623dc4b8b72e8f216508fb6-attachment.png",
-      "sha256": "52e13bf44551a40ea22a3a4188ff99e5469d8218eb7597daa0f4acd19cec5c13",
-      "bytes": 59793,
-      "type": "image/png"
-    },
-    {
-      "file": "1d7832fad810b5219b81a137-attachment.png",
-      "sha256": "831edb818693651e147d1e6ff22975e7aefbbd5cb97aba3e60ded49360be51a8",
-      "bytes": 62698,
-      "type": "image/png"
-    },
-    {
-      "file": "049b20577450cffaf72dbcde-attachment.png",
-      "sha256": "e10a62e0650281e58ce78dc0b00b2ff6e3770d2016fc4f8e8e67189cafe865d2",
-      "bytes": 192923,
-      "type": "image/png"
-    },
-    {
-      "file": "515dc5c779e05909f2e03dd8-attachment.png",
-      "sha256": "c06fc55de7f0fb54f9a69f48bfdf948aa397f383e18e6f9ebed65594b3465414",
-      "bytes": 342599,
-      "type": "image/png"
-    },
-    {
-      "file": "4dfb763fafa01f2b53a5ece0-attachment.png",
-      "sha256": "c3c27965499810428d09850be9a6b97c72b3cdbb4a293036376a72eafbba0352",
-      "bytes": 201120,
-      "type": "image/png"
-    },
-    {
-      "file": "b25e8a764462acfd3e479096-attachment.png",
-      "sha256": "51209b8b042749a238bab7330a04c53c72faf41acf8a89e5ec9e7cf7bc888499",
-      "bytes": 183476,
-      "type": "image/png"
-    },
-    {
       "file": "003eab34afc4ce4ac576092a-attachment.png",
       "sha256": "d77dd8bff93e814da7ffae537c205e91266a1b33bfc337de5fa7ac152c068146",
       "bytes": 620079,
@@ -20824,54 +21188,6 @@
       "file": "66bb28404a227fb3dc911710-attachment.png",
       "sha256": "76043472f891617707ddb4da4e6f5a5540405e3bfd2330b1561710047c6e940a",
       "bytes": 860090,
-      "type": "image/png"
-    },
-    {
-      "file": "ce890d900fa4755d73bc3b87-attachment.png",
-      "sha256": "39b20bc938dfad4d2a48d17908f7798749615646d260a8d51920688ed96031ba",
-      "bytes": 129882,
-      "type": "image/png"
-    },
-    {
-      "file": "2667414a783621777374ac97-attachment.png",
-      "sha256": "ada8b0cf93e850e7459fa93fa18beae9d6657fb939421828aa39b08f8c68976c",
-      "bytes": 267589,
-      "type": "image/png"
-    },
-    {
-      "file": "980dc54233f4cf8660d726ed-attachment.png",
-      "sha256": "738dae91248b2bdd2b4cbdcf1e06422b76b0109a49cc934741724027cc11f42b",
-      "bytes": 267892,
-      "type": "image/png"
-    },
-    {
-      "file": "698fec7685a96a45b9bce160-attachment.png",
-      "sha256": "5f7ad24c812f617bb3897967d08d7cbf80ae7f015e8fa7c7bb3b0a4d78e9e6f8",
-      "bytes": 267838,
-      "type": "image/png"
-    },
-    {
-      "file": "ea60845251f1ca5c6b505b17-attachment.png",
-      "sha256": "270729059c810bb37a8df31bd923312708aa83b9809510b2ced17b59ebbce442",
-      "bytes": 289314,
-      "type": "image/png"
-    },
-    {
-      "file": "d4ae215849d9be58c9cb1e93-attachment.png",
-      "sha256": "0d96ba5de92d32a1b9ecbd2985fe70a37a835dd49a1f3aadb07b0fd6914a9bc3",
-      "bytes": 255263,
-      "type": "image/png"
-    },
-    {
-      "file": "6ac5bda2fe7960801b974ff5-attachment.png",
-      "sha256": "c92132e99de47a96c96ac84ccfb1d9a88a085ecaf16307ad474d1d650e0402e3",
-      "bytes": 320250,
-      "type": "image/png"
-    },
-    {
-      "file": "5587fbbafb0c7b40bb5f6893-attachment.png",
-      "sha256": "682a4f20530c69ab873ef9e24d0a7678e6c15534c75d7da16c7be2e79bd6f57d",
-      "bytes": 314617,
       "type": "image/png"
     },
     {
@@ -20941,48 +21257,6 @@
       "type": "image/png"
     },
     {
-      "file": "903018c5c2aab7040402115f-attachment.png",
-      "sha256": "f30a95f267f98fcea1fe876b3ccf76bb30c1e53ae354f70d5040699141975b9e",
-      "bytes": 269411,
-      "type": "image/png"
-    },
-    {
-      "file": "b52361eb412ffa3695618326-attachment.png",
-      "sha256": "8ec990a133d06eb4097eeb46633daa176912866913cb604cb1adf8bc7f2ad067",
-      "bytes": 281986,
-      "type": "image/png"
-    },
-    {
-      "file": "8bb694e57e043958fb968db2-attachment.png",
-      "sha256": "b570edb19a84d410a0b3084eb77d6166d75312f0504a5cba6b5bcf163ef460d7",
-      "bytes": 260180,
-      "type": "image/png"
-    },
-    {
-      "file": "26005e66978175c00f0cfa1c-attachment.png",
-      "sha256": "c640c7ef28aa53649f62691f1b5e34be3fb1f89f543b84dea36c960062e29fb9",
-      "bytes": 267570,
-      "type": "image/png"
-    },
-    {
-      "file": "4e98ec3878a691c404f2cb32-attachment.png",
-      "sha256": "9dbcf9bd6e13957b84a5f1caf19cc28078d69f740bd25563cb46c15fede506f3",
-      "bytes": 273000,
-      "type": "image/png"
-    },
-    {
-      "file": "a9cc0e92509e05b34bf69a27-attachment.png",
-      "sha256": "4b39e8c83f76fe2c1f918967b06f4cf45454db12e9d1f6992169cfdc2d4bf716",
-      "bytes": 273864,
-      "type": "image/png"
-    },
-    {
-      "file": "13ac7eb74275db099ff02471-attachment.png",
-      "sha256": "d82ec57f8585b4ee30d81728ef393e28d0185d0d665ede9da09ad4776a0bfb96",
-      "bytes": 243829,
-      "type": "image/png"
-    },
-    {
       "file": "1b430485d795f3238e446bb2-attachment.png",
       "sha256": "50bee9bd141661235721c44ac27d1312fa535802444ab6994102921bf7899188",
       "bytes": 678121,
@@ -21049,24 +21323,6 @@
       "type": "image/png"
     },
     {
-      "file": "dbed57a0534ffd73c76fe2aa-attachment.png",
-      "sha256": "b991b54df82249965867f35d8adc9ffe63bc5590e23accab7255b2835f4d8bba",
-      "bytes": 253512,
-      "type": "image/png"
-    },
-    {
-      "file": "bbce0e35e189e7ddded1a650-attachment.png",
-      "sha256": "c825e21eca1d417e752af6f32ba2882f0b2d555145510770710e8c568e9f6e71",
-      "bytes": 253593,
-      "type": "image/png"
-    },
-    {
-      "file": "4dba1b5046ac11fc5970ba27-attachment.png",
-      "sha256": "4ca3f11ff6b55b1297a9f4b86b720d0f6c61f858f809a1a8e9dc68cdc1757328",
-      "bytes": 196783,
-      "type": "image/png"
-    },
-    {
       "file": "1deb07dd624845e7f31a448f-attachment.png",
       "sha256": "7db9d340a12cf8abf36aff0d1fe993d9cce411cd8fa206329d0a7c41eb23a76d",
       "bytes": 653583,
@@ -21103,36 +21359,6 @@
       "type": "image/png"
     },
     {
-      "file": "e3b90a130ce04bb50d1f4cd0-attachment.png",
-      "sha256": "80e7e1cb62c0bf6bdb543dd05108069f15b81a0cbd19a149a3a320a79588dac4",
-      "bytes": 161597,
-      "type": "image/png"
-    },
-    {
-      "file": "957d26accb2a165ed72854cd-attachment.png",
-      "sha256": "b80dfe1ffe3386febaab81571adca03f65bbe402c9733de1db22ff17f9dce0fb",
-      "bytes": 148235,
-      "type": "image/png"
-    },
-    {
-      "file": "0b1df91e163b5b1186d5c68f-attachment.png",
-      "sha256": "240c68c15fc9eec5df4e6bc0ece47cfc94adeeb992ba9fd68003ff47f2e790c0",
-      "bytes": 283458,
-      "type": "image/png"
-    },
-    {
-      "file": "daf3e6fa935583c9f4ca59cd-attachment.png",
-      "sha256": "f7a665eb4f534d257911705eae93d2863380d107bfdbce77922de91d97df6f47",
-      "bytes": 257614,
-      "type": "image/png"
-    },
-    {
-      "file": "704c2577230ee20affc2b064-attachment.png",
-      "sha256": "8d3fa3286b37d3b522828f5ba50ad94f56dcce16ce05a6f82416aa8e56941b71",
-      "bytes": 275850,
-      "type": "image/png"
-    },
-    {
       "file": "00fb0848a90430869dc839fb-attachment.png",
       "sha256": "cfcbbe57659d625ec2b2dc5a9812423b811d8c0ce7ad57d46cf7ca387af7ba22",
       "bytes": 1054093,
@@ -21145,25 +21371,13 @@
       "type": "image/png"
     },
     {
-      "file": "b94cd073c4ef44168f94e1bd-attachment.png",
-      "sha256": "3ae383c9f05a0ad8eaf7af54ca649d55144effba129c7df6746d3e8b3268be2c",
-      "bytes": 205232,
-      "type": "image/png"
-    },
-    {
-      "file": "727d1f1f575fd64952bd1af0-attachment.png",
-      "sha256": "03239907837ae212255d488e3456bd63ebceb01e284edaa167276ee97284a184",
-      "bytes": 240380,
-      "type": "image/png"
-    },
-    {
-      "file": "b59eb3a7349e57fa3f21c791-attachment.png",
+      "file": "10a595b31bba55ff68b5011d-attachment.png",
       "sha256": "bf0d738840f91ddd9a9b77375ca8c062bf021343eaccd851291b969b45dac08d",
       "bytes": 205238,
       "type": "image/png"
     },
     {
-      "file": "862e1e3675eb4ba3375ac2ea-attachment.png",
+      "file": "a3ec0195e2a40d068292d377-attachment.png",
       "sha256": "bf0d738840f91ddd9a9b77375ca8c062bf021343eaccd851291b969b45dac08d",
       "bytes": 205238,
       "type": "image/png"
@@ -21199,18 +21413,6 @@
       "type": "image/png"
     },
     {
-      "file": "4f5438e863a1918ff242aaa8-attachment.png",
-      "sha256": "eb74b29465d732ffc52fdbd82b2755ff2b78a2ac332c114226853de74c1e76f2",
-      "bytes": 256020,
-      "type": "image/png"
-    },
-    {
-      "file": "58f630bc841c0131e79ce06a-attachment.png",
-      "sha256": "e8787ea0428b9d256f9c839884a6ff8a55edb71a881aefb99f295ff2b4f33f28",
-      "bytes": 276338,
-      "type": "image/png"
-    },
-    {
       "file": "36c8a4182d7f024b5edd72b9-attachment.png",
       "sha256": "cfcbbe57659d625ec2b2dc5a9812423b811d8c0ce7ad57d46cf7ca387af7ba22",
       "bytes": 1054093,
@@ -21220,24 +21422,6 @@
       "file": "fd23c1af66d771712c911891-attachment.png",
       "sha256": "402f8ee7a0126255b10d1e2af5ea3647ff4a3ba241527442abfe45a73da200c0",
       "bytes": 660636,
-      "type": "image/png"
-    },
-    {
-      "file": "382dfc8c4ddc6befb7e6ef0a-attachment.png",
-      "sha256": "444adcd2e4a31aa302815b3b42aead067f5205fd1a4e125aeddbdddec035a4e0",
-      "bytes": 158016,
-      "type": "image/png"
-    },
-    {
-      "file": "a1a843aca4afa8753cca1f49-attachment.png",
-      "sha256": "6d0ff1822ee2601f5aff1d2864c691a1ebcc2b2672d05682bdf3fdaffbe91a57",
-      "bytes": 245729,
-      "type": "image/png"
-    },
-    {
-      "file": "e360eb0fa1f764d655383d55-attachment.png",
-      "sha256": "289f0d49f5a0af723a4d3ca1d820eb7cecaf6816ebfd13863059b841fc715d3f",
-      "bytes": 231450,
       "type": "image/png"
     },
     {
@@ -21262,24 +21446,6 @@
       "file": "03c948ebbdbd9393ba0d324d-attachment.png",
       "sha256": "7f31cb12cd704d91694e2da56d1256a93de12a55c1c7acd4b064fcf28e3b18fb",
       "bytes": 657690,
-      "type": "image/png"
-    },
-    {
-      "file": "49ddbefcd2fc0f38f0fb448a-attachment.png",
-      "sha256": "b570edb19a84d410a0b3084eb77d6166d75312f0504a5cba6b5bcf163ef460d7",
-      "bytes": 260180,
-      "type": "image/png"
-    },
-    {
-      "file": "2789140524759fe9286b6bc8-attachment.png",
-      "sha256": "1fbadae4065d681364f5c5956fde55d3692d19edbd7147adb32c8db5658485b7",
-      "bytes": 256817,
-      "type": "image/png"
-    },
-    {
-      "file": "64edd990dba7b0cf5aebca48-attachment.png",
-      "sha256": "ea588099b18db57a19de43c3b07efbeba0935650aa97b7d69dac4e651c72260f",
-      "bytes": 257856,
       "type": "image/png"
     },
     {
@@ -21463,24 +21629,6 @@
       "type": "image/png"
     },
     {
-      "file": "dc7be3b98ca34b66ec1fc44b-attachment.png",
-      "sha256": "4ca3f11ff6b55b1297a9f4b86b720d0f6c61f858f809a1a8e9dc68cdc1757328",
-      "bytes": 196783,
-      "type": "image/png"
-    },
-    {
-      "file": "2d09ee0baf6755258c5ded3c-attachment.png",
-      "sha256": "3a3f761b224f516f9564caf6012bfbc9a195f18026a3e9d129fe3733596f7461",
-      "bytes": 213170,
-      "type": "image/png"
-    },
-    {
-      "file": "0a464587f9d7801c6d139f61-attachment.png",
-      "sha256": "9708f307aec1c71b1bc5e79e0c423a737f97840486c4cb420d90d1aec3007e44",
-      "bytes": 196787,
-      "type": "image/png"
-    },
-    {
       "file": "7fe0524db95e437058f500d2-attachment.png",
       "sha256": "fb335941f352ab9a33cf65ade204028b9b5ab3dfa1eec95794275f36ce9e4e7f",
       "bytes": 990604,
@@ -21565,12 +21713,6 @@
       "type": "image/png"
     },
     {
-      "file": "547a4c4fb181dba7bb7f4a2c-attachment.png",
-      "sha256": "d549e3389e96cfb42c4bc3d1784b888a9b61fce177bb0ff68b2d33b86817ecad",
-      "bytes": 171724,
-      "type": "image/png"
-    },
-    {
       "file": "5512a44bfa3ff84c2871372f-attachment.png",
       "sha256": "049c668383f281a794d79dfea1a48b2a627ff5cca7f249adbf31987a1f1de7e6",
       "bytes": 1058122,
@@ -21592,12 +21734,6 @@
       "file": "185bfc06830b2178a60bed9b-attachment.png",
       "sha256": "ebeaaef00a2a16a5d501593bf1aa429e344f8dc9e13f8c1ed87c6ccff5fd04c8",
       "bytes": 1055868,
-      "type": "image/png"
-    },
-    {
-      "file": "b62053ed7a93927dd21cd1b8-attachment.png",
-      "sha256": "ad0922f2ef87f857cd58f3079c31e0586da5b4a220fe1fba287aacd4d5fb1400",
-      "bytes": 203805,
       "type": "image/png"
     },
     {
@@ -21625,12 +21761,6 @@
       "type": "image/png"
     },
     {
-      "file": "36adc406eb83ac536eff45f1-attachment.png",
-      "sha256": "2c65881b2930e6ef2dcebb9a57c21a1a276fc5e86bcd280317cd113da8ad1616",
-      "bytes": 171730,
-      "type": "image/png"
-    },
-    {
       "file": "1814ff3294acc49ed04474f9-attachment.png",
       "sha256": "e9b8fc7a5c10d37084b53936c98401d41640758800294496520b3569e92e41da",
       "bytes": 889854,
@@ -21646,12 +21776,6 @@
       "file": "305e0fe0cd1195d163d5cfc0-attachment.png",
       "sha256": "7940c180f4d30755eb2745e9d36ee835d8598abae8cbcbe034bf3c19d19fd2bf",
       "bytes": 821034,
-      "type": "image/png"
-    },
-    {
-      "file": "c638e75e4b6a56f6bcb845cd-attachment.png",
-      "sha256": "2e9b0d6e9d79126eedbcf18c0bf37078776b5e2e5d200b6264a9636799c7daca",
-      "bytes": 161862,
       "type": "image/png"
     },
     {
@@ -21673,12 +21797,6 @@
       "type": "image/png"
     },
     {
-      "file": "d0c3d92f1ce87084fdebb993-attachment.png",
-      "sha256": "82a1574f5879a8378f32231e9aebf1b4f4c1430a6b30492310d1b3f380748c56",
-      "bytes": 162008,
-      "type": "image/png"
-    },
-    {
       "file": "2af7c3d6d45527b8ddd345dd-attachment.png",
       "sha256": "542d632aaaaddba42bfd07394b27105daa99a0bbafeb8a411f243cc1450a1411",
       "bytes": 801867,
@@ -21697,12 +21815,6 @@
       "type": "image/png"
     },
     {
-      "file": "ca43aa96e45fa19daa0b516d-attachment.png",
-      "sha256": "660c8b4f953f04fce2ccd1265e9f639403dde926a7cf0a2e3f6b4d503e4c8f84",
-      "bytes": 156133,
-      "type": "image/png"
-    },
-    {
       "file": "fcdf49f619f87d2c1c905b2f-attachment.png",
       "sha256": "e452c4248325abd4fe6f9538f8f7fc7f5bb4ce794af8bcceaf12b2001501f41f",
       "bytes": 798107,
@@ -21718,48 +21830,6 @@
       "file": "95099fb4df9b0a4ca1f151ed-attachment.png",
       "sha256": "d2e8be70573c2201402b2695b89450163b48ae7ef08a68b5bf5a7441ef787bfd",
       "bytes": 752663,
-      "type": "image/png"
-    },
-    {
-      "file": "792f921e444eecb197d6e0cd-attachment.png",
-      "sha256": "5f0e8b5ddb5e1309746b509d787d71a55554869dba9afede1cb293b20dd8a7d2",
-      "bytes": 139041,
-      "type": "image/png"
-    },
-    {
-      "file": "8ba0799b32cc58055bcd9a54-attachment.png",
-      "sha256": "295d3695230546e3faf88a71a10968cf1468adb7cbcc68d71ad3d815fd772608",
-      "bytes": 284242,
-      "type": "image/png"
-    },
-    {
-      "file": "9c671e388d8c611cf573c15d-attachment.png",
-      "sha256": "ea588099b18db57a19de43c3b07efbeba0935650aa97b7d69dac4e651c72260f",
-      "bytes": 257856,
-      "type": "image/png"
-    },
-    {
-      "file": "dea9dac4ccee006d651cbe1b-attachment.png",
-      "sha256": "7559c461def849f9cda259567652d5302934d1fb5475e2fd63591a6a73975617",
-      "bytes": 264455,
-      "type": "image/png"
-    },
-    {
-      "file": "0e34e89805622839559faa0b-attachment.png",
-      "sha256": "1d7f39654b491f1508d424039f572424eb3c96067d25f8f1e3642cd6fed0af48",
-      "bytes": 275577,
-      "type": "image/png"
-    },
-    {
-      "file": "7736f4275e4a7e3fee6f4de9-attachment.png",
-      "sha256": "bd28371fb145174fff0dcdc19b4112a93018a595f6e89b82661f17c3330f9c21",
-      "bytes": 275655,
-      "type": "image/png"
-    },
-    {
-      "file": "7a389bbb37bbeb8d7652fa6b-attachment.png",
-      "sha256": "aabfa794f7523885b942b962e8f06514a2e6ff4d5035e238ac746fed57af690c",
-      "bytes": 262372,
       "type": "image/png"
     },
     {
@@ -21826,24 +21896,6 @@
       "file": "e0258ae70a4b025c8c9dada7-attachment.png",
       "sha256": "b1388659371b8102b32926a3ed884fdb30738371e25ad061d86827c95eb49921",
       "bytes": 1053368,
-      "type": "image/png"
-    },
-    {
-      "file": "16eb4c378dbe111e8199d24e-attachment.png",
-      "sha256": "4729db819ec1d1de4615306c8065cc9b2c56d00df27cfc9d37aa2b41d5f535b3",
-      "bytes": 157464,
-      "type": "image/png"
-    },
-    {
-      "file": "cf16ca9ea5f58bf4704fc7b0-attachment.png",
-      "sha256": "087307afd8259f508946e5421bf9e3a43cacb858bdcd3f0de4ccad090b9741ce",
-      "bytes": 263780,
-      "type": "image/png"
-    },
-    {
-      "file": "a4f3ce954d4cd0aee49ab142-attachment.png",
-      "sha256": "9708f307aec1c71b1bc5e79e0c423a737f97840486c4cb420d90d1aec3007e44",
-      "bytes": 196787,
       "type": "image/png"
     },
     {
@@ -34679,113 +34731,239 @@
   "retained_token_attachments": [
     {
       "case_id": "API-UR2-FLD-008",
-      "file": "api/f9d13fb9deb3b0ec8217f935-attachment.txt",
-      "sha256": "8045b93e948766bc3af5d256b01d730d8416365ddabbf59347028e85fd96e6f9",
+      "file": "api/7303967bcaa21332dd77eaa6-attachment.txt",
+      "sha256": "78466ac3214f659196d12de2ab8883bc28fc2e97b18ddad578f6eb3f48117fca",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR2-FLD-008",
-      "file": "api/d612d45781da5502b73e4e3e-attachment.txt",
-      "sha256": "44fef1a6434405dbf6890a8e6980924dae29e19e5a0966932322b77cca0c3699",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-NLP-025",
-      "file": "api/61a45097af84c97155327542-attachment.txt",
-      "sha256": "275cddd89e946a0431a2dcbad8dd25abf51e3c69effb3da66df08ef2b79a4b83",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-NLP-025",
-      "file": "api/594d5d299ef7baf3b92024bd-attachment.txt",
-      "sha256": "99224cb28395f1515840f90a5314c8f7c7025136222bdbb90f3b8c085d7749b3",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-COV-LIFE-012",
-      "file": "api/d81ea0e86f9893a3313eba65-attachment.txt",
-      "sha256": "e7978bc386697385f1460fe583a81fca9873c66e91b807462b93f057201d714d",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-COV-LIFE-012",
-      "file": "api/8fbb70961fc3e54ba2ee3b86-attachment.txt",
-      "sha256": "a414a74aabc98a6341917218b1bcf8d6846040bd2ad7cad8a6cd9ad629fe0fe3",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-NOTI-007",
-      "file": "api/f6076e991a2bca3a40d5fb2a-attachment.txt",
-      "sha256": "f3663298a4d5f98c8b60ba70d3462927253dc298d7f5829750b7863358ddcdcf",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-NOTI-007",
-      "file": "api/11a39da4eeb918dd5ee40793-attachment.txt",
-      "sha256": "04f65a2b2adec4132d25928e9c51cdb1a95adc09be215ba68386db0d45a27afd",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-004",
-      "file": "api/05d44a947e581bc92635c51c-attachment.txt",
-      "sha256": "0eaec7a896225b112b833cc1a2e0518520737e915e185d3f56c41c66997d7684",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-004",
-      "file": "api/fe137b167de621d5131a4059-attachment.txt",
-      "sha256": "09f227173dc724b6eff5aa1757ff79792377d410b305afdd96b0f84deb75247a",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-NLP-041",
-      "file": "api/faef72b78b0b38164cf9a83b-attachment.txt",
-      "sha256": "96be11af8b606993fdeb534c1c6b938d7c2e85ea57972df250ee4475f934ea40",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-NLP-041",
-      "file": "api/60d3d1c125cdf087c0aded90-attachment.txt",
-      "sha256": "27594a8fc1c76a454bde1143e92896feeeded7fdbd98b115a1c052ce863a66e4",
-      "source_kind": "focused_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-005",
-      "file": "api/39b50ae33a1554fe400b20c0-attachment.txt",
-      "sha256": "8c0ba404f996a8a9f48ea891e78b20833303b0281e2a16a1add8f8d6c80dc7ea",
-      "source_kind": "latest_curl",
-      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
-    },
-    {
-      "case_id": "API-UR2-AIC-005",
-      "file": "api/f71ea4214897223edcfb33fb-attachment.txt",
-      "sha256": "0278a1891ee04a23190f9fcac9fcda11cacb498c9340832974579f1c30ba3bc2",
+      "file": "api/184ea5f05f03f2882fff181c-attachment.txt",
+      "sha256": "64f9505c9fa92699c4bc5088aa9fec752409aeb7e09cf0ef66b6e2bfdcf7290a",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR2-NOTI-011",
-      "file": "api/d58a90796a9c9c7a536df28d-attachment.txt",
-      "sha256": "4345dfb1bb961d4533a9fb0ab7a3c0227860d9d28dd963af804e0c058c2bb0b6",
+      "file": "api/c2a83304489d730dc07ab6b1-attachment.txt",
+      "sha256": "b43634e32172c9253a69b08c6f7d91df606af4a4b5d3871f9ce16eec7417f61a",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
       "case_id": "API-UR2-NOTI-011",
-      "file": "api/1feeac872279a7a22a1c0277-attachment.txt",
-      "sha256": "483ab2830aae579790a9b2d7cfb1e5d3d8b1c42c9770800672d9f0f63368953f",
+      "file": "api/42d3a6d1af8ad26e5d4f9a7d-attachment.txt",
+      "sha256": "6c6f8477027ddccffbee3c68776379e6e99f4ae6046455afecf8ae6bd51f9192",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-001",
+      "file": "api/70ecf56cae3c918482fe9804-attachment.txt",
+      "sha256": "01ff67a4c3519e82a51b1cbcf893268332db1909867b85a91037a4fe6474859c",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-001",
+      "file": "api/97c036dde75f3aa5f5d34515-attachment.txt",
+      "sha256": "87c8963c88f61bf7a2746073f2cd7cdcf15d1acef50014095afed8709385fbf0",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-002",
+      "file": "api/13a74432efa8c8e92c40a84b-attachment.txt",
+      "sha256": "af8494c71c1e8dd4847f533e8d14aaf77c47ee0394cfaa00c4baa128dea5f7f8",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-002",
+      "file": "api/c5d6a42f197f4166b9a1710b-attachment.txt",
+      "sha256": "d55448a8190ee83665b998aa922a197765a10934dc92b7376c65856ac8eb22c5",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-003",
+      "file": "api/2c9888d4eb365fc391ead51d-attachment.txt",
+      "sha256": "a41383a022b2ea953c566adfc788f9b30f50e1a9fd7e93081d0a771c147c1afb",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-003",
+      "file": "api/e809ee971badd330f4c3ff79-attachment.txt",
+      "sha256": "87928e8bb613c13c41bff7a77b99bbe1a2444ab654438fce8ed15392d80d9d91",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-004",
+      "file": "api/1fdb4a77e6b00c4b745d549d-attachment.txt",
+      "sha256": "41b0e3d0cead44473b4799965693747748762e3e734e5f5c901a617c3e9cd198",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-004",
+      "file": "api/e6da10ee3a308f6c1ce97fe2-attachment.txt",
+      "sha256": "d931a069fd68db655067f99b1302550faa683ff1bd5cc79f561c0fc937c89306",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-005",
+      "file": "api/933e7a69ace5e36f10937eb7-attachment.txt",
+      "sha256": "453cbb608222fe420c5f4f657226f11e1512094620e30a6fd8c96abb700490ec",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-005",
+      "file": "api/92177750f090f25da825e177-attachment.txt",
+      "sha256": "ba6204d4683abb7666fc657d0ec395c1d32c1cf680a4c4ab1bc0ef0f26f8f780",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-006",
+      "file": "api/b2706e483f650b1e4ab53af9-attachment.txt",
+      "sha256": "3b019e105267c5a747df3d9bbd6fe3c9781706a7019037553a43a7563a92fdfc",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-006",
+      "file": "api/292441a1fde310235ee6d2a3-attachment.txt",
+      "sha256": "a52c07c6cceb036b709b984da7973cc7160894121eac86f87839eff8758b7393",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-007",
+      "file": "api/61d398ff518a02a36b7fbb19-attachment.txt",
+      "sha256": "304c072551c4117c5f429029cd4ad416166fe38e13993daa6d54585f253b8245",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-007",
+      "file": "api/258aa0e861946439f89cefc3-attachment.txt",
+      "sha256": "020df97106b3870ca179851f6aa6a13763cf883ca97c12ffbfab23cfc3363e23",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-008",
+      "file": "api/63ad4f66a7b7d508b7734934-attachment.txt",
+      "sha256": "76d750c265b1ae5864f0c858071f0f366ca68d35c5bd0082231338ffb6f0e29a",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-NAME-008",
+      "file": "api/2bdf10c4f1905239d205b65e-attachment.txt",
+      "sha256": "ef44cdd8770f4ad9bd3f95c5972e4c1f36c34d212cd9119e49f5382d460786aa",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOG-001",
+      "file": "api/3c147c31efd8229198ef0766-attachment.txt",
+      "sha256": "14f97f62214d72197d3763b27ac53ab6dacf59fc7fb95de5f72cfe7a1047cd32",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOG-001",
+      "file": "api/81d6b4457e0c6ec112e872a0-attachment.txt",
+      "sha256": "f198411397166b80206a65f56fb6b2341b632f24c4fa85f931f7dfe2f01e4680",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOG-002",
+      "file": "api/84a717d83dffb4419cf99fae-attachment.txt",
+      "sha256": "2bcf0d27be50d9af721615d345d2508d3ef4ab5b78d346c4cfd0d08e1886b472",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOG-002",
+      "file": "api/623867fd3d02556c8e32e080-attachment.txt",
+      "sha256": "ba9aa3f44ffb2c55047830cbc72a67c2165e580750549c32b1b513a875f0c325",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-001",
+      "file": "api/865b709f67932dc90d56830b-attachment.txt",
+      "sha256": "1ef32e3ae47cefa0decf716f62b0dc63d087d1d9e24f8c8f0a083a6f7df00476",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-001",
+      "file": "api/a6ee76b9793545bb0df50899-attachment.txt",
+      "sha256": "f46342742a2de783ccc7876c3ff8bf14093862d38339c253fbf1bc00c6af345a",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-002",
+      "file": "api/fa4c29fd5495e21eb1f08f94-attachment.txt",
+      "sha256": "2791afa9ead4a9013f4c7c910c940448ae2d0297ec047ff91b6b939d5ab3206f",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-002",
+      "file": "api/86607735feacb947fa13d167-attachment.txt",
+      "sha256": "b81458207cce4c3d6ac0b74dd301c7354014c23f57709c5b3c9b62ce8b6a27ea",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-003",
+      "file": "api/02d9798994f6c6fc647438ec-attachment.txt",
+      "sha256": "ece162a5fbcdd7a63fab2e97ca3e3f2df59bf2422e739cb5dc88662ce6f1caf8",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-003",
+      "file": "api/3434393b834907013b1376ba-attachment.txt",
+      "sha256": "ec905fc1ac93d8e80bcf740d6b41bae7979a40554877cf93f64b2b26ed254e55",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-005",
+      "file": "api/26c9e42b5dc00ef5843bd16d-attachment.txt",
+      "sha256": "5c464de6012887e207b63ac762fdbc76b5daa0f6967e2e1ceaf37b84e1d44f0d",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-005",
+      "file": "api/c19da0c4a68e704c8c669517-attachment.txt",
+      "sha256": "75ee5c8a3f37b9a64939e1619997218e170ae9e96a218e8914535427ba979666",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-006",
+      "file": "api/4fcec8039e826ba488e87738-attachment.txt",
+      "sha256": "04e7d2bfe672f83fbdbd0c77520315800fea4b6e2d7c80d2b4704db6c8f5327c",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-UR3-LOSS-006",
+      "file": "api/c51f07572d34b3bd4259662d-attachment.txt",
+      "sha256": "3227f1c12682cba87304be0d05b36de08caf40cac2b560ca02f9c3e47d51a33d",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     }
