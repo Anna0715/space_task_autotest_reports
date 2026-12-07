@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T16:31:29+09:00",
+  "generated_at": "2026-12-07T11:10:05+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 662,
-        "skipped": 15,
+        "passed": 658,
+        "skipped": 77,
         "failed": 11
       },
       "cases": [
@@ -4835,18 +4835,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-TAG-007",
-          "name": "结束提醒任务关系保留但提醒页默认隐藏",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-06T12:00:46.510+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 3,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-ATOMIC-001",
           "name": "新建任务连同提醒成功",
           "status": "passed",
@@ -7331,42 +7319,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-VIEW-001",
-          "name": "任务管理者不是提醒参与人时详情卡片不泄露",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-06T11:58:07+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-VIEW-002",
-          "name": "同任务不同安排人详情提醒集合隔离",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-06T11:58:07+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-VIEW-003",
-          "name": "提醒对象详情卡片仅列本人关系",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-06T11:58:07+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-VIEW-004",
           "name": "任务详情提醒默认最新创建的一条排首位",
           "status": "passed",
@@ -8265,13 +8217,757 @@
           "source_screenshot_count": 0,
           "step_definition_count": 3,
           "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-001",
+          "name": "空间创建人非提醒参与人可读取全部已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-002",
+          "name": "空间管理员非提醒参与人可读取全部已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-003",
+          "name": "项目创建人非提醒参与人可读取全部已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-004",
+          "name": "项目管理员非提醒参与人可读取全部已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-005",
+          "name": "项目执行人非提醒参与人可读取全部已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-006",
+          "name": "任务创建人非提醒参与人可读取全部已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-007",
+          "name": "任务执行人非提醒参与人可读取全部已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-NAME-008",
+          "name": "已设对象姓名可读不扩大新增候选和修改权限",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOG-001",
+          "name": "创建提醒权限覆盖操作记录中的已设对象姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOG-002",
+          "name": "移除对象后操作记录保留当时人员姓名",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOSS-001",
+          "name": "未完成对象失权后按剩余1/1完成并通知",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOSS-002",
+          "name": "已完成人员失权后不计入完成分子",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOSS-003",
+          "name": "部分字段完成的失权对象不阻塞剩余对象",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOSS-004",
+          "name": "全部对象失权不按0/0完成",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOSS-005",
+          "name": "失权后逾期统计仅计算剩余有效对象",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOSS-006",
+          "name": "权限事件和更新事件重复不重复完成通知",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-LOSS-007",
+          "name": "撤销一个角色但仍有另一编辑授权不算失权",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-ONCE-SPACE-DONE",
+          "name": "空间项目一次性截止后已更新仍保留提醒页",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-ONCE-SPACE-OVERDUE",
+          "name": "空间项目一次性截止后已逾期仍保留提醒页",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-ONCE-GROUP-DONE",
+          "name": "普通群一次性截止后已更新仍保留提醒页",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-ONCE-GROUP-OVERDUE",
+          "name": "普通群一次性截止后已逾期仍保留提醒页",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-ONCE-TASK-COMPLETE",
+          "name": "任务完成时仍从提醒页移除但保留任务关系",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-ONCE-MIXED",
+          "name": "同任务循环结束不隐藏仍应展示的一次性提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DEFAULT-001",
+          "name": "默认17点已过不得自动改明天",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DEFAULT-002",
+          "name": "默认上午9点已过不得顺延",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DEFAULT-003",
+          "name": "批量包含一条默认时间已过整批不保存",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DEFAULT-004",
+          "name": "默认时间已过纠正为明确明天后可重试",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-OWNER-001",
+          "name": "非执行人合法对象创建通知不附加执行人变更通知",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DRAFT-001",
+          "name": "草稿执行人移除后唯一提醒对象为空拒绝保存",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DRAFT-002",
+          "name": "草稿执行人移除后剩余对象可原子保存",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-HISTORY-001",
+          "name": "手动删除提醒保留历史数据和原任务执行人",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DESC-NOTE-001",
+          "name": "描述只改说明计入成功且保留原周期",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-DESC-NOTE-002",
+          "name": "描述说明更新失败保留旧说明历史并准确反馈",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-001-S1",
+          "name": "自然语言给有权限的空间创建人anrou1创建提醒成功｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-001-S2",
+          "name": "自然语言给有权限的空间创建人anrou1创建提醒成功｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-002-S1",
+          "name": "自然语言给有权限的空间管理员anrou8创建提醒成功｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-002-S2",
+          "name": "自然语言给有权限的空间管理员anrou8创建提醒成功｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-003-S1",
+          "name": "自然语言给有权限的项目创建人anrou7创建提醒成功｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-003-S2",
+          "name": "自然语言给有权限的项目创建人anrou7创建提醒成功｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-004-S1",
+          "name": "自然语言给有权限的项目管理员anrou6创建提醒成功｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-004-S2",
+          "name": "自然语言给有权限的项目管理员anrou6创建提醒成功｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-005-S1",
+          "name": "自然语言给有权限的项目执行人anrou4创建提醒成功｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-005-S2",
+          "name": "自然语言给有权限的项目执行人anrou4创建提醒成功｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-006-S1",
+          "name": "自然语言给有权限的任务创建人anrou14创建提醒成功｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-006-S2",
+          "name": "自然语言给有权限的任务创建人anrou14创建提醒成功｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-007-S1",
+          "name": "自然语言给有权限的任务执行人anrou16创建提醒成功｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-ALLOW-007-S2",
+          "name": "自然语言给有权限的任务执行人anrou16创建提醒成功｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-001-S1",
+          "name": "自然语言给无权限的纯任务观察者anrou3创建提醒被拦截｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-001-S2",
+          "name": "自然语言给无权限的纯任务观察者anrou3创建提醒被拦截｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-002-S1",
+          "name": "自然语言给无权限的纯项目观察者anrou2创建提醒被拦截｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-002-S2",
+          "name": "自然语言给无权限的纯项目观察者anrou2创建提醒被拦截｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-003-S1",
+          "name": "自然语言给无权限的普通项目成员anrou5创建提醒被拦截｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-003-S2",
+          "name": "自然语言给无权限的普通项目成员anrou5创建提醒被拦截｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-004-S1",
+          "name": "自然语言给无权限的其他项目管理员anrou4创建提醒被拦截｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-004-S2",
+          "name": "自然语言给无权限的其他项目管理员anrou4创建提醒被拦截｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-005-S1",
+          "name": "自然语言给无权限的当前操作者不可见人员anrou21创建提醒被拦截｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-DENY-005-S2",
+          "name": "自然语言给无权限的当前操作者不可见人员anrou21创建提醒被拦截｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-MIXED-DESC",
+          "name": "保存描述同时指定有权及无权人员只创建合法子集",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-REVOKE",
+          "name": "AI已解析有权人员在正式提交前失权仍被拦截",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-BATCH",
+          "name": "AI批量一条有权一条全部无权整体拦截",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-NO-ESCALATION-S1",
+          "name": "自然语言要求先加执行人不能绕过提醒权限｜智能设置",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-AIPERM-NO-ESCALATION-S2",
+          "name": "自然语言要求先加执行人不能绕过提醒权限｜已保存描述",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
         }
       ]
     },
     "ui": {
       "counts": {
-        "passed": 425,
-        "skipped": 44,
+        "passed": 422,
+        "skipped": 85,
         "failed": 94
       },
       "cases": [
@@ -13292,18 +13988,6 @@
           "actual_step_count": 6
         },
         {
-          "id": "UI-UR2-255",
-          "name": "两视角任务完成或提醒结束的空态异常及范围处理",
-          "status": "passed",
-          "report_client": "mac",
-          "executed_at": "2026-12-05T18:21:33.076Z",
-          "recording_count": 0,
-          "screenshot_count": 11,
-          "source_screenshot_count": 14,
-          "step_definition_count": 10,
-          "actual_step_count": 4
-        },
-        {
           "id": "UI-UR2-256",
           "name": "任务行打开右侧详情并通过关闭按钮关闭",
           "status": "passed",
@@ -13568,18 +14252,6 @@
           "actual_step_count": 2
         },
         {
-          "id": "UI-UR2-278",
-          "name": "空间项目任务视角：任务完成提醒结束仍匹配但提醒页排除",
-          "status": "passed",
-          "report_client": "mac",
-          "executed_at": "2026-12-05T14:32:25.978Z",
-          "recording_count": 0,
-          "screenshot_count": 8,
-          "source_screenshot_count": 8,
-          "step_definition_count": 10,
-          "actual_step_count": 6
-        },
-        {
           "id": "UI-UR2-279",
           "name": "空间项目任务视角：对象移除最后关系消失其他提醒仍可匹配",
           "status": "passed",
@@ -13626,18 +14298,6 @@
           "source_screenshot_count": 4,
           "step_definition_count": 10,
           "actual_step_count": 2
-        },
-        {
-          "id": "UI-UR2-283",
-          "name": "普通消息任务列表：任务完成提醒结束仍匹配但提醒页排除",
-          "status": "passed",
-          "report_client": "mac",
-          "executed_at": "2026-12-05T14:22:24.991Z",
-          "recording_count": 0,
-          "screenshot_count": 8,
-          "source_screenshot_count": 8,
-          "step_definition_count": 10,
-          "actual_step_count": 6
         },
         {
           "id": "UI-UR2-284",
@@ -14020,7 +14680,7 @@
           "recording_count": 0,
           "screenshot_count": 8,
           "source_screenshot_count": 8,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14032,7 +14692,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14044,7 +14704,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 7
         },
         {
@@ -14056,7 +14716,7 @@
           "recording_count": 0,
           "screenshot_count": 8,
           "source_screenshot_count": 8,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14068,7 +14728,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14080,7 +14740,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14092,7 +14752,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14104,7 +14764,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14116,7 +14776,7 @@
           "recording_count": 0,
           "screenshot_count": 8,
           "source_screenshot_count": 8,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14128,7 +14788,7 @@
           "recording_count": 0,
           "screenshot_count": 11,
           "source_screenshot_count": 11,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 8
         },
         {
@@ -14140,7 +14800,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14152,7 +14812,7 @@
           "recording_count": 0,
           "screenshot_count": 11,
           "source_screenshot_count": 11,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 8
         },
         {
@@ -14164,7 +14824,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14176,7 +14836,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14188,7 +14848,7 @@
           "recording_count": 0,
           "screenshot_count": 11,
           "source_screenshot_count": 11,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 9
         },
         {
@@ -14200,7 +14860,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14236,7 +14896,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14248,7 +14908,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14260,7 +14920,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14272,7 +14932,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14284,7 +14944,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14296,7 +14956,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14308,7 +14968,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14320,7 +14980,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 26,
+          "step_definition_count": 27,
           "actual_step_count": 2
         },
         {
@@ -14332,7 +14992,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14344,7 +15004,7 @@
           "recording_count": 0,
           "screenshot_count": 15,
           "source_screenshot_count": 15,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 12
         },
         {
@@ -14356,7 +15016,7 @@
           "recording_count": 0,
           "screenshot_count": 16,
           "source_screenshot_count": 16,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 11
         },
         {
@@ -14368,7 +15028,7 @@
           "recording_count": 0,
           "screenshot_count": 12,
           "source_screenshot_count": 12,
-          "step_definition_count": 26,
+          "step_definition_count": 27,
           "actual_step_count": 9
         },
         {
@@ -14380,7 +15040,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14392,7 +15052,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14416,7 +15076,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14428,7 +15088,7 @@
           "recording_count": 0,
           "screenshot_count": 10,
           "source_screenshot_count": 10,
-          "step_definition_count": 26,
+          "step_definition_count": 27,
           "actual_step_count": 8
         },
         {
@@ -14440,7 +15100,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 5
         },
         {
@@ -14452,7 +15112,7 @@
           "recording_count": 0,
           "screenshot_count": 3,
           "source_screenshot_count": 3,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 3
         },
         {
@@ -14464,7 +15124,7 @@
           "recording_count": 0,
           "screenshot_count": 13,
           "source_screenshot_count": 13,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 10
         },
         {
@@ -14476,7 +15136,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14488,7 +15148,7 @@
           "recording_count": 0,
           "screenshot_count": 9,
           "source_screenshot_count": 9,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 7
         },
         {
@@ -14500,7 +15160,7 @@
           "recording_count": 0,
           "screenshot_count": 12,
           "source_screenshot_count": 12,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 9
         },
         {
@@ -14512,7 +15172,7 @@
           "recording_count": 0,
           "screenshot_count": 12,
           "source_screenshot_count": 12,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 9
         },
         {
@@ -14524,7 +15184,7 @@
           "recording_count": 0,
           "screenshot_count": 12,
           "source_screenshot_count": 12,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 9
         },
         {
@@ -14536,7 +15196,7 @@
           "recording_count": 0,
           "screenshot_count": 12,
           "source_screenshot_count": 12,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 9
         },
         {
@@ -14548,7 +15208,7 @@
           "recording_count": 0,
           "screenshot_count": 11,
           "source_screenshot_count": 11,
-          "step_definition_count": 22,
+          "step_definition_count": 23,
           "actual_step_count": 9
         },
         {
@@ -14560,7 +15220,7 @@
           "recording_count": 0,
           "screenshot_count": 13,
           "source_screenshot_count": 13,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 8
         },
         {
@@ -14572,7 +15232,7 @@
           "recording_count": 0,
           "screenshot_count": 13,
           "source_screenshot_count": 14,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 8
         },
         {
@@ -14584,7 +15244,7 @@
           "recording_count": 0,
           "screenshot_count": 11,
           "source_screenshot_count": 11,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 7
         },
         {
@@ -14596,7 +15256,7 @@
           "recording_count": 0,
           "screenshot_count": 14,
           "source_screenshot_count": 14,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 9
         },
         {
@@ -14608,7 +15268,7 @@
           "recording_count": 0,
           "screenshot_count": 10,
           "source_screenshot_count": 10,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 7
         },
         {
@@ -14620,7 +15280,7 @@
           "recording_count": 0,
           "screenshot_count": 17,
           "source_screenshot_count": 17,
-          "step_definition_count": 23,
+          "step_definition_count": 24,
           "actual_step_count": 14
         },
         {
@@ -14632,7 +15292,7 @@
           "recording_count": 0,
           "screenshot_count": 5,
           "source_screenshot_count": 5,
-          "step_definition_count": 24,
+          "step_definition_count": 25,
           "actual_step_count": 3
         },
         {
@@ -14644,7 +15304,7 @@
           "recording_count": 0,
           "screenshot_count": 11,
           "source_screenshot_count": 11,
-          "step_definition_count": 24,
+          "step_definition_count": 25,
           "actual_step_count": 9
         },
         {
@@ -14764,7 +15424,7 @@
           "recording_count": 1,
           "screenshot_count": 1,
           "source_screenshot_count": 1,
-          "step_definition_count": 25,
+          "step_definition_count": 26,
           "actual_step_count": 1
         },
         {
@@ -14776,7 +15436,7 @@
           "recording_count": 1,
           "screenshot_count": 1,
           "source_screenshot_count": 1,
-          "step_definition_count": 25,
+          "step_definition_count": 26,
           "actual_step_count": 1
         },
         {
@@ -14788,7 +15448,7 @@
           "recording_count": 0,
           "screenshot_count": 2,
           "source_screenshot_count": 2,
-          "step_definition_count": 21,
+          "step_definition_count": 22,
           "actual_step_count": 2
         },
         {
@@ -14800,7 +15460,7 @@
           "recording_count": 0,
           "screenshot_count": 2,
           "source_screenshot_count": 2,
-          "step_definition_count": 21,
+          "step_definition_count": 22,
           "actual_step_count": 2
         },
         {
@@ -14812,7 +15472,7 @@
           "recording_count": 1,
           "screenshot_count": 1,
           "source_screenshot_count": 1,
-          "step_definition_count": 26,
+          "step_definition_count": 27,
           "actual_step_count": 1
         },
         {
@@ -14824,7 +15484,7 @@
           "recording_count": 1,
           "screenshot_count": 1,
           "source_screenshot_count": 1,
-          "step_definition_count": 26,
+          "step_definition_count": 27,
           "actual_step_count": 1
         },
         {
@@ -14836,7 +15496,7 @@
           "recording_count": 1,
           "screenshot_count": 1,
           "source_screenshot_count": 1,
-          "step_definition_count": 26,
+          "step_definition_count": 27,
           "actual_step_count": 1
         },
         {
@@ -14848,7 +15508,7 @@
           "recording_count": 1,
           "screenshot_count": 1,
           "source_screenshot_count": 1,
-          "step_definition_count": 26,
+          "step_definition_count": 27,
           "actual_step_count": 1
         },
         {
@@ -15030,6 +15690,498 @@
           "source_screenshot_count": 2,
           "step_definition_count": 7,
           "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR3-NAME-001",
+          "name": "空间创建人非提醒参与人可读取全部已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-NAME-002",
+          "name": "空间管理员非提醒参与人可读取全部已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-NAME-003",
+          "name": "项目创建人非提醒参与人可读取全部已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-NAME-004",
+          "name": "项目管理员非提醒参与人可读取全部已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-NAME-005",
+          "name": "项目执行人非提醒参与人可读取全部已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-NAME-006",
+          "name": "任务创建人非提醒参与人可读取全部已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-NAME-007",
+          "name": "任务执行人非提醒参与人可读取全部已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-NAME-008",
+          "name": "已设对象姓名可读不扩大新增候选和修改权限的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-LOG-001",
+          "name": "创建提醒权限覆盖操作记录中的已设对象姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-LOG-002",
+          "name": "移除对象后操作记录保留当时人员姓名的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-LOSS-001",
+          "name": "未完成对象失权后按剩余1/1完成并通知的状态映射与警告",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-LOSS-002",
+          "name": "已完成人员失权后不计入完成分子的状态映射与警告",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-LOSS-004",
+          "name": "全部对象失权不按0/0完成的状态映射与警告",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-LOSS-007",
+          "name": "撤销一个角色但仍有另一编辑授权不算失权的状态映射与警告",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-ONCE-SPACE-DONE",
+          "name": "空间项目一次性截止后已更新仍保留提醒页的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-ONCE-SPACE-OVERDUE",
+          "name": "空间项目一次性截止后已逾期仍保留提醒页的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-ONCE-GROUP-DONE",
+          "name": "普通群一次性截止后已更新仍保留提醒页的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-ONCE-GROUP-OVERDUE",
+          "name": "普通群一次性截止后已逾期仍保留提醒页的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-ONCE-TASK-COMPLETE",
+          "name": "任务完成时仍从提醒页移除但保留任务关系的列表更新",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-ONCE-MIXED",
+          "name": "同任务循环结束不隐藏仍应展示的一次性提醒的列表更新",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-DEFAULT-001",
+          "name": "默认17点已过不得自动改明天的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-DEFAULT-002",
+          "name": "默认上午9点已过不得顺延的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-DEFAULT-004",
+          "name": "默认时间已过纠正为明确明天后可重试的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-OWNER-001",
+          "name": "非执行人合法对象创建通知不附加执行人变更通知的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-DESC-NOTE-001",
+          "name": "描述只改说明计入成功且保留原周期的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-DESC-NOTE-002",
+          "name": "描述说明更新失败保留旧说明历史并准确反馈的展示与交互",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-ALLOW-001",
+          "name": "自然语言指定有权限的空间创建人的成功卡片及对象回填",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 10,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-ALLOW-002",
+          "name": "自然语言指定有权限的空间管理员的成功卡片及对象回填",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 10,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-ALLOW-003",
+          "name": "自然语言指定有权限的项目创建人的成功卡片及对象回填",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 10,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-ALLOW-004",
+          "name": "自然语言指定有权限的项目管理员的成功卡片及对象回填",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 10,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-ALLOW-005",
+          "name": "自然语言指定有权限的项目执行人的成功卡片及对象回填",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 10,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-ALLOW-006",
+          "name": "自然语言指定有权限的任务创建人的成功卡片及对象回填",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 10,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-ALLOW-007",
+          "name": "自然语言指定有权限的任务执行人的成功卡片及对象回填",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 10,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-DENY-001",
+          "name": "自然语言指定无权限的纯任务观察者的拦截提示与纠正重试",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-DENY-002",
+          "name": "自然语言指定无权限的纯项目观察者的拦截提示与纠正重试",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-DENY-003",
+          "name": "自然语言指定无权限的普通项目成员的拦截提示与纠正重试",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-DENY-004",
+          "name": "自然语言指定无权限的其他项目管理员的拦截提示与纠正重试",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-DENY-005",
+          "name": "自然语言指定无权限的当前操作者不可见人员的拦截提示与纠正重试",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-MIXED",
+          "name": "混合有权无权人员的局部成功及关闭权限提示",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-BATCH",
+          "name": "AI批量有权无权配置的失败卡片及一次纠正重试",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 9,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR3-AIPERM-NO-ESCALATION",
+          "name": "先加执行人再提醒的自然语言权限提示与输入保留",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
         }
       ]
     }
@@ -15196,6 +16348,10 @@
       "id": "UI-IOS-OBS-013",
       "client": "mac",
       "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "API-UR2-TAG-007",
+      "reason": "废弃用例不参与回归统计"
     },
     {
       "id": "UI-UR2-001",
@@ -16467,8 +17623,7 @@
     },
     {
       "id": "UI-UR2-255",
-      "client": "ios",
-      "reason": "不适用本报告客户端"
+      "reason": "废弃用例不参与回归统计"
     },
     {
       "id": "UI-UR2-256",
@@ -16582,8 +17737,7 @@
     },
     {
       "id": "UI-UR2-278",
-      "client": "ios",
-      "reason": "不适用本报告客户端"
+      "reason": "废弃用例不参与回归统计"
     },
     {
       "id": "UI-UR2-279",
@@ -16607,8 +17761,7 @@
     },
     {
       "id": "UI-UR2-283",
-      "client": "ios",
-      "reason": "不适用本报告客户端"
+      "reason": "废弃用例不参与回归统计"
     },
     {
       "id": "UI-UR2-284",
@@ -17187,6 +18340,223 @@
     },
     {
       "id": "UI-UR2-WIN-013",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "API-UR2-VIEW-001",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR2-VIEW-002",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR2-VIEW-003",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "UI-UR3-NAME-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-NAME-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-NAME-003",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-NAME-004",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-NAME-005",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-NAME-006",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-NAME-007",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-NAME-008",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-LOG-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-LOG-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-LOSS-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-LOSS-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-LOSS-004",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-LOSS-007",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-ONCE-SPACE-DONE",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-ONCE-SPACE-OVERDUE",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-ONCE-GROUP-DONE",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-ONCE-GROUP-OVERDUE",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-ONCE-TASK-COMPLETE",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-ONCE-MIXED",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-DEFAULT-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-DEFAULT-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-DEFAULT-004",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-OWNER-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-DESC-NOTE-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-DESC-NOTE-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-ALLOW-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-ALLOW-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-ALLOW-003",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-ALLOW-004",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-ALLOW-005",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-ALLOW-006",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-ALLOW-007",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-DENY-001",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-DENY-002",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-DENY-003",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-DENY-004",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-DENY-005",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-MIXED",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-BATCH",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "UI-UR3-AIPERM-NO-ESCALATION",
       "client": "ios",
       "reason": "不适用本报告客户端"
     }
@@ -26843,72 +28213,6 @@
       "type": "image/png"
     },
     {
-      "file": "f5734906b68a0ac65f9abeda-attachment.png",
-      "sha256": "3f75ecddae4b9fee6be4298f3064d14280b540982070821cd2e299c7f51a2f44",
-      "bytes": 240886,
-      "type": "image/png"
-    },
-    {
-      "file": "2d2fd3febe24a2847e2a643f-attachment.png",
-      "sha256": "28bf1a7509d3e8e89e12036e42e058d42507f229426cdf27b5aa8ea813efb86d",
-      "bytes": 241354,
-      "type": "image/png"
-    },
-    {
-      "file": "ae65af9aa2c321c03af718bf-attachment.png",
-      "sha256": "adb57ffffde1d8064b363d68813d730f67dcfdf21bfa421bbac0c17846e46f43",
-      "bytes": 237237,
-      "type": "image/png"
-    },
-    {
-      "file": "29e0bb3d7f05660e49ebe815-attachment.png",
-      "sha256": "e714c8970ef2a06ef63681ec09aa6ecf543ff1fa6fff9c8941633e088bc86a95",
-      "bytes": 243728,
-      "type": "image/png"
-    },
-    {
-      "file": "52285f0ebd3f999694509cad-attachment.png",
-      "sha256": "502da1b4eda8b436dfeb4217431c19564f0e8b73bf988b463ab9d3282d2730b8",
-      "bytes": 273464,
-      "type": "image/png"
-    },
-    {
-      "file": "e6476f4d9674331e0cbb6fd3-attachment.png",
-      "sha256": "a721af53a63c0b72e8f31e29ecc2c52e46c355b6d4ae2bbdc27513c5c869c139",
-      "bytes": 275088,
-      "type": "image/png"
-    },
-    {
-      "file": "7cfc0931601ccb24be474c8d-attachment.png",
-      "sha256": "502da1b4eda8b436dfeb4217431c19564f0e8b73bf988b463ab9d3282d2730b8",
-      "bytes": 273464,
-      "type": "image/png"
-    },
-    {
-      "file": "f42c09ca01fa772ea76a6d69-attachment.png",
-      "sha256": "17f26f6df8011a201fa978387665877dd452274e7c3d8c6cfdc93ad0bda64a3f",
-      "bytes": 275016,
-      "type": "image/png"
-    },
-    {
-      "file": "dd759a52e38799139628f710-attachment.png",
-      "sha256": "8065c8bbc4290ebf219f51806117092b4822f4e5c13f2a60fb9cf30a02e3e5a0",
-      "bytes": 272093,
-      "type": "image/png"
-    },
-    {
-      "file": "029997f67842b0f73a43995a-attachment.png",
-      "sha256": "54d81ebeac279757f3127935fd8f735e442e72ec5f8cec28a540a8cc08fd99c4",
-      "bytes": 272105,
-      "type": "image/png"
-    },
-    {
-      "file": "fd67232d91802766917d257b-attachment.png",
-      "sha256": "502da1b4eda8b436dfeb4217431c19564f0e8b73bf988b463ab9d3282d2730b8",
-      "bytes": 273464,
-      "type": "image/png"
-    },
-    {
       "file": "63ef5af3c5449e7d1d1ab17e-attachment.png",
       "sha256": "cd9ac1e3c8e872dae2820fa5b406a04fc2703b8cf8d4bd26753b2255fcd3fa57",
       "bytes": 308361,
@@ -27635,54 +28939,6 @@
       "type": "image/png"
     },
     {
-      "file": "2caa81e285e66f0bbcaaa3ee-attachment.png",
-      "sha256": "62a377d12c3d2c6400edc3ed8e6aa9c616928748be9068dca7dfb5f879588dbd",
-      "bytes": 416538,
-      "type": "image/png"
-    },
-    {
-      "file": "558bd150d650c0e60b3d8ef9-attachment.png",
-      "sha256": "5566756a9325e70e7d6960a58627d5985714a41aa85478ed1f153e83e17a7ddd",
-      "bytes": 771124,
-      "type": "image/png"
-    },
-    {
-      "file": "7e0ad056c1faaf0e57676189-attachment.png",
-      "sha256": "237315394ac25217916234e5628559d50142532f30ef96a4d382007b506dbdb0",
-      "bytes": 648655,
-      "type": "image/png"
-    },
-    {
-      "file": "eda107f4252119d2912b8824-attachment.png",
-      "sha256": "30d706eec8fc40e20f70117936880ce9e52552406b90424a68b06e33c8c5d6e9",
-      "bytes": 647383,
-      "type": "image/png"
-    },
-    {
-      "file": "36e100506ebd4eeae22de524-attachment.png",
-      "sha256": "2617c9603f7f0049966864a0afb363b718c8510eeba8cc4b4fa54db04ca1f56e",
-      "bytes": 824586,
-      "type": "image/png"
-    },
-    {
-      "file": "de1d26e2ee57472ebf91156b-attachment.png",
-      "sha256": "add03018a694eea34c17e8dc7d28737d9c840c2e616b283426aaf7b1e22b21da",
-      "bytes": 829153,
-      "type": "image/png"
-    },
-    {
-      "file": "d1ecfb9ac70ededd70d1f968-attachment.png",
-      "sha256": "89ae7c40c8a2a8059de0f511e8c582e489705013fa3ea8b5188bc218f30a938f",
-      "bytes": 412441,
-      "type": "image/png"
-    },
-    {
-      "file": "164fa8116b02f1d39a41d558-attachment.png",
-      "sha256": "add03018a694eea34c17e8dc7d28737d9c840c2e616b283426aaf7b1e22b21da",
-      "bytes": 829153,
-      "type": "image/png"
-    },
-    {
       "file": "3a01d69dbed466fdd5bc536b-attachment.png",
       "sha256": "b2cf3867e4d8485656a9364474095e186a276a24eddb2e719f5c75954799a29c",
       "bytes": 416565,
@@ -27812,54 +29068,6 @@
       "file": "07cf59f7dc58802589c9fff1-attachment.png",
       "sha256": "8825f509f75b95bac21631cee6e00b4228df4188cd1c7d3ceb2c5e32daa100d1",
       "bytes": 641579,
-      "type": "image/png"
-    },
-    {
-      "file": "3b6639b881a4189fa4e079bd-attachment.png",
-      "sha256": "6b880c8fb431318ed33f15050b724c7f6fb1a3a3d5693a9509955f1da173ac2b",
-      "bytes": 325471,
-      "type": "image/png"
-    },
-    {
-      "file": "53fc04039fd89f6fa8bb2ccc-attachment.png",
-      "sha256": "028de90262484317442a8c55b4fd6ffb46689bcef2482c9029a72fde9ab0ccea",
-      "bytes": 750790,
-      "type": "image/png"
-    },
-    {
-      "file": "5838bd99740f12ff4a3774eb-attachment.png",
-      "sha256": "bf834759d7486c128151ae527f3ae5ad1211fc6b996d228afc0fd4bc0b227236",
-      "bytes": 623173,
-      "type": "image/png"
-    },
-    {
-      "file": "87632b74dd60736893ae738b-attachment.png",
-      "sha256": "e2e49cc954d9c122eda8035c545e3a8077e3440e5e761126ebda65dbb6a7789f",
-      "bytes": 623305,
-      "type": "image/png"
-    },
-    {
-      "file": "dfbb381024413907e84a40ef-attachment.png",
-      "sha256": "11ff7507fdb7cbc73f47a4c63378feff016a105822e95999cbad8b1f9dd8d1e8",
-      "bytes": 824176,
-      "type": "image/png"
-    },
-    {
-      "file": "7c35d52e65dbd2cf9b6ce582-attachment.png",
-      "sha256": "23d4ee2d46a73f6888baecf67a168b196b7b0b92fde39d55baf351b3d600b9e8",
-      "bytes": 828821,
-      "type": "image/png"
-    },
-    {
-      "file": "ff403cdc250a7cd86778c0bb-attachment.png",
-      "sha256": "cd11bd90eca72507f3bc0c04d068038816d524d18f76146b1148b5ef19d4c367",
-      "bytes": 320584,
-      "type": "image/png"
-    },
-    {
-      "file": "3bc98923edde1d7c8635b1d6-attachment.png",
-      "sha256": "23d4ee2d46a73f6888baecf67a168b196b7b0b92fde39d55baf351b3d600b9e8",
-      "bytes": 828821,
       "type": "image/png"
     },
     {
