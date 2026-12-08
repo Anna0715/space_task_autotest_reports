@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:03:46+09:00",
+  "generated_at": "2026-12-08T16:13:30+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -10274,8 +10274,8 @@
     },
     "ui": {
       "counts": {
-        "passed": 513,
-        "skipped": 95,
+        "passed": 514,
+        "skipped": 94,
         "failed": 14
       },
       "cases": [
@@ -17734,14 +17734,14 @@
         {
           "id": "UI-UR2-PERM-PLUS-001",
           "name": "无任务编辑权限点击提醒加号显示权限提示并保持页面",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": null,
+          "executed_at": "2026-12-08T06:57:27.393Z",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 10,
+          "source_screenshot_count": 10,
           "step_definition_count": 6,
-          "actual_step_count": 0
+          "actual_step_count": 7
         }
       ]
     }
@@ -37140,6 +37140,66 @@
       "file": "0d16f4452f3e456b25a8c6f0-attachment.png",
       "sha256": "cc82b72f9d406921413714545f7573b84025ab7fe859fdf71653bb826d175a91",
       "bytes": 298454,
+      "type": "image/png"
+    },
+    {
+      "file": "6b07acc8759ca310debe1d2d-attachment.png",
+      "sha256": "da20ed6661479275b2bfbdf40713c2f5c327da8d2fe728bd45c9a5933cfa58fd",
+      "bytes": 317243,
+      "type": "image/png"
+    },
+    {
+      "file": "3db8033dfa8f0e263aaf7dc8-attachment.png",
+      "sha256": "744b71f915fd49ba714d0aba06bf4feb7f8e2cf1d6ca071eded27cf726b88460",
+      "bytes": 325461,
+      "type": "image/png"
+    },
+    {
+      "file": "2f8d491b1cac12be3d3d397e-attachment.png",
+      "sha256": "e94b8066b0cf8724498233f7ddf1aa84c630cdad084fadd131513d051969c703",
+      "bytes": 41024,
+      "type": "image/png"
+    },
+    {
+      "file": "c011c98632d482de9207d9b0-attachment.png",
+      "sha256": "839ee86a2ca164b88cc1211b7935443655fce2cac3ccbe7cfffea8d77568baed",
+      "bytes": 46415,
+      "type": "image/png"
+    },
+    {
+      "file": "8770ca1ec01aab66586957cd-attachment.png",
+      "sha256": "a269ff45e74d21bacb3ba48a32351ab326f0a774920f4a8a0734487eccb84878",
+      "bytes": 299792,
+      "type": "image/png"
+    },
+    {
+      "file": "37cb47912d486ef3851925cd-attachment.png",
+      "sha256": "82bd55d4e26c4e7a801c4548c0650d09f0d87bbfd7f4863c3fa6cae763356b5e",
+      "bytes": 284467,
+      "type": "image/png"
+    },
+    {
+      "file": "e6806db3459c6f50ddb1bcb6-attachment.png",
+      "sha256": "91e731e2879b4cbce8a0cc20f6a31d87dfbc75322084d6f6be77379b1755162f",
+      "bytes": 304818,
+      "type": "image/png"
+    },
+    {
+      "file": "ecf8757a56d55dcaf1adde3e-attachment.jpg",
+      "sha256": "15264b6b2ca0b9cdde207758d43fa166b07e571104ac890ee122d91462bff020",
+      "bytes": 19973,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "29d76bfa0c69a18e7434a3fd-attachment.png",
+      "sha256": "a269ff45e74d21bacb3ba48a32351ab326f0a774920f4a8a0734487eccb84878",
+      "bytes": 299792,
+      "type": "image/png"
+    },
+    {
+      "file": "7fe21971272bfc4df3efcd5e-attachment.png",
+      "sha256": "d3f1e0b1ac5d16917b6eae2b2d82f658b92b40bf4dcb3c4cd1750198d870c656",
+      "bytes": 42185,
       "type": "image/png"
     }
   ],
