@@ -3,13 +3,11 @@ export function installStatusControls(getRows, onChange) {
   const api = window.AgentTestBrowser;
   const read = () => new URL(location.href).searchParams.get('resultStatus') || '';
   let selected = read(), rows = getRows();
-  const summary = document.createElement('div'), filters = document.createElement('div');
+  const summary = document.createElement('div');
   summary.className = 'report-status-summary';
   summary.setAttribute('aria-label', '按当前结果统计');
-  filters.className = 'report-status-filters';
-  filters.setAttribute('aria-label', '按当前结果筛选');
   let focusedControl = null;
-  const inControls = node => node instanceof Node && (summary.contains(node) || filters.contains(node));
+  const inControls = node => node instanceof Node && summary.contains(node);
   window.addEventListener('focusin', event => {
     focusedControl = inControls(event.target) ? event.target.closest('[data-report-status]') : null;
   }, true);
@@ -28,15 +26,15 @@ export function installStatusControls(getRows, onChange) {
     render();
     onChange();
   }
-  for (const node of [summary, filters]) node.addEventListener('click', event => {
+  summary.addEventListener('click', event => {
     const button = event.target.closest('[data-report-status]');
-    if (button && node.contains(button)) select(button.dataset.reportStatus);
+    if (button && summary.contains(button)) select(button.dataset.reportStatus);
   });
   // Allure's document-capture shortcuts otherwise consume Enter/Space before
   // native buttons can activate, or navigate a case behind the focused control.
   for (const type of ['keydown', 'keyup']) window.addEventListener(type, event => {
     const button = event.target.closest?.('[data-report-status]');
-    if (!button || !(summary.contains(button) || filters.contains(button))) return;
+    if (!button || !summary.contains(button)) return;
     event.stopImmediatePropagation();
     if (['Enter', ' '].includes(event.key)) {
       event.preventDefault();
@@ -88,7 +86,6 @@ export function installStatusControls(getRows, onChange) {
       ? [...rows, {reviewed: true, current_status: selected}] : rows)
       .map(([key, label]) => [key, label, counts[key] || 0]);
     updateButtons(summary, entries);
-    updateButtons(filters, [['', '全部', rows.length], ...entries]);
     mount();
   }
   function mount() {
@@ -104,7 +101,6 @@ export function installStatusControls(getRows, onChange) {
     const nativeFilters = document.querySelector('[data-testid="tab-all"]')?.parentElement;
     if (nativeFilters) {
       nativeFilters.dataset.reportStatusAggregate = '';
-      if (filters.previousElementSibling !== nativeFilters) nativeFilters.after(filters);
     }
     const total = document.querySelector('[data-testid="metadata-item-total"]');
     if (total && !total.dataset.reportStatusReset) {
