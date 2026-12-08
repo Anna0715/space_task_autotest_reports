@@ -1,5 +1,5 @@
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const statusOptions=(labels,current)=>Object.entries({...labels,reset:'恢复原判'}).map(([value,label])=>`<option value="${value}" ${value===current?'selected':''}>${esc(label)}</option>`).join('');
+export const statusOptions=(labels,current,display)=> (display&&display!==labels[current]?`<option value="original" selected disabled>${esc(display)}</option>`:'')+Object.entries({...labels,reset:'恢复原判'}).map(([value,label])=>`<option value="${value}" ${value===current&&(!display||display===labels[current])?'selected':''}>${esc(label)}</option>`).join('');
 export function createReviewUI(shadow,base,labels){
   const css=name=>{const url=new URL(name,import.meta.url);url.search=new URL(import.meta.url).search;return url.href};
   shadow.innerHTML=`<link rel="stylesheet" href="${css('./review-shared.css')}"><link rel="stylesheet" href="${css('./review-panel.css')}">

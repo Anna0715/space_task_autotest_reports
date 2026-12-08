@@ -3,12 +3,13 @@ await import(asset('./session.js'));
 await import(asset('./test-browser.js'));
 const {labels,validOverride,validateSnapshot,currentRows,summarize}=await import(asset('./review-core.mjs'));
 const {installProjection}=await import(asset('./review-projection.mjs'));
+const {installStatusControls}=await import(asset('./status-controls.mjs'));
 const {createReviewUI,statusOptions}=await import(asset('./review-ui.mjs'));
 const script=document.querySelector('script[data-review-panel]'),panel=script.dataset.reviewPanel,homeMode=script.dataset.reviewHome==='true';
 const base=await fetch(new URL(`./${panel}.json`,import.meta.url),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('无法读取复核报告。');return r.json()});
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const time=v=>v?new Date(v).toLocaleString('sv-SE',{timeZone:'Asia/Tokyo',hour12:false}):'未复核';
-const statusGroup=row=>row.current_status==='pass'?'pass':['fail','pending_fix'].includes(row.current_status)?'fail':row.current_status==='skip'&&!row.executed_at_ms?'unexecuted':'pending';
+const statusGroup=row=>window.AgentTestBrowser.group(row);
 const host=document.createElement('div');host.id='space-task-review-host';document.body.append(host);
 const shadow=host.attachShadow({mode:'open'});createReviewUI(shadow,base,labels);const $=id=>shadow.getElementById(id);
 const caseIdFilter=new window.AgentTestBrowser.CaseIdFilter($('case-number-filter'),()=>render());
@@ -18,7 +19,8 @@ caseShadow.innerHTML=`<link rel="stylesheet" href="${asset('./review-shared.css'
 const inlineStatus=caseShadow.getElementById('current-status');
 let snapshot=null,stale=false,busy=false,syncing=false,edit=null,pendingReview=null,generation=0,inlineFrame=0;
 const drafts=new Map();
-const projection=homeMode?null:installProjection(base,()=>currentRows(base,snapshot),error=>notice('用例统计同步失败：'+error.message,true),()=>!['edit','account-dialog','dialog'].some(id=>$(id).open));
+const statusControls=homeMode?null:installStatusControls(()=>currentRows(base,snapshot),()=>projection?.update(currentRows(base,snapshot)));
+const projection=homeMode?null:installProjection(base,()=>currentRows(base,snapshot),error=>notice('用例统计同步失败：'+error.message,true),()=>!['edit','account-dialog','dialog'].some(id=>$(id).open),()=>statusControls.selection);
 const auth=new window.AIReviewSession(base.config,{onInvalidated(message){generation++;snapshot=null;stale=false;edit=null;drafts.clear();if($('edit').open)$('edit').close();notice(message);render()}});
 const writable=()=>auth.authenticated&&snapshot?.current_actor.role==='reviewer'&&!stale&&!busy;
 function notice(message,error=false){for(const id of ['notice','auth-message']){$(id).textContent=message;$(id).classList.toggle('error',error)}}
@@ -34,13 +36,14 @@ function mountToolbar(){
 }
 function renderInline(){
   mountToolbar();
+  statusControls?.mount();
   const row=currentCase(),title=document.querySelector('[data-testid="test-result-info-title"]');
   if(!row||!title?.textContent.startsWith(row.case_id+'｜')){caseHost.remove();document.querySelectorAll('[data-space-task-original-status]').forEach(e=>delete e.dataset.spaceTaskOriginalStatus);return}
   const native=title.parentElement.querySelector('[data-testid^="test-result-status-"]');if(!native)return;
   native.dataset.spaceTaskOriginalStatus='';
   if(caseHost.nextElementSibling!==native)native.insertAdjacentElement('beforebegin',caseHost);
   const current=currentRows(base,snapshot).find(v=>v.case_id===row.case_id);
-  inlineStatus.innerHTML=statusOptions(labels,current.current_status);inlineStatus.disabled=busy;inlineStatus.className='rb-review-status rb-status '+statusGroup(current);inlineStatus.dataset.authRequired=String(!auth.authenticated);
+  inlineStatus.innerHTML=statusOptions(labels,current.current_status,window.AgentTestBrowser.status(current));inlineStatus.disabled=busy;inlineStatus.className='rb-review-status rb-status '+statusGroup(current);inlineStatus.dataset.authRequired=String(!auth.authenticated);
   inlineStatus.title=auth.authenticated?'选择结果后填写理由并提交复核':'点击登录复核账号后修改结果';
 }
 function render(){
@@ -50,12 +53,17 @@ function render(){
   $('expiry').textContent=auth.deadline?`登录至 ${time(auth.deadline)}`:'';$('save').disabled=!writable()||!edit;$('save').textContent=busy&&edit?'正在提交…':'提交更新';$('refresh').disabled=busy||syncing;
   for(const id of ['edit-status','categories','logout','rebase','cancel-edit','edit-close','account-close','close'])$(id).disabled=busy;
   formMode();const rows=currentRows(base,snapshot),counts=summarize(rows);caseIdFilter.setRows(rows);
-  $('metrics').innerHTML=`<span>共 ${rows.length} 条</span>`+Object.entries(labels).map(([key,label])=>`<span class="${key}">${label} ${counts[key]||0}</span>`).join('')+`<span>人工覆盖 ${rows.filter(r=>r.reviewed).length}</span>`;
+  const statusAPI=window.AgentTestBrowser;
+  $('metrics').innerHTML=`<span>共 ${rows.length} 条</span>`+statusAPI.statusEntries(rows).map(([key,label,n])=>`<span class="${esc(key)}">${esc(label)} ${n}</span>`).join('')+`<span>人工覆盖 ${rows.filter(r=>r.reviewed).length}</span>`;
+  const selectedFilter=$('filter').value;
+  const filterOptions='<option value="">全部状态</option>'+statusAPI.statusEntries(rows).map(([key,label])=>`<option value="${esc(key)}">${esc(label)}</option>`).join('')+(selectedFilter&&!['reviewed',...statusAPI.statusEntries(rows).map(([key])=>key)].includes(selectedFilter)?`<option value="${esc(selectedFilter)}">${esc(statusAPI.statusLabel(selectedFilter))}（0）</option>`:'')+'<option value="reviewed">已人工复核</option>';
+  if($('filter').dataset.options!==filterOptions){$('filter').innerHTML=filterOptions;$('filter').dataset.options=filterOptions;}
+  $('filter').value=selectedFilter;
   const term=$('search').value.trim().toLowerCase(),filter=$('filter').value;
-  $('cases').innerHTML=rows.filter(r=>(!caseIdFilter.selected.size||caseIdFilter.selected.has(r.case_id))&&(!term||`${r.case_id} ${r.title} ${r.module}`.toLowerCase().includes(term))&&(!filter||(filter==='reviewed'?r.reviewed:r.current_status===filter))).map(r=>`<tr><td class="id">${esc(r.case_id)}</td><td class="title">${esc(r.title)}<br><small>${esc(r.module)}</small></td><td class="${r.status}">${esc(r.original_status==='skipped'?'阻塞 / 未执行':labels[r.status])}</td><td class="rb-detail-meta"><select data-case-status-select="${esc(r.case_id)}" aria-label="复核结果" class="rb-review-status rb-status ${statusGroup(r)}" ${busy?'disabled':''}>${statusOptions(labels,r.current_status)}</select><br><small>${r.reviewed?'人工复核':'原始判定'}</small></td><td>${esc(r.saved?.updated_by?[...(snapshot?.history||[])].reverse().find(e=>e.case_id===r.case_id)?.actor_name:'')}<br><small>${esc(time(r.saved?.updated_at))}</small></td><td><button data-edit="${esc(r.case_id)}" ${busy?'disabled':''}>复核</button> <a href="#${esc(r.result_id)}" data-original>原始详情</a></td></tr>`).join('');
+  $('cases').innerHTML=rows.filter(r=>(!caseIdFilter.selected.size||caseIdFilter.selected.has(r.case_id))&&(!term||`${r.case_id} ${r.title} ${r.module}`.toLowerCase().includes(term))&&(!filter||(filter==='reviewed'?r.reviewed:statusAPI.statusKey(r)===filter))).map(r=>`<tr><td class="id">${esc(r.case_id)}</td><td class="title">${esc(r.title)}<br><small>${esc(r.module)}</small></td><td class="${r.status}">${esc(statusAPI.status({...r,reviewed:false,current_status:r.status,execution_control:null}))}</td><td class="rb-detail-meta"><select data-case-status-select="${esc(r.case_id)}" aria-label="复核结果" class="rb-review-status rb-status ${statusGroup(r)}" ${busy?'disabled':''}>${statusOptions(labels,r.current_status,statusAPI.status(r))}</select><br><small>${r.reviewed?'人工复核':'原始判定'}</small></td><td>${esc(r.saved?.updated_by?[...(snapshot?.history||[])].reverse().find(e=>e.case_id===r.case_id)?.actor_name:'')}<br><small>${esc(time(r.saved?.updated_at))}</small></td><td><button data-edit="${esc(r.case_id)}" ${busy?'disabled':''}>复核</button> <a href="#${esc(r.result_id)}" data-original>原始详情</a></td></tr>`).join('');
   $('bar-state').textContent=snapshot?`人工覆盖 ${rows.filter(r=>r.reviewed).length}`:'原始执行结果';$('revision').textContent=snapshot?`r${snapshot.revision}`:'';
   $('audit').innerHTML=snapshot?snapshot.history.slice().reverse().map(e=>`<li><button data-edit="${esc(e.case_id)}" ${busy?'disabled':''}>${esc(e.case_id)}</button>　${esc(e.actor_name)}　${esc(time(e.at))}　r${e.revision}${e.source_report_id&&e.source_report_id!==base.identity.report_id?'（历史报告人工复核）':''}<br>${esc((Object.hasOwn(e,'source_before')?e.source_before:e.before)?labels[(Object.hasOwn(e,'source_before')?e.source_before:e.before).business_status]:'原始判定')} → ${esc(e.after?labels[e.after.business_status]:'恢复原判')}<br>${esc(e.after?.business_reason||'恢复原始执行判定')}</li>`).join('')||'<li>尚无人工修改。</li>':'<li>登录后查看修改记录。</li>';
-  renderInline();projection?.update(rows);
+  statusControls?.update(rows);renderInline();projection?.update(rows);
 }
 async function sync(){
   if(homeMode||!auth.authenticated||syncing||busy)return false;const epoch=generation;syncing=true;
@@ -94,8 +102,8 @@ function editCase(caseId,selected){
   if(!writable())return;remember();const row=currentRows(base,snapshot).find(r=>r.case_id===caseId);if(!row)return;edit={caseId,version:row.saved.version};
   const draft=drafts.get(caseId)||{status:row.current_status,reason:row.reviewed?row.current_reason:'',categories:row.saved.override?.failure_categories.join('、')||''};
   $('edit-title').textContent=`${row.case_id}　${row.title}`;$('edit-version').textContent=`v${row.saved.version}`;$('edit-question').textContent=row.module;
-  $('original').textContent=`原始执行：${labels[row.status]}。执行时间：${row.executed_at_ms?time(row.executed_at_ms):'未执行'}\n${row.reason||'完整步骤和原始请求响应请查看原始详情。'}`;
-  $('edit-current').textContent=`${labels[row.current_status]}${row.reviewed?'（人工复核）\n'+row.current_reason:'（原始判定）'}`;$('evidence').href='#'+row.result_id;
+  $('original').textContent=`原始执行：${window.AgentTestBrowser.status({...row,current_status:row.status,reviewed:false,execution_control:null})}。执行时间：${row.executed_at_ms?time(row.executed_at_ms):'未执行'}\n${row.reason||'完整步骤和原始请求响应请查看原始详情。'}`;
+  $('edit-current').textContent=`${window.AgentTestBrowser.status(row)}${row.reviewed?'（人工复核）\n'+row.current_reason:'（原始判定）'}`;$('evidence').href='#'+row.result_id;
   $('edit-status').value=selected&&Object.hasOwn({...labels,reset:''},selected)?selected:draft.status;$('reason').value=draft.reason;$('categories').value=draft.categories;
   $('rebase').hidden=true;$('edit-message').textContent='';formMode();render();showDialog('edit');
 }
