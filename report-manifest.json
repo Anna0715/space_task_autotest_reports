@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:10:03+09:00",
+  "generated_at": "2026-12-08T14:45:50+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -10178,9 +10178,9 @@
     },
     "ui": {
       "counts": {
-        "passed": 512,
+        "passed": 513,
         "skipped": 94,
-        "failed": 15
+        "failed": 14
       },
       "cases": [
         {
@@ -13029,14 +13029,14 @@
         },
         {
           "id": "UI-UR2-074",
-          "name": "创建人客户端时区读取且界面通知显示城市时间",
-          "status": "failed",
+          "name": "跨客户端时区的提醒时间与通知展示一致",
+          "status": "passed",
           "report_client": "mac",
           "executed_at": "2026-12-08T03:37:57.259Z",
-          "recording_count": 3,
+          "recording_count": 0,
           "screenshot_count": 12,
           "source_screenshot_count": 12,
-          "step_definition_count": 14,
+          "step_definition_count": 10,
           "actual_step_count": 5
         },
         {
@@ -14812,7 +14812,7 @@
           "recording_count": 0,
           "screenshot_count": 4,
           "source_screenshot_count": 4,
-          "step_definition_count": 10,
+          "step_definition_count": 11,
           "actual_step_count": 3
         },
         {
@@ -24985,24 +24985,6 @@
       "sha256": "fbf8d28a117641cd4c516e29fec8f1c84049356da22eae62c77aa8032a6d6852",
       "bytes": 207790,
       "type": "image/png"
-    },
-    {
-      "file": "c27d952f8102b7a9af8870db-attachment.mp4",
-      "sha256": "2ab14b00e5122f6887107c33556aea7a7190563aa63e1ce1e4f3f4f7494b2b06",
-      "bytes": 665797,
-      "type": "video/mp4"
-    },
-    {
-      "file": "a07974c2df3df0013ef7814a-attachment.mp4",
-      "sha256": "31bc0a95500f2cd71bacd65823d373b4d50c3defb98fb729a88f6275b4c6275a",
-      "bytes": 39663,
-      "type": "video/mp4"
-    },
-    {
-      "file": "56c2f03eb47dd4af05e7e3a1-attachment.mp4",
-      "sha256": "33e082737d2c59f04148dd5970d23f9a5d09e7ac2a9389107334014f5dd4282a",
-      "bytes": 1681504,
-      "type": "video/mp4"
     },
     {
       "file": "0047e8348aaca8994d8dc927-attachment.png",
