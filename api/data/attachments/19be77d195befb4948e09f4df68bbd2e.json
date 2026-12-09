@@ -1,1 +1,0 @@
-"隔离SQLite建立暂停跨3个截止时间；实际生产tick后，历史返回3个连续到期时间，当前落库期与中间虚拟期均status=5、对象myStatus/users.status=4，类型为int32。"

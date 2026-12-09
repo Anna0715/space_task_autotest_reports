@@ -1,0 +1,207 @@
+#!/bin/sh
+set -eu
+# 当次完整请求和真实token；对象当前提醒已清理，重放前需准备独立数据。
+
+# 时间：2026-12-09T13:41:26.628+09:00；账号：anrou22；内部角色：anrou22；原请求ID：81ae9f3a-547c-4fd8-9b79-70325ee81023
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdh09hifvmja?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 81ae9f3a-547c-4fd8-9b79-70325ee81023' \
+  --header 'operationid: 81ae9f3a-547c-4fd8-9b79-70325ee81023' \
+  --header 'cache-control: no-cache'
+
+# 时间：2026-12-09T13:41:26.996+09:00；账号：anrou22；内部角色：anrou22；原请求ID：a638fa38-09dd-40ee-84f8-59a5f39f1c2c
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdh09hifvmja/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: a638fa38-09dd-40ee-84f8-59a5f39f1c2c' \
+  --header 'operationid: a638fa38-09dd-40ee-84f8-59a5f39f1c2c' \
+  --header 'cache-control: no-cache'
+
+# 时间：2026-12-09T13:41:27.435+09:00；账号：anrou22；内部角色：anrou22；原请求ID：a97466b7-a4e2-43f8-b649-07403c0fde35
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request PATCH https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdh09hifvmja \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: a97466b7-a4e2-43f8-b649-07403c0fde35' \
+  --header 'operationid: a97466b7-a4e2-43f8-b649-07403c0fde35' \
+  --header 'cache-control: no-cache' \
+  --data-raw '{"user_id":"ouvux964cjleyk","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","status":2,"description":"合同资料待补充","replace_members":true,"owners":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[]}'
+
+# 时间：2026-12-09T13:41:28.088+09:00；账号：anrou22；内部角色：anrou22；原请求ID：dd0f18bb-1698-4ab3-81f5-7d9276a9b329
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: dd0f18bb-1698-4ab3-81f5-7d9276a9b329' \
+  --header 'operationid: dd0f18bb-1698-4ab3-81f5-7d9276a9b329' \
+  --header 'cache-control: no-cache' \
+  --data-raw '{"taskId":"task_vdh09hifvmja","source":1,"reminders":[{"targetUserIds":["ouvux8iur1hlz2","ouvux8iurzskq0"],"itemKeys":["description"],"completeMode":2,"repeatMode":1,"firstDueAtMs":1796791500000,"note":"合同资料更新"}]}'
+
+# 时间：2026-12-09T13:41:28.574+09:00；账号：anrou3；内部角色：anrou3；原请求ID：72200ee5-13d1-4f49-9e28-386e9b63ce44
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request PATCH https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdh09hifvmja \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5Njc5NDM2OCwibmJmIjoxNzk2Nzg3MTY4LCJpYXQiOjE3OTY3ODcxNjh9.WCUbynCGr8Hz-mJMjv4LP-JSg2aLsUUZOFt8G82d3q0' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5Njc5NDM2OCwibmJmIjoxNzk2Nzg3MTY4LCJpYXQiOjE3OTY3ODcxNjh9.WCUbynCGr8Hz-mJMjv4LP-JSg2aLsUUZOFt8G82d3q0' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 72200ee5-13d1-4f49-9e28-386e9b63ce44' \
+  --header 'operationid: 72200ee5-13d1-4f49-9e28-386e9b63ce44' \
+  --header 'cache-control: no-cache' \
+  --data-raw '{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","description":"合同资料已补充"}'
+
+# 时间：2026-12-09T13:41:29.094+09:00；账号：anrou22；内部角色：anrou22；原请求ID：15099c4e-b66c-456d-977f-0e83062a63e2
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdhf8ppsx2yx/periods?order=asc&limit=50&fromMs=1796791500000&toMs=1796791500000' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 15099c4e-b66c-456d-977f-0e83062a63e2' \
+  --header 'operationid: 15099c4e-b66c-456d-977f-0e83062a63e2' \
+  --header 'cache-control: no-cache'
+
+# 时间：2026-12-09T13:41:29.592+09:00；账号：anrou22；内部角色：anrou22；原请求ID：e8d1ab55-0c46-4b48-bbb7-994ed31d4a71
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request PATCH https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdh09hifvmja \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: e8d1ab55-0c46-4b48-bbb7-994ed31d4a71' \
+  --header 'operationid: e8d1ab55-0c46-4b48-bbb7-994ed31d4a71' \
+  --header 'cache-control: no-cache' \
+  --data-raw '{"user_id":"ouvux964cjleyk","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","status":4}'
+
+# 时间：2026-12-09T13:41:30.160+09:00；账号：anrou22；内部角色：anrou22；原请求ID：2601323f-aa6e-4ea8-8340-4282257a39bf
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdh09hifvmja?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 2601323f-aa6e-4ea8-8340-4282257a39bf' \
+  --header 'operationid: 2601323f-aa6e-4ea8-8340-4282257a39bf' \
+  --header 'cache-control: no-cache'
+
+# 时间：2026-12-09T13:41:30.577+09:00；账号：anrou22；内部角色：anrou22；原请求ID：e5807952-9e26-4b30-9592-54229aaaaee3
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdh09hifvmja/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OTY5bDZyaXVpIiwidXNlcl9pZCI6Im91dnV4OTY0Y2psZXlrIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDk2OWw2cml1aSIsImV4cCI6MTc5Njc5NDM2NSwibmJmIjoxNzk2Nzg3MTY1LCJpYXQiOjE3OTY3ODcxNjV9.CzjKNPs1m2HMCkKL81HOBTDyys8MkISkKpNt69dRJHg' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: e5807952-9e26-4b30-9592-54229aaaaee3' \
+  --header 'operationid: e5807952-9e26-4b30-9592-54229aaaaee3' \
+  --header 'cache-control: no-cache'
+
+# 时间：2026-12-09T13:41:31.003+09:00；账号：anrou3；内部角色：anrou3；原请求ID：fb4882ff-a041-4775-9b24-1237f5d85bc0
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdhf8ppsx2yx/periods?order=asc&limit=50&fromMs=1796791500000&toMs=1796791500000' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5Njc5NDM2OCwibmJmIjoxNzk2Nzg3MTY4LCJpYXQiOjE3OTY3ODcxNjh9.WCUbynCGr8Hz-mJMjv4LP-JSg2aLsUUZOFt8G82d3q0' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5Njc5NDM2OCwibmJmIjoxNzk2Nzg3MTY4LCJpYXQiOjE3OTY3ODcxNjh9.WCUbynCGr8Hz-mJMjv4LP-JSg2aLsUUZOFt8G82d3q0' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: fb4882ff-a041-4775-9b24-1237f5d85bc0' \
+  --header 'operationid: fb4882ff-a041-4775-9b24-1237f5d85bc0' \
+  --header 'cache-control: no-cache'

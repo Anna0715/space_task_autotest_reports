@@ -1,1 +1,0 @@
-"仅assigned查询旧paused记录，实际返回reminderStatus=2。追加真实query→tick→query序列，在受控now、+5分钟、+1小时、+24小时后仍2且nextDue=nil；未观察到该被动路径自动恢复。随后调用真实任务详情读时刷新这一正向对照，才变active=1。判定范围为这组实际入口序列，不能外推为所有读入口都必须即时迁移。"
