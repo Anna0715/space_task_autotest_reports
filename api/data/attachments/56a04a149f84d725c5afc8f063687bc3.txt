@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR2-NOTI-011
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou16
+# user_id：ouvux80vw1hunq；原请求时间：2026-12-09T22:30:04.841+09:00；Request ID：ed1d9909-711a-475e-b881-9b9c4f6b3fc1
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux80vw1hunq"}'
+
+# 实际账号：anrou16
+# user_id：ouvux80vw1hunq；原请求时间：2026-12-09T22:30:05.172+09:00；Request ID：f2b940ce-cbec-40a6-9ccd-ef6da76760e6
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux80vw1hunq","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux80vw1hunq","begin":4724,"end":4726,"num":3}],"order":1}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:30:05.508+09:00；Request ID：b43e1f89-c9d7-4637-bb92-f8c043284a69
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux8j5rzezjd","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"API1209-EXTRA-noti011-df497d","description":"合同资料等待更新","status":2,"priority":0,"source_type":1,"owners":[{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[{"user_id":"ouvux8il9lkk69","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}]}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:30:06.097+09:00；Request ID：bfbe70da-c473-461f-b02f-c905b9154a73
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjodxaaagms?user_id=ouvux8j5rzezjd&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou16
+# user_id：ouvux80vw1hunq；原请求时间：2026-12-09T22:30:06.456+09:00；Request ID：52594bb7-9482-437b-b34f-75f3a2ee80af
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux80vw1hunq"}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:30:06.765+09:00；Request ID：f1e75341-df43-4dcf-863c-a050f0118dc1
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"taskId":"task_vdjodxaaagms","source":1,"reminders":[{"targetUserIds":["ouvux80vw1hunq"],"itemKeys":["description"],"completeMode":2,"repeatMode":3,"intervalDays":0,"firstDueAtMs":1796893200000,"note":"本轮独立API验证"}]}'
+
+# 实际账号：anrou16
+# user_id：ouvux80vw1hunq；原请求时间：2026-12-09T22:30:07.172+09:00；Request ID：0833b531-8a5b-4fce-b078-444fd42f5f90
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux80vw1hunq"}'
+
+# 实际账号：anrou16
+# user_id：ouvux80vw1hunq；原请求时间：2026-12-09T22:30:07.650+09:00；Request ID：7f609438-acac-4948-bc02-b8dae0cdea27
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux80vw1hunq","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux80vw1hunq","begin":8150,"end":8150,"num":1}],"order":1}'

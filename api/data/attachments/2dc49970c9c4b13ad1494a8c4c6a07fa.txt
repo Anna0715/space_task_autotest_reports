@@ -1,0 +1,47 @@
+# API-UR5-SKIP-025 源码复现
+# 原执行时间：2026-12-09T22:17:33.675137+09:00
+# 这是源码隔离测试，没有业务HTTP或登录账号；以下仅为原始命令与原日志，不会由生成器执行。
+
+# 命令来源：/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/compiled/evidence/API-UR5-SKIP-025.json
+cd '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/work/saas-task'
+/usr/bin/sandbox-exec -f '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/localhost-only.sb' /opt/homebrew/bin/go test -json -count=1 -timeout=180s -run '^TestReminderAllUR5$/^API\-UR5\-SKIP\-025$' ./cmd/internal/logic
+
+# 命令来源：/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR5-SKIP-025/attempt-2/saas-task-metadata.json
+cd '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/work/saas-task'
+/usr/bin/sandbox-exec -f '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/localhost-only.sb' /opt/homebrew/bin/go test -json -count=1 -timeout=180s -run '^TestReminderAllUR5$/^API\-UR5\-SKIP\-025$' ./cmd/internal/logic
+
+# 命令来源：/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR5-SKIP-025/evidence.json
+cd '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/work/saas-task'
+/usr/bin/sandbox-exec -f '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/localhost-only.sb' /opt/homebrew/bin/go test -json -count=1 -timeout=180s -run '^TestReminderAllUR5$/^API\-UR5\-SKIP\-025$' ./cmd/internal/logic
+
+# 本例复现源：/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/REPRODUCE.md
+# 复现13条源码隔离测试
+
+必须保留本目录与同run的code-sync。原业务仓库无需修改。所有测试使用-count=1；网络仅允许本机，写入限定本code目录。
+
+每次复现会新增attempt目录，保留本轮原始输出和真实时间；不会写library、工作簿或报告。
+
+- API-UR2-CODE-001：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR2-CODE-001/reproduce.sh'`
+- API-UR2-CODE-002：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR2-CODE-002/reproduce.sh'`
+- API-UR2-CODE-003：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR2-CODE-003/reproduce.sh'`
+- API-UR2-CODE-004：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR2-CODE-004/reproduce.sh'`
+- API-UR2-CODE-005：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR2-CODE-005/reproduce.sh'`
+- API-UR2-CODE-006：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR2-CODE-006/reproduce.sh'`
+- API-UR5-SKIP-004：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR5-SKIP-004/reproduce.sh'`
+- API-UR5-SKIP-025：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR5-SKIP-025/reproduce.sh'`
+- API-UR5-SKIP-036：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR5-SKIP-036/reproduce.sh'`
+- API-UR5-LOSS-019：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR5-LOSS-019/reproduce.sh'`
+- API-UR7-BATCH-004：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR7-BATCH-004/reproduce.sh'`
+- API-UR7-LOSS-010：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR7-LOSS-010/reproduce.sh'`
+- API-UR7-DESC-001：`bash '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR7-DESC-001/reproduce.sh'`
+
+本次实际Go命令、模块和protocol版本见各例attempt目录的metadata.json，全部原始失败准备日志亦保留。
+依赖读取位置通过隔离modfile改为相同版本对应精确commit；业务源码未改。AI例仅验证后处理函数，BFF例重放同一次真实SQLite故障结果；不生成HTTP curl或登录账号。
+任务暂停与当前源码存在差异，见CONTRACT_ALERT.md。
+
+
+# 本例复现源：/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/cases/API-UR5-SKIP-025/reproduce.sh
+#!/bin/bash
+set -euo pipefail
+exec python3 '/Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-all-api-20261209/code/run_cases.py' API-UR5-SKIP-025
+

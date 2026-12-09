@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR5-FIELD-041
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:21:09.353+09:00；Request ID：b23aa2c6-5cdd-4a8f-8b0f-167aadd3af73
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux80krpgwpq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"周期验证-API-UR5-FIELD-041-7ac9a","description":"合同审核资料待更新","status":2,"priority":0,"source_type":1,"owners":[{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[]}'
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:21:09.945+09:00；Request ID：668a5028-923e-4e63-94ce-bde2e8d64c37
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjly3jpvfgt?user_id=ouvux80krpgwpq&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:21:10.294+09:00；Request ID：d3bd9558-9a6d-4834-8a16-dfecf5f3ea75
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjly3jpvfgt/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:21:10.597+09:00；Request ID：ac654e9c-35ff-444d-9b97-2749a3a570b6
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjly3jpvfgt/update-reminders/ai \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"text":"从2027年1月5日起每周二18:00提醒anrou16更新任务描述、优先级和不存在的北极值字段","scene":1}'
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:21:12.423+09:00；Request ID：cc4128dc-c71c-4df3-8519-6ce33909aa0d
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjly3jpvfgt/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:21:12.771+09:00；Request ID：c5da0db1-cf17-405a-a9eb-e09263736cd0
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjly3jpvfgt?user_id=ouvux80krpgwpq&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"

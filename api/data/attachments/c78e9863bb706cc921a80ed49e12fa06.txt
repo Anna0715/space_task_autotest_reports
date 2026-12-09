@@ -1,0 +1,474 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR2-COV-LIFE-011
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:47.516+09:00；Request ID：e56d59fb-abcc-4414-b8dc-ab23ebf27533
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/project/create_space_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: e56d59fb-abcc-4414-b8dc-ab23ebf27533' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: e56d59fb-abcc-4414-b8dc-ab23ebf27533' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"projectInfo":{"spaceID":"1214529508","projectName":"本轮字段提醒","description":"独立字段提醒数据","ccUserIDs":[]},"ownerUserID":"ouvux8ih7lwuyy","memberUserIDs":["ouvux80vw1hunq","ouvux8j5rzezjd"],"managerUserIDs":[],"sendMessage":false}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:47.971+09:00；Request ID：7e4621ec-b110-4501-8896-bac25f61739c
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 7e4621ec-b110-4501-8896-bac25f61739c' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 7e4621ec-b110-4501-8896-bac25f61739c' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"UR1206-COV-SIDE-223101-暂停时修复配置","description":"","status":2,"priority":0,"source_type":1,"owners":[{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","user_id":"ouvux80vw1hunq"}],"cc":[{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","user_id":"ouvux8iur1hlz2"}],"space_id":"1214529508","project_id":"pro_117326519"}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:48.504+09:00；Request ID：f1fbf832-7d19-401f-82d7-929ce18d66e1
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/custom-field/create \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: f1fbf832-7d19-401f-82d7-929ce18d66e1' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: f1fbf832-7d19-401f-82d7-929ce18d66e1' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"scopeType":1,"scopeId":"pro_117326519","name":"暂停时修复配置字段","fieldType":1}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:49.176+09:00；Request ID：2d04dc9b-45fc-4953-b790-628018544e09
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 2d04dc9b-45fc-4953-b790-628018544e09' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 2d04dc9b-45fc-4953-b790-628018544e09' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"taskId":"task_vdjoeccmkibv","source":1,"reminders":[{"targetUserIds":["ouvux80vw1hunq"],"itemKeys":["cf:cfvdjoejn1bbqo"],"repeatMode":1,"completeMode":2,"intervalDays":0,"firstDueAtMs":1796893200000,"note":"侧补充配置"}]}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:49.544+09:00；Request ID：7fa827e0-26e6-43ac-99df-f7cc7c0c7bf4
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 7fa827e0-26e6-43ac-99df-f7cc7c0c7bf4' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 7fa827e0-26e6-43ac-99df-f7cc7c0c7bf4' \
+  --header 'x-timezone: 9'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:49.892+09:00；Request ID：e96c4d0a-b7ab-4eb1-8653-d6a4904ded0c
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request PATCH https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: e96c4d0a-b7ab-4eb1-8653-d6a4904ded0c' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: e96c4d0a-b7ab-4eb1-8653-d6a4904ded0c' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","status":4}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:50.358+09:00；Request ID：3318d5ba-5d54-4960-9e53-b9fbc0dca54a
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/custom-field/delete \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 3318d5ba-5d54-4960-9e53-b9fbc0dca54a' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 3318d5ba-5d54-4960-9e53-b9fbc0dca54a' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"fieldId":"cfvdjoejn1bbqo"}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:50.992+09:00；Request ID：9bacf741-1264-4f37-8433-d67ad40464fd
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 9bacf741-1264-4f37-8433-d67ad40464fd' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 9bacf741-1264-4f37-8433-d67ad40464fd' \
+  --header 'x-timezone: 9'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:51.371+09:00；Request ID：773d0497-f6e3-4190-9e22-b5dd3ce01477
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 773d0497-f6e3-4190-9e22-b5dd3ce01477' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 773d0497-f6e3-4190-9e22-b5dd3ce01477' \
+  --header 'x-timezone: 9'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:51.779+09:00；Request ID：97e8c3f5-57af-426e-8621-08e22360b7fb
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 97e8c3f5-57af-426e-8621-08e22360b7fb' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 97e8c3f5-57af-426e-8621-08e22360b7fb' \
+  --header 'x-timezone: 9'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:52.124+09:00；Request ID：f36629ad-1bc7-44a5-83ab-12df69913128
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request PUT https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdjoeudbligb \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: f36629ad-1bc7-44a5-83ab-12df69913128' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: f36629ad-1bc7-44a5-83ab-12df69913128' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"config":{"targetUserIds":["ouvux80vw1hunq"],"itemKeys":["description"],"repeatMode":1,"completeMode":2,"intervalDays":0,"firstDueAtMs":1796893200000,"note":"侧补充配置"}}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:52.714+09:00；Request ID：edee118d-f150-4dd6-a42a-b8a61f285d1d
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: edee118d-f150-4dd6-a42a-b8a61f285d1d' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: edee118d-f150-4dd6-a42a-b8a61f285d1d' \
+  --header 'x-timezone: 9'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:53.081+09:00；Request ID：0c78fc42-c705-430e-b6fe-0a0e76b1d544
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request PATCH https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 0c78fc42-c705-430e-b6fe-0a0e76b1d544' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 0c78fc42-c705-430e-b6fe-0a0e76b1d544' \
+  --header 'x-timezone: 9' \
+  --data-raw '{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","status":2}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:31:53.588+09:00；Request ID：27e08f4d-3f14-4ff9-afe7-cd262c7c911e
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjoeccmkibv/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'cache-control: no-cache' \
+  --header 'client-version: 1.1.107' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'content-type: application/json' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'device-name: Anna'"'"'s%20%20macbook%20(MacBook%20Pro)' \
+  --header 'device-os: macOS 26.5.1' \
+  --header 'operationid: 27e08f4d-3f14-4ff9-afe7-cd262c7c911e' \
+  --header 'pragma: no-cache' \
+  --header 'priority: u=1, i' \
+  --header 'sec-ch-ua: "Not_A Brand";v="99", "Chromium";v="142"' \
+  --header 'sec-ch-ua-mobile: ?0' \
+  --header 'sec-ch-ua-platform: "macOS"' \
+  --header 'sec-fetch-dest: empty' \
+  --header 'sec-fetch-mode: cors' \
+  --header 'sec-fetch-site: cross-site' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'timezone: 9' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iHive/1.0.434 Chrome/142.0.7444.265 Electron/39.8.10 Safari/537.36' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'x-device-arch: arm64' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-request-id: 27e08f4d-3f14-4ff9-afe7-cd262c7c911e' \
+  --header 'x-timezone: 9'

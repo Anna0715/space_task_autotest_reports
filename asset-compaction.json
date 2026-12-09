@@ -2,12 +2,12 @@
   "method": "Lossless PNG IDAT recompression, JSON whitespace removal, and SHA256/byte-equal rendered attachment sharing; source evidence unchanged",
   "panels": {
     "api": {
-      "referenced_attachments": 8265,
-      "unreferenced_bytes_removed": 1145455802,
+      "referenced_attachments": 7155,
+      "unreferenced_bytes_removed": 1128057804,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 82058701,
-      "identical_attachment_bytes_saved": 332207,
+      "json_whitespace_bytes_saved": 99481524,
+      "identical_attachment_bytes_saved": 332532,
       "identical_attachments": [
         {
           "removed": "54457d4ffeae00e7c823992c233a91a7.json",
@@ -20,6 +20,24 @@
           "retained": "3903dcb10c1bdf19a7119fbc26b95a03.json",
           "bytes": 71919,
           "sha256": "10d8c87c285874f21ce28680254c783147341764fdb7f6fd11d0203052e6186c"
+        },
+        {
+          "removed": "5cd8b929cff43f8d91ba0ccf4c5455b3.json",
+          "retained": "47cd5caaba87e635918067b4cc8191d5.json",
+          "bytes": 65,
+          "sha256": "84c9d243077c5e251ce3d668089960ccf4a5ed6f559c9bcccf74cf77e3d59caa"
+        },
+        {
+          "removed": "661d1d11ba2fbe5ea22fbb109595a67a.json",
+          "retained": "47cd5caaba87e635918067b4cc8191d5.json",
+          "bytes": 65,
+          "sha256": "84c9d243077c5e251ce3d668089960ccf4a5ed6f559c9bcccf74cf77e3d59caa"
+        },
+        {
+          "removed": "6aad1cd6e5fd0183a67731667c35ebbe.json",
+          "retained": "47cd5caaba87e635918067b4cc8191d5.json",
+          "bytes": 65,
+          "sha256": "84c9d243077c5e251ce3d668089960ccf4a5ed6f559c9bcccf74cf77e3d59caa"
         },
         {
           "removed": "7274afefb09d1917a54a96a90e70e06e.json",
@@ -52,6 +70,12 @@
           "sha256": "03cfcd301a44ef839d715dd9546c79ebcf1c0d7ab9cd7e88e80b3452ae62fb31"
         },
         {
+          "removed": "b426a863797b6b8b9f084554584340cd.json",
+          "retained": "47cd5caaba87e635918067b4cc8191d5.json",
+          "bytes": 65,
+          "sha256": "84c9d243077c5e251ce3d668089960ccf4a5ed6f559c9bcccf74cf77e3d59caa"
+        },
+        {
           "removed": "ce28370a6fa97f279de464ce7ae569db.json",
           "retained": "91beca1ac811df38396b65f16e9a9634.json",
           "bytes": 5839,
@@ -74,6 +98,12 @@
           "retained": "2de10f4bfd20d02b5e17952300b4cc71.json",
           "bytes": 1736,
           "sha256": "35063f60f44438c9cce3768a818954ca079d281452632d2bc7849643d92a8d2a"
+        },
+        {
+          "removed": "e3e0fa363dbe14d2562f72abae6bb4c7.json",
+          "retained": "47cd5caaba87e635918067b4cc8191d5.json",
+          "bytes": 65,
+          "sha256": "84c9d243077c5e251ce3d668089960ccf4a5ed6f559c9bcccf74cf77e3d59caa"
         },
         {
           "removed": "e81c55ec3b1b4df4bafffaf54c4045bc.json",
@@ -108,8 +138,8 @@
       ]
     },
     "mac": {
-      "referenced_attachments": 1550,
-      "unreferenced_bytes_removed": 821439266,
+      "referenced_attachments": 1545,
+      "unreferenced_bytes_removed": 877549069,
       "successful_screenshot_display": [
         {
           "result": "0397554eadff332129a420e8764c748d.json",
@@ -1070,37 +1100,6 @@
           ]
         },
         {
-          "result": "db15cc34f809e890f659873cd0a09fe5.json",
-          "retained_public_screenshots": 2,
-          "intermediate_screenshots_retained_in_source": [
-            {
-              "id": "fc920bb720b397cbea82a129d61ac651.png",
-              "name": "步骤截图 2",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "0ea9aaac6820a2c44f9397ff4e25bd59.png",
-              "name": "步骤截图 3",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "bb9fa4907457f8504f7400343443332b.png",
-              "name": "步骤截图 4",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "8e8c26c062140b103eeeb5a9507223c6.png",
-              "name": "步骤截图 5",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "a78c29815b44ca862dc17c1fcbd3b0da.png",
-              "name": "步骤截图 6",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            }
-          ]
-        },
-        {
           "result": "c7eb5b84c9258d2460334e9fdece41e8.json",
           "retained_public_screenshots": 2,
           "intermediate_screenshots_retained_in_source": [
@@ -1732,62 +1731,6 @@
           ]
         },
         {
-          "result": "00a066175cd6d69cf446baa5592aff00.json",
-          "retained_public_screenshots": 2,
-          "intermediate_screenshots_retained_in_source": [
-            {
-              "id": "21eb2d6af2335ee00affb324cf22e629.png",
-              "name": "步骤截图 2",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "237dc194c77eb15050d7400dc7a7c2ce.png",
-              "name": "步骤截图 3",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "75865da0244c59f846dd18aa5503e539.png",
-              "name": "步骤截图 4",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "6b653823005b5d5d57729296c0012fd2.png",
-              "name": "步骤截图 5",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "b3d3b6764eebdacbaf012cfded0db734.png",
-              "name": "步骤截图 6",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "cc3cd8afafa35645d4f24666a5aa5ef8.png",
-              "name": "步骤截图 7",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "03c9b00d21c21ccfeb162b232cddb60f.png",
-              "name": "步骤截图 8",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "6765b709dab41cb247b4ee02325f5358.png",
-              "name": "步骤截图 9",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "8e1c879b9ad5305c38879935bcac86a5.png",
-              "name": "步骤截图 10",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "5931f9b95851e966ae0f1986e6408d82.png",
-              "name": "步骤截图 11",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            }
-          ]
-        },
-        {
           "result": "424abe43ddc1a9b48626e0c75a72a377.json",
           "retained_public_screenshots": 2,
           "intermediate_screenshots_retained_in_source": [
@@ -2170,22 +2113,6 @@
             },
             {
               "id": "763846bba74b9698e62000ab211e2fbe.png",
-              "name": "步骤截图 3",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            }
-          ]
-        },
-        {
-          "result": "0f279b5bc10aac23d608dfd34613f85b.json",
-          "retained_public_screenshots": 2,
-          "intermediate_screenshots_retained_in_source": [
-            {
-              "id": "c5dc4e779e354ab5fe49edc910556870.png",
-              "name": "步骤截图 2",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "8a8c98903d908608ddee2b4415891237.png",
               "name": "步骤截图 3",
               "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
             }
@@ -4524,22 +4451,6 @@
           ]
         },
         {
-          "result": "6211ea2394d291c58844ae4b13ff2e3e.json",
-          "retained_public_screenshots": 2,
-          "intermediate_screenshots_retained_in_source": [
-            {
-              "id": "3da11397f4ab38c3f9dcb9485dbc95bc.png",
-              "name": "步骤截图 2",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "4ff3f9ca6787f94419a3b1417f6aa3eb.png",
-              "name": "步骤截图 3",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            }
-          ]
-        },
-        {
           "result": "573f3882e4808958960546ae5ab37d9a.json",
           "retained_public_screenshots": 2,
           "intermediate_screenshots_retained_in_source": [
@@ -6523,22 +6434,6 @@
             },
             {
               "id": "97714589425b5f0c59e6ec5e6aa9f1ac.png",
-              "name": "步骤截图 3",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            }
-          ]
-        },
-        {
-          "result": "1e5a124040163fc07bdcd5c86a9810ef.json",
-          "retained_public_screenshots": 2,
-          "intermediate_screenshots_retained_in_source": [
-            {
-              "id": "84e2a0a83b73e4f3637adf364cb5072d.png",
-              "name": "步骤截图 2",
-              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
-            },
-            {
-              "id": "cd6545e68478b8aa8534ad66e412e927.png",
               "name": "步骤截图 3",
               "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
             }
@@ -9746,8 +9641,8 @@
           ]
         }
       ],
-      "lossless_png_bytes_saved": 4670614,
-      "json_whitespace_bytes_saved": 119357667,
+      "lossless_png_bytes_saved": 4595049,
+      "json_whitespace_bytes_saved": 117440092,
       "identical_attachment_bytes_saved": 7360336,
       "identical_attachments": [
         {
@@ -9957,8 +9852,8 @@
       ]
     },
     "ios": {
-      "referenced_attachments": 211,
-      "unreferenced_bytes_removed": 1228802314,
+      "referenced_attachments": 213,
+      "unreferenced_bytes_removed": 1277489827,
       "successful_screenshot_display": [
         {
           "result": "e36f029fae679a9595786c45d55a0d7a.json",
@@ -10754,7 +10649,7 @@
         }
       ],
       "lossless_png_bytes_saved": 42966445,
-      "json_whitespace_bytes_saved": 22458,
+      "json_whitespace_bytes_saved": 23516,
       "identical_attachment_bytes_saved": 11581221,
       "identical_attachments": [
         {
@@ -11790,13 +11685,6 @@
       "published_sha256": "111c1259a2e3c08c161982dacefe806882c313cd84953c5662643a43641a298e"
     },
     {
-      "path": "mac/data/attachments/260a6513577598fae922e5c267b96d28.png",
-      "original_bytes": 817424,
-      "published_bytes": 807376,
-      "original_sha256": "8a539f767ad6bf22ac92a2db693ad331fa845d9a010fc4331e10e6f2ad746e68",
-      "published_sha256": "4f86cc0865a5fa130f34fadf05d73c7add9dbd5f2d8c32f90938ca8b3974d7d7"
-    },
-    {
       "path": "mac/data/attachments/2640b0a707c1f29e66d35b0ec285c302.png",
       "original_bytes": 315198,
       "published_bytes": 309460,
@@ -12187,13 +12075,6 @@
       "published_bytes": 191790,
       "original_sha256": "4ca3f11ff6b55b1297a9f4b86b720d0f6c61f858f809a1a8e9dc68cdc1757328",
       "published_sha256": "d971ca3ab82f8dd052bc4e20e740831218e3ecb650af2997343871ee5ff2ab69"
-    },
-    {
-      "path": "mac/data/attachments/32d6d86663023bfe81ed02a687c9dd19.png",
-      "original_bytes": 266487,
-      "published_bytes": 259618,
-      "original_sha256": "4d208c3916121d1fd9ca1d776ed35ab8c285bc2eef7428bb97e987295d64ec2e",
-      "published_sha256": "b281ca73684dfa061fb396df6fe37e143e6100c983aa26d1c19f3b1b850cc3f3"
     },
     {
       "path": "mac/data/attachments/331526cbb82fcc05d2ee181311c7c95d.png",
@@ -13309,13 +13190,6 @@
       "published_sha256": "cf0db30cb958dec28c6315902e09144ff3a04704fb59a5bbb88d5db199e5b680"
     },
     {
-      "path": "mac/data/attachments/6a97b6b32eec60ba4e95831e76d1308f.png",
-      "original_bytes": 264220,
-      "published_bytes": 257550,
-      "original_sha256": "9630201f1cb441dffeda8b00043bcd26406cc7c2d1e961f882a4e98a6261444e",
-      "published_sha256": "40bb00a2b080682e2b236de70a195b8413744ce9769eb68988bf3ce3dd810143"
-    },
-    {
       "path": "mac/data/attachments/6ad112ce041ae6424f91ab3c42120035.png",
       "original_bytes": 288686,
       "published_bytes": 281475,
@@ -13349,13 +13223,6 @@
       "published_bytes": 272721,
       "original_sha256": "f8c8e54194738b040929ae3d46342468e89cbc5e6b5a476c32d19cc8cbc14866",
       "published_sha256": "0004ab724aa3e4e1821dc81aba2c5739878163238eb707e8b6dd4f7fd1edefb3"
-    },
-    {
-      "path": "mac/data/attachments/6bfed45b075f0082a174a16fb37facd2.png",
-      "original_bytes": 892295,
-      "published_bytes": 872621,
-      "original_sha256": "65d917b90fe301fc26100d0f4e003f1b13ad10a1c122e097c387722af2d840f6",
-      "published_sha256": "55d729b972dc6d3c68c2555ccddd1d145b9b56bad1496eaa80589e28d14401b5"
     },
     {
       "path": "mac/data/attachments/6cdde7decfbd643d41cb797f3888885c.png",
@@ -13937,13 +13804,6 @@
       "published_bytes": 331477,
       "original_sha256": "e28c6315a250b786f184507692a751dd06f96820314ac24d0be461abfa0e8604",
       "published_sha256": "b752da3616af0e7820dd4f9dd547ff5487abcce627920e12d5afeb29f634aae0"
-    },
-    {
-      "path": "mac/data/attachments/84b09385792d36590abb34cb04cb84d8.png",
-      "original_bytes": 264190,
-      "published_bytes": 257166,
-      "original_sha256": "d8dadbfebb1f80420c6ad17a6ff262e49036d8b7eb8c14694aaaf5bd936336d1",
-      "published_sha256": "d5c7755a1dafaa29af5b7d0de1a8fe5f02f48804b6cc789303dc7f4e4cc2d0f8"
     },
     {
       "path": "mac/data/attachments/8557517dc63f51c3db912f4ceeeb4998.png",
@@ -14912,13 +14772,6 @@
       "published_sha256": "5ab6b64a2f67dd146c0ebe2e8a55f2ade517d64ba827740866446de42479d243"
     },
     {
-      "path": "mac/data/attachments/acac48852d7bc3dbc5db1da37f985291.png",
-      "original_bytes": 238643,
-      "published_bytes": 233322,
-      "original_sha256": "4caa87682bd3ddcb9b2f34a9656539ef61ec90aa502461593e1e374fd4f87df6",
-      "published_sha256": "e1993c017b27476e113c600f8afaea5cefb31c823313dc454aee4b76ec52dfdc"
-    },
-    {
       "path": "mac/data/attachments/acfefb7cc9728df40091e4d6b0b0e6d8.png",
       "original_bytes": 309890,
       "published_bytes": 308555,
@@ -14931,13 +14784,6 @@
       "published_bytes": 239923,
       "original_sha256": "d59ecb935d38e2316c65a73d3a3685527bfeef635a0b0610249df68d5d5605e0",
       "published_sha256": "b2c1dea6d605882b524a013d5db23e1a3265d8a7bb834c2b5c115de53e33c967"
-    },
-    {
-      "path": "mac/data/attachments/ad6e3ee073e1e7b0bcdb55ce9fd70a5d.png",
-      "original_bytes": 239611,
-      "published_bytes": 234470,
-      "original_sha256": "92443e915143a722eac9e4c17202ce55ff3116ce8e6246e0c9620a515a0dd5d9",
-      "published_sha256": "a5d4670ea9a30a6fad1d0a2160406fde4a4e6d111a2efac8ebe4e2a749fed13f"
     },
     {
       "path": "mac/data/attachments/ad9f21c4ba96dff27f5f27b3b4f47276.png",
@@ -15281,13 +15127,6 @@
       "published_bytes": 232559,
       "original_sha256": "aeec2f9646b9532c0983ab98ab5b20d8c7b99ce388ccecff6096c200a8072c36",
       "published_sha256": "20bd21c3d204d1d44532d6edaddabe225f0809fb71f380378d0e21031a840460"
-    },
-    {
-      "path": "mac/data/attachments/bab2c3e6527bd5581361eca66a95516d.png",
-      "original_bytes": 239879,
-      "published_bytes": 234579,
-      "original_sha256": "5aea85ff54e6c4ee25a20f3346509f984a84c3ba590fbfcab16f5e6317ba7e2f",
-      "published_sha256": "58253770982602ab182e68956256643033e0135bd00a9c33d8f1b5942ff6045c"
     },
     {
       "path": "mac/data/attachments/baf25c7ddb849baabd5079e6f9dd7ce0.png",
@@ -16200,13 +16039,6 @@
       "published_sha256": "03f36e3d4d177afc1b24362183ecf841910098d607b9c2e2257b15cd645d9a6c"
     },
     {
-      "path": "mac/data/attachments/e193747322ba4adf72f0509f176085c9.png",
-      "original_bytes": 293287,
-      "published_bytes": 290509,
-      "original_sha256": "1e975111a47ab23a9bca88d75851941ecaca89f69677ab1f0d34543e836621e6",
-      "published_sha256": "421d9fc9224a5ab128b9560fadd48655c3990922e2b03647e485f71ee8a2db6b"
-    },
-    {
       "path": "mac/data/attachments/e1c0f40a655a87e1cfb8f495b3ae1c64.png",
       "original_bytes": 280672,
       "published_bytes": 276730,
@@ -16422,13 +16254,6 @@
       "published_bytes": 309106,
       "original_sha256": "7f5ab2e2afde47f22ad9fb50cede4e7dafcf7f7d6afad855453c1549f4ef7e7d",
       "published_sha256": "cc9d0272428bf891d798d262ceb12ed5fb037b94cb90b7ae0acf1d6b87fea0ad"
-    },
-    {
-      "path": "mac/data/attachments/ebdfe93a58692c7f9ad87ab9edcfde2b.png",
-      "original_bytes": 264390,
-      "published_bytes": 257650,
-      "original_sha256": "e679f5b49a5f080c50fc8c94d39926895764df56e60218840fb6457eff0466ca",
-      "published_sha256": "11ed90ff5cfb07cb2e6b01a2698daec6ac5afc610257310304ddc70bafe1653b"
     },
     {
       "path": "mac/data/attachments/ec053eb9bedbe9d932ad9414ed81d3e7.png",

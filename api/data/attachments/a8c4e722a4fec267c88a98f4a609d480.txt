@@ -1,0 +1,315 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR3-EDIT-TARGET-SPACE-001-S1
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou7
+# user_id：ouvux8iurzskq0；原请求时间：2026-12-09T22:23:30.501+09:00；Request ID：68a8781c-797e-4245-871d-8258863af8c7
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/project/create_space_project \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 68a8781c-797e-4245-871d-8258863af8c7' \
+  --header 'operationid: 68a8781c-797e-4245-871d-8258863af8c7' \
+  --data-raw '{"projectInfo":{"spaceID":"3023431479","projectName":"UR3ALL1209-2211-API-UR3-EDIT-TARGET-SPACE-001-S1","ccUserIDs":["ouvux8il9lkk69"]},"ownerUserID":"ouvux8iurzskq0","memberUserIDs":["ouvux8ivvd0nkr","ouvux8j5rzezjd","ouvux8ilajc38a","ouvux8ius3zcz7"],"adminUserIDs":["ouvux8ilajc38a"],"managerUserIDs":["ouvux8ius3zcz7"],"sendMessage":false}'
+
+# 实际账号：anrou7
+# user_id：ouvux8iurzskq0；原请求时间：2026-12-09T22:23:31.001+09:00；Request ID：f8f02303-cfb3-4a91-81c6-bacb64585b32
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: f8f02303-cfb3-4a91-81c6-bacb64585b32' \
+  --header 'operationid: f8f02303-cfb3-4a91-81c6-bacb64585b32' \
+  --data-raw '{"groupID":"1079184907","page":1,"pageSize":100}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:23:31.345+09:00；Request ID：f52dfa99-2dd1-4884-a671-a015709d6d77
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: f52dfa99-2dd1-4884-a671-a015709d6d77' \
+  --header 'operationid: f52dfa99-2dd1-4884-a671-a015709d6d77' \
+  --data-raw '{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"UR3ALL1209-2211-API-UR3-EDIT-TARGET-SPACE-001-S1","description":"合同进展","status":2,"priority":0,"source_type":1,"owners":[{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","user_id":"ouvux80vw1hunq"}],"cc":[{"tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","user_id":"ouvux8iur1hlz2"}],"space_id":"3023431479","project_id":"pro_1079184907"}'
+
+# 实际账号：anrou7
+# user_id：ouvux8iurzskq0；原请求时间：2026-12-09T22:23:31.995+09:00；Request ID：96e0c66e-eb91-4122-8b34-53e5e4283f0b
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/project/get_project_member_list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 96e0c66e-eb91-4122-8b34-53e5e4283f0b' \
+  --header 'operationid: 96e0c66e-eb91-4122-8b34-53e5e4283f0b' \
+  --data-raw '{"groupID":"1079184907","page":1,"pageSize":100}'
+
+# 实际账号：anrou7
+# user_id：ouvux8iurzskq0；原请求时间：2026-12-09T22:23:32.396+09:00；Request ID：54b4bc0b-a64f-45c8-befe-f76f6205d8ed
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/project/kick_project_member \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU7_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 54b4bc0b-a64f-45c8-befe-f76f6205d8ed' \
+  --header 'operationid: 54b4bc0b-a64f-45c8-befe-f76f6205d8ed' \
+  --data-raw '{"groupID":"1079184907","kickedUserIDs":["ouvux8j5rzezjd"],"reason":"本队任务直接角色隔离","sendMessage":false}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:23:33.455+09:00；Request ID：69b99940-cb5b-467f-b1ad-3495c1bcef8a
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 69b99940-cb5b-467f-b1ad-3495c1bcef8a' \
+  --header 'operationid: 69b99940-cb5b-467f-b1ad-3495c1bcef8a' \
+  --data-raw '{"task_id":"task_vdjmz1moq0bw","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:23:33.888+09:00；Request ID：029f5034-ef51-474c-b3a5-cc4df8b4164a
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/mention-candidates \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 029f5034-ef51-474c-b3a5-cc4df8b4164a' \
+  --header 'operationid: 029f5034-ef51-474c-b3a5-cc4df8b4164a' \
+  --data-raw '{"taskId":"task_vdjmz1moq0bw"}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:23:34.377+09:00；Request ID：4309277c-8f38-4cae-afc0-5be0619d2510
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjmz1moq0bw/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 4309277c-8f38-4cae-afc0-5be0619d2510' \
+  --header 'operationid: 4309277c-8f38-4cae-afc0-5be0619d2510'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:23:34.739+09:00；Request ID：1e2d6f02-d4af-4b78-9827-7e49cbe79fec
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjmz1moq0bw?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 1e2d6f02-d4af-4b78-9827-7e49cbe79fec' \
+  --header 'operationid: 1e2d6f02-d4af-4b78-9827-7e49cbe79fec'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:23:35.273+09:00；Request ID：8242afba-1a82-450a-8ee8-5a4dec69b75a
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 8242afba-1a82-450a-8ee8-5a4dec69b75a' \
+  --header 'operationid: 8242afba-1a82-450a-8ee8-5a4dec69b75a' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:23:35.760+09:00；Request ID：bbe6d2cd-8c98-4423-96ed-11045a2daef4
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjmz1moq0bw/update-reminders/ai \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: bbe6d2cd-8c98-4423-96ed-11045a2daef4' \
+  --header 'operationid: bbe6d2cd-8c98-4423-96ed-11045a2daef4' \
+  --data-raw '{"scene":1,"text":"请提醒anrou1明天18:00更新任务描述。","parseOnly":false}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:23:37.567+09:00；Request ID：91b62673-fc0d-4e20-84f8-9020b79844b1
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjmz1moq0bw/update-reminders \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 91b62673-fc0d-4e20-84f8-9020b79844b1' \
+  --header 'operationid: 91b62673-fc0d-4e20-84f8-9020b79844b1'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:23:38.933+09:00；Request ID：9b84d601-6894-4abd-9ded-8afd3ddfaa55
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 9b84d601-6894-4abd-9ded-8afd3ddfaa55' \
+  --header 'operationid: 9b84d601-6894-4abd-9ded-8afd3ddfaa55' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy"}'
+
+# 实际账号：anrou1
+# user_id：ouvux8ih7lwuyy；原请求时间：2026-12-09T22:23:39.250+09:00；Request ID：44986fcb-0128-4d24-9060-d6e7d346cd69
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU1_IM_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 44986fcb-0128-4d24-9060-d6e7d346cd69' \
+  --header 'operationid: 44986fcb-0128-4d24-9060-d6e7d346cd69' \
+  --data-raw '{"userID":"ouvux8ih7lwuyy","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8ih7lwuyy","begin":3157,"end":3157,"num":1}],"order":1}'
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:23:39.801+09:00；Request ID：224f0baf-2768-4c02-abd3-3f091539d76f
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjmz1moq0bw?tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 224f0baf-2768-4c02-abd3-3f091539d76f' \
+  --header 'operationid: 224f0baf-2768-4c02-abd3-3f091539d76f'

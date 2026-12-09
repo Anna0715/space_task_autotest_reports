@@ -1,0 +1,154 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR7-GROUP-012
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:18:41.948+09:00；Request ID：bb5ccac0-81cb-443c-b858-2a2c3d51a1fb
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux964cjleyk","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"RAI1209-GROUP-case-012-08ff04","description":"本轮群管理编辑权限测试独立任务","status":2,"priority":0,"source_type":2,"owners":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[],"source_chat_id":"sg_282981875","source_chat_tenant_id":"T1120BFPA","source_chat_company_id":"orvglfbb9yi5to"}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:18:42.632+09:00；Request ID：197f9b03-4357-49cc-b228-e1c3aa7a049a
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjllkkrefwg?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou11
+# user_id：ouvux8ilxqmbpc；原请求时间：2026-12-09T22:18:43.083+09:00；Request ID：d6ab38a4-ad41-4300-85b2-2993deda1d1b
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/group/get_group_members_info \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"groupID":"282981875","userIDs":["ouvux964cjleyk","ouvux8iur1hlz2","ouvux8iurzskq0","ouvux8ilxqmbpc","ouvux8jgu4b16a"]}'
+
+# 实际账号：anrou11
+# user_id：ouvux8ilxqmbpc；原请求时间：2026-12-09T22:18:43.599+09:00；Request ID：e160ebb8-6b7d-410c-a536-86ada469916e
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux8ilxqmbpc","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdjllkkrefwg"}'
+
+# 实际账号：anrou11
+# user_id：ouvux8ilxqmbpc；原请求时间：2026-12-09T22:18:44.102+09:00；Request ID：28d98ca5-a90c-481f-ba62-86ff1ca65fd5
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux8ilxqmbpc","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdjllkkrefwg"}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:18:44.519+09:00；Request ID：a2de2a22-3e9f-4866-a361-c8c8278ee0ff
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux964cjleyk"}'
+
+# 实际账号：anrou3
+# user_id：ouvux8iur1hlz2；原请求时间：2026-12-09T22:18:44.939+09:00；Request ID：e83394ba-9599-4cfc-84c7-6576041aa23d
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8iur1hlz2"}'
+
+# 实际账号：anrou7
+# user_id：ouvux8iurzskq0；原请求时间：2026-12-09T22:18:45.321+09:00；Request ID：2c3ccba5-6bd0-47f8-8768-487efe31a263
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8iurzskq0"}'
+
+# 实际账号：anrou11
+# user_id：ouvux8ilxqmbpc；原请求时间：2026-12-09T22:18:45.849+09:00；Request ID：1b72b462-bbe2-4e41-9f8d-a408e5cb7e7e
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8ilxqmbpc"}'
+
+# 实际账号：anrou13
+# user_id：ouvux8jgu4b16a；原请求时间：2026-12-09T22:18:46.251+09:00；Request ID：1e2539ea-6b17-49b6-a40c-840e8d618800
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8jgu4b16a"}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:18:46.663+09:00；Request ID：ad643dd0-b248-4a4b-a643-fee869d40ee2
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjllkkrefwg/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou11
+# user_id：ouvux8ilxqmbpc；原请求时间：2026-12-09T22:18:47.274+09:00；Request ID：76bde04d-341a-4877-b552-0eacae31003c
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjllkkrefwg/update-reminders/ai \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"scene":1,"text":"明天18点提醒我更新任务描述","parseOnly":false}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:18:49.964+09:00；Request ID：21f7746e-5ba7-4de1-a235-e1a20e0757f4
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjllkkrefwg/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:18:50.909+09:00；Request ID：bdd29f09-bbc2-4a43-af93-1a720f67bc4e
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux964cjleyk"}'
+
+# 实际账号：anrou3
+# user_id：ouvux8iur1hlz2；原请求时间：2026-12-09T22:18:51.227+09:00；Request ID：42f86c27-3199-47ee-bdea-9ee5d1dbc700
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8iur1hlz2"}'
+
+# 实际账号：anrou3
+# user_id：ouvux8iur1hlz2；原请求时间：2026-12-09T22:18:51.544+09:00；Request ID：ed1eb194-9e66-41d2-a5cb-2d3ee39945aa
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8iur1hlz2","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8iur1hlz2","begin":4742,"end":4742,"num":1}],"order":1}'
+
+# 实际账号：anrou7
+# user_id：ouvux8iurzskq0；原请求时间：2026-12-09T22:18:51.870+09:00；Request ID：346d0bcd-72e5-4ef7-a161-edd527a29b9c
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8iurzskq0"}'
+
+# 实际账号：anrou7
+# user_id：ouvux8iurzskq0；原请求时间：2026-12-09T22:18:52.217+09:00；Request ID：211917cd-3f78-41c8-8457-d56437b8d23c
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/pull_msg_by_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8iurzskq0","seqRanges":[{"conversationID":"si_BotSpaceAssistant_ouvux8iurzskq0","begin":4201,"end":4201,"num":1}],"order":1}'
+
+# 实际账号：anrou11
+# user_id：ouvux8ilxqmbpc；原请求时间：2026-12-09T22:18:52.607+09:00；Request ID：bb19a40a-fca6-428a-bcb2-df8ba94ff7ee
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8ilxqmbpc"}'
+
+# 实际账号：anrou13
+# user_id：ouvux8jgu4b16a；原请求时间：2026-12-09T22:18:52.943+09:00；Request ID：b83e5f6e-20d8-4635-ba0e-f8c8f94b3a80
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/msg/newest_seq \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"userID":"ouvux8jgu4b16a"}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:18:53.260+09:00；Request ID：813d4123-af97-4033-ba42-342b0b58bfb6
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjllkkrefwg?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou11
+# user_id：ouvux8ilxqmbpc；原请求时间：2026-12-09T22:18:53.655+09:00；Request ID：42732caa-6e81-4ca9-8e46-795391cebad2
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-im-api.oa-test.org/group/get_group_members_info \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"groupID":"282981875","userIDs":["ouvux964cjleyk","ouvux8iur1hlz2","ouvux8iurzskq0","ouvux8ilxqmbpc","ouvux8jgu4b16a"]}'

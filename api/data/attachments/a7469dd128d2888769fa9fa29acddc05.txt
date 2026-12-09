@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR3-ONCE-TASK-COMPLETE
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou14
+# user_id：ouvux8j5rzezjd；原请求时间：2026-12-09T22:19:29.638+09:00；Request ID：997718fd-eafd-408f-a509-0cb0a95ff9ca
+# 请求头：来自本次捕获；凭据已替换为本地环境变量。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'token: '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'authorization: Bearer '"${REPRO_ANROU14_API_TOKEN:?请在本地设置此变量}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 997718fd-eafd-408f-a509-0cb0a95ff9ca' \
+  --header 'operationid: 997718fd-eafd-408f-a509-0cb0a95ff9ca' \
+  --data-raw '{"view":"assigned","page":3,"pageSize":100}'

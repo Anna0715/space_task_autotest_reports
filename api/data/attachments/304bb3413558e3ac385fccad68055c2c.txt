@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR7-COPY-016
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:27:14.519+09:00；Request ID：6e9a5d44-b71d-4b4b-8447-496699d53943
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"query_scope":5,"tenant_id":"","company_id":"","project_id":"","space_id":"","chat_id":"","panel_scope":0,"userTenantInfos":[{"userId":"ouvux964cjleyk","tenantId":"T1120BFPA"}],"filterConditions":[],"keyword":"RAI1209-合同资料-823f5e9d","sortCondition":{},"page":1,"page_size":100}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:27:14.939+09:00；Request ID：56296be8-fb77-4150-add7-4a7c7bbf10e6
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/ai/parse \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"projectId":"pro_3035984882","ownerUserIds":["ouvux8iur1hlz2"],"text":"请分别设置：从2027年1月5日起每周二17:00提醒anrou3更新任务描述；从2027年1月5日起每周二18:00提醒anrou3更新不存在的北极值字段。","mentionedUserIds":[],"scene":2,"descriptionRich":"请分别设置：从2027年1月5日起每周二17:00提醒anrou3更新任务描述；从2027年1月5日起每周二18:00提醒anrou3更新不存在的北极值字段。"}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:27:17.128+09:00；Request ID：899dc9c9-eb9b-40e9-b29f-37d94a8c7a7c
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"query_scope":5,"tenant_id":"","company_id":"","project_id":"","space_id":"","chat_id":"","panel_scope":0,"userTenantInfos":[{"userId":"ouvux964cjleyk","tenantId":"T1120BFPA"}],"filterConditions":[],"keyword":"RAI1209-合同资料-823f5e9d","sortCondition":{},"page":1,"page_size":100}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:27:17.550+09:00；Request ID：729117b7-c4f3-4ccd-abf4-47a5f540b4b3
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux964cjleyk","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"RAI1209-合同资料-823f5e9d","description":"请分别设置：从2027年1月5日起每周二17:00提醒anrou3更新任务描述；从2027年1月5日起每周二18:00提醒anrou3更新不存在的北极值字段。","status":2,"priority":0,"source_type":1,"project_id":"pro_3035984882","space_id":"1749183345","owners":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[],"updateReminders":[{"completeMode":2,"firstDueAtMs":"1799136000000","intervalDays":0,"intervalUnit":0,"itemKeys":["description"],"monthDay":0,"note":"","repeatMode":2,"source":3,"sourceText":"请分别设置：从2027年1月5日起每周二17:00提醒anrou3更新任务描述","startDate":"2027-01-05","targetUserIds":["ouvux8iur1hlz2"]},{"completeMode":2,"firstDueAtMs":"1799139600000","intervalDays":0,"intervalUnit":0,"itemKeys":["comment"],"monthDay":0,"note":"需更新：不存在的北极值字段","repeatMode":2,"source":3,"sourceText":"从2027年1月5日起每周二18:00提醒anrou3更新不存在的北极值字段。","startDate":"2027-01-05","targetUserIds":["ouvux8iur1hlz2"]}]}'
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:27:18.169+09:00；Request ID：73be51e4-9df4-46d1-a16e-b3aa7ad9dca5
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjnvqreneh6/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:27:18.577+09:00；Request ID：34bb021e-5439-406e-88ee-29faa7d7a000
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjnvqreneh6?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou22
+# user_id：ouvux964cjleyk；原请求时间：2026-12-09T22:27:18.957+09:00；Request ID：ef75f96a-6644-445d-90a0-11a12e20536b
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjnvqreneh6?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"

@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# API-UR5-SKIP-023
+# 认证信息按最新规则改为环境变量；不重新登录，不调用业务HTTP，不使用其他执行的头或身份补缺。
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:16:38.050+09:00；Request ID：bec71e89-3130-469f-bd96-921ea6a87df9
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux80krpgwpq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"周期验证-暂停后新增提醒-dad28","description":"合同审核资料待更新","status":2,"priority":0,"source_type":1,"owners":[{"user_id":"ouvux964v5okfz","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[]}'
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:16:38.467+09:00；Request ID：14451319-354a-4dc7-ae6d-4a6d6b0da592
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjkpt1k2bbr?user_id=ouvux80krpgwpq&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:16:38.818+09:00；Request ID：f6db6df4-882e-4914-ab6a-42cc1c313dc4
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request PATCH https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjkpt1k2bbr \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"user_id":"ouvux80krpgwpq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","status":4}'
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:16:39.251+09:00；Request ID：4e62dec7-e651-4878-994c-ca6a5a7be081
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}" \
+  --data-raw '{"taskId":"task_vdjkpt1k2bbr","source":1,"reminders":[{"targetUserIds":["ouvux964v5okfz"],"itemKeys":["description"],"completeMode":2,"repeatMode":1,"firstDueAtMs":1796822700000,"note":"资料更新提醒"}]}'
+
+# 实际账号：anrou20
+# user_id：ouvux80krpgwpq；原请求时间：2026-12-09T22:16:39.603+09:00；Request ID：6d5832df-531a-494f-8bdf-3ed22c578535
+# 原请求头未采集：不补造accept、content-type、设备、版本或身份头。请求参数保持原值。
+curl --silent --show-error --request GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdjkpt1k2bbr/update-reminders \
+  --header @"${REPRO_CAPTURED_HEADERS_FILE:?原请求头缺失，请在本地提供真实请求头文件}"
