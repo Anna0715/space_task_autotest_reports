@@ -1,0 +1,20 @@
+#!/bin/sh
+# 时间：2026-12-09T12:42:00.241+09:00；账号：anrou3；内部角色：anrou3；原请求ID：92e1a595-7a02-4b0c-bbdd-b72c525fef1a
+# 请求头来源：原请求捕获
+curl --silent --show-error --max-time 40 --request GET 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdh09vgkptxp/periods?order=asc&limit=50&fromMs=1796788200000&toMs=1796788200000' \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5Njc5NDM2OCwibmJmIjoxNzk2Nzg3MTY4LCJpYXQiOjE3OTY3ODcxNjh9.WCUbynCGr8Hz-mJMjv4LP-JSg2aLsUUZOFt8G82d3q0' \
+  --header 'token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWdfdXNlcl9pZCI6InJ1dnV4OGpmYWVsdGxqIiwidXNlcl9pZCI6Im91dnV4OGl1cjFobHoyIiwidGVuYW50X2lkIjoiVDExMjBCRlBBIiwiY29tcGFueV9pZCI6Im9ydmdsZmJiOXlpNXRvIiwiZGV2aWNlX2lkIjoiOENDODhBNDctNkZBRS01RjhCLUEzQTUtNEU0NTM2NjE0MDI5IiwicGxhdGZvcm0iOjEsInRva2VuX3R5cGUiOjIsInRva2VuX2tpbmQiOjEsInRva2VuX3VzZWQiOjEsImxvZ2luX3R5cGUiOjEsInNlY29uZF9sb2dpbl90eXBlIjowLCJzdWIiOiJydXZ1eDhqZmFlbHRsaiIsImV4cCI6MTc5Njc5NDM2OCwibmJmIjoxNzk2Nzg3MTY4LCJpYXQiOjE3OTY3ODcxNjh9.WCUbynCGr8Hz-mJMjv4LP-JSg2aLsUUZOFt8G82d3q0' \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'client-version: 1.1.106' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 92e1a595-7a02-4b0c-bbdd-b72c525fef1a' \
+  --header 'operationid: 92e1a595-7a02-4b0c-bbdd-b72c525fef1a' \
+  --header 'cache-control: no-cache'

@@ -1,0 +1,1 @@
+"任务非暂停的旧失权paused记录，真实生产tick执行后仍reminderStatus=2/nextDue=nil，并把原期从pending=1变skip=5。追加4个受控tick并交叉assigned查询后仍未恢复；任务详情读时刷新正向对照可变active。问题包含该被动路径持续paused及非任务暂停旧期被结为skip，非仅依据某函数未调用作判断。"
