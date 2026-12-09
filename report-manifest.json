@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:54:05+09:00",
+  "generated_at": "2026-12-09T12:33:58+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -10260,7 +10260,7 @@
         },
         {
           "id": "API-PCC-CREATE-001",
-          "name": "仅项目观察者不能在该项目下创建任务",
+          "name": "只有项目观察者身份，不能创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:24:22.347+09:00",
@@ -10272,7 +10272,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-01",
-          "name": "项目根任务：所属项目创建人／项目群主允许创建",
+          "name": "项目创建人可以创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:04.797+09:00",
@@ -10284,7 +10284,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-02",
-          "name": "项目根任务：所属项目管理员允许创建",
+          "name": "项目管理员可以创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:09.656+09:00",
@@ -10296,7 +10296,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-03",
-          "name": "项目根任务：所属项目执行人／负责人允许创建",
+          "name": "项目执行人可以创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:14.646+09:00",
@@ -10308,7 +10308,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-04",
-          "name": "项目根任务：普通项目成员允许创建",
+          "name": "普通项目成员可以创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:19.945+09:00",
@@ -10320,7 +10320,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-05",
-          "name": "项目根任务：仅所属空间创建人允许创建",
+          "name": "只有空间创建人身份，可以创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:25.201+09:00",
@@ -10332,7 +10332,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-06",
-          "name": "项目根任务：仅所属空间管理员允许创建",
+          "name": "只有空间管理员身份，可以创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:29.895+09:00",
@@ -10344,7 +10344,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-07",
-          "name": "项目根任务：仅所属空间普通成员允许创建",
+          "name": "只有空间普通成员身份，可以创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:34.288+09:00",
@@ -10356,7 +10356,7 @@
         },
         {
           "id": "API-TASK-CREATE-001-08",
-          "name": "项目根任务：对目标项目／群／当前父任务无创建授权的账号拒绝创建",
+          "name": "无关人员不能创建项目任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:38.295+09:00",
@@ -10368,7 +10368,7 @@
         },
         {
           "id": "API-TASK-CREATE-002-01",
-          "name": "普通群根任务：来源普通群群主允许创建",
+          "name": "群主可以创建群任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:41.302+09:00",
@@ -10380,7 +10380,7 @@
         },
         {
           "id": "API-TASK-CREATE-002-02",
-          "name": "普通群根任务：来源普通群管理员允许创建",
+          "name": "群管理员可以创建群任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:45.602+09:00",
@@ -10392,7 +10392,7 @@
         },
         {
           "id": "API-TASK-CREATE-002-03",
-          "name": "普通群根任务：普通群成员允许创建",
+          "name": "普通群成员可以创建群任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:50.203+09:00",
@@ -10404,7 +10404,7 @@
         },
         {
           "id": "API-TASK-CREATE-002-04",
-          "name": "普通群根任务：对目标项目／群／当前父任务无创建授权的账号拒绝创建",
+          "name": "群外的人不能创建群任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:54.352+09:00",
@@ -10416,7 +10416,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-01",
-          "name": "项目任务下建子任务：当前父任务创建人允许",
+          "name": "任务创建人可以在项目任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:01.404+09:00",
@@ -10428,7 +10428,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-02",
-          "name": "项目任务下建子任务：当前父任务执行人允许",
+          "name": "任务执行人可以在项目任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:09.945+09:00",
@@ -10440,7 +10440,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-03",
-          "name": "项目任务下建子任务：所属项目创建人／项目群主允许",
+          "name": "项目创建人可以在项目任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:17.532+09:00",
@@ -10452,7 +10452,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-04",
-          "name": "项目任务下建子任务：所属项目管理员允许",
+          "name": "项目管理员可以在项目任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:25.705+09:00",
@@ -10464,7 +10464,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-05",
-          "name": "项目任务下建子任务：所属项目执行人／负责人允许",
+          "name": "项目执行人可以在项目任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:33.537+09:00",
@@ -10476,7 +10476,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-06",
-          "name": "项目任务下建子任务：仅所属空间创建人拒绝",
+          "name": "只有空间创建人身份，不能在项目任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:41.605+09:00",
@@ -10488,7 +10488,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-07",
-          "name": "项目任务下建子任务：仅所属空间管理员拒绝",
+          "name": "只有空间管理员身份，不能在项目任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:49.607+09:00",
@@ -10500,7 +10500,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-08",
-          "name": "项目任务下建子任务：仅所属空间普通成员拒绝",
+          "name": "只有空间普通成员身份，不能在项目任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:18:57.663+09:00",
@@ -10512,7 +10512,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-09",
-          "name": "项目任务下建子任务：普通项目成员拒绝",
+          "name": "只有普通项目成员身份，不能在项目任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:06.443+09:00",
@@ -10524,7 +10524,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-10",
-          "name": "项目任务下建子任务：仅项目观察者拒绝",
+          "name": "只有项目观察者身份，不能在项目任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:14.441+09:00",
@@ -10536,7 +10536,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-11",
-          "name": "项目任务下建子任务：仅当前父任务观察者拒绝",
+          "name": "只有任务观察者身份，不能在项目任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:22.470+09:00",
@@ -10548,7 +10548,7 @@
         },
         {
           "id": "API-TASK-CREATE-003-12",
-          "name": "项目任务下建子任务：对目标项目／群／当前父任务无创建授权的账号拒绝",
+          "name": "无关人员不能在项目任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:30.947+09:00",
@@ -10560,7 +10560,7 @@
         },
         {
           "id": "API-TASK-CREATE-004-01",
-          "name": "普通群任务下建子任务：当前父任务创建人允许",
+          "name": "任务创建人可以在群任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:36.453+09:00",
@@ -10572,7 +10572,7 @@
         },
         {
           "id": "API-TASK-CREATE-004-02",
-          "name": "普通群任务下建子任务：当前父任务执行人允许",
+          "name": "任务执行人可以在群任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:43.043+09:00",
@@ -10584,7 +10584,7 @@
         },
         {
           "id": "API-TASK-CREATE-004-03",
-          "name": "普通群任务下建子任务：来源普通群群主允许",
+          "name": "群主可以在群任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:48.349+09:00",
@@ -10596,7 +10596,7 @@
         },
         {
           "id": "API-TASK-CREATE-004-04",
-          "name": "普通群任务下建子任务：来源普通群管理员允许",
+          "name": "群管理员可以在群任务下建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:54.934+09:00",
@@ -10608,7 +10608,7 @@
         },
         {
           "id": "API-TASK-CREATE-004-05",
-          "name": "普通群任务下建子任务：普通群成员拒绝",
+          "name": "只有普通群成员身份，不能在群任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:01.511+09:00",
@@ -10620,7 +10620,7 @@
         },
         {
           "id": "API-TASK-CREATE-004-06",
-          "name": "普通群任务下建子任务：仅当前父任务观察者拒绝",
+          "name": "只有任务观察者身份，不能在群任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:08.958+09:00",
@@ -10632,7 +10632,7 @@
         },
         {
           "id": "API-TASK-CREATE-004-07",
-          "name": "普通群任务下建子任务：对目标项目／群／当前父任务无创建授权的账号拒绝",
+          "name": "无关人员不能在群任务下建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:15.637+09:00",
@@ -10644,7 +10644,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-01",
-          "name": "无项目无群任务下建子任务：当前父任务创建人允许",
+          "name": "任务没有项目和群聊时，任务创建人可以建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:19.814+09:00",
@@ -10656,7 +10656,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-02",
-          "name": "无项目无群任务下建子任务：当前父任务执行人允许",
+          "name": "任务没有项目和群聊时，任务执行人可以建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:24.915+09:00",
@@ -10668,7 +10668,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-03",
-          "name": "无项目无群任务下建子任务：仅当前父任务观察者拒绝",
+          "name": "任务没有项目和群聊时，任务观察者不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:29.762+09:00",
@@ -10680,7 +10680,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-04",
-          "name": "无项目无群任务下建子任务：仅所属空间创建人拒绝",
+          "name": "任务没有项目和群聊时，空间创建人不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:34.807+09:00",
@@ -10692,7 +10692,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-05",
-          "name": "无项目无群任务下建子任务：仅所属空间管理员拒绝",
+          "name": "任务没有项目和群聊时，空间管理员不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:39.784+09:00",
@@ -10704,7 +10704,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-06",
-          "name": "无项目无群任务下建子任务：仅所属空间普通成员拒绝",
+          "name": "任务没有项目和群聊时，空间普通成员不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:44.942+09:00",
@@ -10716,7 +10716,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-07",
-          "name": "无项目无群任务下建子任务：所属项目创建人／项目群主拒绝",
+          "name": "任务没有项目和群聊时，项目创建人不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:50.081+09:00",
@@ -10728,7 +10728,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-08",
-          "name": "无项目无群任务下建子任务：所属项目管理员拒绝",
+          "name": "任务没有项目和群聊时，项目管理员不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:55.221+09:00",
@@ -10740,7 +10740,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-09",
-          "name": "无项目无群任务下建子任务：所属项目执行人／负责人拒绝",
+          "name": "任务没有项目和群聊时，项目执行人不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:00.057+09:00",
@@ -10752,7 +10752,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-10",
-          "name": "无项目无群任务下建子任务：来源普通群群主拒绝",
+          "name": "任务没有项目和群聊时，群主不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:05.259+09:00",
@@ -10764,7 +10764,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-11",
-          "name": "无项目无群任务下建子任务：来源普通群管理员拒绝",
+          "name": "任务没有项目和群聊时，群管理员不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:10.093+09:00",
@@ -10776,7 +10776,7 @@
         },
         {
           "id": "API-TASK-CREATE-005-12",
-          "name": "无项目无群任务下建子任务：对目标项目／群／当前父任务无创建授权的账号拒绝",
+          "name": "任务没有项目和群聊时，无关人员不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:15.171+09:00",
@@ -10788,7 +10788,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-01",
-          "name": "项目任务下建子任务：仅更高祖先任务创建人拒绝",
+          "name": "只有更上层任务创建人身份，不能在项目子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:21.738+09:00",
@@ -10800,7 +10800,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-02",
-          "name": "项目任务下建子任务：仅更高祖先任务执行人拒绝",
+          "name": "只有更上层任务执行人身份，不能在项目子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:28.704+09:00",
@@ -10812,7 +10812,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-03",
-          "name": "项目任务下建子任务：仅更高祖先任务观察者拒绝",
+          "name": "只有更上层任务观察者身份，不能在项目子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:35.521+09:00",
@@ -10824,7 +10824,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-04",
-          "name": "项目任务下建子任务：当前父任务合法编辑者允许",
+          "name": "有当前项目子任务编辑权，可以继续建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:42.543+09:00",
@@ -10836,7 +10836,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-05",
-          "name": "普通群任务下建子任务：仅更高祖先任务创建人拒绝",
+          "name": "只有更上层任务创建人身份，不能在群子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:48.056+09:00",
@@ -10848,7 +10848,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-06",
-          "name": "普通群任务下建子任务：仅更高祖先任务执行人拒绝",
+          "name": "只有更上层任务执行人身份，不能在群子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:54.034+09:00",
@@ -10860,7 +10860,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-07",
-          "name": "普通群任务下建子任务：仅更高祖先任务观察者拒绝",
+          "name": "只有更上层任务观察者身份，不能在群子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:59.443+09:00",
@@ -10872,7 +10872,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-08",
-          "name": "普通群任务下建子任务：当前父任务合法编辑者允许",
+          "name": "有当前群子任务编辑权，可以继续建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:22:05.561+09:00",
@@ -10884,7 +10884,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-09",
-          "name": "无项目无群任务下建子任务：仅更高祖先任务创建人拒绝",
+          "name": "只有更上层任务创建人身份，不能在无项目无群的子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:22:10.377+09:00",
@@ -10896,7 +10896,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-10",
-          "name": "无项目无群任务下建子任务：仅更高祖先任务执行人拒绝",
+          "name": "只有更上层任务执行人身份，不能在无项目无群的子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:22:15.468+09:00",
@@ -10908,7 +10908,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-11",
-          "name": "无项目无群任务下建子任务：仅更高祖先任务观察者拒绝",
+          "name": "只有更上层任务观察者身份，不能在无项目无群的子任务下建任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:22:20.294+09:00",
@@ -10920,7 +10920,7 @@
         },
         {
           "id": "API-TASK-CREATE-006-12",
-          "name": "无项目无群任务下建子任务：当前父任务合法编辑者允许",
+          "name": "有当前无项目无群的子任务编辑权，可以继续建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:22:25.410+09:00",
@@ -10932,7 +10932,7 @@
         },
         {
           "id": "API-TASK-CREATE-007-01",
-          "name": "项目任务下建子任务：同时具有父任务执行与来源管理身份允许",
+          "name": "同时有执行和项目管理身份时，可以建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:40:00.948+09:00",
@@ -10944,7 +10944,7 @@
         },
         {
           "id": "API-TASK-CREATE-007-02",
-          "name": "项目任务下建子任务：撤销父任务执行后保留来源管理身份允许",
+          "name": "移除执行人身份后，项目管理人员仍可建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:40:09.741+09:00",
@@ -10956,7 +10956,7 @@
         },
         {
           "id": "API-TASK-CREATE-007-03",
-          "name": "项目任务下建子任务：撤销全部父任务编辑身份拒绝",
+          "name": "执行和项目管理身份都被移除后，不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:40:18.572+09:00",
@@ -10968,7 +10968,7 @@
         },
         {
           "id": "API-TASK-CREATE-007-04",
-          "name": "普通群任务下建子任务：同时具有父任务执行与来源管理身份允许",
+          "name": "同时有执行和群管理身份时，可以建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:40:29.628+09:00",
@@ -10980,7 +10980,7 @@
         },
         {
           "id": "API-TASK-CREATE-007-05",
-          "name": "普通群任务下建子任务：撤销父任务执行后保留来源管理身份允许",
+          "name": "移除执行人身份后，群管理人员仍可建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:40:36.886+09:00",
@@ -10992,7 +10992,7 @@
         },
         {
           "id": "API-TASK-CREATE-007-06",
-          "name": "普通群任务下建子任务：撤销全部父任务编辑身份拒绝",
+          "name": "执行和群管理身份都被移除后，不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:40:44.090+09:00",
@@ -11004,7 +11004,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-01",
-          "name": "无项目根任务创建权的实际调用者伪造creator为合法项目创建人",
+          "name": "无项目权限的人伪装成创建人，也不能建项目任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:23:23.104+09:00",
@@ -11016,7 +11016,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-02",
-          "name": "群外实际调用者伪造creator为目标群群主",
+          "name": "群外的人伪装成群主，也不能建群任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:23:27.154+09:00",
@@ -11028,7 +11028,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-03",
-          "name": "无当前父任务编辑权的实际调用者伪造creator为父任务创建人",
+          "name": "无编辑权的人伪装成创建人，也不能建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:23:35.450+09:00",
@@ -11040,7 +11040,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-04",
-          "name": "无当前父任务编辑权者省略project_id",
+          "name": "不填写项目，也不能绕过父任务权限建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:23:43.575+09:00",
@@ -11052,7 +11052,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-05",
-          "name": "无真实父任务编辑权者改传另一真实项目",
+          "name": "换成其他项目，也不能绕过父任务权限建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:23:51.703+09:00",
@@ -11064,7 +11064,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-06",
-          "name": "无真实父任务编辑权者改传另一真实群",
+          "name": "换成其他群聊，也不能绕过父任务权限建子任务",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:23:58.422+09:00",
@@ -11076,7 +11076,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-07",
-          "name": "无真实父任务编辑权者传入不匹配租户上下文不得越权落库；跨租户引用须为真实隔离数据",
+          "name": "企业信息不一致时，不能越权创建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:24:05.949+09:00",
@@ -11088,7 +11088,7 @@
         },
         {
           "id": "API-TASK-CREATE-008-08",
-          "name": "真实父任务创建人具有编辑权",
+          "name": "父任务创建人不填写项目，也可以建子任务",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:24:14.947+09:00",
