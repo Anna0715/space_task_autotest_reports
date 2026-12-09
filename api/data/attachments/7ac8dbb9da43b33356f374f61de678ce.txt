@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+# 请设置请求中指定的账号及服务token变量。
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdih19w4seag/update-reminders/ai \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 63d4ae74-15bc-4ef2-b010-3592f625e4f5' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"scene":2,"text":"从2027年1月5日起每周二18:00提醒anrou3更新不存在的北极值字段","parseOnly":false}'

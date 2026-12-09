@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+# 请设置请求中指定的账号及服务token变量。
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/ai/parse \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: bf3ab4f6-0eca-4fef-a8f2-d4a114d50822' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"projectId":"pro_895974897","ownerUserIds":["ouvux8iur1hlz2"],"text":"从2027年1月5日起每周二18:00提醒anrou3跟进客户投诉的处理进展","mentionedUserIds":[],"scene":2,"descriptionRich":"从2027年1月5日起每周二18:00提醒anrou3跟进客户投诉的处理进展"}'

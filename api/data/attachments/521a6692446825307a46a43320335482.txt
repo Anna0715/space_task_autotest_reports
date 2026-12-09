@@ -1,0 +1,118 @@
+#!/bin/sh
+set -eu
+# 请设置请求中指定的账号及服务token变量。
+# 真实请求参数与原始请求ID；认证按用户2026-12-09规则脱敏。原对象提醒已清理，先准备独立数据。
+
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdifyxmqn3up?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 785afa4f-041b-46ac-9b4b-ee38c13fad0b' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9'
+
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 6149c145-c1ff-480e-9458-860a5f787c51' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"user_id":"ouvux964cjleyk","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdifyxmqn3up"}'
+
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU3_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU3_SAAS_TOKEN}" \
+  -H 'user-id: ouvux8iur1hlz2' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 6ef8ff58-46e0-4cee-8ba6-7af6605e79d6' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdifyxmqn3up"}'
+
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU7_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU7_SAAS_TOKEN}" \
+  -H 'user-id: ouvux8iurzskq0' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 52dc775f-7318-4d1d-9556-41db91b3be38' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdifyxmqn3up"}'
+
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU11_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU11_SAAS_TOKEN}" \
+  -H 'user-id: ouvux8ilxqmbpc' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: b7b96006-b429-45d5-a645-a6cb4880e521' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"user_id":"ouvux8ilxqmbpc","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdifyxmqn3up"}'
+
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU13_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU13_SAAS_TOKEN}" \
+  -H 'user-id: ouvux8jgu4b16a' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 64155f22-2f8b-4f53-9bdd-879478c4fa5f' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"user_id":"ouvux8jgu4b16a","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdifyxmqn3up"}'
+
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/mention-candidates \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 35692863-4382-4be3-a4d0-ecd926d3083c' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9' \
+  --data-raw '{"taskId":"task_vdifyxmqn3up"}'
+
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdifyxmqn3up?user_id=ouvux964cjleyk&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 7284a7e1-12ce-4ed0-ac56-aaf22e0ff4d2' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9'
+
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdifyxmqn3up/update-reminders \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 333f4429-c863-405a-927d-5ea371904c73' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9'

@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+# 请设置请求中指定的账号及服务token变量。
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdih7iokzmla/periods?order=asc&limit=50' \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU22_SAAS_TOKEN}" \
+  -H 'user-id: ouvux964cjleyk' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 3dc3f956-e1fd-48e1-8505-8592ab8d429c' \
+  -H 'x-iana-timezone: Asia/Tokyo' \
+  -H 'x-timezone: 9'

@@ -2,7 +2,7 @@ const asset=name=>{const url=new URL(name,import.meta.url);url.search=new URL(im
 await import(asset('./session.js'));
 await import(asset('./test-browser.js'));
 const {labels,validOverride,validateSnapshot,currentRows,summarize}=await import(asset('./review-core.mjs'));
-const {installProjection}=await import(asset('./review-projection.mjs'));
+const {installProjection,projectIframeVerdict}=await import(asset('./review-projection.mjs'));
 const {installStatusControls}=await import(asset('./status-controls.mjs'));
 const {createReviewUI,statusOptions}=await import(asset('./review-ui.mjs'));
 const script=document.querySelector('script[data-review-panel]'),panel=script.dataset.reviewPanel,homeMode=script.dataset.reviewHome==='true';
@@ -19,6 +19,8 @@ caseShadow.innerHTML=`<link rel="stylesheet" href="${asset('./review-shared.css'
 const inlineStatus=caseShadow.getElementById('current-status');
 let snapshot=null,stale=false,busy=false,syncing=false,edit=null,pendingReview=null,generation=0,inlineFrame=0;
 const drafts=new Map();
+const verdictFrames=new WeakMap();
+const scheduleInline=()=>{if(!inlineFrame)inlineFrame=requestAnimationFrame(()=>{inlineFrame=0;renderInline()})};
 const statusControls=homeMode?null:installStatusControls(()=>currentRows(base,snapshot),()=>projection?.update(currentRows(base,snapshot)));
 const projection=homeMode?null:installProjection(base,()=>currentRows(base,snapshot),error=>notice('用例统计同步失败：'+error.message,true),()=>!['edit','account-dialog','dialog'].some(id=>$(id).open),()=>statusControls.selection);
 const auth=new window.AIReviewSession(base.config,{onInvalidated(message){generation++;snapshot=null;stale=false;edit=null;drafts.clear();if($('edit').open)$('edit').close();notice(message);render()}});
@@ -45,6 +47,15 @@ function renderInline(){
   const current=currentRows(base,snapshot).find(v=>v.case_id===row.case_id);
   inlineStatus.innerHTML=statusOptions(labels,current.current_status,window.AgentTestBrowser.status(current));inlineStatus.disabled=busy;inlineStatus.className='rb-review-status rb-status '+statusGroup(current);inlineStatus.dataset.authRequired=String(!auth.authenticated);
   inlineStatus.title=auth.authenticated?'选择结果后填写理由并提交复核':'点击登录复核账号后修改结果';
+  for(const frame of document.querySelectorAll('iframe')){
+    try{
+      let state=verdictFrames.get(frame);
+      if(!state){state={doc:null,observer:null};verdictFrames.set(frame,state);frame.addEventListener('load',scheduleInline);}
+      const doc=frame.contentDocument;
+      if(doc?.body&&state.doc!==doc){state.observer?.disconnect();state.doc=doc;state.observer=new MutationObserver(scheduleInline);state.observer.observe(doc.body,{childList:true,characterData:true,subtree:true});}
+      projectIframeVerdict(doc,current);
+    }catch(error){if(error.name!=='SecurityError')throw error;}
+  }
 }
 function render(){
   $('login').hidden=auth.authenticated;$('signed').hidden=!auth.authenticated;$('account').textContent=$('workspace-account').textContent=auth.authenticated?'复核账号':'复核登录';
@@ -103,7 +114,7 @@ function editCase(caseId,selected){
   const draft=drafts.get(caseId)||{status:row.current_status,reason:row.reviewed?row.current_reason:'',categories:row.saved.override?.failure_categories.join('、')||''};
   $('edit-title').textContent=`${row.case_id}　${row.title}`;$('edit-version').textContent=`v${row.saved.version}`;$('edit-question').textContent=row.module;
   $('original').textContent=`原始执行：${window.AgentTestBrowser.status({...row,current_status:row.status,reviewed:false,execution_control:null})}。执行时间：${row.executed_at_ms?time(row.executed_at_ms):'未执行'}\n${row.reason||'完整步骤和原始请求响应请查看原始详情。'}`;
-  $('edit-current').textContent=`${window.AgentTestBrowser.status(row)}${row.reviewed?'（人工复核）\n'+row.current_reason:'（原始判定）'}`;$('evidence').href='#'+row.result_id;
+  $('edit-current').textContent=`${window.AgentTestBrowser.status(row)}${row.reviewed?'（人工复核）':'（自动判定）'}\n${row.current_reason||''}`;$('evidence').href='#'+row.result_id;
   $('edit-status').value=selected&&Object.hasOwn({...labels,reset:''},selected)?selected:draft.status;$('reason').value=draft.reason;$('categories').value=draft.categories;
   $('rebase').hidden=true;$('edit-message').textContent='';formMode();render();showDialog('edit');
 }
@@ -133,6 +144,6 @@ $('edit-form').onsubmit=async e=>{
   catch(error){if(generation===epoch){stale=true;$('edit-message').textContent=error.message;$('rebase').hidden=false;notice('保存未确认或版本冲突，草稿已保留。请先查看最新版本。',true)}}finally{busy=false;render()}
 };
 window.addEventListener('hashchange',renderInline);
-new MutationObserver(()=>{if(!inlineFrame)inlineFrame=requestAnimationFrame(()=>{inlineFrame=0;renderInline()})}).observe(document.body,{childList:true,characterData:true,subtree:true});
+new MutationObserver(scheduleInline).observe(document.body,{childList:true,characterData:true,subtree:true});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});setInterval(()=>{if(!document.hidden)sync()},5000);
 render();try{if(await auth.restore()){if(homeMode){notice('已登录，请进入相应报告查看或提交复核。');render()}else await sync()}}catch(error){notice(error.message,true);render()}

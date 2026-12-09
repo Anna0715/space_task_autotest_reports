@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+# 请设置请求中指定的账号及服务token变量。
+curl --request POST --url https://test-im-api.oa-test.org/group/get_group_members_info \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  -H "token: ${UR7_ANROU11_IM_TOKEN}" \
+  -H "authorization: Bearer ${UR7_ANROU11_IM_TOKEN}" \
+  -H 'user-id: ouvux8ilxqmbpc' \
+  -H 'tenant-id: T1120BFPA' \
+  -H 'company-id: orvglfbb9yi5to' \
+  -H 'x-request-id: 6ebf0a14-ef82-47ef-ac36-ad8dc6deb2ed' \
+  --data-raw '{"groupID":"1672174352","userIDs":["ouvux964cjleyk","ouvux8iur1hlz2","ouvux8iurzskq0","ouvux8ilxqmbpc","ouvux8jgu4b16a"]}'

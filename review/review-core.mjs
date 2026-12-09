@@ -42,12 +42,36 @@ export function validateSnapshot(value, base, userId) {
   }
   return value;
 }
+// Display-only wording is tied to this exact execution, never to the case ID alone.
+export function plainLanguageFor(item, entry) {
+  if (!entry || typeof entry.source_reason !== 'string'
+    || entry.source_reason !== item.statusDetails?.message
+    || entry.source_original_status !== item.status
+    || entry.source_executed_at_ms !== (item.stop || null)
+    || typeof entry.text !== 'string' || !entry.text.trim()) return undefined;
+  return { source_reason: entry.source_reason, text: entry.text };
+}
+export function hasPlainLanguage(row) {
+  return row?.plain_language?.source_reason === String(row?.reason || '')
+    && (!row.plain_language.source_status || row.plain_language.source_status === row.status)
+    && typeof row?.plain_language?.text === 'string' && !!row.plain_language.text.trim();
+}
+export function automaticReason(row) {
+  const review = row.review_reuse;
+  const manual = row.override || row.inherited_override || row.reviewed
+    || review && !review.source_reset && !review.source_workflow_released && !review.source_deferral_released
+      && (review.mode === 'live_source' || review.mode === 'saved_remote_manual_priority' || review.actor || review.actor_name);
+  return !manual && hasPlainLanguage(row) ? row.plain_language.text : row.reason;
+}
+export function displayedReason(row) {
+  return row.reviewed ? row.current_reason : automaticReason(row);
+}
 export function currentRows(base, snapshot) {
   const overrides = new Map((snapshot?.cases || []).map(row => [row.case_id, row]));
   return base.rows.map(row => {
     const saved = overrides.get(row.case_id);
     return { ...row, current_status: saved?.override?.business_status || row.status,
-      current_reason: saved?.override?.business_reason || row.reason, saved, reviewed: !!saved?.override };
+      current_reason: saved?.override ? saved.override.business_reason : automaticReason(row), saved, reviewed: !!saved?.override };
   });
 }
 export function summarize(rows) {
