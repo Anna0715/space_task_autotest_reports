@@ -1,4 +1,12 @@
 export const labels = { pass: '通过', fail: '失败', skip: '待复核', pending_qa: '待 QA 复核', pending_fix: '待修复', deferred: '延期' };
+// A missing execution is distinct from an execution belonging to another client.
+// Keep explicit preflight states for a definition dedicated to this client.
+export function reportPendingForClient(details, panel) {
+  if (!details?.report_pending_platform) return false;
+  const ownPreflight = details.platform === panel && !details.executed_at
+    && ['阻塞', '未验证', '暂停'].includes(details.status);
+  return !ownPreflight;
+}
 const integer = value => Number.isSafeInteger(value) && value >= 0;
 const same = (a, b) => a === null || b === null ? a === b :
   a.business_status === b.business_status && a.business_reason === b.business_reason
