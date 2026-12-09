@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T11:30:02+09:00",
+  "generated_at": "2026-12-09T11:54:05+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 822,
+        "passed": 852,
         "skipped": 20,
-        "failed": 21
+        "failed": 52
       },
       "cases": [
         {
@@ -10271,99 +10271,831 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-001",
-          "name": "项目根任务按项目与所属空间角色创建",
+          "id": "API-TASK-CREATE-001-01",
+          "name": "项目根任务：所属项目创建人／项目群主允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:04.797+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-001-02",
+          "name": "项目根任务：所属项目管理员允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:09.656+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-001-03",
+          "name": "项目根任务：所属项目执行人／负责人允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:14.646+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-001-04",
+          "name": "项目根任务：普通项目成员允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:19.945+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-001-05",
+          "name": "项目根任务：仅所属空间创建人允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:25.201+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-001-06",
+          "name": "项目根任务：仅所属空间管理员允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:29.895+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-001-07",
+          "name": "项目根任务：仅所属空间普通成员允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:34.288+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-001-08",
+          "name": "项目根任务：对目标项目／群／当前父任务无创建授权的账号拒绝创建",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:38.295+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 48,
+          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-002",
-          "name": "普通群根任务按群成员身份创建",
+          "id": "API-TASK-CREATE-002-01",
+          "name": "普通群根任务：来源普通群群主允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:41.302+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-002-02",
+          "name": "普通群根任务：来源普通群管理员允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:45.602+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-002-03",
+          "name": "普通群根任务：普通群成员允许创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:17:50.203+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-002-04",
+          "name": "普通群根任务：对目标项目／群／当前父任务无创建授权的账号拒绝创建",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:17:54.352+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 28,
+          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-003",
-          "name": "项目子任务仅按当前父任务编辑权创建",
+          "id": "API-TASK-CREATE-003-01",
+          "name": "项目任务下建子任务：当前父任务创建人允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:01.404+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-02",
+          "name": "项目任务下建子任务：当前父任务执行人允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:09.945+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-03",
+          "name": "项目任务下建子任务：所属项目创建人／项目群主允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:17.532+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-04",
+          "name": "项目任务下建子任务：所属项目管理员允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:25.705+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-05",
+          "name": "项目任务下建子任务：所属项目执行人／负责人允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:33.537+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-06",
+          "name": "项目任务下建子任务：仅所属空间创建人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:41.605+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-07",
+          "name": "项目任务下建子任务：仅所属空间管理员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:49.607+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-08",
+          "name": "项目任务下建子任务：仅所属空间普通成员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:18:57.663+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-09",
+          "name": "项目任务下建子任务：普通项目成员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:19:06.443+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-10",
+          "name": "项目任务下建子任务：仅项目观察者拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:19:14.441+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-11",
+          "name": "项目任务下建子任务：仅当前父任务观察者拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:19:22.470+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-003-12",
+          "name": "项目任务下建子任务：对目标项目／群／当前父任务无创建授权的账号拒绝",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:19:30.947+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 57,
+          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-004",
-          "name": "普通群子任务仅按当前父任务编辑权创建",
+          "id": "API-TASK-CREATE-004-01",
+          "name": "普通群任务下建子任务：当前父任务创建人允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:19:36.453+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-004-02",
+          "name": "普通群任务下建子任务：当前父任务执行人允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:19:43.043+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-004-03",
+          "name": "普通群任务下建子任务：来源普通群群主允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:19:48.349+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-004-04",
+          "name": "普通群任务下建子任务：来源普通群管理员允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:19:54.934+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-004-05",
+          "name": "普通群任务下建子任务：普通群成员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:01.511+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-004-06",
+          "name": "普通群任务下建子任务：仅当前父任务观察者拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:08.958+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-004-07",
+          "name": "普通群任务下建子任务：对目标项目／群／当前父任务无创建授权的账号拒绝",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:20:15.637+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 41,
+          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-005",
-          "name": "无项目无群子任务仅父任务创建人执行人可建",
+          "id": "API-TASK-CREATE-005-01",
+          "name": "无项目无群任务下建子任务：当前父任务创建人允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:19.814+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-02",
+          "name": "无项目无群任务下建子任务：当前父任务执行人允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:24.915+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-03",
+          "name": "无项目无群任务下建子任务：仅当前父任务观察者拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:29.762+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-04",
+          "name": "无项目无群任务下建子任务：仅所属空间创建人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:34.807+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-05",
+          "name": "无项目无群任务下建子任务：仅所属空间管理员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:39.784+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-06",
+          "name": "无项目无群任务下建子任务：仅所属空间普通成员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:44.942+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-07",
+          "name": "无项目无群任务下建子任务：所属项目创建人／项目群主拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:50.081+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-08",
+          "name": "无项目无群任务下建子任务：所属项目管理员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:20:55.221+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-09",
+          "name": "无项目无群任务下建子任务：所属项目执行人／负责人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:00.057+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-10",
+          "name": "无项目无群任务下建子任务：来源普通群群主拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:05.259+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-11",
+          "name": "无项目无群任务下建子任务：来源普通群管理员拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:10.093+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-005-12",
+          "name": "无项目无群任务下建子任务：对目标项目／群／当前父任务无创建授权的账号拒绝",
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:21:15.171+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 52,
+          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-006",
-          "name": "多级任务仅以当前父任务编辑权创建下一级",
+          "id": "API-TASK-CREATE-006-01",
+          "name": "项目任务下建子任务：仅更高祖先任务创建人拒绝",
           "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:21.738+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-02",
+          "name": "项目任务下建子任务：仅更高祖先任务执行人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:28.704+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-03",
+          "name": "项目任务下建子任务：仅更高祖先任务观察者拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:35.521+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-04",
+          "name": "项目任务下建子任务：当前父任务合法编辑者允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:42.543+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-05",
+          "name": "普通群任务下建子任务：仅更高祖先任务创建人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:48.056+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-06",
+          "name": "普通群任务下建子任务：仅更高祖先任务执行人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:54.034+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-07",
+          "name": "普通群任务下建子任务：仅更高祖先任务观察者拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:21:59.443+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-08",
+          "name": "普通群任务下建子任务：当前父任务合法编辑者允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:22:05.561+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-09",
+          "name": "无项目无群任务下建子任务：仅更高祖先任务创建人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:22:10.377+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-10",
+          "name": "无项目无群任务下建子任务：仅更高祖先任务执行人拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:22:15.468+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-11",
+          "name": "无项目无群任务下建子任务：仅更高祖先任务观察者拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:22:20.294+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-006-12",
+          "name": "无项目无群任务下建子任务：当前父任务合法编辑者允许",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:22:25.410+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 54,
+          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-007",
-          "name": "双编辑身份逐项撤销与最终撤权",
-          "status": "failed",
+          "id": "API-TASK-CREATE-007-01",
+          "name": "项目任务下建子任务：同时具有父任务执行与来源管理身份允许",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-08T21:40:55.629+09:00",
+          "executed_at": "2026-12-08T21:40:00.948+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 38,
+          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
-          "id": "API-TASK-CREATE-008",
-          "name": "无权身份与来源参数绕过拦截及合法省略项目对照",
+          "id": "API-TASK-CREATE-007-02",
+          "name": "项目任务下建子任务：撤销父任务执行后保留来源管理身份允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:40:09.741+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-007-03",
+          "name": "项目任务下建子任务：撤销全部父任务编辑身份拒绝",
           "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:40:18.572+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-007-04",
+          "name": "普通群任务下建子任务：同时具有父任务执行与来源管理身份允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:40:29.628+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-007-05",
+          "name": "普通群任务下建子任务：撤销父任务执行后保留来源管理身份允许",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:40:36.886+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-007-06",
+          "name": "普通群任务下建子任务：撤销全部父任务编辑身份拒绝",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:40:44.090+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 12,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-01",
+          "name": "无项目根任务创建权的实际调用者伪造creator为合法项目创建人",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:23:23.104+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-02",
+          "name": "群外实际调用者伪造creator为目标群群主",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:23:27.154+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-03",
+          "name": "无当前父任务编辑权的实际调用者伪造creator为父任务创建人",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:23:35.450+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-04",
+          "name": "无当前父任务编辑权者省略project_id",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:23:43.575+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-05",
+          "name": "无真实父任务编辑权者改传另一真实项目",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:23:51.703+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-06",
+          "name": "无真实父任务编辑权者改传另一真实群",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:23:58.422+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-07",
+          "name": "无真实父任务编辑权者传入不匹配租户上下文不得越权落库；跨租户引用须为真实隔离数据",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-08T21:24:05.949+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-TASK-CREATE-008-08",
+          "name": "真实父任务创建人具有编辑权",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-08T21:24:14.947+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
-          "step_definition_count": 43,
+          "step_definition_count": 13,
           "actual_step_count": 0
         }
       ]
@@ -37600,100 +38332,534 @@
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-002",
-      "file": "api/63bed8f7a430385c248b2004-attachment.txt",
-      "sha256": "2eae341c5d5e6ba736a4821df50a190a321135004d8195c022dfcfe7acf84a39",
+      "case_id": "API-TASK-CREATE-002-04",
+      "file": "api/c6db7f172b1e602d39cf4984-attachment.txt",
+      "sha256": "d2171fe87c6e7b760cfa329efb90d75c511d7c7ec15eb1459ffcf17da727b833",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-002",
-      "file": "api/a5e46d57b5fcfccebaa01f62-attachment.txt",
+      "case_id": "API-TASK-CREATE-002-04",
+      "file": "api/0fb5c40892a82d4469f5c215-attachment.txt",
       "sha256": "8debf8b7d1b7ce2bb94b43f372b1b20560c71bab8ff8cddcf2bb5ed41be11528",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-003",
-      "file": "api/42953107e01dbd99f222baf9-attachment.txt",
-      "sha256": "bc5d6dc8175fa48a01cd1b652b4cf51652ab14a2555768918a2427001cd4c475",
+      "case_id": "API-TASK-CREATE-003-06",
+      "file": "api/309d4dde070608df8de07fa6-attachment.txt",
+      "sha256": "0d72bbca65d18d4595ffaf16cc514b71894b1be988e0b44aef74eaba70b05cc5",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-003",
-      "file": "api/a2004af9c1f3e8e6da5032d5-attachment.txt",
+      "case_id": "API-TASK-CREATE-003-06",
+      "file": "api/a3d8186217aeaece6054c842-attachment.txt",
       "sha256": "e61b6ede45eeafed53e49a1d565fd2ca7dea7cfa6c4f68672ce6ebca287da50f",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-004",
-      "file": "api/909f969db869ee4a9f3841e6-attachment.txt",
-      "sha256": "7c40a7055aa06a1d9d36c067edb218fb8fc8a06d9e9d334c31bb1981f16d6143",
+      "case_id": "API-TASK-CREATE-003-07",
+      "file": "api/c2d6fee18cf39a1f31413b47-attachment.txt",
+      "sha256": "2872b87519ec5cfa33d90e3a2f1cbd8a2ae03492f8055231540d1b2c5e9ba6fd",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-004",
-      "file": "api/b4aff18607d32b3cba84f6a8-attachment.txt",
+      "case_id": "API-TASK-CREATE-003-07",
+      "file": "api/11aef81104605292b65baa97-attachment.txt",
+      "sha256": "89213c68148408decbd9b209cbc20e1949bb145b446f6bfff1812684bc3be687",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-08",
+      "file": "api/f3cdde9bc1d2ef9701c1abbf-attachment.txt",
+      "sha256": "1b8ed8d17917fe03d6c53df60ad43b2aa394c58dc9981e128a763580ff8d4777",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-08",
+      "file": "api/64f39fbcf3615016d0b177b3-attachment.txt",
+      "sha256": "bed801b7300bee0a7a29402478b59e8505963850c1226ac16f07f7611b8a0a52",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-09",
+      "file": "api/38cbbe6a45049814e8dd9085-attachment.txt",
+      "sha256": "b7dcaf07e998a41caf74e6ede4a404d3c737722ef1cc36984ab29ac19c0114be",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-09",
+      "file": "api/c5f9167f4ee4310aab3f52b3-attachment.txt",
+      "sha256": "7ef8995d3f85a605ef8b149f0ab040e1ab976c3b3ebf97089e5fe91c532ac77b",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-10",
+      "file": "api/e421621efd8b01b8767d994c-attachment.txt",
+      "sha256": "4ac3393e25088ec2eb5f10e974116403e4c2289795c488cdf36b7012dc3e9e02",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-10",
+      "file": "api/3ef7d10290b24e4f87567591-attachment.txt",
+      "sha256": "735561ab900a6fe530c5805af338390a8506261fab4c8ba2a8f5756a4b89ba24",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-11",
+      "file": "api/85d0b4c0fbbddc285b1db0e5-attachment.txt",
+      "sha256": "d536cf2a05b85e8a436fa119aa810c848805ae46dc24814d6cb329ee812d43f6",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-11",
+      "file": "api/7795c0714205de1833bd96e9-attachment.txt",
+      "sha256": "afa0f4958df86a2bd29226019036130a35319d6bbd2a1fe98aea02a3b388c68b",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-12",
+      "file": "api/2de2738b55da8e9acee550d1-attachment.txt",
+      "sha256": "6fd00227de81bc89970ba95dbc40f3bec4d78451ea44df06c803e0f4f857ffb2",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-003-12",
+      "file": "api/b3fa82c913da2af28a706935-attachment.txt",
+      "sha256": "e6b601d55047ac0084ffedf83cc482d8ca674ecbc5a33dbedbbc02309024c43b",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-004-05",
+      "file": "api/07930ed74954e1877e975dfc-attachment.txt",
+      "sha256": "fb4c50f4a237398d96d7db8397f73e4df93caa2de568f61b59100f8cb51dc953",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-004-05",
+      "file": "api/57c520f20c75e1ea243454e9-attachment.txt",
       "sha256": "3081130f9f3d790a69706bf54bdf823b3964cd640940ab17811225753a7c11f5",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-005",
-      "file": "api/c89e2d3aa069413cbf04178d-attachment.txt",
-      "sha256": "b45085998318582c37a294d6806c89e4c655b5845925f6aa5c56531c2d30caf9",
+      "case_id": "API-TASK-CREATE-004-06",
+      "file": "api/85632e35129d9586c8ee0d66-attachment.txt",
+      "sha256": "4eb60c52c484984e8ac33c49c29ab9bf6f68e87d54196b13f41b5f147049d84f",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-005",
-      "file": "api/8f0366eaad138928b3b3e6e8-attachment.txt",
+      "case_id": "API-TASK-CREATE-004-06",
+      "file": "api/6d9be63feb1bf967bc804193-attachment.txt",
+      "sha256": "ef0e98e41c6c9a172c2e4c5bbb785f6062f832d67d40899c1768301b044f860d",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-004-07",
+      "file": "api/51fe50181dba1cb19d952ab5-attachment.txt",
+      "sha256": "d0b002949433cbea9c7e964683d2e207a210b0364ac5831cf1d1093df2d831ed",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-004-07",
+      "file": "api/05f2c79821e1c1e49123ee79-attachment.txt",
+      "sha256": "5c9e5bdbd185574f7582265f16cabe5948dec15bd0daf67637874506c220566f",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-03",
+      "file": "api/216d1f3ecbba227ea0cd2e3a-attachment.txt",
+      "sha256": "427d0ee2e82d09a308a53e99e5e2437cef8426da9d715f9a5fc8bc10d93d0321",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-03",
+      "file": "api/1ce6952aec060b087d861338-attachment.txt",
       "sha256": "d15bfd2bc0e31e5cd0281f90deb5ab7309a7bf125ca83aa7f2d3be1b7e1218f2",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-006",
-      "file": "api/309b3ab4cc5add1d3b76607c-attachment.txt",
-      "sha256": "162d7fd500b1128d713edabd1b7e10439fd8a618e2742d2a5507f17709a2f8e3",
+      "case_id": "API-TASK-CREATE-005-04",
+      "file": "api/4251b1d6ef332db60d59628c-attachment.txt",
+      "sha256": "af58689b3565f6ced9236ccb9eeb520fec9a0a1d9a505c5ad138c8b311ec1f78",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-006",
-      "file": "api/3c600611c485977775e7b88a-attachment.txt",
+      "case_id": "API-TASK-CREATE-005-04",
+      "file": "api/e25d5b57c73c9b0e0fb34703-attachment.txt",
+      "sha256": "bab47c1a8bfe4cd32342e05ad054ef322342189a28977385898c89d2e307cdd4",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-05",
+      "file": "api/f399805ba316dec7f6c0a056-attachment.txt",
+      "sha256": "f6c85b66c423235c3f104ea60102a7ae7f5c574169d1d710635dd9bb01ddf03e",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-05",
+      "file": "api/1fa8c994acecb0456d946208-attachment.txt",
+      "sha256": "309bd0e1aaec06d742397ced4f33a16ce9e951674e8561fffde0e156c857ebb9",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-06",
+      "file": "api/26d04479f39ee73431c87c5f-attachment.txt",
+      "sha256": "7ac8e3151e8235bee569a64152765e4c078f1f72d016c4406c19dbb286358284",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-06",
+      "file": "api/2885fb8b657b9ebb0206796e-attachment.txt",
+      "sha256": "88520250f4adf7005f7a8e443b6d3fb0d34b343f4f196417c41edef56882166f",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-07",
+      "file": "api/da70f2cc3b6c5e9d9495eac9-attachment.txt",
+      "sha256": "5813fe764b80603275c2980a16cc99a29cdcac2c03ee61e605c0a0382d31a6c1",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-07",
+      "file": "api/e070062909b2289c279944de-attachment.txt",
+      "sha256": "f6928b75b9f62bd202925eb4929d585d3621cb18d2a6bfdee93d727258981ef9",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-08",
+      "file": "api/0a2d6a6480e9a20a36d25f92-attachment.txt",
+      "sha256": "aac07683ef145da63a96ad7d36042801f24cdd880725edd533c08d55f3e11d2f",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-08",
+      "file": "api/6b44c98586eb7308cdd95b63-attachment.txt",
+      "sha256": "d43c5c6da67140e3893683cd0d8cb95468f8ec12155e88d38b550936a0e604bd",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-09",
+      "file": "api/3babda8d8c36b3afa4a7f09b-attachment.txt",
+      "sha256": "e19871509fc4b014d0bf6587b6d8d1b0294915246be60d664867cdd91935e54e",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-09",
+      "file": "api/a99e1bb4c28932f00508b797-attachment.txt",
+      "sha256": "3f9600b395f3510ce0dc39d80f45b65f9f081c01964d13353661ed3f24ffa15a",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-10",
+      "file": "api/d82eb19b7d90dde82c0d0fcc-attachment.txt",
+      "sha256": "786e8af8c1489a86fefc26deba70749961382d11393586ee011cedb11698196e",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-10",
+      "file": "api/18b5fb40680068061956d36e-attachment.txt",
+      "sha256": "659dc95b3e81344087741338e3583ccadee509017c8147042ac4afd5d4d7b5cc",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-11",
+      "file": "api/5b15b03f20d3520c2d6fac8a-attachment.txt",
+      "sha256": "979c32b162bef82ffd98e1a970034907ee531519bf61889ed8d4964fe58bff29",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-11",
+      "file": "api/7eb42bed9cf79151b4e67755-attachment.txt",
+      "sha256": "602c1b768f2c5e262de480fbe304ca116f8d361b7a66db54e703bd5fec97c9ba",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-12",
+      "file": "api/a7e374ff5b34b66ae301cdab-attachment.txt",
+      "sha256": "715d532409e267c05eceadf91e55759fe400be7aca1e2443fa284473fcd6dce1",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-005-12",
+      "file": "api/15ca4ed1e3fae18252e77857-attachment.txt",
+      "sha256": "b73c578080f66a9f174ef4e31d753f2a2042a53fe7e3a6afa5a546dbfe4a6ed7",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-01",
+      "file": "api/9eb9178aaddfcb9c45abcbc5-attachment.txt",
+      "sha256": "b42b408f95bd0d14c629d96613d902523067fbdab7b2058b0cd7003d491e4f9f",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-01",
+      "file": "api/5e72c711fc7f27b2c150d60e-attachment.txt",
       "sha256": "3b7dbdfe1cb66160a7ccbb55b27328d547c880fae47973010e0d04a4b851fa74",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-007",
-      "file": "api/49f3c8aa868c659636915158-attachment.txt",
-      "sha256": "0618a439e9b3dafaa5bd2614f4aedd622921cab7f2de143fa9c36cd646c2a718",
+      "case_id": "API-TASK-CREATE-006-02",
+      "file": "api/769c73f623f5bd093ad8a130-attachment.txt",
+      "sha256": "b385af56bca285a77c42daf82e663298da4bf682d0928efb63100cb37461dbbd",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-007",
-      "file": "api/c472542a1163ddc6d1d80831-attachment.txt",
+      "case_id": "API-TASK-CREATE-006-02",
+      "file": "api/6b81d9da9f51080a7c9cde73-attachment.txt",
+      "sha256": "d533327f5834ae833ec2823bafdad9e43da2146701e80e4a8b5e53b7c5894de8",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-03",
+      "file": "api/72c17f1b15b6f8e274e5b377-attachment.txt",
+      "sha256": "fc3280833cb04b634ea8822b886085071d7334b1e2ae45dfe96c6c066d083e61",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-03",
+      "file": "api/9d9fe79a12fbf08cbc9f61bd-attachment.txt",
+      "sha256": "9392ed76ea6eee81a34fccb3b3338ee7cffb6706efae07a48746d94b1bef65cb",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-05",
+      "file": "api/b0e43e8fed0d4af3f6cac9e0-attachment.txt",
+      "sha256": "5169f02264403e2985884ea04cf157540cc13f88ca2aa94c4fce28009ad0bc7b",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-05",
+      "file": "api/fe8583795c56da538da8252b-attachment.txt",
+      "sha256": "f3f2162468fa9eb66d10c929918ef5b4046e8712bd2365f93e9d2e9e0cfba362",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-06",
+      "file": "api/6aa882edbb0dce212dc5c94d-attachment.txt",
+      "sha256": "b28e3b8cc3ca68b1cfa65a60a6a0d070e81b2be233076ef5fa5fd2017fcdd536",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-06",
+      "file": "api/be339f8b96f36a79ea9b7048-attachment.txt",
+      "sha256": "1e8e4dd13ee39e9e27be38c856016edfacb91573a64d004cadbf476bf7386d40",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-07",
+      "file": "api/a86dd786e19dbe6dc796b58d-attachment.txt",
+      "sha256": "11ff14ba51255a40d43cbe8297aba596fd5967197b95473aa167bd0de11ebf12",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-07",
+      "file": "api/d7a37d07834bce1f130f1cde-attachment.txt",
+      "sha256": "d12441c4eb6f21ea3da92a76b8f6321bd467524684b111113064b3698d7aa394",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-09",
+      "file": "api/40a6438647d38e94e232460e-attachment.txt",
+      "sha256": "d42f91c096b7451bea65d873bc71c7c10b3e2fccbfe16670766bf6b67b593d9b",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-09",
+      "file": "api/dcd1cbb2fc9a40807edec03b-attachment.txt",
+      "sha256": "c3009493ff39bb702e2abd8140c9b098b8ed7c21bb50ed10093b40514c3bc3b9",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-10",
+      "file": "api/4e03ddc5325ed1af81fde5f1-attachment.txt",
+      "sha256": "3de3c0fc4b784af25e83317d0294c33b76bff83305f65e3d2a091844952e9198",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-10",
+      "file": "api/f07879e1767f9df43ba90e33-attachment.txt",
+      "sha256": "ddb5aaee0ff29749cbb7b11b0b94673a8a0a36b6efaa11fd99893467fad02e1e",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-11",
+      "file": "api/4843ff39e45f324d6a886689-attachment.txt",
+      "sha256": "3f44651f28246503c7b9c0e5482592766b62b0a7d8df9dbd9c651e8865938d4b",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-006-11",
+      "file": "api/a5bf9aca8a33b8e0f3946027-attachment.txt",
+      "sha256": "b32d14bffd7270750c959e53b98c3da690baa9c67ffffb8283178048f967fe54",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-007-03",
+      "file": "api/a09087f267099799e282a612-attachment.txt",
+      "sha256": "178ffc7db1bbdf4b118fb75bbb63ce6466703cb916306149616a66dbf273d4b5",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-007-03",
+      "file": "api/05883847fc5817cde807111b-attachment.txt",
       "sha256": "575b05612418070b19117bfb923e969f1827df7ac6799a92acc90fe7aa05f125",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-008",
-      "file": "api/79ad3f6a09ac71e0042e7693-attachment.txt",
-      "sha256": "218115be681a41cb3caa64e29210e44fcf84e80a7900f14954907753c5df037b",
+      "case_id": "API-TASK-CREATE-007-06",
+      "file": "api/128f6bcd7ce705395d2b37b3-attachment.txt",
+      "sha256": "9d715d73fa5f2a9a1ff0117895f5ae749a8618a4e7ea6f2e4152b6be5e9a80f5",
       "source_kind": "latest_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     },
     {
-      "case_id": "API-TASK-CREATE-008",
-      "file": "api/2eedcd18b144bd75912df7a5-attachment.txt",
+      "case_id": "API-TASK-CREATE-007-06",
+      "file": "api/9b22d8b02134af8c88ea18d4-attachment.txt",
+      "sha256": "a82f5f5d57b9dd024521569a2ac6938e0cf77ccbf478acc53a85a6a8035222b6",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-01",
+      "file": "api/b1666a397912c60764512ae6-attachment.txt",
+      "sha256": "0b9d36ccfcfb11928fbd053061fed76a2254d2b7cddbfb16ef522e1667371957",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-01",
+      "file": "api/22478fb258d43896fb67550f-attachment.txt",
       "sha256": "909eff9f36b01f5f42dbbdb95ee9fcf6f6364dc346c36ca7644a40358a065e56",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-02",
+      "file": "api/67ec0dfe3bc2faaa500b9fd1-attachment.txt",
+      "sha256": "742788ee11f935224a8db981355bd30ef5c7ad376643f7c9e353438a265eabcb",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-02",
+      "file": "api/27059c789799d7cb658afb5f-attachment.txt",
+      "sha256": "3fa1dd65ef2718af826d117107bdfb9a26d490ab265a5cbbed926e6a27160d15",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-03",
+      "file": "api/1ee3c4efd8bbf4a61b80389b-attachment.txt",
+      "sha256": "cc833bf32b4ebcedd5bbe7411f665e08a66e274031ace80ed63b83e1d44763b3",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-03",
+      "file": "api/7633b5fbe10b463d4c949afe-attachment.txt",
+      "sha256": "d989ef044d493aa742c50bd1b59019110f39109cfeba22b43f25f05b23ba34d4",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-04",
+      "file": "api/727d8dc7e280d283a098d79c-attachment.txt",
+      "sha256": "8e9545ec608e19e8d0255b8115731155aa963909fb97f963afea1c4a74a3ec39",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-04",
+      "file": "api/a54c34ed3801572c4c50c05e-attachment.txt",
+      "sha256": "0c3c617483bbec12bd45d9a3091b84ccd582e364461fd0699e847983b7f1e8c6",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-05",
+      "file": "api/353ddb585b3e425f07882f67-attachment.txt",
+      "sha256": "28fd79cf27596dfc40f9677755e69cf99af205cc7c05293c218d3c3d8b8dd012",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-05",
+      "file": "api/1db38f031d887b79d07cc23f-attachment.txt",
+      "sha256": "9e8d2affe1eb5b1ffd7bd84526c895eb65d80da73e1315e688288caf3e3467b1",
+      "source_kind": "focused_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-06",
+      "file": "api/2ed97bedc5bdd3f9228cf58b-attachment.txt",
+      "sha256": "37483d1c65eaeed487c95926f16a05f0f859f3f3b8a0d074abcfc9bcaa69e160",
+      "source_kind": "latest_curl",
+      "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
+    },
+    {
+      "case_id": "API-TASK-CREATE-008-06",
+      "file": "api/dbe35bd0ebcbfb36d08d2d2a-attachment.txt",
+      "sha256": "fcb0d950996eeaf71f07b267534f4245dd27cd4861642f4128c0c371f5c1659a",
       "source_kind": "focused_curl",
       "authorization": "用户2026-12-04明确允许公开失败接口curl保留真实token"
     }
