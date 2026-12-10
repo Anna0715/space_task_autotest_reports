@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T17:08:44+09:00",
+  "generated_at": "2026-12-10T17:55:02+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 1035,
+        "passed": 1039,
         "skipped": 51,
-        "failed": 51
+        "failed": 47
       },
       "cases": [
         {
@@ -8917,9 +8917,9 @@
         {
           "id": "API-UR2-CAND-020",
           "name": "实线上级在授权下属任务中可选完整角色集合",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-10T15:31:22.385+09:00",
+          "executed_at": "2026-12-10T17:45:20.372+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -8931,7 +8931,7 @@
           "name": "任务观察者只读入口隔离与不可见上下文防泄露",
           "status": "failed",
           "report_client": "service",
-          "executed_at": "2026-12-10T15:31:25.866+09:00",
+          "executed_at": "2026-12-10T17:45:23.243+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -10033,9 +10033,9 @@
         {
           "id": "API-UR6-PEOPLE-028",
           "name": "任务描述：只有创建意图时提示补充信息",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-10T17:01:48.188+09:00",
+          "executed_at": "2026-12-10T17:45:24.246+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -11101,9 +11101,9 @@
         {
           "id": "API-UR8-TIME-006-S1",
           "name": "智能设置：只提醒一次和每天冲突时先提示",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-10T15:30:56.327+09:00",
+          "executed_at": "2026-12-10T17:45:32.965+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13645,9 +13645,9 @@
         {
           "id": "API-UR9-REVIEW-051",
           "name": "全部对象失权后，保留已完成记录",
-          "status": "failed",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-10T15:26:22.407+09:00",
+          "executed_at": "2026-12-10T17:50:36.651+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
