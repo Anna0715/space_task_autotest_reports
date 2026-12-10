@@ -96,6 +96,7 @@ export function installProjection(base,getRows,onError=()=>{},canRefresh=()=>tru
  const read=createReportDataCache(original);
  window.fetch=async(input,init)=>{const url=new URL(typeof input==='string'||input instanceof URL?input:input.url,location.href),method=init?.method||input?.method||'GET';
   if(method.toUpperCase()!=='GET'||url.origin!==location.origin||!url.pathname.startsWith(root)||!url.pathname.endsWith('.json'))return original(input,init);
+  if(!/\/(?:tree|statistic)\.json$|\/data\/test-results\/[^/]+\.json$/.test(url.pathname))return original(input,init);
   const record=await read(input,init);if(record.response)return record.response.clone();
   const selection=getFilter();const data=projectAllure(record.value,url.pathname,getRows(),selection?.predicate);const headers=new Headers(record.headers);headers.delete('content-length');headers.delete('content-encoding');return new Response(JSON.stringify(data),{status:record.status,statusText:record.statusText,headers});
  };
