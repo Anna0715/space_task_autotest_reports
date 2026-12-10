@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:46:18.084232+09:00",
+  "generated_at": "2026-12-10T16:41:04+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -13658,9 +13658,9 @@
     },
     "ui": {
       "counts": {
-        "passed": 563,
+        "passed": 582,
         "skipped": 134,
-        "failed": 22
+        "failed": 23
       },
       "cases": [
         {
@@ -21382,10 +21382,10 @@
         {
           "id": "UI-IOS-UR8-004",
           "name": "安排人的状态筛选包含部分更新",
-          "status": "failed",
+          "status": "passed",
           "report_client": "ios",
           "executed_at": "2026-12-10T05:25:08+09:00",
-          "recording_count": 1,
+          "recording_count": 0,
           "screenshot_count": 1,
           "source_screenshot_count": 1,
           "step_definition_count": 4,
@@ -22290,6 +22290,246 @@
           "source_screenshot_count": 0,
           "step_definition_count": 4,
           "actual_step_count": 0
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-001",
+          "name": "日期、频率和状态同时筛选时，只显示同时符合的提醒",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:13:05+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 5,
+          "actual_step_count": 24
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-002",
+          "name": "清除一个筛选条件后，其他条件仍然保留",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:19:19+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 23
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-003",
+          "name": "连续切换筛选后，显示最后一次选择的结果",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T15:54:02+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 4,
+          "actual_step_count": 20
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-004",
+          "name": "切换提醒视角后，不显示另一视角的状态和内容",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:14:30+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 15
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-005",
+          "name": "自定义日期选同一天时，包含这一天的提醒",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:15:32+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 4,
+          "actual_step_count": 15
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-006",
+          "name": "先点较晚日期再点较早日期时，范围仍然有效",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T15:52:52+09:00",
+          "recording_count": 0,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 5,
+          "actual_step_count": 21
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-007",
+          "name": "筛选到最晚日期后，下一天不能选择",
+          "status": "failed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:16:51+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 5,
+          "actual_step_count": 22
+        },
+        {
+          "id": "UI-IOS-UR9-FLT-008",
+          "name": "加载失败重试后，保留筛选并恢复列表",
+          "status": "failed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:21:08+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 5,
+          "actual_step_count": 17
+        },
+        {
+          "id": "UI-IOS-UR9-SYNC-001",
+          "name": "iOS新建提醒后，Mac能看到相同配置（iOS侧）",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:36:36+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 6,
+          "actual_step_count": 68
+        },
+        {
+          "id": "UI-MAC-UR9-SYNC-001",
+          "name": "iOS新建提醒后，Mac能看到相同配置（Mac侧）",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-10T07:36:50.495Z",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 6,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-IOS-UR9-SYNC-002",
+          "name": "Mac修改提醒后，iOS重新进入显示新配置（iOS侧）",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T15:27:38+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 5,
+          "actual_step_count": 24
+        },
+        {
+          "id": "UI-MAC-UR9-SYNC-002",
+          "name": "Mac修改提醒后，iOS重新进入显示新配置（Mac侧）",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-10T06:27:07.704Z",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 5,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-IOS-UR9-SYNC-003",
+          "name": "已停止提醒在两端显示一致（iOS侧）",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T15:41:51+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 4,
+          "actual_step_count": 25
+        },
+        {
+          "id": "UI-MAC-UR9-SYNC-003",
+          "name": "已停止提醒在两端显示一致（Mac侧）",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-10T06:41:51.804Z",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 4,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-IOS-UR9-SYNC-004",
+          "name": "iOS继续提醒后，Mac显示运行中（iOS侧）",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T15:43:34+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 3,
+          "actual_step_count": 30
+        },
+        {
+          "id": "UI-MAC-UR9-SYNC-004",
+          "name": "iOS继续提醒后，Mac显示运行中（Mac侧）",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-10T06:48:12.296Z",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 3,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-IOS-UR9-SYNC-005",
+          "name": "Mac完成更新后，iOS刷新显示新的更新状态（iOS侧）",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T15:58:46+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 34
+        },
+        {
+          "id": "UI-MAC-UR9-SYNC-005",
+          "name": "Mac完成更新后，iOS刷新显示新的更新状态（Mac侧）",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-10T06:53:49.682Z",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 5,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-IOS-UR9-SYNC-006",
+          "name": "Mac删除提醒后，iOS不再显示旧卡片（iOS侧）",
+          "status": "passed",
+          "report_client": "ios",
+          "executed_at": "2026-12-10T16:05:17+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 5,
+          "actual_step_count": 37
+        },
+        {
+          "id": "UI-MAC-UR9-SYNC-006",
+          "name": "Mac删除提醒后，iOS不再显示旧卡片（Mac侧）",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-10T06:59:40.997Z",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 5,
+          "actual_step_count": 1
         }
       ]
     }
@@ -43079,6 +43319,216 @@
       "file": "e0ddefdd1c78b4744062d050-attachment.png",
       "sha256": "323d67322d50d7084a373809b3c11837a72ff577ecd6395618549de9375613c8",
       "bytes": 1731747,
+      "type": "image/png"
+    },
+    {
+      "file": "b74b0e9ce438107723371d18-attachment.png",
+      "sha256": "adda699e0d21529c9ecaf3f8976e6bc65464500b4b5cf9575ec64157cf075d64",
+      "bytes": 1289514,
+      "type": "image/png"
+    },
+    {
+      "file": "3584d0c7b6d2b0ed37081386-attachment.png",
+      "sha256": "b546e2298e68dac0cf68227ad839af41c5cf1ae14ca7bb36b1f1b82ec7179570",
+      "bytes": 2064611,
+      "type": "image/png"
+    },
+    {
+      "file": "54644dfb4ca2ab3260eb69be-attachment.png",
+      "sha256": "bdb219b00827183f3df5c6d481350527f3a6636f94553cf208d74e322caa4a34",
+      "bytes": 1721597,
+      "type": "image/png"
+    },
+    {
+      "file": "d917064a6c19102748c2997b-attachment.png",
+      "sha256": "8d4904d293cb92b14d93f0e6d091f04f72086e39081c64efe9532e48606dc2e9",
+      "bytes": 1735240,
+      "type": "image/png"
+    },
+    {
+      "file": "5d4383e9a4d6db40a9d1b604-attachment.png",
+      "sha256": "2cdbcea0f19dac068444da6b4c8c3e4016802b10a996d026bbeb3b0f25e1fcd7",
+      "bytes": 2784631,
+      "type": "image/png"
+    },
+    {
+      "file": "1a2b2745c0306746509bb224-attachment.png",
+      "sha256": "cd128c75f8f7b5c72edba5e362d1b788fa0e394a2201b8c261224b98903f7baf",
+      "bytes": 1363218,
+      "type": "image/png"
+    },
+    {
+      "file": "596ff89fd7266b9a9401ddfa-attachment.png",
+      "sha256": "9ffd13eea88c47760c28c9f52895af55773a3ac4f50d490448f1a34ec9c9c42e",
+      "bytes": 1729996,
+      "type": "image/png"
+    },
+    {
+      "file": "7cb7ec7152af6bd56761105f-attachment.png",
+      "sha256": "ca792ff8d54447241f6e9a2ea844475356b45a0f080e8d660273eb672e7ff510",
+      "bytes": 1745762,
+      "type": "image/png"
+    },
+    {
+      "file": "93c7beef74d5b3a9fd1b15dd-attachment.png",
+      "sha256": "8f8209b33286aec41ece00e18d4d46042dedb844a4b89923ff3e4d1601d0495c",
+      "bytes": 1289317,
+      "type": "image/png"
+    },
+    {
+      "file": "a43e91b0296b4fe507a54be5-attachment.png",
+      "sha256": "f933e63efb4075948ff3a029e81d8508801953d834995352d0057b2585bb642e",
+      "bytes": 1738281,
+      "type": "image/png"
+    },
+    {
+      "file": "087b40fbf0bd58742564ae58-attachment.png",
+      "sha256": "265aada66f32203a377c21cc06da707f933cd76f3e6d96dbbd2dc6af35ab6e3d",
+      "bytes": 1220032,
+      "type": "image/png"
+    },
+    {
+      "file": "d2bd0171438d768395c17579-attachment.png",
+      "sha256": "d5e0285aeb4a0518bf907225f53ecd8e6781add1a50488ef19a9c620772386ed",
+      "bytes": 1272864,
+      "type": "image/png"
+    },
+    {
+      "file": "e37cbfa4b0316cca15a85983-attachment.png",
+      "sha256": "d5e0285aeb4a0518bf907225f53ecd8e6781add1a50488ef19a9c620772386ed",
+      "bytes": 1272864,
+      "type": "image/png"
+    },
+    {
+      "file": "87ba3b44b7fa4cae3a1a4478-attachment.png",
+      "sha256": "ee68d8a9d97d48e30a3b02cb298cb1c3b4f05bbe05a77be2e8c1465d9eb01b0f",
+      "bytes": 1739919,
+      "type": "image/png"
+    },
+    {
+      "file": "79fe3ef3874c2420890a48c7-attachment.mp4",
+      "sha256": "8c7b15b9bb9e9e56a2a91bd826a800033acfaf264e730f5d8906278f637ee72c",
+      "bytes": 2758438,
+      "type": "video/mp4"
+    },
+    {
+      "file": "f3f459b3cce7f21f73482754-attachment.png",
+      "sha256": "b15ab9c2a2b81b68720b404c55190698a84d9df5d3427ab316aa7a6b0833c216",
+      "bytes": 1735056,
+      "type": "image/png"
+    },
+    {
+      "file": "7ad05e9abab489116b81761b-attachment.png",
+      "sha256": "dc9a2fbccee9bfdaabce57eaa1fbf948b43f9fa1aec21ccd74ad1005f21078ac",
+      "bytes": 1705906,
+      "type": "image/png"
+    },
+    {
+      "file": "54bfe057cc5ad83c8a537a4b-attachment.png",
+      "sha256": "42a9dbf0c64df39a4001eda309c7bf2024998184ae3e1fa808dc9e51302fa794",
+      "bytes": 1689038,
+      "type": "image/png"
+    },
+    {
+      "file": "16e4c8e242101681d209c2c7-attachment.png",
+      "sha256": "aa94b4e8356c89738618676daa31dab5edf6c6978b2484d3f04ca8c33b53f625",
+      "bytes": 2074112,
+      "type": "image/png"
+    },
+    {
+      "file": "48da1638e4861ce94410102c-attachment.mp4",
+      "sha256": "1136875ab29f22c574c64cc5938856fca88a5e6b252fbfd273cf344070adc832",
+      "bytes": 2230140,
+      "type": "video/mp4"
+    },
+    {
+      "file": "8d3fd59a1a98ce222fa2bf04-attachment.png",
+      "sha256": "ffbd262760c3da653216f218eab628d2377480488b3cf5f141ad73d90998bf18",
+      "bytes": 524316,
+      "type": "image/png"
+    },
+    {
+      "file": "48e227d49c9aca6cbb502322-attachment.png",
+      "sha256": "4b33e53f69b26d82192a83dda9c5a3f98665a4472e3c416d0564e240dd4a9b6d",
+      "bytes": 685048,
+      "type": "image/png"
+    },
+    {
+      "file": "a8804c725d7726a8bdc646f2-attachment.png",
+      "sha256": "4cb8595b6c62091e5e0f85a4bcb9e8a867f2a02564ad28e5a5bdb40fe2db15a8",
+      "bytes": 357081,
+      "type": "image/png"
+    },
+    {
+      "file": "79825640abb2dfcd8529bd20-attachment.png",
+      "sha256": "3bfd0b37d0c8c7e0d3f8153969885c5ca254116906e0bbff361e1c57754feb5d",
+      "bytes": 682607,
+      "type": "image/png"
+    },
+    {
+      "file": "adfefd0a622d53d13b123cd7-attachment.png",
+      "sha256": "19187aab2cca266c590a1eb389f80c8ba64e25021e1e6b017fe23e9f6f2ae823",
+      "bytes": 359386,
+      "type": "image/png"
+    },
+    {
+      "file": "378489b42697f1a1aabbce62-attachment.png",
+      "sha256": "e14dae7111e1d6cece6c37db8376ba50997543234668d92dceee2a8131cbc3d7",
+      "bytes": 688142,
+      "type": "image/png"
+    },
+    {
+      "file": "56e7c8af45847fa35775929f-attachment.png",
+      "sha256": "02bd3ee4d1186f91fa9eeb7050d7ff315d7dab8ce871b714424b9f78ef578d0b",
+      "bytes": 297168,
+      "type": "image/png"
+    },
+    {
+      "file": "1a687e561d50c1b6d5a88ecb-attachment.png",
+      "sha256": "c802f9a5ed904c0b7eb499465fa661bf54ab90e8e21ac6a2e82bb9c14b3699e8",
+      "bytes": 682955,
+      "type": "image/png"
+    },
+    {
+      "file": "a9c80f17d0f2b4eb76eba3fb-attachment.png",
+      "sha256": "06a64cec68cdf4b3eaa8b80f6289633fde849423d6d597bdb9560d7fbc7b2b31",
+      "bytes": 377207,
+      "type": "image/png"
+    },
+    {
+      "file": "5bc18f1c8c3f65ce4daca43f-attachment.png",
+      "sha256": "b35f0f82c86a3cfbb66f5325e3c5ac7f1f79efc67cec15e3229a76a08de30b61",
+      "bytes": 560584,
+      "type": "image/png"
+    },
+    {
+      "file": "0e1ade326b4c7098d75f4b84-attachment.png",
+      "sha256": "c6a04bbacb7ec057855d25507d4b755d83060b3702175fddf18909aa8ee3b464",
+      "bytes": 571788,
+      "type": "image/png"
+    },
+    {
+      "file": "7b327721cbb9b838178ab039-attachment.png",
+      "sha256": "7101399040f81c9039e71026ab4560152e035c2e296d2d0f9f018909b963381e",
+      "bytes": 373392,
+      "type": "image/png"
+    },
+    {
+      "file": "af1d3b27314cd0a75165a43c-attachment.png",
+      "sha256": "ac9511b21c314bc8b35920c31a17905bd65da88c7b443533d5fac977913ee4e1",
+      "bytes": 286928,
+      "type": "image/png"
+    },
+    {
+      "file": "54fb36eaceffd7ae40de7eda-attachment.png",
+      "sha256": "2caa8456a8e76d16d8d2abe17ad70aad32045df02440f4dd7da8c96ec4e6c072",
+      "bytes": 656573,
+      "type": "image/png"
+    },
+    {
+      "file": "99e0d4bfe6def0b8d589fd5e-attachment.png",
+      "sha256": "955832e6ba00c1de8a9df481634ffd520732579d3f99f919dcb4a47153486b56",
+      "bytes": 324427,
       "type": "image/png"
     }
   ],
