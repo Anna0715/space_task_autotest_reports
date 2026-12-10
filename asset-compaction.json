@@ -2,12 +2,12 @@
   "method": "Lossless PNG IDAT recompression, JSON whitespace removal, and SHA256/byte-equal rendered attachment sharing; source evidence unchanged",
   "panels": {
     "api": {
-      "referenced_attachments": 7631,
+      "referenced_attachments": 8163,
       "unreferenced_bytes_removed": 1249209065,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 78017664,
-      "identical_attachment_bytes_saved": 332431,
+      "json_whitespace_bytes_saved": 77091784,
+      "identical_attachment_bytes_saved": 332705,
       "identical_attachments": [
         {
           "removed": "54457d4ffeae00e7c823992c233a91a7.json",
@@ -20,12 +20,6 @@
           "retained": "3903dcb10c1bdf19a7119fbc26b95a03.json",
           "bytes": 71919,
           "sha256": "10d8c87c285874f21ce28680254c783147341764fdb7f6fd11d0203052e6186c"
-        },
-        {
-          "removed": "6aad1cd6e5fd0183a67731667c35ebbe.json",
-          "retained": "47cd5caaba87e635918067b4cc8191d5.json",
-          "bytes": 65,
-          "sha256": "84c9d243077c5e251ce3d668089960ccf4a5ed6f559c9bcccf74cf77e3d59caa"
         },
         {
           "removed": "7274afefb09d1917a54a96a90e70e06e.json",
@@ -56,6 +50,12 @@
           "retained": "38be79c798b0237b7b67033db4c236e4.json",
           "bytes": 5837,
           "sha256": "b79bd13fe7cbefb8b1559d2ec59433f6b52f166d047ba2230cbd7bd7edb88bfd"
+        },
+        {
+          "removed": "98a4f75c9c8f9c67b84ad45aa66782f2.json",
+          "retained": "09a85c4d5aa505772055064bee6f2d20.json",
+          "bytes": 77,
+          "sha256": "f9d4c8dab7affb38218d031cd532f137d2a894cd45d8c9829318ffb8747553ff"
         },
         {
           "removed": "afb4f00bb6663f41d78e12694c055095.json",
@@ -100,6 +100,12 @@
           "sha256": "35063f60f44438c9cce3768a818954ca079d281452632d2bc7849643d92a8d2a"
         },
         {
+          "removed": "e6edea84ad4968040dbc86a4e5fc14dc.txt",
+          "retained": "262ee8ade19047b67d9db0c894950d17.txt",
+          "bytes": 262,
+          "sha256": "3401878a5bddd37c14c223fbda84680fa09c3bfae2874909b6d8942445178058"
+        },
+        {
           "removed": "e81c55ec3b1b4df4bafffaf54c4045bc.json",
           "retained": "d90faeb1ae6f85340fb3649a19018f0b.json",
           "bytes": 2083,
@@ -133,7 +139,7 @@
     },
     "mac": {
       "referenced_attachments": 1545,
-      "unreferenced_bytes_removed": 961131177,
+      "unreferenced_bytes_removed": 957817843,
       "successful_screenshot_display": [
         {
           "result": "0397554eadff332129a420e8764c748d.json",
@@ -9847,7 +9853,7 @@
     },
     "ios": {
       "referenced_attachments": 471,
-      "unreferenced_bytes_removed": 1269018997,
+      "unreferenced_bytes_removed": 1265705663,
       "successful_screenshot_display": [
         {
           "result": "e36f029fae679a9595786c45d55a0d7a.json",

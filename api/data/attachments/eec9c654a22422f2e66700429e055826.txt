@@ -1,5 +1,0 @@
-验证层：本地锁定TEST源码的SQLite隔离测试，无TEST业务HTTP、无真实登录账号。
-源码：saas-task 9dd6d73d2fceac5c503c7ffcdce018e676edb778
-入口：automation/update_reminder/pending_qa_20261210/code/pendingqa_1210_test.go
-实际命令：
-/usr/bin/sandbox-exec -f /Users/barry/Documents/Codex/空间任务测试库/maintenance/reminder-pending-qa-20261210/code/localhost-only.sb /opt/homebrew/bin/go test -json -count=1 -timeout=180s -run ^TestPendingQA1210$/^API-UR9-REVIEW-046$ ./cmd/internal/logic

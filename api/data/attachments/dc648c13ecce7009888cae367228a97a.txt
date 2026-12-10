@@ -1,0 +1,8 @@
+本轮源码隔离验证，不代表TEST已部署版本。
+工作目录：/Users/barry/Documents/Codex/空间任务测试库/maintenance/api-failed-then-passed-20261210/code/work/saas-task
+命令：/usr/bin/sandbox-exec -f '/Users/barry/Documents/Codex/空间任务测试库/maintenance/api-failed-then-passed-20261210/code/localhost-only.sb' /opt/homebrew/bin/go test -json -count=1 -timeout=180s -run '^TestReminderUR7TaskIsolated$/^API\-UR7\-BATCH\-004$' ./cmd/internal/logic
+测试日志：/Users/barry/Documents/Codex/空间任务测试库/maintenance/api-failed-then-passed-20261210/code/cases/API-UR7-BATCH-004/attempt-2/saas-task.jsonl
+
+工作目录：/Users/barry/Documents/Codex/空间任务测试库/maintenance/api-failed-then-passed-20261210/code/work/saas-base
+命令：/usr/bin/sandbox-exec -f '/Users/barry/Documents/Codex/空间任务测试库/maintenance/api-failed-then-passed-20261210/code/localhost-only.sb' /opt/homebrew/bin/go test -json -count=1 -timeout=180s -run '^TestReminderUR7BFFIsolated$/^API\-UR7\-BATCH\-004$' ./app/bff/collab/cmd/internal/logic
+测试日志：/Users/barry/Documents/Codex/空间任务测试库/maintenance/api-failed-then-passed-20261210/code/cases/API-UR7-BATCH-004/attempt-2/saas-base.jsonl

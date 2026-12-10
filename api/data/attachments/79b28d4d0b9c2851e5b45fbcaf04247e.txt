@@ -1,0 +1,124 @@
+#!/bin/sh
+set -eu
+# 按本轮真实参数重建；认证凭据使用环境变量，未归档的其他头未补造。
+
+# Request ID: 54774a16-2f26-4a65-9d59-fe30fecffc7a; 2026-12-10T15:26:19.574+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8j5rzezjd","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"复核1210-c961-失去权限017","description":"事项等待更新","status":2,"priority":0,"source_type":1,"owners":[{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"project_id":"pro_1543213252","space_id":"2733453356"}'
+
+# Request ID: 1e16999a-2db7-444a-b8af-d81532d81b87; 2026-12-10T15:26:20.169+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnw3gbd01zr?user_id=ouvux8j5rzezjd&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1dad3697-8841-4315-afd3-61853f316036; 2026-12-10T15:26:20.336+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"taskId":"task_vdnw3gbd01zr","source":1,"reminders":[{"targetUserIds":["ouvux80vw1hunq","ouvux8iurjdw2m"],"itemKeys":["comment"],"completeMode":2,"repeatMode":1,"intervalDays":0,"firstDueAtMs":1796884500000,"note":"跟进工作进展"}]}'
+
+# Request ID: 411a1bf7-e281-4622-8093-bbb7086258a7; 2026-12-10T15:26:20.486+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnw3gbd01zr/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","content":"权限变化前已完成-anrou16","blocks":[{"text":{"text":"权限变化前已完成-anrou16"}}]}'
+
+# Request ID: 25af1ea3-0ef0-4f06-bb47-6527d075f0e3; 2026-12-10T15:26:20.639+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnw3gbd01zr/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","content":"权限变化前已完成-anrou8","blocks":[{"text":{"text":"权限变化前已完成-anrou8"}}]}'
+
+# Request ID: 1b62a5e0-ad05-4b11-b1c8-d9bc97707565; 2026-12-10T15:26:20.794+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnw3gbd01zr/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e009376a-3230-4d92-9aeb-5adbb2e012a0; 2026-12-10T15:26:20.916+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnw3gbd01zr/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: cef1eafa-c562-4a81-b709-e46aa124e678; 2026-12-10T15:26:21.122+09:00
+curl --request POST --url https://test-im-api.oa-test.org/msg/newest_seq --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_IM_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_IM_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"userID":"ouvux80vw1hunq"}'
+
+# Request ID: cc4d3fda-851b-4dad-9e82-0fcf0cac663c; 2026-12-10T15:26:21.206+09:00
+curl --request POST --url https://test-im-api.oa-test.org/msg/newest_seq --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_IM_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_IM_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"userID":"ouvux8iurjdw2m"}'
+
+# Request ID: 8fa7328b-b464-4f18-83e6-971bbd9f618f; 2026-12-10T15:26:21.291+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnw3gbd01zr --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8j5rzezjd","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","owners":[],"replace_members":true}'
+
+# Request ID: 671a3e66-87a1-4624-9d75-49e45ba7b1b8; 2026-12-10T15:26:21.648+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdnw3gbd01zr"}'
+
+# Request ID: 3ac7225b-9b78-454e-8cee-8daf93f02d17; 2026-12-10T15:26:21.948+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/task/edit/check --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdnw3gbd01zr"}'
+
+# Request ID: e2af9634-9ba4-495b-99d3-7c6fa71d2be9; 2026-12-10T15:26:22.170+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnw3gbd01zr/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e56e10c7-5321-4308-aaef-2f4362975970; 2026-12-10T15:26:22.303+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdnw3o3bzf34/periods?fromMs=1796884500000&toMs=1796884500000&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
