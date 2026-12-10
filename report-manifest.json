@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T10:14:34+09:00",
+  "generated_at": "2026-12-10T13:28:37+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 935,
+        "passed": 984,
         "skipped": 51,
-        "failed": 151
+        "failed": 102
       },
       "cases": [
         {
@@ -3407,30 +3407,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-CRT-011",
-          "name": "任务状态/类型 paused",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:35.015+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 3,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-CRT-012",
-          "name": "任务状态/类型 completed",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:35.448+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 3,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-CRT-013",
           "name": "任务状态/类型 ordinary",
           "status": "passed",
@@ -3947,18 +3923,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-LIFE-003",
-          "name": "任务完成停止提醒",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:29:17.611+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 3,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-LIFE-004",
           "name": "任务重新打开不自动恢复提醒",
           "status": "passed",
@@ -3976,18 +3940,6 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-09T22:29:55.174+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 3,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-LIFE-006",
-          "name": "非安排人不能继续提醒",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:29:57.138+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -4144,18 +4096,6 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-09T22:18:29.931+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 3,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-LIST-002",
-          "name": "mine视角数据及人员隔离",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:18:31.564+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -4360,18 +4300,6 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-09T22:18:44.514+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 3,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-HIS-003",
-          "name": "提醒我的历史仅本人",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:18:45.019+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -6647,18 +6575,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-HIS-007",
-          "name": "提醒我的历史完整翻页并全页人员隔离",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:25:39.621+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 10,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-HIS-008",
           "name": "历史倒序完整翻页及尾批结束",
           "status": "passed",
@@ -6740,42 +6656,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 9,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-HIS-017",
-          "name": "安排人与对象双身份切换历史视角",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:32+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 9,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-HIS-018",
-          "name": "提醒对象伪造assigned不能读取其他对象",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:32+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-HIS-019",
-          "name": "仅项目管理员不能读取他人提醒历史",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:33+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
           "actual_step_count": 0
         },
         {
@@ -6923,18 +6803,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-HIS-037",
-          "name": "普通群任务历史也遵守安排与个人隔离",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:47+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 8,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-HIS-038",
           "name": "相同字段值重复保存不改写历史",
           "status": "passed",
@@ -7043,18 +6911,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-QRY-010",
-          "name": "提醒我的列表配置周期及统计均隔离本人",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:18:08+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-QRY-011",
           "name": "清除频率筛选恢复完整默认结果",
           "status": "passed",
@@ -7136,18 +6992,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 9,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-HIS-033",
-          "name": "任务完成后历史可查而默认列表排除",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:45+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 12,
           "actual_step_count": 0
         },
         {
@@ -7439,35 +7283,11 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-COV-LIFE-003",
-          "name": "任务仍完成时拒绝继续已停止提醒",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:31:12+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 10,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-COV-LIFE-004",
           "name": "正向继续后立即再次继续拒绝且不重复开周期",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-09T22:31:17+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 15,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-COV-LIFE-005",
-          "name": "任务暂停中继续已停止提醒先保持暂停",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:31:22+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -7628,30 +7448,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 13,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-COV-LIFE-011",
-          "name": "暂停任务中修复已删除字段保持暂停直至任务恢复",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:31:53+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 27,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR2-COV-LIFE-012",
-          "name": "字段配置异常后完成任务，提醒未切换已停止",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:31:59+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 33,
           "actual_step_count": 0
         },
         {
@@ -7967,18 +7763,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR3-NAME-008",
-          "name": "已设对象姓名可读不扩大新增候选和修改权限",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:17.729+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 6,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR3-LOG-001",
           "name": "创建提醒权限覆盖操作记录中的已设对象姓名",
           "status": "failed",
@@ -8123,18 +7907,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR3-ONCE-TASK-COMPLETE",
-          "name": "任务完成时仍从提醒页移除但保留任务关系",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:19:37.449+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 4,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR3-ONCE-MIXED",
           "name": "同任务循环结束不隐藏仍应展示的一次性提醒",
           "status": "passed",
@@ -8144,18 +7916,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 4,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR3-DEFAULT-001",
-          "name": "默认17点已过不得自动改明天",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:19:53.084+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 5,
           "actual_step_count": 0
         },
         {
@@ -8459,30 +8219,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR3-EDIT-TARGET-SPACE-001-S1",
-          "name": "AIS1拒绝将仅空间创建人设为提醒对象",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:23:40.283+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 17,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR3-EDIT-TARGET-SPACE-001-S2",
-          "name": "AIS2拒绝将仅空间创建人设为提醒对象",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:23:50.087+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 17,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR3-EDIT-ACTOR-SPACE-001-MANUAL",
           "name": "仅空间创建人作为操作者不能通过manual创建提醒",
           "status": "passed",
@@ -8519,18 +8255,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR3-EDIT-TARGET-SPACE-001-MANUAL",
-          "name": "手动创建不得指定无任务编辑权的仅空间创建人",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:24:24.666+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 14,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR3-EDIT-VIEW-SPACE-002",
           "name": "仅空间管理员不能查看当前任务无关提醒",
           "status": "passed",
@@ -8540,30 +8264,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 16,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR3-EDIT-TARGET-SPACE-002-S1",
-          "name": "AIS1拒绝将仅空间管理员设为提醒对象",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:24:44.071+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 17,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR3-EDIT-TARGET-SPACE-002-S2",
-          "name": "AIS2拒绝将仅空间管理员设为提醒对象",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:24:54.755+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 17,
           "actual_step_count": 0
         },
         {
@@ -8600,18 +8300,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 17,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR3-EDIT-TARGET-SPACE-002-MANUAL",
-          "name": "手动创建不得指定无任务编辑权的仅空间管理员",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:25:27.336+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 14,
           "actual_step_count": 0
         },
         {
@@ -9071,18 +8759,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR4-RICH-008",
-          "name": "提醒我的视角只返回本人摘要",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:32:49.637+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 9,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR4-RICH-009",
           "name": "有编辑权非参与者读取同一richText",
           "status": "passed",
@@ -9263,114 +8939,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR5-SKIP-001",
-          "name": "任务暂停且当前期已到截止时间，显示已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:22:48.168+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 8,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-002",
-          "name": "任务暂停且当前期尚未截止，也显示已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:23.150+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 8,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-003",
-          "name": "当前期已有部分更新，暂停后仍显示已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:26.798+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-004",
-          "name": "连续暂停跨过多期，历史逐期显示已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:17.312588+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-005",
-          "name": "我安排的按未来日期查看，暂停期显示已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:27.145+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-006",
-          "name": "提醒我的按未来日期查看，暂停期显示已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:27.583+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-007",
-          "name": "展开暂停提醒的未来历史，各期显示已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:27.949+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-008",
-          "name": "我安排的不选状态时，暂停当前期不计统计",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:28.434+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-009",
-          "name": "提醒我的不选状态时，暂停当前期不计统计",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:29.044+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR5-SKIP-010",
           "name": "我安排的筛待更新，不返回已跳过",
           "status": "skipped",
@@ -9467,54 +9035,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR5-SKIP-018",
-          "name": "暂停历史正序翻页，首尾和总数一致",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:36.515+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 8,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-019",
-          "name": "暂停历史倒序翻页，首尾和总数一致",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:36.934+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 8,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-020",
-          "name": "筛选起点正好等于截止时间，包含该跳过期",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:22:44.578+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-021",
-          "name": "筛选终点正好等于截止时间，包含该跳过期",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:22:44.993+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR5-SKIP-022",
           "name": "筛选区间没有提醒截止时间，不凭空增加跳过期",
           "status": "passed",
@@ -9524,18 +9044,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-023",
-          "name": "暂停中创建提醒，未开当前期也能查到跳过历史",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:16:39.976+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 6,
           "actual_step_count": 0
         },
         {
@@ -9551,35 +9059,11 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR5-SKIP-025",
-          "name": "跨过多期后恢复，跳过期补齐且下一次在未来",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:33.675137+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR5-SKIP-026",
           "name": "恢复任务后不补发暂停期间的通知",
           "status": "skipped",
           "report_client": "service",
           "executed_at": "2026-12-10T01:31:16.198+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-027",
-          "name": "恢复后默认列表显示新期，不被今天跳过期盖住",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:21:07.478+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -9608,18 +9092,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 6,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-030",
-          "name": "一次性提醒暂停中错过截止，恢复后仍留列表为已跳过",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:21:08.237+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
           "actual_step_count": 0
         },
         {
@@ -9664,30 +9136,6 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-09T22:40:08.522+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-035",
-          "name": "按查看者日期边界筛暂停期，不错收相邻日期",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:22:45.423+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 7,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR5-SKIP-036",
-          "name": "暂停超过四百期后恢复，不能悄悄漏掉中间期",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:17:48.184779+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -10715,18 +10163,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR7-BATCH-001",
-          "name": "一条默认时间已过时，其他有效提醒仍创建",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:25:39.534+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 6,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR7-BATCH-002",
           "name": "智能设置：有权的提醒成功，无权的失败",
           "status": "passed",
@@ -10900,30 +10336,6 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-09T22:30:02.605+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 5,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-LOSS-001",
-          "name": "唯一对象失去编辑权后，暂停后续提醒",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:11:35.532+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 5,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-LOSS-002",
-          "name": "全部对象失去编辑权后，暂停后续提醒",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:11:43.834+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -11560,30 +10972,6 @@
           "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-09T22:19:12.903+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 5,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-LOSS-016",
-          "name": "全部失权后，不因有效人数为零判定已更新",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:12:08.809+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 5,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-LOSS-017",
-          "name": "失权前的完成记录，在全部失权暂停后保留",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-09T22:12:17.522+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13652,6 +13040,618 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-EDIT-TARGET-SPACE-001-S1",
+          "name": "智能设置不能提醒纯空间创建人",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:07.463+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-EDIT-TARGET-SPACE-001-S2",
+          "name": "描述解析不能提醒纯空间创建人",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:11.999+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-EDIT-TARGET-SPACE-001-MANUAL",
+          "name": "手动设置不能提醒纯空间创建人",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:02.116+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-EDIT-TARGET-SPACE-002-S1",
+          "name": "智能设置不能提醒纯空间管理员",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:18.458+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-EDIT-TARGET-SPACE-002-S2",
+          "name": "描述解析不能提醒纯空间管理员",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:22.668+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR3-EDIT-TARGET-SPACE-002-MANUAL",
+          "name": "手动设置不能提醒纯空间管理员",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:14.483+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-001",
+          "name": "任务已完成时，也能继续已停止的提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:26.505+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-002",
+          "name": "任务仍暂停时，也能继续已停止的提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:28.134+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-003",
+          "name": "暂停任务修复提醒字段后，提醒正常生效",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:32.680+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-004",
+          "name": "提醒配置异常时完成任务，仍保留配置异常",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:36.231+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-005",
+          "name": "在暂停任务上创建提醒，提醒正常生效",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:37.555+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-006",
+          "name": "在已完成任务上创建提醒，提醒正常生效",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:38.960+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-007",
+          "name": "提醒对象能查看同任务全部对象的历史",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:40.286+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-008",
+          "name": "提醒对象翻页后仍能查看全部对象的历史",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:30.925+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 8,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-009",
+          "name": "安排人兼提醒对象时，两种视角返回完整历史",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:43.154+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-010",
+          "name": "提醒对象切换视角，不额外获得修改权限",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:45.371+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-011",
+          "name": "项目管理员可只读查看任务提醒历史",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:47.556+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-012",
+          "name": "任务完成但未停止提醒，列表和历史仍可查看",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:32.682+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-013",
+          "name": "普通群任务历史返回全部合法对象",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:50.352+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-014",
+          "name": "完成任务但不停止提醒，提醒继续运行",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:34.779+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-015",
+          "name": "有任务编辑权的非安排人，也能继续提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:53.470+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-016",
+          "name": "提醒我的列表返回完整对象与完成数量",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:36.169+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-017",
+          "name": "提醒我的列表保留完整配置和统计",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:37.573+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-018",
+          "name": "默认时间已过时，顺延到当天可用时间并说明",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:04:59.187+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-025",
+          "name": "提醒里保留已失权对象时，保存应拒绝",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:25.152+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-026",
+          "name": "完成任务但未停止时，单次提醒仍在列表",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:39.426+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-027",
+          "name": "提醒对象可查看同任务其他对象的评论摘要",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:17:38.281+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 8,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-028",
+          "name": "截止后停止提醒，未完成的当期显示已停止",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:50.951+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-029",
+          "name": "截止前停止提醒，未完成的当期显示已停止",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:41.930+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-030",
+          "name": "部分人已更新时停止，保留已更新人的内容",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:30.354+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-031",
+          "name": "停止期间跨过多期，历史逐期显示已停止",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:57.857+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-032",
+          "name": "我安排的按未来日期查，不返回手动停止的提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:43.240+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-033",
+          "name": "提醒我的按未来日期查，不返回手动停止的提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:44.824+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-034",
+          "name": "展开停止期间的未来历史，各期显示已停止",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:45.932+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-035",
+          "name": "手动停止后，我安排的列表和统计排除该提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:47.385+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-036",
+          "name": "手动停止后，提醒我的列表和统计排除该提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:48.786+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-037",
+          "name": "停止历史正序翻页，首尾和总数一致",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:50.214+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-038",
+          "name": "停止历史倒序翻页，首尾和总数一致",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:51.597+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-039",
+          "name": "筛选起点等于截止时间，包含该停止周期",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:52.629+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-040",
+          "name": "筛选终点等于截止时间，包含该停止周期",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:53.889+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-041",
+          "name": "暂停任务的新提醒，未来历史仍显示待更新",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:55.267+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-042",
+          "name": "跨过多期后继续，错过的周期不补通知",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:13:09.167+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-043",
+          "name": "跨过截止后继续，默认列表显示新一期",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:20:01.336+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-044",
+          "name": "单次提醒停止中错过时间，继续时需重新选时间",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:20:02.177+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-045",
+          "name": "按查看者日期边界查停止历史，不混入相邻日期",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:12:56.458+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-046",
+          "name": "停止超过四百期后继续，历史不能无提示漏期",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:13:21.683+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-047",
+          "name": "多条提醒里默认时间已过的可顺延，其他照常创建",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:46.485+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-048",
+          "name": "唯一提醒对象失权后，提醒状态不变",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:48.009+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-049",
+          "name": "全部提醒对象失权后，提醒状态不变",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:49.930+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-050",
+          "name": "全部对象失权后，不能按零人完成",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:05:51.932+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR9-REVIEW-051",
+          "name": "全部对象失权后，保留已完成记录",
+          "status": "failed",
+          "report_client": "service",
+          "executed_at": "2026-12-10T13:20:12.291+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 7,
           "actual_step_count": 0
         }
       ]
