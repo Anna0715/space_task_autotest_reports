@@ -1,10 +1,8 @@
 const asset=name=>{const url=new URL(name,import.meta.url);url.search=new URL(import.meta.url).search;return url};
-await import(asset('./session.js'));
-await import(asset('./test-browser.js'));
-const {labels,validOverride,validateSnapshot,currentRows,summarize}=await import(asset('./review-core.mjs'));
-const {installProjection,projectIframeVerdict}=await import(asset('./review-projection.mjs'));
-const {installStatusControls}=await import(asset('./status-controls.mjs'));
-const {createReviewUI,statusOptions}=await import(asset('./review-ui.mjs'));
+const [,,{labels,validOverride,validateSnapshot,currentRows},{installProjection,projectIframeVerdict},{installStatusControls},{createReviewUI,statusOptions}]=await Promise.all([
+ import(asset('./session.js')),import(asset('./test-browser.js')),import(asset('./review-core.mjs')),
+ import(asset('./review-projection.mjs')),import(asset('./status-controls.mjs')),import(asset('./review-ui.mjs')),
+]);
 const script=document.querySelector('script[data-review-panel]'),panel=script.dataset.reviewPanel,homeMode=script.dataset.reviewHome==='true';
 const base=await fetch(new URL(`./${panel}.json`,import.meta.url),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('无法读取复核报告。');return r.json()});
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -18,11 +16,13 @@ const caseShadow=caseHost.attachShadow({mode:'open'});
 caseShadow.innerHTML=`<link rel="stylesheet" href="${asset('./review-shared.css')}"><link rel="stylesheet" href="${asset('./review-panel.css')}"><div class="inline-result rb-detail-meta"><select id="current-status" class="rb-review-status rb-status" aria-label="复核当前用例结果"></select></div>`;
 const inlineStatus=caseShadow.getElementById('current-status');
 let snapshot=null,stale=false,busy=false,syncing=false,edit=null,pendingReview=null,generation=0,inlineFrame=0;
+let rowsSnapshot,rowsCache,workspaceRows,workspacePrivate=false;
+const effectiveRows=()=>{if(!rowsCache||rowsSnapshot!==snapshot){rowsSnapshot=snapshot;rowsCache=currentRows(base,snapshot);}return rowsCache;};
 const drafts=new Map();
 const verdictFrames=new WeakMap();
 const scheduleInline=()=>{if(!inlineFrame)inlineFrame=requestAnimationFrame(()=>{inlineFrame=0;renderInline()})};
-const statusControls=homeMode?null:installStatusControls(()=>currentRows(base,snapshot),()=>projection?.update(currentRows(base,snapshot)));
-const projection=homeMode?null:installProjection(base,()=>currentRows(base,snapshot),error=>notice('用例统计同步失败：'+error.message,true),()=>!['edit','account-dialog','dialog'].some(id=>$(id).open),()=>statusControls.selection);
+const statusControls=homeMode?null:installStatusControls(effectiveRows,()=>projection?.update(effectiveRows()));
+const projection=homeMode?null:installProjection(base,effectiveRows,error=>notice('用例统计同步失败：'+error.message,true),()=>!['edit','account-dialog','dialog'].some(id=>$(id).open),()=>statusControls.selection);
 const auth=new window.AIReviewSession(base.config,{onInvalidated(message){generation++;snapshot=null;stale=false;edit=null;drafts.clear();if($('edit').open)$('edit').close();notice(message);render()}});
 const writable=()=>auth.authenticated&&snapshot?.current_actor.role==='reviewer'&&!stale&&!busy;
 function notice(message,error=false){for(const id of ['notice','auth-message']){$(id).textContent=message;$(id).classList.toggle('error',error)}}
@@ -44,8 +44,11 @@ function renderInline(){
   const native=title.parentElement.querySelector('[data-testid^="test-result-status-"]');if(!native)return;
   native.dataset.spaceTaskOriginalStatus='';
   if(caseHost.nextElementSibling!==native)native.insertAdjacentElement('beforebegin',caseHost);
-  const current=currentRows(base,snapshot).find(v=>v.case_id===row.case_id);
-  inlineStatus.innerHTML=statusOptions(labels,current.current_status,window.AgentTestBrowser.status(current));inlineStatus.disabled=busy;inlineStatus.className='rb-review-status rb-status '+statusGroup(current);inlineStatus.dataset.authRequired=String(!auth.authenticated);
+  const current=effectiveRows().find(v=>v.case_id===row.case_id);
+  const options=statusOptions(labels,current.current_status,window.AgentTestBrowser.status(current));
+  if(inlineStatus.dataset.options!==options){inlineStatus.innerHTML=options;inlineStatus.dataset.options=options;}
+  inlineStatus.value=options.includes('value="original" selected')?'original':current.current_status;
+  inlineStatus.disabled=busy;inlineStatus.className='rb-review-status rb-status '+statusGroup(current);inlineStatus.dataset.authRequired=String(!auth.authenticated);
   inlineStatus.title=auth.authenticated?'选择结果后填写理由并提交复核':'点击登录复核账号后修改结果';
   for(const frame of document.querySelectorAll('iframe')){
     try{
@@ -63,7 +66,11 @@ function render(){
   $('actor').textContent=snapshot?`${snapshot.current_actor.name}（${snapshot.current_actor.role==='reviewer'?'复核员':'只读'}）`:homeMode&&auth.authenticated?'已登录复核账号，进入报告后可查看复核权限。':'正在核验报告授权';
   $('expiry').textContent=auth.deadline?`登录至 ${time(auth.deadline)}`:'';$('save').disabled=!writable()||!edit;$('save').textContent=busy&&edit?'正在提交…':'提交更新';$('refresh').disabled=busy||syncing;
   for(const id of ['edit-status','categories','logout','rebase','cancel-edit','edit-close','account-close','close'])$(id).disabled=busy;
-  formMode();const rows=currentRows(base,snapshot),counts=summarize(rows);caseIdFilter.setRows(rows);
+  formMode();const rows=effectiveRows();
+  // The full review table and case-number picker are needed only when opened.
+  if($('dialog').open){
+  workspacePrivate=!!snapshot;
+  if(workspaceRows!==rows){caseIdFilter.setRows(rows);workspaceRows=rows;}
   const statusAPI=window.AgentTestBrowser;
   $('metrics').innerHTML=`<span>共 ${rows.length} 条</span>`+statusAPI.statusEntries(rows).map(([key,label,n])=>`<span class="${esc(key)}">${esc(label)} ${n}</span>`).join('')+`<span>人工覆盖 ${rows.filter(r=>r.reviewed).length}</span>`;
   const selectedFilter=$('filter').value;
@@ -74,6 +81,10 @@ function render(){
   $('cases').innerHTML=rows.filter(r=>(!caseIdFilter.selected.size||caseIdFilter.selected.has(r.case_id))&&(!term||`${r.case_id} ${r.title} ${r.module}`.toLowerCase().includes(term))&&(!filter||(filter==='reviewed'?r.reviewed:statusAPI.statusKey(r)===filter))).map(r=>`<tr><td class="id">${esc(r.case_id)}</td><td class="title">${esc(r.title)}<br><small>${esc(r.module)}</small></td><td class="${r.status}">${esc(statusAPI.status({...r,reviewed:false,current_status:r.status,execution_control:null}))}</td><td class="rb-detail-meta"><select data-case-status-select="${esc(r.case_id)}" aria-label="复核结果" class="rb-review-status rb-status ${statusGroup(r)}" ${busy?'disabled':''}>${statusOptions(labels,r.current_status,statusAPI.status(r))}</select><br><small>${r.reviewed?'人工复核':'原始判定'}</small></td><td>${esc(r.saved?.updated_by?[...(snapshot?.history||[])].reverse().find(e=>e.case_id===r.case_id)?.actor_name:'')}<br><small>${esc(time(r.saved?.updated_at))}</small></td><td><button data-edit="${esc(r.case_id)}" ${busy?'disabled':''}>复核</button> <a href="#${esc(r.result_id)}" data-original>原始详情</a></td></tr>`).join('');
   $('bar-state').textContent=snapshot?`人工覆盖 ${rows.filter(r=>r.reviewed).length}`:'原始执行结果';$('revision').textContent=snapshot?`r${snapshot.revision}`:'';
   $('audit').innerHTML=snapshot?snapshot.history.slice().reverse().map(e=>`<li><button data-edit="${esc(e.case_id)}" ${busy?'disabled':''}>${esc(e.case_id)}</button>　${esc(e.actor_name)}　${esc(time(e.at))}　r${e.revision}${e.source_report_id&&e.source_report_id!==base.identity.report_id?'（历史报告人工复核）':''}<br>${esc((Object.hasOwn(e,'source_before')?e.source_before:e.before)?labels[(Object.hasOwn(e,'source_before')?e.source_before:e.before).business_status]:'原始判定')} → ${esc(e.after?labels[e.after.business_status]:'恢复原判')}<br>${esc(e.after?.business_reason||'恢复原始执行判定')}</li>`).join('')||'<li>尚无人工修改。</li>':'<li>登录后查看修改记录。</li>';
+  }else if(workspacePrivate&&!auth.authenticated){
+    $('cases').replaceChildren();$('audit').replaceChildren();$('metrics').replaceChildren();$('revision').textContent='';
+    workspaceRows=null;workspacePrivate=false;caseIdFilter.setRows([]);
+  }
   statusControls?.update(rows);renderInline();projection?.update(rows);
 }
 async function sync(){
@@ -86,7 +97,7 @@ function resizeEditor(){if(!$('edit').open)return;const fields=shadow.querySelec
 new ResizeObserver(()=>requestAnimationFrame(resizeEditor)).observe(shadow.querySelector('.inline-review-fields'));
 new ResizeObserver(()=>requestAnimationFrame(resizeEditor)).observe(shadow.querySelector('.dialog-actions'));
 function showDialog(id){if(id!=='dialog'&&$('dialog').open)$('dialog').dataset.covered='true';if(!$(id).open)$(id).showModal();if(id==='edit')requestAnimationFrame(resizeEditor)}
-function open(caseId){showDialog('dialog');if(caseId){$('search').value=caseId;$('filter').value='';caseIdFilter.reset();render();if(writable())editCase(caseId)}}
+function open(caseId){showDialog('dialog');if(caseId){$('search').value=caseId;$('filter').value='';caseIdFilter.reset();}render();if(caseId&&writable())editCase(caseId)}
 async function requestReview(caseId,selected){
   if(busy)return;
   if(!auth.authenticated){pendingReview={caseId,selected};render();notice('请先登录复核账号，登录后继续所选用例的复核。');showDialog('account-dialog');return}
@@ -110,7 +121,7 @@ window.addEventListener('keydown',event=>{
   if(!dialog&&select&&!auth.authenticated&&['Enter',' ','ArrowDown','ArrowUp'].includes(event.key)){event.preventDefault();requestReview(select===inlineStatus?currentCase()?.case_id:select.dataset.caseStatusSelect)}
 },true);
 function editCase(caseId,selected){
-  if(!writable())return;remember();const row=currentRows(base,snapshot).find(r=>r.case_id===caseId);if(!row)return;edit={caseId,version:row.saved.version};
+  if(!writable())return;remember();const row=effectiveRows().find(r=>r.case_id===caseId);if(!row)return;edit={caseId,version:row.saved.version};
   const draft=drafts.get(caseId)||{status:row.current_status,reason:row.reviewed?row.current_reason:'',categories:row.saved.override?.failure_categories.join('、')||''};
   $('edit-title').textContent=`${row.case_id}　${row.title}`;$('edit-version').textContent=`v${row.saved.version}`;$('edit-question').textContent=row.module;
   $('original').textContent=`原始执行：${window.AgentTestBrowser.status({...row,current_status:row.status,reviewed:false,execution_control:null})}。执行时间：${row.executed_at_ms?time(row.executed_at_ms):'未执行'}\n${row.reason||'完整步骤和原始请求响应请查看原始详情。'}`;
