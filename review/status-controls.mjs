@@ -6,8 +6,12 @@ export function installStatusControls(getRows, onChange) {
   const summary = document.createElement('div');
   summary.className = 'report-status-summary';
   summary.setAttribute('aria-label', '按当前结果统计');
+  const shortcuts = document.createElement('div');
+  shortcuts.className = 'report-status-filters';
+  shortcuts.setAttribute('role', 'group');
+  shortcuts.setAttribute('aria-label', '状态统计快捷筛选');
   let focusedControl = null;
-  const inControls = node => node instanceof Node && summary.contains(node);
+  const inControls = node => node instanceof Node && (summary.contains(node) || shortcuts.contains(node));
   window.addEventListener('focusin', event => {
     focusedControl = inControls(event.target) ? event.target.closest('[data-report-status]') : null;
   }, true);
@@ -26,15 +30,17 @@ export function installStatusControls(getRows, onChange) {
     render();
     onChange();
   }
-  summary.addEventListener('click', event => {
+  const activate = event => {
     const button = event.target.closest('[data-report-status]');
-    if (button && summary.contains(button)) select(button.dataset.reportStatus);
-  });
+    if (button && inControls(button)) select(button.dataset.reportStatus);
+  };
+  summary.addEventListener('click', activate);
+  shortcuts.addEventListener('click', activate);
   // Allure's document-capture shortcuts otherwise consume Enter/Space before
   // native buttons can activate, or navigate a case behind the focused control.
   for (const type of ['keydown', 'keyup']) window.addEventListener(type, event => {
     const button = event.target.closest?.('[data-report-status]');
-    if (!button || !summary.contains(button)) return;
+    if (!button || !inControls(button)) return;
     event.stopImmediatePropagation();
     if (['Enter', ' '].includes(event.key)) {
       event.preventDefault();
@@ -86,6 +92,8 @@ export function installStatusControls(getRows, onChange) {
       ? [...rows, {reviewed: true, current_status: selected}] : rows)
       .map(([key, label]) => [key, label, counts[key] || 0]);
     updateButtons(summary, entries);
+    const captions = {fail: 'Failed', pass: 'Passed', skip: 'Skipped'};
+    updateButtons(shortcuts, [['', 'Total', rows.length], ...entries.map(([key, label, count]) => [key, captions[key] || label, count])]);
     mount();
   }
   function mount() {
@@ -101,6 +109,7 @@ export function installStatusControls(getRows, onChange) {
     const nativeFilters = document.querySelector('[data-testid="tab-all"]')?.parentElement;
     if (nativeFilters) {
       nativeFilters.dataset.reportStatusAggregate = '';
+      if (shortcuts.previousElementSibling !== nativeFilters) nativeFilters.after(shortcuts);
     }
     const total = document.querySelector('[data-testid="metadata-item-total"]');
     if (total && !total.dataset.reportStatusReset) {
