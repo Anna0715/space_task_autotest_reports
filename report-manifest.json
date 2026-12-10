@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T05:45:47+09:00",
+  "generated_at": "2026-12-10T10:14:34+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 934,
-        "skipped": 52,
+        "passed": 935,
+        "skipped": 51,
         "failed": 151
       },
       "cases": [
@@ -9169,9 +9169,9 @@
         {
           "id": "API-UR-ST-VIEW-002",
           "name": "循环提醒逾期补更新计新周期且旧周期跨角色保持已逾期",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": "2026-12-10T02:11:56.935+09:00",
+          "executed_at": "2026-12-10T10:06:00.113+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
