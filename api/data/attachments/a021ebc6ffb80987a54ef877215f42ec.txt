@@ -1,0 +1,19 @@
+# 当次请求时间：2026-12-10T17:01:58.657+09:00；账号：anrou22；请求ID：84dd24d5-48aa-4a42-87d3-b55f1e73b1b5
+curl --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdnu663uxbth/update-reminders/ai \
+  --header 'accept: application/json' \
+  --header 'accept-language: zh-CN' \
+  --header 'content-type: application/json' \
+  --header "token: ${ANROU22_SAAS_TOKEN:?请注入当前有效测试令牌}" \
+  --header "authorization: Bearer ${ANROU22_SAAS_TOKEN:?请注入当前有效测试令牌}" \
+  --header 'device-id: 8CC88A47-6FAE-5F8B-A3A5-4E4536614029' \
+  --header 'user-id: ouvux964cjleyk' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --header 'client-version: 1.1.107' \
+  --header 'x-iana-timezone: Asia/Tokyo' \
+  --header 'x-timezone: 9' \
+  --header 'timezone: 9' \
+  --header 'x-request-id: 84dd24d5-48aa-4a42-87d3-b55f1e73b1b5' \
+  --header 'operationid: 84dd24d5-48aa-4a42-87d3-b55f1e73b1b5' \
+  --header 'cache-control: no-cache' \
+  --data-raw '{"scene":2,"text":"提醒我一下，创建一个提醒。","parseOnly":false,"mentionedUserIds":[]}'
