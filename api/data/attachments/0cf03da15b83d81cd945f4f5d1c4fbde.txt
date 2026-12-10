@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+# 按本轮真实参数重建；认证凭据使用环境变量，未归档的其他头未补造。
+
+# Request ID: 3cd38a02-95d3-4bf9-95a2-d67d752fef67; 2026-12-10T17:31:50.941+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/ai/parse --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"projectId":"pro_1313474365","ownerUserIds":["ouvux80vw1hunq","ouvux964v5okfz"],"scene":1,"text":"明天18点提醒anrou更新任务描述。"}'

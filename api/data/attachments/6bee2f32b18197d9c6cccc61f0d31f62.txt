@@ -1,0 +1,2112 @@
+#!/bin/sh
+set -eu
+# 按本轮真实参数重建；认证凭据使用环境变量，未归档的其他头未补造。
+
+# Request ID: 6e7b7932-62ef-43b9-b364-2ed804c4e770; 2026-12-10T17:31:12.328+09:00
+curl --request POST --url https://test-im-api.oa-test.org/project/create_space_project --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_IM_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_IM_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"projectInfo":{"spaceID":"1214529508","projectName":"API1209-EXTRA-状态视角-6da34","ccUserIDs":["ouvux8il9lkk69"]},"ownerUserID":"ouvux8ih7lwuyy","memberUserIDs":["ouvux8ius3zcz7","ouvux8ivvd0nkr","ouvux8ilajc38a","ouvux8j5rzezjd"],"adminUserIDs":["ouvux8ilajc38a"],"managerUserIDs":["ouvux8ius3zcz7"],"sendMessage":false}'
+
+# Request ID: a728be0a-a9b2-46f1-8109-31187c4f369f; 2026-12-10T17:31:12.951+09:00
+curl --request POST --url https://test-im-api.oa-test.org/group/create_group --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_IM_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_IM_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"ownerUserID":"ouvux8j5rzezjd","memberUserIDs":["ouvux8ih7lwuyy","ouvux80vw1hunq","ouvux8iurzskq0","ouvux8iurjdw2m","ouvux8ilxqmbpc","ouvux8ivvd0nkr","ouvux8iur1hlz2"],"adminUserIDs":["ouvux8ilajc38a"],"sendMessage":false,"groupInfo":{"groupName":"API1209-EXTRA-状态群-40fc3","groupType":2,"tenantID":"T1120BFPA","companyID":"orvglfbb9yi5to"}}'
+
+# Request ID: ac3cd491-b83b-4307-b2d3-034eeb23a85e; 2026-12-10T17:31:13.375+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8j5rzezjd","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"API1209-EXTRA-project-cycle-c1-256e0c","description":"合同资料等待更新","status":2,"priority":0,"source_type":1,"owners":[{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8ilxqmbpc","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8il9lkk69","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"space_id":"1214529508","project_id":"pro_3923252258"}'
+
+# Request ID: 31e8751a-d704-458c-b1af-22eb0478e461; 2026-12-10T17:31:14.202+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r?user_id=ouvux8j5rzezjd&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e93c4212-2556-4983-a2c5-63d648682ff4; 2026-12-10T17:31:14.706+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"taskId":"task_vdo1vba6de3r","source":1,"reminders":[{"targetUserIds":["ouvux80vw1hunq","ouvux8iurzskq0","ouvux8iurjdw2m"],"itemKeys":["description","comment"],"completeMode":2,"repeatMode":1,"intervalDays":0,"firstDueAtMs":1796892000000,"note":"本轮独立API验证"}]}'
+
+# Request ID: eb54a168-346f-48c1-baf6-81df8e9317f3; 2026-12-10T17:31:15.094+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8j5rzezjd","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"API1209-EXTRA-project-cycle-c2-bdde4b","description":"合同资料等待更新","status":2,"priority":0,"source_type":1,"owners":[{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8ilxqmbpc","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8il9lkk69","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"space_id":"1214529508","project_id":"pro_3923252258"}'
+
+# Request ID: 37006de2-2bdd-4a08-80bf-feaecb95641b; 2026-12-10T17:31:15.806+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4?user_id=ouvux8j5rzezjd&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 6b7c4010-1d51-4f83-8e62-bd94a47ee508; 2026-12-10T17:31:16.284+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"taskId":"task_vdo1vcxwbcx4","source":1,"reminders":[{"targetUserIds":["ouvux80vw1hunq","ouvux8iurzskq0","ouvux8iurjdw2m"],"itemKeys":["description","comment"],"completeMode":2,"repeatMode":1,"intervalDays":0,"firstDueAtMs":1796892000000,"note":"本轮独立API验证"}]}'
+
+# Request ID: 25aa90dc-9346-46bc-aada-d9d582ea1c13; 2026-12-10T17:31:16.668+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8ih7lwuyy","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"API1209-EXTRA-group-cycle-c1-2fd685","description":"合同资料等待更新","status":2,"priority":0,"source_type":2,"owners":[{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8ilxqmbpc","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"source_chat_id":"sg_3035807612","source_chat_tenant_id":"T1120BFPA","source_chat_company_id":"orvglfbb9yi5to"}'
+
+# Request ID: d0158842-2704-45df-a5e6-e35e5ea93dce; 2026-12-10T17:31:17.293+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs?user_id=ouvux8ih7lwuyy&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b2f2395d-fbb3-43dc-a75f-7e439e135ab3; 2026-12-10T17:31:17.688+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"taskId":"task_vdo1w0vw4qrs","source":1,"reminders":[{"targetUserIds":["ouvux80vw1hunq","ouvux8iurzskq0","ouvux8iurjdw2m"],"itemKeys":["description","comment"],"completeMode":2,"repeatMode":1,"intervalDays":0,"firstDueAtMs":1796892000000,"note":"本轮独立API验证"}]}'
+
+# Request ID: 2201a03e-3437-434d-b2d7-a4e6c6a51db3; 2026-12-10T17:31:18.059+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8ih7lwuyy","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","title":"API1209-EXTRA-group-cycle-c2-898e09","description":"合同资料等待更新","status":2,"priority":0,"source_type":2,"owners":[{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"},{"user_id":"ouvux8ilxqmbpc","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"cc":[{"user_id":"ouvux8iur1hlz2","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to"}],"source_chat_id":"sg_3035807612","source_chat_tenant_id":"T1120BFPA","source_chat_company_id":"orvglfbb9yi5to"}'
+
+# Request ID: 3b90bdce-3932-4968-94c1-cc46e5fad622; 2026-12-10T17:31:18.714+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt?user_id=ouvux8ih7lwuyy&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 0aec8e98-eca6-4903-b35a-86ea533b4dea; 2026-12-10T17:31:19.073+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"taskId":"task_vdo1wnghv9qt","source":1,"reminders":[{"targetUserIds":["ouvux80vw1hunq","ouvux8iurzskq0","ouvux8iurjdw2m"],"itemKeys":["description","comment"],"completeMode":2,"repeatMode":1,"intervalDays":0,"firstDueAtMs":1796892000000,"note":"本轮独立API验证"}]}'
+
+# Request ID: eada58b4-32cd-40f7-b720-3ec03113ca6b; 2026-12-10T17:31:19.536+09:00
+curl --request POST --url https://test-im-api.oa-test.org/project/kick_project_member --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_IM_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_IM_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"groupID":"3923252258","kickedUserIDs":["ouvux8j5rzezjd"],"reason":"独立项目中隔离任务创建人身份","sendMessage":false}'
+
+# Request ID: d8a6c7bf-e3b5-4156-90a6-559e6b916da2; 2026-12-10T17:31:20.673+09:00
+curl --request POST --url https://test-im-api.oa-test.org/project/get_project_member_list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_IM_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_IM_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"groupID":"3923252258","page":1,"pageSize":100}'
+
+# Request ID: 05f22424-d033-41cf-aee7-a58f1e7f2a0c; 2026-12-10T17:31:21.084+09:00
+curl --request POST --url https://test-im-api.oa-test.org/group/get_group_member_list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_IM_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_IM_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"groupID":"3035807612","pagination":{"pageNumber":1,"showNumber":100}}'
+
+# Request ID: 6a59247e-44c5-4248-8e90-0617146093a6; 2026-12-10T17:31:21.443+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8j5rzezjd","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 3dfec224-b97a-467e-8b25-bab236a1b6e6; 2026-12-10T17:31:22.003+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux80vw1hunq","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 32247fdc-9cac-4506-a0bd-fdb7e75ff5f0; 2026-12-10T17:31:22.579+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8iurzskq0","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 9dff0d5d-f94d-4249-9725-08448d6adaf5; 2026-12-10T17:31:23.241+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8iurjdw2m","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: bf9d4b47-36db-4128-95ad-539a1652a797; 2026-12-10T17:31:23.819+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ilxqmbpc","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 6076ad4e-ff57-4b3a-a88d-e955075d5b5d; 2026-12-10T17:31:24.480+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ih7lwuyy","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 5286a9ac-fd65-4ea5-b0d2-e12275d06239; 2026-12-10T17:31:25.127+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ilajc38a","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: b464fd7e-ec88-439f-af8f-28d229700ff1; 2026-12-10T17:31:25.755+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ius3zcz7","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 59ac6473-2a8f-4ecf-a3c4-c842d7eddb6e; 2026-12-10T17:31:26.400+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ivvd0nkr","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 6847ecfa-9a39-46db-be3a-6546f99751a3; 2026-12-10T17:31:26.998+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8iur1hlz2","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: bb4730c8-9582-4724-bf91-634a43186f9b; 2026-12-10T17:31:27.630+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8il9lkk69","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1vba6de3r"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: fe411c71-a36e-473a-ab4c-13899585f9a5; 2026-12-10T17:31:28.152+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ih7lwuyy","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 9f0ef139-e768-4ffa-94c5-57de06f6b8ab; 2026-12-10T17:31:28.672+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux80vw1hunq","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 3dd9e442-d525-4303-a105-c40968f0554d; 2026-12-10T17:31:29.203+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8iurzskq0","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 49d87e22-3520-4c92-adea-f6be868f77d3; 2026-12-10T17:31:29.722+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8iurjdw2m","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: f604915b-4e93-42f7-89eb-b121aceadb11; 2026-12-10T17:31:30.136+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ilxqmbpc","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: 5f1cfb39-539a-4a6d-a87e-3aab073bf918; 2026-12-10T17:31:30.619+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8j5rzezjd","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: c62fc2f0-d853-4fa0-b556-ffe4f9ae918b; 2026-12-10T17:31:31.123+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ilajc38a","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: d6fa60f9-ee86-445b-a6d6-8e05bb9cd2a9; 2026-12-10T17:31:31.670+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8ivvd0nkr","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: b74c04f0-0c97-4b98-8b4d-4a37ce23d70f; 2026-12-10T17:31:32.228+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/query --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"query_scope":5,"panel_scope":0,"userTenantInfos":[{"userId":"ouvux8iur1hlz2","tenantId":"T1120BFPA"}],"filterConditions":[{"filterName":"task_id","condition":"IN","values":["task_vdo1w0vw4qrs"]}],"sortCondition":{},"page":1,"page_size":100}'
+
+# Request ID: da2d2fe3-14f3-405a-9b2c-b1df858fb1ad; 2026-12-10T17:40:00.065+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 8563eaf5-2526-4ae8-9923-b160af62f228; 2026-12-10T17:40:00.064+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 9b02997c-9d75-4520-854d-cf0bdea99148; 2026-12-10T17:40:00.525+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1w0vw4qrs","description":"自然D后窗口补更新-group-29b03"}'
+
+# Request ID: 276c1628-27c0-4c0b-ae2e-6cc9025d45b2; 2026-12-10T17:40:00.525+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vba6de3r","description":"自然D后窗口补更新-project-42286"}'
+
+# Request ID: 523be1ad-fd19-44a6-a3d8-4f4c19441a2b; 2026-12-10T17:40:01.284+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 88632c17-98df-40ed-a314-d6dae1a87cc7; 2026-12-10T17:40:01.576+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b437f02f-556a-4acd-afe2-26d2d9241aa2; 2026-12-10T17:40:02.097+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: d1198d1e-f4ce-45a6-bb1b-28f4759cb126; 2026-12-10T17:40:02.530+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 50f71ac1-c958-4b24-9262-512d3ee993d4; 2026-12-10T17:40:03.149+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 3a43cbc8-10d0-4297-96c0-efaf47c12c2e; 2026-12-10T17:40:03.513+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 65ed4943-986b-4b71-bbae-b27d7bf41490; 2026-12-10T17:40:03.991+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e905b955-ee82-48fe-a4f2-cb51a2e27bb2; 2026-12-10T17:40:04.500+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1e67d48b-0b5f-435f-a9be-d83fd564ffe1; 2026-12-10T17:40:04.935+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: c68bbde6-7d57-456f-9e98-d3da9fca621e; 2026-12-10T17:40:05.352+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 99ebe5bf-806b-42a5-bd6e-38ae230c6b8a; 2026-12-10T17:40:05.766+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 563ce781-1eb9-412f-9c12-27decf21ea6d; 2026-12-10T17:40:06.101+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1440c2f9-bc3f-43a2-bb44-262dcb5e2199; 2026-12-10T17:40:06.496+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e60c2803-d453-4090-9aa9-48540f0f1c18; 2026-12-10T17:40:06.929+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 51432d59-5e1a-4006-88d4-8281f65017c2; 2026-12-10T17:40:07.338+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: bb576fe9-8611-4772-8289-fcda133f6db9; 2026-12-10T17:40:07.734+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: cee63d6c-c90c-400f-93c7-a72c454d8426; 2026-12-10T17:40:08.158+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1cdd8017-8bfe-46bf-92e5-0655b15904fc; 2026-12-10T17:40:08.601+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 4d6f5ddc-7b1b-44ef-bfa3-7d5239321925; 2026-12-10T17:40:09.050+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: db0b8181-8763-41d4-b506-336b8214857a; 2026-12-10T17:40:09.435+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 42b9d651-e47a-47aa-9508-dafc54ae2c54; 2026-12-10T17:40:09.801+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 05fcc6b3-0fa6-4ab8-a190-2c2879cecac6; 2026-12-10T17:40:10.251+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1c17ad0b-71f3-49bf-980f-0596df0de1e9; 2026-12-10T17:40:10.728+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 879daf42-d26a-4829-870f-a9f97626978a; 2026-12-10T17:40:11.134+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 08e865b4-fbec-4dfe-b71c-b496d8aecb03; 2026-12-10T17:40:11.534+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c1-256e0c"}'
+
+# Request ID: d4471488-e03b-4a21-b4f3-dea9873ae3a3; 2026-12-10T17:40:12.767+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c1-256e0c"}'
+
+# Request ID: 42466eb0-8052-4262-8762-13ed0e74302a; 2026-12-10T17:40:14.163+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 40ee0a2a-4bf5-439f-be60-3c2a9b76ee5a; 2026-12-10T17:40:14.523+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vba6de3r","content":"D后补评论-b2ff1","blocks":[{"text":{"text":"D后补评论-b2ff1"}}]}'
+
+# Request ID: 47001226-3abf-46ef-a563-82e0000f0780; 2026-12-10T17:40:15.001+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 830f7dc9-fdae-48f3-8e79-a8cf5a497b74; 2026-12-10T17:40:15.425+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 4ab3ae72-5dcb-44c9-9c2a-053c880231c7; 2026-12-10T17:40:15.858+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 39ede0f1-9924-4907-a34f-a5f226d690fa; 2026-12-10T17:40:16.252+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: a6134d60-7527-4951-a6a2-421e55df8ccf; 2026-12-10T17:40:16.600+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 76c69bbc-0e96-4014-93bd-2e41ffe1ed39; 2026-12-10T17:40:17.058+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 9a3a98bb-6b41-4c4f-bdf4-1eb5c8182415; 2026-12-10T17:40:17.517+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: d4332f16-4440-4ba1-a79d-093e05714fe7; 2026-12-10T17:40:17.964+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 249e27eb-12cf-4399-8da3-77855ef2e8ab; 2026-12-10T17:40:18.348+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 2e42d893-bbc3-4662-b423-2cffec9c785e; 2026-12-10T17:40:18.721+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 735f6864-7318-4784-ae93-4d2d875c65b4; 2026-12-10T17:40:19.165+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 4338568f-d3aa-4c54-a5eb-9c48b8f3e9b6; 2026-12-10T17:40:19.595+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b57a5a26-1d6d-4fe4-8b23-fab51b1005ea; 2026-12-10T17:40:20.044+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 8ca6ac51-1462-4cbe-9497-1d31aef88541; 2026-12-10T17:40:20.444+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c1-256e0c"}'
+
+# Request ID: ace66aae-4396-4bba-b4b3-80daf54d58f7; 2026-12-10T17:40:21.585+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c1-256e0c"}'
+
+# Request ID: 2e87b352-af9a-4545-b538-5a674054ff94; 2026-12-10T17:40:22.776+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vba6de3r","description":"cycle-c1-P1-anrou16-88995"}'
+
+# Request ID: 38838629-fb59-4026-bac6-afd93c53d474; 2026-12-10T17:40:23.447+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vba6de3r","content":"cycle-c1-P1评论-anrou16-862ae","blocks":[{"text":{"text":"cycle-c1-P1评论-anrou16-862ae"}}]}'
+
+# Request ID: 9a8b3390-6c8d-4cac-888a-de4d9e58f27b; 2026-12-10T17:40:23.908+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1447b799-4a37-4542-9b19-3980a823aa15; 2026-12-10T17:40:24.340+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vba6de3r","description":"cycle-c1-P1-anrou8-1c3f2"}'
+
+# Request ID: fe180c44-b095-401d-9dd8-8b545e50f4fa; 2026-12-10T17:40:24.988+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vba6de3r","content":"cycle-c1-P1评论-anrou8-64ed3","blocks":[{"text":{"text":"cycle-c1-P1评论-anrou8-64ed3"}}]}'
+
+# Request ID: 8b2bc70d-11b4-4315-b1bd-a8b92fad09c7; 2026-12-10T17:40:25.464+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 57a09e2b-d441-43bc-8589-142071cf39f9; 2026-12-10T17:40:25.896+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 553c14a4-8852-4d43-b5e9-f101e96ccc89; 2026-12-10T17:40:26.344+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 544fc668-2073-491c-85be-a235a63185d0; 2026-12-10T17:40:26.764+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 443491ab-eb90-4979-813f-27aed916985b; 2026-12-10T17:40:27.156+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: cbe0da8c-861a-4981-a081-4c43a73aa683; 2026-12-10T17:40:27.547+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 8e6f32d4-b6bb-4f31-a29b-b4cac2f41de6; 2026-12-10T17:40:27.987+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 386fa5f3-f31d-42c4-ba00-6c112769833f; 2026-12-10T17:40:28.472+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e936cf6f-b608-41af-953f-413637f0330b; 2026-12-10T17:40:28.988+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 82186e15-8315-46c3-97cf-a299e096190d; 2026-12-10T17:40:29.364+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: f9741fc0-e3b4-448f-8db9-efb775e343a5; 2026-12-10T17:40:29.729+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1902bd4e-224f-473f-90fe-558a91828ece; 2026-12-10T17:40:30.175+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: fea04c5d-3600-4ec7-a1c4-b04ef361de7b; 2026-12-10T17:40:30.593+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: c161480f-6927-4e55-a466-1891f3ae9e94; 2026-12-10T17:40:31.059+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c1-256e0c"}'
+
+# Request ID: ce380e41-6d3f-4a44-a416-92e06ccb0dfd; 2026-12-10T17:40:32.150+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c1-256e0c"}'
+
+# Request ID: c8bd2f2e-d65a-4226-b3c7-9e5052ecc230; 2026-12-10T17:40:33.353+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 56daba59-44a7-46e4-8635-fb86e07a456f; 2026-12-10T17:40:33.753+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 27e51ead-43b3-4c3e-afd8-784f15876830; 2026-12-10T17:40:34.094+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 6999c986-ba70-4904-a2b3-64f99ca4c47d; 2026-12-10T17:40:34.473+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 8aa63a3b-57cf-4969-aafd-366d05dfd779; 2026-12-10T17:40:34.891+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: ecb81fc7-dc0a-4fd2-bb86-19108c555030; 2026-12-10T17:40:35.351+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 3df62892-adf9-443e-86c6-8c947a65e844; 2026-12-10T17:40:35.806+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b190bc68-5695-4871-90f6-114aa6b9129f; 2026-12-10T17:40:36.179+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e56ab896-b1ad-4268-80b5-fe7ee8a4f6ef; 2026-12-10T17:40:36.545+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: a10c0e0d-b416-4e8f-ab26-80e4ecaa415e; 2026-12-10T17:40:36.961+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 0826ebe0-bb12-49fb-88d6-ca89812f8f15; 2026-12-10T17:40:37.330+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: cb197de4-248f-4191-b4ed-7209d2ad78f6; 2026-12-10T17:40:37.749+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r?user_id=ouvux8iurzskq0&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 2e344001-9b40-4667-be35-0df5bb65eefd; 2026-12-10T17:40:38.276+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vba6de3r --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vba6de3r","description":"cycle-c1-P1-anrou8-1c3f2"}'
+
+# Request ID: 4588c273-8de6-4210-8cc9-90a23418046b; 2026-12-10T17:40:38.800+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vuvgk0el/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 4c1de78f-1796-4a46-883d-f85a6b5d0f78; 2026-12-10T17:40:39.166+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 853d4c29-9d61-4c5d-998d-227c0cc94287; 2026-12-10T17:40:39.611+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 7dcfd8e4-628c-4c7a-ae96-30c6f2933fd3; 2026-12-10T17:40:40.061+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: eab316d5-7e1b-4ce4-b9c7-881cba530967; 2026-12-10T17:40:40.503+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 71dc89f2-59a6-4f5d-a4dd-fd259d656610; 2026-12-10T17:40:40.898+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 18add675-571b-4996-abab-8bbc17214c2d; 2026-12-10T17:40:41.232+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: ccf3260e-c82a-4305-921a-9b12a1bfe7d4; 2026-12-10T17:40:41.616+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: d50d5bdf-4bdd-474a-af4c-94baea539db9; 2026-12-10T17:40:41.960+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: ae7adeec-99ae-46fd-9d45-3835e27114ad; 2026-12-10T17:40:42.309+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 56921065-59d2-48e5-8b83-b585517fdea2; 2026-12-10T17:40:42.743+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 68a1f39c-e82f-4f09-8421-17ae8efcd63d; 2026-12-10T17:40:43.209+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1781f7fe-08ec-42de-b443-0b4eb7afd0d5; 2026-12-10T17:40:43.715+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: d180c918-9d4f-4b5b-9f68-0391a5217a17; 2026-12-10T17:40:44.179+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e7a4e140-9f27-4c34-a60e-9f3a1aee674f; 2026-12-10T17:40:44.570+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: af948571-fd74-497a-a6b3-88fd1c2f4561; 2026-12-10T17:40:44.928+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 5cd08fcf-b460-415b-acb9-62c3d7c1992d; 2026-12-10T17:40:45.385+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: db9c82c4-8520-448a-a13e-be9472855a88; 2026-12-10T17:40:45.850+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 19b6323b-6c5a-428c-9e80-8e7ff61fe5bd; 2026-12-10T17:40:46.277+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: ff282ce7-bee2-4e85-88ed-892e13944bff; 2026-12-10T17:40:46.666+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: abd8b31a-c60e-4b57-a726-3cb4a6aab054; 2026-12-10T17:40:47.037+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 3030e270-3550-4bf0-8998-f69d9b84d967; 2026-12-10T17:40:47.537+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c2-bdde4b"}'
+
+# Request ID: 399ab27a-918d-40d4-aac7-f58247b27c50; 2026-12-10T17:40:48.792+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c2-bdde4b"}'
+
+# Request ID: b24471bd-2e69-4390-bbc9-54c137e2249e; 2026-12-10T17:40:50.004+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 6c232aac-01b8-433f-a074-952efb645f6a; 2026-12-10T17:40:50.569+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4 --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vcxwbcx4","description":"C2-after-settled-anrou7-7607b"}'
+
+# Request ID: 7d264f4f-c08c-4512-9fd1-138f921a9cfd; 2026-12-10T17:40:51.233+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vcxwbcx4","content":"C2-after-settled评论-anrou7-443c5","blocks":[{"text":{"text":"C2-after-settled评论-anrou7-443c5"}}]}'
+
+# Request ID: a926750b-fdbf-4967-ac01-e60ff573fe0b; 2026-12-10T17:40:51.683+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 2b6379a0-fe2e-4e10-af9a-631fb340c6d4; 2026-12-10T17:40:52.115+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 08eed14b-161a-4945-9765-68bab79c2818; 2026-12-10T17:40:52.464+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 86e4631e-e3ca-45e0-90ca-17cd76d082a2; 2026-12-10T17:40:52.852+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: a817084c-8b5e-4d95-ba28-5b24a44d1321; 2026-12-10T17:40:53.238+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e29ae0fe-9347-43cd-8fe8-d94e4035732e; 2026-12-10T17:40:53.687+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: cd2910c1-1968-4017-83de-f08c83b37754; 2026-12-10T17:40:54.136+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 7b4d8fc0-1bb2-41d2-88f1-4479191a3078; 2026-12-10T17:40:54.545+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b2502c6a-7ab7-493b-af5f-2afe0a4354ef; 2026-12-10T17:40:54.913+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 331f6578-75ea-4b44-a8ed-bf127b5c8d44; 2026-12-10T17:40:55.400+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 16322353-4d13-40d9-ae57-6aa9f985b6dd; 2026-12-10T17:40:55.849+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 000e1784-5329-4e0d-8a47-9d21ce96ebb8; 2026-12-10T17:40:56.331+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b3daeaae-bc28-41db-a56a-d019e6695631; 2026-12-10T17:40:56.772+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 9c715cef-7792-4665-9cac-d3901fda5e2b; 2026-12-10T17:40:57.155+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c2-bdde4b"}'
+
+# Request ID: 82ce5163-a78a-4a3c-8152-499cdeb09564; 2026-12-10T17:40:58.462+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c2-bdde4b"}'
+
+# Request ID: 2e72bd12-baa8-4764-a027-7668e6510403; 2026-12-10T17:40:59.887+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4 --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vcxwbcx4","description":"cycle-c2-P1-anrou16-c41af"}'
+
+# Request ID: 18aa81d7-3197-4055-a711-39368fe2d424; 2026-12-10T17:41:00.639+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vcxwbcx4","content":"cycle-c2-P1评论-anrou16-6b8a0","blocks":[{"text":{"text":"cycle-c2-P1评论-anrou16-6b8a0"}}]}'
+
+# Request ID: b0bd07fe-f1e7-4589-9f1b-a3a5a637dc05; 2026-12-10T17:41:01.065+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1cdf6bab-f6ac-429b-b405-2cdb353eb255; 2026-12-10T17:41:01.485+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4 --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vcxwbcx4","description":"cycle-c2-P1-anrou8-d471e"}'
+
+# Request ID: e40076e8-3dce-42e5-a1d2-edb1ec21b0cb; 2026-12-10T17:41:02.105+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vcxwbcx4","content":"cycle-c2-P1评论-anrou8-c07a7","blocks":[{"text":{"text":"cycle-c2-P1评论-anrou8-c07a7"}}]}'
+
+# Request ID: 309e4764-68aa-4af2-bdb3-b19e1331f187; 2026-12-10T17:41:02.569+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 24ede947-92de-43f2-adf8-fb677237d5fb; 2026-12-10T17:41:02.961+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 9a86717a-7055-42d2-81c8-358f53e9d78f; 2026-12-10T17:41:03.452+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: f2d4397e-c6f5-4f2a-96e1-42b98c4924a0; 2026-12-10T17:41:03.877+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1dec55f8-0c4d-4dff-94f9-c128029c1b46; 2026-12-10T17:41:04.375+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 61ce1091-372d-40a6-973a-b08589108033; 2026-12-10T17:41:04.837+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e1635b1d-183c-4a2f-bce2-76a16f37586d; 2026-12-10T17:41:05.229+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 3efad2de-cfce-4cbc-9edb-9aff83ae28bd; 2026-12-10T17:41:05.708+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: f6b5bead-a96d-41da-8ff0-cf81bf5a41b2; 2026-12-10T17:41:06.085+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: bad93e12-be92-4f8a-a301-b819808624da; 2026-12-10T17:41:06.459+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: a5133bda-6bf4-4c02-af1b-d93acf85f2f7; 2026-12-10T17:41:06.898+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 365946cb-52cd-494a-8f9a-b4ef7f1afd6a; 2026-12-10T17:41:07.326+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 01494c58-656f-4bdd-bfbc-7e6a5b9adfe9; 2026-12-10T17:41:07.907+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: ce2ead3b-82d8-4aef-9680-165e3efec096; 2026-12-10T17:41:08.397+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c2-bdde4b"}'
+
+# Request ID: b6e69e7e-3486-41d7-a869-3eaf55d345ba; 2026-12-10T17:41:09.562+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-project-cycle-c2-bdde4b"}'
+
+# Request ID: 45104434-9b75-4f08-bdc4-69409f3132a9; 2026-12-10T17:41:10.900+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b9d460fc-d7fa-4157-934a-c7164212d722; 2026-12-10T17:41:11.324+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 02681c9b-9368-4276-b87d-f66959d22474; 2026-12-10T17:41:11.679+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b7b779ba-fbf5-4df3-915a-8f45ec63b5a6; 2026-12-10T17:41:12.110+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: f763f9cf-303c-4c21-a8c3-43b1a1743331; 2026-12-10T17:41:12.492+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 7caf808b-c7a9-4146-a7c2-5fe78cd3e114; 2026-12-10T17:41:12.894+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1e4e6ec3-4b2a-4a90-91f8-abd9ff5afa28; 2026-12-10T17:41:13.251+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b4fca50d-717b-42be-b458-b81d3981c6ee; 2026-12-10T17:41:13.697+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU4_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ius3zcz7' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: beee5fc4-3b4a-4094-a1a4-7355896702d3; 2026-12-10T17:41:14.133+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 71e63a0b-95ea-4b22-b9d9-a3115f8fc0ba; 2026-12-10T17:41:14.465+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: d5cf51cb-7cb8-4d39-bb55-07dc48a2f6d8; 2026-12-10T17:41:14.796+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU2_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8il9lkk69' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: d8720eeb-5094-403d-91f2-b4c24c56aabc; 2026-12-10T17:41:15.171+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4?user_id=ouvux8iurzskq0&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: b8ed851b-207b-4ad2-8dc0-c029c9222e50; 2026-12-10T17:41:15.623+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1vcxwbcx4 --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1vcxwbcx4","description":"cycle-c2-P1-anrou8-d471e"}'
+
+# Request ID: 01be810e-df32-4ef9-a992-3306faad66e3; 2026-12-10T17:41:16.206+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1vumkrwsu/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 45ef9864-b7b2-439a-8eb1-5995c0982966; 2026-12-10T17:41:16.578+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 93b5090b-0222-4d3e-9543-c3c62b3d1a51; 2026-12-10T17:41:16.928+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c1-2fd685"}'
+
+# Request ID: 5cd3135c-9983-4eda-9014-270ae6a41d72; 2026-12-10T17:41:17.866+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c1-2fd685"}'
+
+# Request ID: ae41a5fa-6c05-434a-adf0-823cb16ba2a2; 2026-12-10T17:41:19.273+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 20e60cb0-fcc8-4349-8d7e-c3e453872d80; 2026-12-10T17:41:19.703+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1w0vw4qrs","content":"D后补评论-4562a","blocks":[{"text":{"text":"D后补评论-4562a"}}]}'
+
+# Request ID: aec66970-94a9-4794-9276-d8165b10a807; 2026-12-10T17:41:20.060+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 8710574a-f0e4-48e1-8b89-50d170d06507; 2026-12-10T17:41:20.530+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 0ac60866-7993-4e92-a756-1c721bfe579e; 2026-12-10T17:41:20.961+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c1-2fd685"}'
+
+# Request ID: fea10e51-0a24-4ed3-ab85-1ac0402213d1; 2026-12-10T17:41:21.970+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c1-2fd685"}'
+
+# Request ID: 840d9406-505c-417a-855a-fbb1cabe46fd; 2026-12-10T17:41:23.172+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1w0vw4qrs","description":"cycle-c1-P1-anrou16-22e43"}'
+
+# Request ID: d519b6d9-e42f-494f-8c22-3cd97b32ad71; 2026-12-10T17:41:23.716+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1w0vw4qrs","content":"cycle-c1-P1评论-anrou16-01f30","blocks":[{"text":{"text":"cycle-c1-P1评论-anrou16-01f30"}}]}'
+
+# Request ID: 56ee1f75-8021-48de-a4e0-6a5dbfb50c25; 2026-12-10T17:41:24.210+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: ef6a1ff5-e027-4fa6-964b-62057f56ac9d; 2026-12-10T17:41:24.619+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1w0vw4qrs","description":"cycle-c1-P1-anrou8-62d54"}'
+
+# Request ID: c887f6cd-825a-435a-9891-662b54038645; 2026-12-10T17:41:25.108+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1w0vw4qrs","content":"cycle-c1-P1评论-anrou8-ce144","blocks":[{"text":{"text":"cycle-c1-P1评论-anrou8-ce144"}}]}'
+
+# Request ID: acf7ab08-b586-4231-a9b4-6a224cd134d5; 2026-12-10T17:41:25.469+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: d25845ce-0f38-482f-a56d-67673a7924b7; 2026-12-10T17:41:25.833+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: bbd61905-f804-4b48-b3c3-e4e1548be5b7; 2026-12-10T17:41:26.355+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c1-2fd685"}'
+
+# Request ID: 0b2f5e11-1548-45ed-a940-d13cdae2e496; 2026-12-10T17:41:27.938+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c1-2fd685"}'
+
+# Request ID: e38c5137-42bf-42f3-80bc-b03ef1eee965; 2026-12-10T17:41:29.406+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 59b7afed-aa8d-4371-a90d-5fb17c394336; 2026-12-10T17:41:29.880+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 419e4f0f-5e3c-4404-b14a-646331bbe87d; 2026-12-10T17:41:30.354+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: abc1fd60-53f1-4914-b8b6-8b8e81c198f8; 2026-12-10T17:41:30.717+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 40f5a18b-c775-4633-9575-e28ef4591c02; 2026-12-10T17:41:31.067+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 6d08f276-a6bd-4a15-a0ef-36c059a0a704; 2026-12-10T17:41:31.465+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 8fde52b6-5ff7-4cf3-870d-49386190f63f; 2026-12-10T17:41:31.922+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: f283e718-6e7a-4833-8b37-64f02760fed7; 2026-12-10T17:41:32.318+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 5ced4d10-9d8c-4811-8710-359a4150a08d; 2026-12-10T17:41:32.672+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: da041aa6-d35f-4a01-b174-9613169bc2ce; 2026-12-10T17:41:33.117+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs?user_id=ouvux8iurzskq0&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1415e8ea-dae3-4459-b71d-bbab4d265262; 2026-12-10T17:41:33.622+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1w0vw4qrs --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1w0vw4qrs","description":"cycle-c1-P1-anrou8-62d54"}'
+
+# Request ID: 3af8e922-f432-4ebc-974d-f9c8489fa60d; 2026-12-10T17:41:34.268+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1wgqq792p/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1c45d091-5ab9-4fa4-9c07-8d983d8bc8d7; 2026-12-10T17:41:34.659+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 99a19f05-27fb-44fa-8b4b-377a552603af; 2026-12-10T17:41:35.109+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c2-898e09"}'
+
+# Request ID: b29232d1-6088-4d70-ba31-5e169d8690fd; 2026-12-10T17:41:36.209+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c2-898e09"}'
+
+# Request ID: 875e899a-3063-4761-b22d-7796bfda23e0; 2026-12-10T17:41:37.353+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: e29c1c3a-8d8b-4d33-8656-e77a782da9fa; 2026-12-10T17:41:37.737+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1wnghv9qt","description":"C2-after-settled-anrou7-7d150"}'
+
+# Request ID: 3b1bf635-790f-4a4a-8613-0f7e3eeebdaf; 2026-12-10T17:41:38.304+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1wnghv9qt","content":"C2-after-settled评论-anrou7-c38fc","blocks":[{"text":{"text":"C2-after-settled评论-anrou7-c38fc"}}]}'
+
+# Request ID: 48c8a10e-d07a-46e0-9e1f-458215bb248f; 2026-12-10T17:41:38.753+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 8592f010-1470-4c90-ad90-7e924bb1d4f8; 2026-12-10T17:41:39.116+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 735630f8-21c8-4ca1-8a5e-fe67db93bc12; 2026-12-10T17:41:39.485+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c2-898e09"}'
+
+# Request ID: 8fc38357-88b7-499a-9e05-bfcc7d58b0c4; 2026-12-10T17:41:40.584+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c2-898e09"}'
+
+# Request ID: 76ca7a5b-be33-4dce-84fb-07a6910447af; 2026-12-10T17:41:41.966+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1wnghv9qt","description":"cycle-c2-P1-anrou16-d6dc9"}'
+
+# Request ID: 9cd8c310-e14f-47f3-a2f0-7643ceea969d; 2026-12-10T17:41:42.513+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux80vw1hunq","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1wnghv9qt","content":"cycle-c2-P1评论-anrou16-4dab7","blocks":[{"text":{"text":"cycle-c2-P1评论-anrou16-4dab7"}}]}'
+
+# Request ID: 49fc8204-73a1-4a70-9f46-a9e26256fb80; 2026-12-10T17:41:42.911+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 7660842f-a752-4f54-a5e7-dea834de0b4f; 2026-12-10T17:41:43.309+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1wnghv9qt","description":"cycle-c2-P1-anrou8-b7e50"}'
+
+# Request ID: fd2337e1-b798-4a54-8d48-10d5e132b91b; 2026-12-10T17:41:43.892+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/comments --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurjdw2m","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1wnghv9qt","content":"cycle-c2-P1评论-anrou8-aa3ca","blocks":[{"text":{"text":"cycle-c2-P1评论-anrou8-aa3ca"}}]}'
+
+# Request ID: 15f2d298-212d-4c58-b907-0af9f66da1a4; 2026-12-10T17:41:44.244+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: cd921fcd-7faa-4ed2-8e02-ab94cb65e43b; 2026-12-10T17:41:44.629+09:00
+curl --request GET --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt/update-reminders --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: a8297779-d48e-4e8f-a31b-856eeec7483a; 2026-12-10T17:41:45.075+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"assigned","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c2-898e09"}'
+
+# Request ID: 2fe089a1-d8fb-4ee9-9b1b-c37711cb0a15; 2026-12-10T17:41:46.009+09:00
+curl --request POST --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"view":"mine","page":1,"pageSize":100,"keyword":"API1209-EXTRA-group-cycle-c2-898e09"}'
+
+# Request ID: a31fc7f7-6f1b-4608-9f0c-5d3442b7e104; 2026-12-10T17:41:47.200+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 33f3c8eb-b792-4ede-bf82-080bb0a987ba; 2026-12-10T17:41:47.629+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU16_SAAS_TOKEN}" \
+  --header 'user-id: ouvux80vw1hunq' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 3d7f2733-da40-42a1-85a8-b951c2fb15d3; 2026-12-10T17:41:48.022+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: ade12d68-0894-4db1-9529-235a292aae5d; 2026-12-10T17:41:48.435+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU8_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurjdw2m' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 7daf6e39-b02d-4982-bc2e-c357bb6385f3; 2026-12-10T17:41:48.838+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU11_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilxqmbpc' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: c964e7f7-8e60-4177-bda0-db2fe299a28b; 2026-12-10T17:41:49.287+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU14_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8j5rzezjd' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: f2144f96-d709-4ba6-bf90-109973984d05; 2026-12-10T17:41:49.720+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU6_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ilajc38a' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 1d4a68c9-15e4-4dbb-88b1-5145879d3146; 2026-12-10T17:41:50.117+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU5_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ivvd0nkr' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 702511bf-8657-4faa-977a-4d307cd790f9; 2026-12-10T17:41:50.484+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?fromMs=1796892000000&toMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU3_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iur1hlz2' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: 17052fd1-ab88-4693-8020-c4f92fd7a934; 2026-12-10T17:41:50.888+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt?user_id=ouvux8iurzskq0&tenant_id=T1120BFPA&company_id=orvglfbb9yi5to' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
+
+# Request ID: adc6458a-588b-4a2c-90d1-d91d67605350; 2026-12-10T17:41:51.329+09:00
+curl --request PATCH --url https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vdo1wnghv9qt --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU7_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8iurzskq0' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to' \
+  --data-raw '{"user_id":"ouvux8iurzskq0","tenant_id":"T1120BFPA","company_id":"orvglfbb9yi5to","task_id":"task_vdo1wnghv9qt","description":"cycle-c2-P1-anrou8-b7e50"}'
+
+# Request ID: 31cf71e4-a13e-4e10-9c57-5593fa21b968; 2026-12-10T17:41:51.807+09:00
+curl --request GET --url 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/urvdo1weilaeeh/periods?toMs=1796892000000&fromMs=1796892000000&order=asc&limit=10' --header 'content-type: application/json' \
+  --header "authorization: Bearer ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header "token: ${REPRO_ANROU1_SAAS_TOKEN}" \
+  --header 'user-id: ouvux8ih7lwuyy' \
+  --header 'tenant-id: T1120BFPA' \
+  --header 'company-id: orvglfbb9yi5to'
