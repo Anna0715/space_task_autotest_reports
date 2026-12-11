@@ -2,12 +2,12 @@
   "method": "Lossless PNG IDAT recompression, JSON whitespace removal, and SHA256/byte-equal rendered attachment sharing; source evidence unchanged",
   "panels": {
     "api": {
-      "referenced_attachments": 7247,
+      "referenced_attachments": 8160,
       "unreferenced_bytes_removed": 1502311000,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 119908976,
-      "identical_attachment_bytes_saved": 9490434,
+      "json_whitespace_bytes_saved": 124587058,
+      "identical_attachment_bytes_saved": 9478312,
       "identical_attachments": [
         {
           "removed": "09a50bc73f93553e90705b1721c764de.json",
@@ -16,76 +16,16 @@
           "sha256": "e0445b767ed11f9191d8d887ffedc4995add6fd90ff4efc629ab215bf0fe7d28"
         },
         {
-          "removed": "15bb38c12127aac3aeb6d08af54e60ab.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "189a7f76fc3b7d0299aca1073afb9d46.json",
           "retained": "01d5651828a62c2042543996b9fc9655.json",
           "bytes": 149419,
           "sha256": "e0445b767ed11f9191d8d887ffedc4995add6fd90ff4efc629ab215bf0fe7d28"
         },
         {
-          "removed": "1a3976184c4e82b0b82ef3bbd83901aa.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "2253f22df6883bf2428de0246792fdc4.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "2507d17eb42d57c2dfe96f910e3aa142.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "299d8ce729a60ccef80cc9df8d1c888a.json",
           "retained": "17e0fe5c164f9c1b407286681ace257c.json",
           "bytes": 145333,
           "sha256": "7557be5178bfa4a7f58cc3d6e267f013d6c320a759820cddd49cb65773fb0ec3"
-        },
-        {
-          "removed": "2f21b450a4ecf4bd33d6929a66155ceb.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "361c43c5b9076f021d375e1414917e1b.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "381b0fa706f66f2990d64db5f4d9bc65.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "383d6804acc8dd061ada4a4740b55f04.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "387d475d9944ecfe9b09f6ae5ca7870e.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "3b877f4ee6eeebeb3f4f96c2a81dbd2e.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
         },
         {
           "removed": "4031333f4fc511b9c1fdcdb3a7461bf6.json",
@@ -106,12 +46,6 @@
           "sha256": "2144ea1ed066c887ca57a83b90d915646c145c3c9aa371797da4a9387fda7d53"
         },
         {
-          "removed": "47819e5dcb2781ecc31fc4573edb624b.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "485b68abccdb0792432cad63a1a978bf.json",
           "retained": "3315fc8cdb1a089b53f513cb71afdb68.json",
           "bytes": 138969,
@@ -130,22 +64,10 @@
           "sha256": "752197032752f8460b421bee31ea0c50d12296e69860338f1e47292b4c73c5ff"
         },
         {
-          "removed": "54d1e3408ddf1c19ef9939dfa75cefdd.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "557c99f251e54ff9da7fe595dccd311f.json",
           "retained": "17e0fe5c164f9c1b407286681ace257c.json",
           "bytes": 145333,
           "sha256": "7557be5178bfa4a7f58cc3d6e267f013d6c320a759820cddd49cb65773fb0ec3"
-        },
-        {
-          "removed": "6436dc0a9a04eebb425508fb55ddd98c.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
         },
         {
           "removed": "6588a006bae378f8d41174a580e0c918.json",
@@ -166,18 +88,6 @@
           "sha256": "ab1530a92248e31805c008c1ac8e878b71d7c436808e080eb538500beff7f41f"
         },
         {
-          "removed": "6857ab52643c871991280f6944c03db5.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "6a2e364b2044b0f51466fc785921b1f1.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "72a5ddb565f2f6da82d6239a32080233.json",
           "retained": "01ce3387e649ccbbbd3419665d8d8dcf.json",
           "bytes": 157888,
@@ -194,30 +104,6 @@
           "retained": "70493bf07e49cb61b0c8a7722b91197f.json",
           "bytes": 149064,
           "sha256": "f2f3f2f946f19f0d100f751167b116cc9d3996eeb007ff0bd0da5db2312c683a"
-        },
-        {
-          "removed": "8160a6f56bfed26f7be69bcf872c9ac7.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "8275548b3b5b382cf491541b4a5fa71c.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "8288b527d44070bc809a24628d55791f.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "82b9f42e8ab71608aa8155620722423f.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
         },
         {
           "removed": "8b4891442426347ebb3861adc309ca88.json",
@@ -262,12 +148,6 @@
           "sha256": "9040ad92c33f8478a25e6633dee9ce94de35a0547798342b1b476eb8416868b6"
         },
         {
-          "removed": "9e38e8a1f6226c58d970b3419d3d3aad.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "a263406ea22e99186f739368b019c32c.json",
           "retained": "1cb0dc150342cf4a7b189b6764a71c7a.json",
           "bytes": 148461,
@@ -298,12 +178,6 @@
           "sha256": "11de96b2ed570e5f823944d4bc5dcc85248c16a8f9842bb58c3d3e197241a3e8"
         },
         {
-          "removed": "b235c3d421810f2f06192221a3ba0761.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "b426a863797b6b8b9f084554584340cd.json",
           "retained": "47cd5caaba87e635918067b4cc8191d5.json",
           "bytes": 65,
@@ -322,28 +196,10 @@
           "sha256": "3895d4393c487d982c094cb53ff89a624fbd87084093e01605406371af72735b"
         },
         {
-          "removed": "be17070d5ab98acbf2868d69cadda846.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "bf94924b426f0c0c57054a7fa770ed5e.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "bfe2b8257f77e17552cc3b39a44c4a81.json",
           "retained": "4005d8b2ca085c5caf57bbd99afe042e.json",
           "bytes": 169011,
           "sha256": "95e2c18002c2443f9619375e04ddf699b3f00f65e8f39ea3e2933e6f34c05b8f"
-        },
-        {
-          "removed": "c16de4d668eaa7ab9e07705739f427f1.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
         },
         {
           "removed": "c349308e3a4893fadccfdda9c8b9a10a.json",
@@ -358,26 +214,8 @@
           "sha256": "a55ab839eac24b145b0a3dca85c3b3e19508859c8635bddd5ee4e63763b3ec0e"
         },
         {
-          "removed": "c5a0d8d8b9555d4fd5047a0c37fffd5d.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "c65d644bb0d788449d87cef54d7239a1.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "c7c880936a3c5bb88fb4ac379761c8ff.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "cc0db94375405bcd54a8bbca8ef9db7b.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
+          "retained": "bf94924b426f0c0c57054a7fa770ed5e.txt",
           "bytes": 319,
           "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
         },
@@ -394,34 +232,10 @@
           "sha256": "639546e01bb645bb0e02ca283ee243a7d77e0e3cdfc7b3989b47410a6699264d"
         },
         {
-          "removed": "d26f24fec393a605f4ec96f5ecca51f3.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "d3c82e162bf723d4395041323abe2b03.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "d3f4287031ccf7ba970d344eb24f01fa.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "d8425d487ec7db20aa5e23eb00c93a60.json",
           "retained": "70493bf07e49cb61b0c8a7722b91197f.json",
           "bytes": 149064,
           "sha256": "f2f3f2f946f19f0d100f751167b116cc9d3996eeb007ff0bd0da5db2312c683a"
-        },
-        {
-          "removed": "d864cd2a9ffc30049e3f802c430eba0c.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
         },
         {
           "removed": "e1b189ab14d1182ec610721a15cc2d86.json",
@@ -430,58 +244,16 @@
           "sha256": "11de96b2ed570e5f823944d4bc5dcc85248c16a8f9842bb58c3d3e197241a3e8"
         },
         {
-          "removed": "e259f07acf52c2fa5885e48f93c9bd95.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "e2ab36b1aeb0cbe28b9ef6b7e44bbf9c.json",
           "retained": "0b4c1792ea345603d849183003f478ff.json",
           "bytes": 22864,
           "sha256": "a8905da13cd877de4cab7a0588bf2bf9d6d4ee34dc9a6241c479b8c07a368a14"
         },
         {
-          "removed": "e7f36ffc760bcdc77c86af0b3c645c0d.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "e8e92db276b3b6a9955591b685727cbc.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "eb13ba13ddd42a5905fa0e7c8db410fa.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "efa6418a3f3258cabe8d69c7efef045b.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
-          "removed": "f12982fe10e072d4f6f6343368fb65f3.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
-        },
-        {
           "removed": "f8a15189adcd834fcee2c32c4c6082ce.json",
           "retained": "31856be2f4ee0a173dfd1637de0b4926.json",
           "bytes": 156293,
           "sha256": "3b5a934b6d1dbe19f7e90661bff6a3bbce163bdf780bf5607d39495fb4f7dc62"
-        },
-        {
-          "removed": "f99caac7bb5430a7218a395366434563.txt",
-          "retained": "0e26f315b20b7135a008825669c7d964.txt",
-          "bytes": 319,
-          "sha256": "a4576c0075618bf6a6c6840c2b6d0ba712bc73b50d1c61d2c45024303f06970a"
         },
         {
           "removed": "fc1ee78603c69d31be421ec1689b9b3b.json",
@@ -493,7 +265,7 @@
     },
     "mac": {
       "referenced_attachments": 1566,
-      "unreferenced_bytes_removed": 1296293918,
+      "unreferenced_bytes_removed": 1309625018,
       "successful_screenshot_display": [
         {
           "result": "0397554eadff332129a420e8764c748d.json",
@@ -10202,7 +9974,7 @@
     },
     "ios": {
       "referenced_attachments": 563,
-      "unreferenced_bytes_removed": 1538810713,
+      "unreferenced_bytes_removed": 1552141813,
       "successful_screenshot_display": [
         {
           "result": "e36f029fae679a9595786c45d55a0d7a.json",
