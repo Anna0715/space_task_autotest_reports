@@ -1,0 +1,2 @@
+# 本次iPhone真实URL、方法和请求体；历史认证头未归档，不以当前令牌冒充历史凭据。
+curl --request POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders/list --header "Authorization: [REDACTED] ${IOS_TEST_TOKEN:[REDACTED]" --header 'Content-Type: application/json' --data-raw '{"view": "mine", "frequency": "once", "page": 1, "pageSize": 20}'
