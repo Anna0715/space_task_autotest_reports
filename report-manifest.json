@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T18:09:39.793698+09:00",
+  "generated_at": "2026-12-14T14:29:21.357841+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 1060,
-        "skipped": 63,
+        "passed": 1041,
+        "skipped": 82,
         "failed": 14
       },
       "cases": [
@@ -7439,18 +7439,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR2-COV-GRP-010",
-          "name": "新建普通群AI草稿默认创建人目标不扩大owners",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:07:05+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 13,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR2-COV-DESC-001",
           "name": "保存的纯文本描述优先于请求text及mentioned，重复同步保留ID和周期",
           "status": "passed",
@@ -9947,18 +9935,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR6-PEOPLE-021",
-          "name": "智能设置：已有有效信息时补默认而不报无法识别",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:05:52.960+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 11,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR6-PEOPLE-022",
           "name": "任务描述：多人无编辑权时逐人点名",
           "status": "passed",
@@ -10055,47 +10031,11 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR6-PEOPLE-030",
-          "name": "任务描述：已有有效信息时补默认而不报无法识别",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:26:03.142+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 13,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR6-PEOPLE-031",
-          "name": "智能设置：未指定对象时默认本人并提供反馈",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:06:35.267+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 11,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR6-PEOPLE-032",
           "name": "智能设置：未指定周期时补单次并提供反馈",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-10T16:06:45.486+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 11,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR6-PEOPLE-033",
-          "name": "建任务草稿：未指定对象时默认本人并提供反馈",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:06:55.804+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -10571,18 +10511,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR7-COPY-001",
-          "name": "智能设置：没指定更新字段时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:07:39.022+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 14,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR7-COPY-002",
           "name": "智能设置：字段无法匹配时选新增评论",
           "status": "passed",
@@ -10595,59 +10523,11 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR7-COPY-003",
-          "name": "智能设置：只有业务说明时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:07:49.425+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 14,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-004",
-          "name": "任务描述：没指定更新字段时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:26:24.276+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 16,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR7-COPY-005",
           "name": "任务描述：字段无法匹配时选新增评论",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-10T15:26:31.386+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 16,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-006",
-          "name": "任务描述：只有业务说明时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:26:38.129+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 16,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-007",
-          "name": "建任务时的智能设置：没指定更新字段时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:07:55.776+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -10667,47 +10547,11 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR7-COPY-009",
-          "name": "建任务时的智能设置：只有业务说明时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:08:05.432+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 16,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-010",
-          "name": "建任务时的描述解析：没指定更新字段时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:26:45.160+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 16,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR7-COPY-011",
           "name": "建任务时的描述解析：字段无法匹配时选新增评论",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-10T15:26:50.215+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 16,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-012",
-          "name": "建任务时的描述解析：只有业务说明时选新增评论",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:26:54.967+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -10760,54 +10604,6 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 20,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-017",
-          "name": "建任务时的智能设置：对象和字段都缺省时分别反馈",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:08:22.128+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 18,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-018",
-          "name": "智能设置：默认选评论后只有新增评论才完成",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T16:08:28.844+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 18,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-019",
-          "name": "任务描述：默认选评论后只有新增评论才完成",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:30:00.732+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 20,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-COPY-020",
-          "name": "任务描述：重复解析默认评论不重复建提醒",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:30:11.093+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 17,
           "actual_step_count": 0
         },
         {
@@ -10948,30 +10744,6 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-10T15:25:58.592+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 5,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-GROUP-014",
-          "name": "群主有编辑权时，没写对象可默认本人",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:26:10.399+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 5,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR7-GROUP-015",
-          "name": "群管理员有编辑权时，没写对象可默认本人",
-          "status": "passed",
-          "report_client": "service",
-          "executed_at": "2026-12-10T15:26:22.050+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13653,13 +13425,241 @@
           "source_screenshot_count": 0,
           "step_definition_count": 7,
           "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-001",
+          "name": "智能设置：没写提醒对象，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 13,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-002",
+          "name": "智能设置：没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 13,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-003",
+          "name": "智能设置：对象和更新项都没写，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 13,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-004",
+          "name": "智能设置：只写工作安排没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 13,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-005",
+          "name": "描述解析：没写提醒对象，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-006",
+          "name": "描述解析：没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-007",
+          "name": "描述解析：对象和更新项都没写，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-008",
+          "name": "描述解析：只写工作安排没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 15,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-009",
+          "name": "新建任务智能设置：没写提醒对象，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-010",
+          "name": "新建任务智能设置：没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-011",
+          "name": "新建任务智能设置：对象和更新项都没写，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-012",
+          "name": "新建任务智能设置：只写工作安排没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-013",
+          "name": "新建任务描述解析：没写提醒对象，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-014",
+          "name": "新建任务描述解析：没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-015",
+          "name": "新建任务描述解析：对象和更新项都没写，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-016",
+          "name": "新建任务描述解析：只写工作安排没写更新项，不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-017",
+          "name": "群主没写对象，也不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 13,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-018",
+          "name": "群管理员没写对象，也不自动创建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 13,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR10-MISSING-019",
+          "name": "新建群任务没写对象，不补本人建提醒",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 17,
+          "actual_step_count": 0
         }
       ]
     },
     "ui": {
       "counts": {
-        "passed": 625,
-        "skipped": 106,
+        "passed": 622,
+        "skipped": 113,
         "failed": 8
       },
       "cases": [
@@ -16640,18 +16640,6 @@
           "actual_step_count": 3
         },
         {
-          "id": "UI-UR2-085",
-          "name": "缺少提醒对象使用默认值并逐项反馈",
-          "status": "passed",
-          "report_client": "mac",
-          "executed_at": "2026-12-07T01:56:31.841Z",
-          "recording_count": 0,
-          "screenshot_count": 5,
-          "source_screenshot_count": 5,
-          "step_definition_count": 14,
-          "actual_step_count": 3
-        },
-        {
           "id": "UI-UR2-086",
           "name": "缺少提醒周期使用默认值并逐项反馈",
           "status": "passed",
@@ -16681,18 +16669,6 @@
           "status": "passed",
           "report_client": "mac",
           "executed_at": "2026-12-07T01:59:55.874Z",
-          "recording_count": 0,
-          "screenshot_count": 5,
-          "source_screenshot_count": 5,
-          "step_definition_count": 14,
-          "actual_step_count": 3
-        },
-        {
-          "id": "UI-UR2-089",
-          "name": "缺少更新字段使用默认值并逐项反馈",
-          "status": "passed",
-          "report_client": "mac",
-          "executed_at": "2026-12-07T02:00:45.067Z",
           "recording_count": 0,
           "screenshot_count": 5,
           "source_screenshot_count": 5,
@@ -20840,18 +20816,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "UI-UR6-PEOPLE-011",
-          "name": "智能设置：默认提示逐项显示且关闭不改配置",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 11,
-          "actual_step_count": 0
-        },
-        {
           "id": "UI-UR7-TIME-001",
           "name": "修改自定义间隔后，显示按开始日期计算的新时间",
           "status": "passed",
@@ -21704,18 +21668,6 @@
           "actual_step_count": 15
         },
         {
-          "id": "UI-IOS-UR8-031",
-          "name": "没有写更新项时，卡片说明默认新增评论",
-          "status": "passed",
-          "report_client": "ios",
-          "executed_at": "2026-12-10T23:56:17+09:00",
-          "recording_count": 0,
-          "screenshot_count": 3,
-          "source_screenshot_count": 3,
-          "step_definition_count": 4,
-          "actual_step_count": 35
-        },
-        {
           "id": "UI-IOS-UR8-032",
           "name": "全部字段无法识别时，提示已默认新增评论",
           "status": "passed",
@@ -22530,6 +22482,102 @@
           "source_screenshot_count": 5,
           "step_definition_count": 5,
           "actual_step_count": 75
+        },
+        {
+          "id": "UI-UR10-MISSING-001",
+          "name": "智能设置缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR10-MISSING-001",
+          "name": "智能设置缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR10-MISSING-002",
+          "name": "描述解析缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR10-MISSING-002",
+          "name": "描述解析缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR10-MISSING-003",
+          "name": "新建任务智能设置缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR10-MISSING-003",
+          "name": "新建任务智能设置缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR10-MISSING-004",
+          "name": "新建任务描述解析缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR10-MISSING-004",
+          "name": "新建任务描述解析缺少对象或更新项时，提示补齐并保留输入",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 19,
+          "actual_step_count": 0
         }
       ]
     }
@@ -25657,6 +25705,98 @@
     },
     {
       "id": "API-TASK-CREATE-008",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR2-COV-GRP-010",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR6-PEOPLE-021",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR6-PEOPLE-030",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR6-PEOPLE-031",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR6-PEOPLE-033",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-001",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-003",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-004",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-006",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-007",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-009",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-010",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-012",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-017",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-018",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-019",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-COPY-020",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-GROUP-014",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "API-UR7-GROUP-015",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "UI-IOS-UR8-031",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "UI-UR2-085",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "UI-UR2-089",
+      "reason": "废弃用例不参与回归统计"
+    },
+    {
+      "id": "UI-UR6-PEOPLE-011",
       "reason": "废弃用例不参与回归统计"
     }
   ],
@@ -30848,36 +30988,6 @@
       "type": "image/png"
     },
     {
-      "file": "2497fbb91fd2670a8006ca73-attachment.png",
-      "sha256": "351e37e913560eedb5a139520d893a052d69405f953603ed183e9d40296456db",
-      "bytes": 271139,
-      "type": "image/png"
-    },
-    {
-      "file": "ed5c8d1adee3d40595ebf4e7-attachment.png",
-      "sha256": "351e37e913560eedb5a139520d893a052d69405f953603ed183e9d40296456db",
-      "bytes": 271139,
-      "type": "image/png"
-    },
-    {
-      "file": "9ac278d420263be25968c64a-attachment.png",
-      "sha256": "bebfacc6cb1e494cdf64b343a3e0d3e0cec3927f2db93692f96b301e37ace519",
-      "bytes": 268076,
-      "type": "image/png"
-    },
-    {
-      "file": "197ce0c156100c20d5ceeef6-attachment.png",
-      "sha256": "c19f224403fae30204e7c37352ec563cbc33037584e2adafa2c8d3cc891e2ed6",
-      "bytes": 347295,
-      "type": "image/png"
-    },
-    {
-      "file": "46062798f234bbf8c370e373-attachment.png",
-      "sha256": "c19f224403fae30204e7c37352ec563cbc33037584e2adafa2c8d3cc891e2ed6",
-      "bytes": 347295,
-      "type": "image/png"
-    },
-    {
       "file": "380b94448003290ab40c46c1-attachment.png",
       "sha256": "d20e14e7b16f6505579f220b173e0ad14d09f3526f3bd40cf673e3e7b5afacdc",
       "bytes": 267785,
@@ -30953,36 +31063,6 @@
       "file": "992082fb15cee70246dfca2d-attachment.png",
       "sha256": "b206734859b86fb681f4ebbb009d67979b74d3160bc5cdeaf56e24cb343587e1",
       "bytes": 347356,
-      "type": "image/png"
-    },
-    {
-      "file": "cd6a53c4dc092db71cd0ec5d-attachment.png",
-      "sha256": "7b97ab1214f6a24bd78efd01fefe8c23960b891055ab11f5802ba4ddeb1104dc",
-      "bytes": 272230,
-      "type": "image/png"
-    },
-    {
-      "file": "d4e79a26e78a0fe268c7d573-attachment.png",
-      "sha256": "7b97ab1214f6a24bd78efd01fefe8c23960b891055ab11f5802ba4ddeb1104dc",
-      "bytes": 272230,
-      "type": "image/png"
-    },
-    {
-      "file": "183d8787fe1b5d7b4550c364-attachment.png",
-      "sha256": "8aae0cbfad7fbe060addcd7a80114c2c3acb2f5cdea4ebabefa49c5cebb2fcb3",
-      "bytes": 269653,
-      "type": "image/png"
-    },
-    {
-      "file": "34511e31bef0181d79cb06dc-attachment.png",
-      "sha256": "1955cc477c5182111dd0df8cb6392f47aec6de45c27a7b0d0edfde1580362a0c",
-      "bytes": 349635,
-      "type": "image/png"
-    },
-    {
-      "file": "181c757e29cc06acb1ced82b-attachment.png",
-      "sha256": "1955cc477c5182111dd0df8cb6392f47aec6de45c27a7b0d0edfde1580362a0c",
-      "bytes": 349635,
       "type": "image/png"
     },
     {
@@ -45101,24 +45181,6 @@
       "file": "877e8e67a94828cdcac871be-attachment.png",
       "sha256": "2b518ffcca09d855cc6c252f3bf3170bbf5e02e180ec62eea6070082a64ba774",
       "bytes": 722118,
-      "type": "image/png"
-    },
-    {
-      "file": "421e4bd7b89e3c9b127436eb-attachment.png",
-      "sha256": "f126c697f6e577179a26a60f9b40b11b3deacdaea6e066e35e5071b6d1899652",
-      "bytes": 664576,
-      "type": "image/png"
-    },
-    {
-      "file": "1154028c05afc5f830acc306-attachment.png",
-      "sha256": "5556ce077f406caaab4c91b035ba13912be5ef88a33b68e2740529c048f6a4f8",
-      "bytes": 700425,
-      "type": "image/png"
-    },
-    {
-      "file": "2f5ef21b6cf7947646ba342d-attachment.png",
-      "sha256": "293119a37aa2d6315bd7b2283c998383a0b6e53489bbf3d5c269fd4b0edef662",
-      "bytes": 760233,
       "type": "image/png"
     },
     {
