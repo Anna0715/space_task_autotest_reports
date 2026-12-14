@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T14:29:21.357841+09:00",
+  "generated_at": "2026-12-14T18:30:03.655860+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 1041,
-        "skipped": 82,
+        "passed": 1060,
+        "skipped": 63,
         "failed": 14
       },
       "cases": [
@@ -13429,9 +13429,9 @@
         {
           "id": "API-UR10-MISSING-001",
           "name": "智能设置：没写提醒对象，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:09:25.938+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13441,9 +13441,9 @@
         {
           "id": "API-UR10-MISSING-002",
           "name": "智能设置：没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:09:35.197+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13453,9 +13453,9 @@
         {
           "id": "API-UR10-MISSING-003",
           "name": "智能设置：对象和更新项都没写，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:09:43.505+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13465,9 +13465,9 @@
         {
           "id": "API-UR10-MISSING-004",
           "name": "智能设置：只写工作安排没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:09:51.554+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13477,9 +13477,9 @@
         {
           "id": "API-UR10-MISSING-005",
           "name": "描述解析：没写提醒对象，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:10:01.335+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13489,9 +13489,9 @@
         {
           "id": "API-UR10-MISSING-006",
           "name": "描述解析：没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:10:11.806+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13501,9 +13501,9 @@
         {
           "id": "API-UR10-MISSING-007",
           "name": "描述解析：对象和更新项都没写，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:10:21.065+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13513,9 +13513,9 @@
         {
           "id": "API-UR10-MISSING-008",
           "name": "描述解析：只写工作安排没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:10:30.156+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13525,9 +13525,9 @@
         {
           "id": "API-UR10-MISSING-009",
           "name": "新建任务智能设置：没写提醒对象，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:12:34.693+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13537,9 +13537,9 @@
         {
           "id": "API-UR10-MISSING-010",
           "name": "新建任务智能设置：没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:12:42.311+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13549,9 +13549,9 @@
         {
           "id": "API-UR10-MISSING-011",
           "name": "新建任务智能设置：对象和更新项都没写，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:12:49.649+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13561,9 +13561,9 @@
         {
           "id": "API-UR10-MISSING-012",
           "name": "新建任务智能设置：只写工作安排没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:12:58.263+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13573,9 +13573,9 @@
         {
           "id": "API-UR10-MISSING-013",
           "name": "新建任务描述解析：没写提醒对象，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:13:07.312+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13585,9 +13585,9 @@
         {
           "id": "API-UR10-MISSING-014",
           "name": "新建任务描述解析：没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:13:16.473+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13597,9 +13597,9 @@
         {
           "id": "API-UR10-MISSING-015",
           "name": "新建任务描述解析：对象和更新项都没写，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:11:20.240+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13609,9 +13609,9 @@
         {
           "id": "API-UR10-MISSING-016",
           "name": "新建任务描述解析：只写工作安排没写更新项，不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:13:24.954+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13621,9 +13621,9 @@
         {
           "id": "API-UR10-MISSING-017",
           "name": "群主没写对象，也不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:11:36.956+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13633,9 +13633,9 @@
         {
           "id": "API-UR10-MISSING-018",
           "name": "群管理员没写对象，也不自动创建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:11:45.966+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13645,9 +13645,9 @@
         {
           "id": "API-UR10-MISSING-019",
           "name": "新建群任务没写对象，不补本人建提醒",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-14T18:13:33.790+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -13658,8 +13658,8 @@
     },
     "ui": {
       "counts": {
-        "passed": 622,
-        "skipped": 113,
+        "passed": 626,
+        "skipped": 109,
         "failed": 8
       },
       "cases": [
@@ -22486,14 +22486,14 @@
         {
           "id": "UI-UR10-MISSING-001",
           "name": "智能设置缺少对象或更新项时，提示补齐并保留输入",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": null,
+          "executed_at": "2026-12-14T09:12:13.550Z",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 10,
+          "source_screenshot_count": 10,
           "step_definition_count": 19,
-          "actual_step_count": 0
+          "actual_step_count": 5
         },
         {
           "id": "UI-UR10-MISSING-001",
@@ -22510,14 +22510,14 @@
         {
           "id": "UI-UR10-MISSING-002",
           "name": "描述解析缺少对象或更新项时，提示补齐并保留输入",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": null,
+          "executed_at": "2026-12-14T09:13:41.125Z",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
           "step_definition_count": 19,
-          "actual_step_count": 0
+          "actual_step_count": 5
         },
         {
           "id": "UI-UR10-MISSING-002",
@@ -22534,14 +22534,14 @@
         {
           "id": "UI-UR10-MISSING-003",
           "name": "新建任务智能设置缺少对象或更新项时，提示补齐并保留输入",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": null,
+          "executed_at": "2026-12-14T09:25:34.447Z",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
           "step_definition_count": 19,
-          "actual_step_count": 0
+          "actual_step_count": 5
         },
         {
           "id": "UI-UR10-MISSING-003",
@@ -22558,14 +22558,14 @@
         {
           "id": "UI-UR10-MISSING-004",
           "name": "新建任务描述解析缺少对象或更新项时，提示补齐并保留输入",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": null,
+          "executed_at": "2026-12-14T09:26:13.666Z",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
           "step_definition_count": 19,
-          "actual_step_count": 0
+          "actual_step_count": 5
         },
         {
           "id": "UI-UR10-MISSING-004",
@@ -45404,6 +45404,174 @@
       "sha256": "3a1459228ee6e2b5ec313710bc10e4626e6734167a59b3671602bd2f6f140aa0",
       "bytes": 434,
       "type": "text/plain"
+    },
+    {
+      "file": "f077b193172b2e6606063154-attachment.png",
+      "sha256": "c6d3c5ad5d6522566d671b5348e8610c39047abdff4c61c99cca9471784683e2",
+      "bytes": 307721,
+      "type": "image/png"
+    },
+    {
+      "file": "94d3c5fed473afe7a899b91f-attachment.png",
+      "sha256": "2798ecd80631ce602a8f41da7d25e434e79ebc58dbac01ee9b4b0c5b1958cc40",
+      "bytes": 299399,
+      "type": "image/png"
+    },
+    {
+      "file": "a598cd812f986a712dc013df-attachment.png",
+      "sha256": "f4418e001ef2c778c1f63303b1a48d716e10d8f7dbeebf9657e18dac486cef4e",
+      "bytes": 302821,
+      "type": "image/png"
+    },
+    {
+      "file": "56f4a8e02facfd30a05d651d-attachment.png",
+      "sha256": "f4418e001ef2c778c1f63303b1a48d716e10d8f7dbeebf9657e18dac486cef4e",
+      "bytes": 302821,
+      "type": "image/png"
+    },
+    {
+      "file": "390831184d12ec76fa30282a-attachment.png",
+      "sha256": "f4418e001ef2c778c1f63303b1a48d716e10d8f7dbeebf9657e18dac486cef4e",
+      "bytes": 302821,
+      "type": "image/png"
+    },
+    {
+      "file": "d059f5b2b536fc8fbc805797-attachment.png",
+      "sha256": "305fd49771f015917c1854634e165b701b450ed94f5994fe8010d3daa1259286",
+      "bytes": 317910,
+      "type": "image/png"
+    },
+    {
+      "file": "6f36c111785e6282d49702e6-attachment.png",
+      "sha256": "814efb705b4ed6cf87566a7056ee00a76626c2e9cc583dfa8ce5e7879b44834a",
+      "bytes": 317591,
+      "type": "image/png"
+    },
+    {
+      "file": "a568cd4c1229cb414b5b8796-attachment.png",
+      "sha256": "02fcc0b59249bb538e22ea88f702c653b8183874423a007f34b47018de4c56b2",
+      "bytes": 317389,
+      "type": "image/png"
+    },
+    {
+      "file": "6eb931f096c326e845ddcfd8-attachment.png",
+      "sha256": "2cf613939f02183e22528a524de31414ef1dcf328c2e364e4051a1a88fc02be4",
+      "bytes": 302031,
+      "type": "image/png"
+    },
+    {
+      "file": "76cc0df2ae1bba16b403cf10-attachment.png",
+      "sha256": "1b8d010a81a39b47537c8ff476fde2e5d4e31a2036270afc89da7b4a5a17cea5",
+      "bytes": 302858,
+      "type": "image/png"
+    },
+    {
+      "file": "d1ab761053fea77756154d0f-attachment.png",
+      "sha256": "bab995f4aa8ba5ee29fd76c95d52a5bd0adcf7a795426edb143f413bb98e87a5",
+      "bytes": 306826,
+      "type": "image/png"
+    },
+    {
+      "file": "9a27cfec5e47a699b406b37c-attachment.png",
+      "sha256": "94dad5a40eb4f97de8aa9c931d87bf873d216627abe4d54527f6d5df342954d4",
+      "bytes": 305302,
+      "type": "image/png"
+    },
+    {
+      "file": "19ebcad3fd0bec0bd30d0b92-attachment.png",
+      "sha256": "66bdab570069fea249c292d19e2afdbeb945594e8c48f928b67f4415750a9a34",
+      "bytes": 302701,
+      "type": "image/png"
+    },
+    {
+      "file": "b1fd90f6d2bed10e9384efa5-attachment.png",
+      "sha256": "90cbcc27087e84e9963fda47f06a469aebcba565a9499fa2abd5c441ebf9c7a2",
+      "bytes": 304024,
+      "type": "image/png"
+    },
+    {
+      "file": "58dcea5736109cdf1f812bdb-attachment.png",
+      "sha256": "fa00e0023835699ffe9b6a4f1a1cdc062eb1ae28ad796d87a6d80fac69468369",
+      "bytes": 307143,
+      "type": "image/png"
+    },
+    {
+      "file": "bec904495318436c108f2108-attachment.png",
+      "sha256": "46584af62cd0467b1307bd8546d0f3071d4ceb9434a6216cf2926880196028ed",
+      "bytes": 249491,
+      "type": "image/png"
+    },
+    {
+      "file": "f060f974e8d432214276af41-attachment.png",
+      "sha256": "83cfddefa54920913d4d10f7ee40a7d775ce8cfa10b99e2a982857d967734452",
+      "bytes": 249320,
+      "type": "image/png"
+    },
+    {
+      "file": "2333759fd94e836d2c0221ba-attachment.png",
+      "sha256": "efe34a424a2dfde9e9e4991e553bc7e465ed5367b2f43e2adf3aaf16cfa72ef6",
+      "bytes": 242126,
+      "type": "image/png"
+    },
+    {
+      "file": "223483a8da9c3c39d5c9555c-attachment.png",
+      "sha256": "b86f7965f576619bb94e0d8312b0fdfd3077b57a569ee7193f6a8622ecfbe98a",
+      "bytes": 245639,
+      "type": "image/png"
+    },
+    {
+      "file": "6d0f477398fba60cb1c382a3-attachment.png",
+      "sha256": "b86f7965f576619bb94e0d8312b0fdfd3077b57a569ee7193f6a8622ecfbe98a",
+      "bytes": 245639,
+      "type": "image/png"
+    },
+    {
+      "file": "af064135d165ac455a305807-attachment.png",
+      "sha256": "b86f7965f576619bb94e0d8312b0fdfd3077b57a569ee7193f6a8622ecfbe98a",
+      "bytes": 245639,
+      "type": "image/png"
+    },
+    {
+      "file": "6453b24fdb956f3bb31ed1d8-attachment.png",
+      "sha256": "2a577bbb66e4b30c75dbb18ddd460682eae71e59e28acaf62e1ef4a6ff6c29fa",
+      "bytes": 320580,
+      "type": "image/png"
+    },
+    {
+      "file": "185e6235f6788131167db639-attachment.png",
+      "sha256": "22a4f5b7beaae2122131e9be3ed7bd50a7b986190e4cb36107de5d555c62066f",
+      "bytes": 246064,
+      "type": "image/png"
+    },
+    {
+      "file": "195cf787687bae26fddb2866-attachment.png",
+      "sha256": "1d8d303f53579f8af9c7973b7c7219d10de7689c06ee2fac94eddf67ff318415",
+      "bytes": 247266,
+      "type": "image/png"
+    },
+    {
+      "file": "13a5a7d7fdef2c033d1903da-attachment.png",
+      "sha256": "8c68c3c22955690e306a6e916f37d8250b546ccc1c9ca1e34c7cbb2bb09b29fa",
+      "bytes": 248630,
+      "type": "image/png"
+    },
+    {
+      "file": "4f3ea0daa0db3f50d7760e5d-attachment.png",
+      "sha256": "a5a2f8c76d0d3702cce7d567fce4d3084242592b913f9c1ea3990fec25e62d7d",
+      "bytes": 250547,
+      "type": "image/png"
+    },
+    {
+      "file": "6720f1279e53801194c0e2b5-attachment.png",
+      "sha256": "9eb5d1d158831945fcefcf848028f307611775c52d8e33cda381bde92ef9b6ed",
+      "bytes": 249352,
+      "type": "image/png"
+    },
+    {
+      "file": "5510c1b7ff9e9e95efe2f1f4-attachment.png",
+      "sha256": "285ff52ce7f9ae064efeb85e69342b1bea1977a4eb1f82740335d8889b1def5e",
+      "bytes": 333665,
+      "type": "image/png"
     }
   ],
   "strict_new_ui_contract": true,

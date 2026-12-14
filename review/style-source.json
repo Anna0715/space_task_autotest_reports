@@ -1,6 +1,6 @@
 {
-  "standard_version": "2026-12-11.3",
-  "standard_sha256": "7ed4472d885e1de19df95123cbc9bcf70c2dfd161eab73b5833f42cead0c236c",
+  "standard_version": "2026-12-14.2",
+  "standard_sha256": "8dabe32e37b23e9fd8097b808f0c023af76467bb220d61af662e624e8e411847",
   "sources": [
     {
       "name": "review-controls.css",
@@ -12,7 +12,11 @@
     },
     {
       "name": "test-browser.js",
-      "sha256": "95c7fd62efc23b654d7f49158b38a3f9b42b5cdbb82db678c350bcfb90ae9a22"
+      "sha256": "da05c284e6743841eea6bd4ad9a8b8c48740b84272ec561912171f0ee2247529"
+    },
+    {
+      "name": "allure-case-list.mjs",
+      "sha256": "18cc7fde4724b77cd7169dd685a0e10767dee3406a6cbf231c4fc350e015640a"
     }
   ],
   "generated_sha256": "187596f15395224908072eeb2d97d793fbed7819171f9335752d4f10a91f418f"
