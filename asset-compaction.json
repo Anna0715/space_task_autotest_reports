@@ -3,7 +3,7 @@
   "panels": {
     "api": {
       "referenced_attachments": 12261,
-      "unreferenced_bytes_removed": 1512316750,
+      "unreferenced_bytes_removed": 1514605437,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
       "json_whitespace_bytes_saved": 98798084,
@@ -264,8 +264,8 @@
       ]
     },
     "mac": {
-      "referenced_attachments": 1647,
-      "unreferenced_bytes_removed": 1252839772,
+      "referenced_attachments": 1683,
+      "unreferenced_bytes_removed": 1253053132,
       "successful_screenshot_display": [
         {
           "result": "6d91157cfb9b4091a1173ad5e2d96d1a.json",
@@ -4096,6 +4096,17 @@
             {
               "id": "fab44212f6fd8758f465892c0f46f471.png",
               "name": "步骤截图 6",
+              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
+            }
+          ]
+        },
+        {
+          "result": "7344d315e0e2b1514ab217ac8bc10b84.json",
+          "retained_public_screenshots": 2,
+          "intermediate_screenshots_retained_in_source": [
+            {
+              "id": "3d8bfc0ed2ed8b795948e6fd5443fb21.jpg",
+              "name": "步骤截图 2",
               "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
             }
           ]
@@ -8686,6 +8697,17 @@
           ]
         },
         {
+          "result": "a13e86672cd2934c63bd6293b782acb7.json",
+          "retained_public_screenshots": 2,
+          "intermediate_screenshots_retained_in_source": [
+            {
+              "id": "8c7f1f6a84ec09cc57b9402e1d71b593.jpg",
+              "name": "步骤截图 2",
+              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
+            }
+          ]
+        },
+        {
           "result": "8ae5718b8c5c2e05b4451607b362531b.json",
           "retained_public_screenshots": 2,
           "intermediate_screenshots_retained_in_source": [
@@ -9007,6 +9029,27 @@
             {
               "id": "97714589425b5f0c59e6ec5e6aa9f1ac.png",
               "name": "步骤截图 3",
+              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
+            }
+          ]
+        },
+        {
+          "result": "e92b36b9c8984d1273c1a8175c508542.json",
+          "retained_public_screenshots": 2,
+          "intermediate_screenshots_retained_in_source": [
+            {
+              "id": "056c6bb68029624fdd3ece8e6aa6f6e8.jpg",
+              "name": "步骤截图 2",
+              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
+            },
+            {
+              "id": "9a3b22908779d0e40defc405eaaecd3f.jpg",
+              "name": "步骤截图 3",
+              "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
+            },
+            {
+              "id": "3461ddd12f8f12d801e81a9f4664da42.jpg",
+              "name": "步骤截图 4",
               "reason": "Intermediate successful-step screenshot retained in original evidence; public view keeps entry/final screenshots"
             }
           ]
@@ -9855,7 +9898,7 @@
         }
       ],
       "lossless_png_bytes_saved": 4679448,
-      "json_whitespace_bytes_saved": 121121787,
+      "json_whitespace_bytes_saved": 121167819,
       "identical_attachment_bytes_saved": 7360336,
       "identical_attachments": [
         {
@@ -10066,7 +10109,7 @@
     },
     "ios": {
       "referenced_attachments": 563,
-      "unreferenced_bytes_removed": 1505155208,
+      "unreferenced_bytes_removed": 1507443895,
       "successful_screenshot_display": [
         {
           "result": "ec436e7b7caf1dce386dba132d44fb39.json",

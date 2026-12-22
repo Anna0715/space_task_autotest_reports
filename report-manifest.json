@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T18:04:59.352658+09:00",
+  "generated_at": "2026-12-22T18:21:56.518336+09:00",
   "ui_platform": "all",
-  "execution_scope": "SP20 TEST 智能提醒时间补全，8 个待验证任务对应的 13 条接口用例已复跑通过，其他 1505 条保留历史结果。",
+  "execution_scope": "SP20 TEST 需求报告，Mac 更新 10 条已核实结果。接口补充三条失权现场证据，保留原执行与人工复核。iOS 保持原样。",
   "panels": {
     "api": {
       "counts": {
@@ -18273,9 +18273,9 @@
     },
     "ui": {
       "counts": {
-        "passed": 626,
-        "skipped": 183,
-        "failed": 8
+        "passed": 630,
+        "skipped": 177,
+        "failed": 11
       },
       "cases": [
         {
@@ -27207,18 +27207,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "UI-UR11-P02",
-          "name": "没有说明时也读得懂要更新哪些内容",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "UI-UR11-P03",
           "name": "用户写的说明只出现一次",
           "status": "skipped",
@@ -27279,32 +27267,8 @@
           "actual_step_count": 0
         },
         {
-          "id": "UI-UR11-P08",
-          "name": "智能设置确认后再编辑能看见调整后的句子",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "UI-UR11-P09",
           "name": "保存失败后输入保留，改好只创建一次",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "UI-UR11-P10",
-          "name": "必填信息没写完时能接着补",
           "status": "skipped",
           "report_client": "mac",
           "executed_at": null,
@@ -27363,32 +27327,8 @@
           "actual_step_count": 0
         },
         {
-          "id": "UI-UR11-P15",
-          "name": "取消筛选保持原列表，清除恢复默认",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "UI-UR11-P16",
           "name": "升级前选过部分更新时能回到全部",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "UI-UR11-P17",
-          "name": "两个人的历史分别打开，关闭后回到原行",
           "status": "skipped",
           "report_client": "mac",
           "executed_at": null,
@@ -27951,42 +27891,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "UI-UR11-P45",
-          "name": "未更新的同事失权时其他人仍看得到自己的进展",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "UI-UR11-P46",
-          "name": "已更新的人失权后同事仍待更新",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "UI-UR11-P47",
-          "name": "全员失权后不把空名单显示成已完成",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "UI-UR11-P48",
           "name": "还有另一种编辑权时不误报失权",
           "status": "skipped",
@@ -28059,18 +27963,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "UI-UR11-P54",
-          "name": "刷新和关闭个人历史后列表顺序稳定",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "UI-UR11-P55",
           "name": "日期和历史说明可分别关闭",
           "status": "skipped",
@@ -28081,6 +27973,126 @@
           "source_screenshot_count": 0,
           "step_definition_count": 1,
           "actual_step_count": 0
+        },
+        {
+          "id": "UI-UR11-P02",
+          "name": "没有说明时也读得懂要更新哪些内容",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T14:30:14.716000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 3
+        },
+        {
+          "id": "UI-UR11-P08",
+          "name": "智能设置确认后再编辑能看见调整后的句子",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T16:20:35.720000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 3
+        },
+        {
+          "id": "UI-UR11-P10",
+          "name": "必填信息没写完时能接着补",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T16:11:31.147000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 5,
+          "source_screenshot_count": 5,
+          "step_definition_count": 1,
+          "actual_step_count": 4
+        },
+        {
+          "id": "UI-UR11-L19",
+          "name": "共享时刻后改一人不会影响另一人",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T16:23:07.834000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 3
+        },
+        {
+          "id": "UI-UR11-P15",
+          "name": "取消筛选保持原列表，清除恢复默认",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T14:55:32.450000+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 4
+        },
+        {
+          "id": "UI-UR11-P17",
+          "name": "两个人的历史分别打开，关闭后回到原行",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T15:22:22.960000+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 4
+        },
+        {
+          "id": "UI-UR11-P54",
+          "name": "刷新和关闭个人历史后列表顺序稳定",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T15:13:05.632000+09:00",
+          "recording_count": 2,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 5
+        },
+        {
+          "id": "UI-UR11-P45",
+          "name": "未更新的同事失权时其他人仍看得到自己的进展",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T17:37:24.301000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR11-P46",
+          "name": "已更新的人失权后同事仍待更新",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T17:38:03.664000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-UR11-P47",
+          "name": "全员失权后不把空名单显示成已完成",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": "2026-12-22T17:39:07.717000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 2
         }
       ],
       "clients": {
@@ -28100,93 +28112,31 @@
             "display_title": "SP20空间任务需求测试报告"
           },
           "batch": {
-            "batch_id": "sp20-personal-20261222-0919",
+            "batch_id": "sp20-ur11-retest-20261222-1204",
             "report_series": "space-task:test:mac",
             "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/mac/",
-            "scope": "任务空间更新提醒自然语言展示和我安排的列表优化",
-            "status": "客户端阻塞",
+            "scope": "任务更新提醒自然语言展示和我安排的列表优化，Mac 阶段结果",
+            "status": "已核实 10 条，4 条通过、3 条失败、3 条阻塞。模块其余 78 条尚未完成核验。",
             "counts": {
-              "阻塞": 74
+              "通过": 4,
+              "失败": 3,
+              "阻塞": 3
             },
-            "executed": 0,
-            "historical": 550,
+            "executed": 10,
+            "historical": 615,
             "case_ids": [
-              "UI-UR11-P01",
               "UI-UR11-P02",
-              "UI-UR11-P03",
-              "UI-UR11-P04",
-              "UI-UR11-P05",
-              "UI-UR11-P06",
-              "UI-UR11-P07",
               "UI-UR11-P08",
-              "UI-UR11-P09",
               "UI-UR11-P10",
-              "UI-UR11-P11",
-              "UI-UR11-P12",
-              "UI-UR11-P13",
-              "UI-UR11-P14",
+              "UI-UR11-L19",
               "UI-UR11-P15",
-              "UI-UR11-P16",
               "UI-UR11-P17",
-              "UI-UR11-P18",
-              "UI-UR11-P19",
-              "UI-UR11-P30",
-              "UI-UR11-P31",
-              "UI-UR11-P32",
-              "UI-UR11-P33",
-              "UI-UR11-P34",
-              "UI-UR11-N207",
-              "UI-UR11-N208",
-              "UI-UR11-N209",
-              "UI-UR11-N210",
-              "UI-UR11-N211",
-              "UI-UR11-N212",
-              "UI-UR11-N213",
-              "UI-UR11-N287",
-              "UI-UR11-N289",
-              "UI-UR11-N291",
-              "UI-UR11-N292",
-              "UI-UR11-N293",
-              "UI-UR11-N294",
-              "UI-UR11-N295",
-              "UI-UR11-N296",
-              "UI-UR11-N297",
-              "UI-UR11-N298",
-              "UI-UR11-N299",
-              "UI-UR11-N300",
-              "UI-UR11-N301",
-              "UI-UR11-N302",
-              "UI-UR11-N303",
-              "UI-UR11-N304",
-              "UI-UR11-N307",
-              "UI-UR11-N308",
-              "UI-UR11-N309",
-              "UI-UR11-N310",
-              "UI-UR11-N311",
-              "UI-UR11-N312",
-              "UI-UR11-N313",
-              "UI-UR11-N314",
-              "UI-UR11-E01",
-              "UI-UR11-E02",
-              "UI-UR11-E03",
-              "UI-UR11-E04",
-              "UI-UR11-P41",
-              "UI-UR11-P42",
-              "UI-UR11-P43",
-              "UI-UR11-P44",
+              "UI-UR11-P54",
               "UI-UR11-P45",
               "UI-UR11-P46",
-              "UI-UR11-P47",
-              "UI-UR11-P48",
-              "UI-UR11-P49",
-              "UI-UR11-P50",
-              "UI-UR11-P51",
-              "UI-UR11-P52",
-              "UI-UR11-P53",
-              "UI-UR11-P54",
-              "UI-UR11-P55"
+              "UI-UR11-P47"
             ],
-            "member_source_report": "review-0aab68a90ca8b67cfd23e6f7"
+            "member_source_report": "review-116567a7a450975d05e15209"
           }
         }
       }
