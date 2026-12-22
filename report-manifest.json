@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T14:51:06.405462+09:00",
+  "generated_at": "2026-12-22T18:04:59.352658+09:00",
   "ui_platform": "all",
-  "execution_scope": "SP20 TEST 智能提醒周末规则。实跑 30 条，30 条通过。另 6 条待真实时间窗口。Mac 独立执行，iOS 暂缓。",
+  "execution_scope": "SP20 TEST 智能提醒时间补全，8 个待验证任务对应的 13 条接口用例已复跑通过，其他 1505 条保留历史结果。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 1375,
+        "passed": 1388,
         "skipped": 104,
-        "failed": 39
+        "failed": 26
       },
       "cases": [
         {
@@ -14387,18 +14387,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR12-T25-S1",
-          "name": "智能设置，上午已经结束时不挪到下午",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:27.690916+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR12-T25-S2",
           "name": "任务描述，上午已经结束时不挪到下午",
           "status": "passed",
@@ -14435,71 +14423,11 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR12-T28-S1",
-          "name": "智能设置，昨天不能顺延成今天",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:29.292715+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T28-S2",
-          "name": "任务描述，昨天不能顺延成今天",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:28.439986+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR12-T29-S1",
           "name": "智能设置，互相矛盾的日期不能只取其一",
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-21T21:20:37.753249+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T29-S2",
-          "name": "任务描述，互相矛盾的日期不能只取其一",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:28.746161+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T30-S1",
-          "name": "智能设置，上午与十八点冲突时不猜用户想法",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:28.440094+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T30-S2",
-          "name": "任务描述，上午与十八点冲突时不猜用户想法",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:30.161859+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -14891,78 +14819,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "API-UR12-T47-S1",
-          "name": "智能设置，上下文写纽约时间时按当地日期提前",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:47.491463+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T47-S2",
-          "name": "任务描述，上下文写纽约时间时按当地日期提前",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:50.203521+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T48-S1",
-          "name": "智能设置，用户明确时区优先于任务地点",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:49.863476+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T48-S2",
-          "name": "任务描述，用户明确时区优先于任务地点",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:50.128510+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T49-S1",
-          "name": "智能设置，日期区间和时段必须同时满足",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:49.832900+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T49-S2",
-          "name": "任务描述，日期区间和时段必须同时满足",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:20:50.766841+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "API-UR12-T50-S1",
           "name": "智能设置，明确周日晚上的个人事项不挪到周一",
           "status": "passed",
@@ -15076,18 +14932,6 @@
           "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-21T21:28:36.497174+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
-          "id": "API-UR12-T57-S1",
-          "name": "智能设置，日期能补齐也不能默认提醒本人",
-          "status": "failed",
-          "report_client": "service",
-          "executed_at": "2026-12-21T21:21:00.701928+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -18225,6 +18069,162 @@
           "source_screenshot_count": 0,
           "step_definition_count": 1,
           "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T25-S1",
+          "name": "智能设置，上午已经结束时不挪到下午",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:08.327252+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T28-S1",
+          "name": "智能设置，昨天不能顺延成今天",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:29.258433+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T28-S2",
+          "name": "任务描述，昨天不能顺延成今天",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:50:06.293956+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T29-S2",
+          "name": "任务描述，互相矛盾的日期不能只取其一",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:50:06.377368+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T30-S1",
+          "name": "智能设置，上午与十八点冲突时不猜用户想法",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:12.772162+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T30-S2",
+          "name": "任务描述，上午与十八点冲突时不猜用户想法",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:12.292935+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T47-S1",
+          "name": "智能设置，上下文写纽约时间时按当地日期提前",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:43:58.799722+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T47-S2",
+          "name": "任务描述，上下文写纽约时间时按当地日期提前",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:08.695006+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T48-S1",
+          "name": "智能设置，用户明确时区优先于任务地点",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:28.799044+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T48-S2",
+          "name": "任务描述，用户明确时区优先于任务地点",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:29.536184+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T49-S1",
+          "name": "智能设置，从下周二起，每天下午两点到四点之间提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:49:35.632824+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T49-S2",
+          "name": "任务描述，从下周二起，每天下午两点到四点之间提醒",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:07.068742+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "API-UR12-T57-S1",
+          "name": "智能设置，日期能补齐也不能默认提醒本人",
+          "status": "passed",
+          "report_client": "service",
+          "executed_at": "2026-12-22T17:44:18.206490+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
         }
       ],
       "report_identity": {
@@ -18242,57 +18242,33 @@
         "display_title": "SP20空间任务需求测试报告"
       },
       "batch": {
-        "batch_id": "sp20-weekend-20261222-1340",
+        "batch_id": "sp20-verify-20261222-01a29b6f",
         "report_series": "space-task:test:api",
         "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/api/",
-        "scope": "智能提醒时间补全和意图识别，周末选日专项",
-        "status": "30 条已执行，6 条待真实时间窗口",
-        "pending_window": [
-          "API-UR12-T04-S1",
-          "API-UR12-T04-S2",
-          "API-UR12-T61-S1",
-          "API-UR12-T61-S2",
-          "API-UR12-T66-S1",
-          "API-UR12-T66-S2"
-        ],
+        "scope": "智能提醒时间补全，待验证任务复跑",
+        "status": "13 条已执行且全部通过",
+        "pending_window": [],
         "counts": {
-          "通过": 30
+          "通过": 13
         },
-        "executed": 30,
-        "historical": 1482,
+        "executed": 13,
+        "historical": 1505,
         "case_ids": [
-          "API-UR11-L21-C1-S1",
-          "API-UR11-L21-C2-S1",
-          "API-UR11-L21-C1-S2",
-          "API-UR11-L21-C2-S2",
-          "API-UR12-T01-S1",
-          "API-UR12-T01-S2",
-          "API-UR12-T02-S1",
-          "API-UR12-T02-S2",
-          "API-UR12-T03-S1",
-          "API-UR12-T03-S2",
-          "API-UR12-T05-S1",
-          "API-UR12-T05-S2",
-          "API-UR12-T08-S1",
-          "API-UR12-T08-S2",
-          "API-UR12-T09-S1",
-          "API-UR12-T09-S2",
-          "API-UR12-T22-S1",
-          "API-UR12-T22-S2",
-          "API-UR12-T23-S1",
-          "API-UR12-T23-S2",
-          "API-UR12-T54-S1",
-          "API-UR12-T54-S2",
-          "API-UR12-T56-S1",
-          "API-UR12-T56-S2",
-          "API-UR12-T06-S1",
-          "API-UR12-T06-S2",
-          "API-UR12-T07-S1",
-          "API-UR12-T07-S2",
-          "API-UR12-T10-S1",
-          "API-UR12-T10-S2"
+          "API-UR12-T25-S1",
+          "API-UR12-T28-S1",
+          "API-UR12-T28-S2",
+          "API-UR12-T29-S2",
+          "API-UR12-T30-S1",
+          "API-UR12-T30-S2",
+          "API-UR12-T47-S1",
+          "API-UR12-T47-S2",
+          "API-UR12-T48-S1",
+          "API-UR12-T48-S2",
+          "API-UR12-T49-S1",
+          "API-UR12-T49-S2",
+          "API-UR12-T57-S1"
         ],
-        "member_source_report": "review-5407352b87676e0aef6c1e44"
+        "member_source_report": "review-4963e5843368dfb485410647"
       }
     },
     "ui": {
