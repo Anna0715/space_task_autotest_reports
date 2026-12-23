@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T12:59:07+08:00",
+  "generated_at": "2026-12-23T14:19:55+08:00",
   "ui_platform": "all",
   "execution_scope": "TEST 提醒抄送人 Mac 需求专项。保留 API、iOS 和其他 Mac 历史结果。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 1400,
-        "skipped": 330,
-        "failed": 27
+        "passed": 1498,
+        "skipped": 219,
+        "failed": 40
       },
       "cases": [
         {
@@ -18229,7 +18229,7 @@
         {
           "id": "API-RCC-P01-CC",
           "name": "项目创建人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:00.560414+09:00",
           "recording_count": 0,
@@ -18241,7 +18241,7 @@
         {
           "id": "API-RCC-P01-SAVE",
           "name": "项目创建人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:02.849456+09:00",
           "recording_count": 0,
@@ -18253,7 +18253,7 @@
         {
           "id": "API-RCC-P02-CC",
           "name": "项目管理员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:04.020180+09:00",
           "recording_count": 0,
@@ -18265,7 +18265,7 @@
         {
           "id": "API-RCC-P02-SAVE",
           "name": "项目管理员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:05.941373+09:00",
           "recording_count": 0,
@@ -18277,7 +18277,7 @@
         {
           "id": "API-RCC-P03-CC",
           "name": "项目执行负责人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:07.362815+09:00",
           "recording_count": 0,
@@ -18289,7 +18289,7 @@
         {
           "id": "API-RCC-P03-SAVE",
           "name": "项目执行负责人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:07.735123+09:00",
           "recording_count": 0,
@@ -18301,7 +18301,7 @@
         {
           "id": "API-RCC-P04-CC",
           "name": "项目任务创建人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:09.091132+09:00",
           "recording_count": 0,
@@ -18313,7 +18313,7 @@
         {
           "id": "API-RCC-P04-SAVE",
           "name": "项目任务创建人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:12.422546+09:00",
           "recording_count": 0,
@@ -18325,7 +18325,7 @@
         {
           "id": "API-RCC-P05-CC",
           "name": "项目任务执行人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:11.655966+09:00",
           "recording_count": 0,
@@ -18337,7 +18337,7 @@
         {
           "id": "API-RCC-P05-SAVE",
           "name": "项目任务执行人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:15.037212+09:00",
           "recording_count": 0,
@@ -18349,7 +18349,7 @@
         {
           "id": "API-RCC-P06-CC",
           "name": "项目任务观察者列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:15.599618+09:00",
           "recording_count": 0,
@@ -18361,7 +18361,7 @@
         {
           "id": "API-RCC-P06-SAVE",
           "name": "项目任务观察者可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:15.976255+09:00",
           "recording_count": 0,
@@ -18373,7 +18373,7 @@
         {
           "id": "API-RCC-P07-CC",
           "name": "纯项目观察者不列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:16.730664+09:00",
           "recording_count": 0,
@@ -18397,7 +18397,7 @@
         {
           "id": "API-RCC-P08-CC",
           "name": "其他项目管理员不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:12:58.998157+09:00",
           "recording_count": 0,
@@ -18493,7 +18493,7 @@
         {
           "id": "API-RCC-P12-CC",
           "name": "同公司无关人不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:29.440933+09:00",
           "recording_count": 0,
@@ -18517,7 +18517,7 @@
         {
           "id": "API-RCC-P13-CC",
           "name": "项目观察者兼任务观察者列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:31.148048+09:00",
           "recording_count": 0,
@@ -18529,7 +18529,7 @@
         {
           "id": "API-RCC-P13-SAVE",
           "name": "项目观察者兼任务观察者可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:32.525139+09:00",
           "recording_count": 0,
@@ -18541,7 +18541,7 @@
         {
           "id": "API-RCC-P14-CC",
           "name": "项目观察者兼执行人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:34.062755+09:00",
           "recording_count": 0,
@@ -18553,7 +18553,7 @@
         {
           "id": "API-RCC-P14-SAVE",
           "name": "项目观察者兼执行人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:33.879342+09:00",
           "recording_count": 0,
@@ -18589,7 +18589,7 @@
         {
           "id": "API-RCC-P16-CC",
           "name": "观察者兼另一项目管理员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:13:45.558043+09:00",
           "recording_count": 0,
@@ -18601,7 +18601,7 @@
         {
           "id": "API-RCC-P16-SAVE",
           "name": "观察者兼另一项目管理员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:13:51.316361+09:00",
           "recording_count": 0,
@@ -18613,7 +18613,7 @@
         {
           "id": "API-RCC-G01-CC",
           "name": "来源群主列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:26.051425+09:00",
           "recording_count": 0,
@@ -18625,7 +18625,7 @@
         {
           "id": "API-RCC-G01-SAVE",
           "name": "来源群主可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:27.843480+09:00",
           "recording_count": 0,
@@ -18637,7 +18637,7 @@
         {
           "id": "API-RCC-G02-CC",
           "name": "来源群管理员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:26.419961+09:00",
           "recording_count": 0,
@@ -18649,7 +18649,7 @@
         {
           "id": "API-RCC-G02-SAVE",
           "name": "来源群管理员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:25.117430+09:00",
           "recording_count": 0,
@@ -18685,7 +18685,7 @@
         {
           "id": "API-RCC-G04-CC",
           "name": "群任务执行人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:34.037308+09:00",
           "recording_count": 0,
@@ -18697,7 +18697,7 @@
         {
           "id": "API-RCC-G04-SAVE",
           "name": "群任务执行人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:34.587642+09:00",
           "recording_count": 0,
@@ -18709,7 +18709,7 @@
         {
           "id": "API-RCC-G05-CC",
           "name": "群任务观察者列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:34.957820+09:00",
           "recording_count": 0,
@@ -18721,7 +18721,7 @@
         {
           "id": "API-RCC-G05-SAVE",
           "name": "群任务观察者可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:35.509563+09:00",
           "recording_count": 0,
@@ -18733,7 +18733,7 @@
         {
           "id": "API-RCC-G06-CC",
           "name": "可看群任务的普通成员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:12:12.529212+09:00",
           "recording_count": 0,
@@ -18745,7 +18745,7 @@
         {
           "id": "API-RCC-G06-SAVE",
           "name": "可看群任务的普通成员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:12:18.153416+09:00",
           "recording_count": 0,
@@ -18781,7 +18781,7 @@
         {
           "id": "API-RCC-G08-CC",
           "name": "非来源群群主不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:12:26.147298+09:00",
           "recording_count": 0,
@@ -18805,7 +18805,7 @@
         {
           "id": "API-RCC-G09-CC",
           "name": "已退群的原管理员不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:12:39.758101+09:00",
           "recording_count": 0,
@@ -18829,7 +18829,7 @@
         {
           "id": "API-RCC-G10-CC",
           "name": "群外有任务观察权的人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:41.650497+09:00",
           "recording_count": 0,
@@ -18841,7 +18841,7 @@
         {
           "id": "API-RCC-G10-SAVE",
           "name": "群外有任务观察权的人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:42.153316+09:00",
           "recording_count": 0,
@@ -18853,7 +18853,7 @@
         {
           "id": "API-RCC-M01-CC",
           "name": "无群任务创建人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:47.065919+09:00",
           "recording_count": 0,
@@ -18865,7 +18865,7 @@
         {
           "id": "API-RCC-M01-SAVE",
           "name": "无群任务创建人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:47.433637+09:00",
           "recording_count": 0,
@@ -18877,7 +18877,7 @@
         {
           "id": "API-RCC-M02-CC",
           "name": "无群任务执行人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:47.797022+09:00",
           "recording_count": 0,
@@ -18889,7 +18889,7 @@
         {
           "id": "API-RCC-M02-SAVE",
           "name": "无群任务执行人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:49.399732+09:00",
           "recording_count": 0,
@@ -18901,7 +18901,7 @@
         {
           "id": "API-RCC-M03-CC",
           "name": "无群任务观察者列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:52.992642+09:00",
           "recording_count": 0,
@@ -18913,7 +18913,7 @@
         {
           "id": "API-RCC-M03-SAVE",
           "name": "无群任务观察者可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:53.718785+09:00",
           "recording_count": 0,
@@ -18925,7 +18925,7 @@
         {
           "id": "API-RCC-M04-CC",
           "name": "无群任务无关人不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:53.902613+09:00",
           "recording_count": 0,
@@ -18949,7 +18949,7 @@
         {
           "id": "API-RCC-M05-CC",
           "name": "其他项目负责人不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:47:56.283761+09:00",
           "recording_count": 0,
@@ -18973,7 +18973,7 @@
         {
           "id": "API-RCC-S01-CC",
           "name": "仅父任务创建人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:41.187233+09:00",
           "recording_count": 0,
@@ -18985,7 +18985,7 @@
         {
           "id": "API-RCC-S01-SAVE",
           "name": "仅父任务创建人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:42.120940+09:00",
           "recording_count": 0,
@@ -18997,7 +18997,7 @@
         {
           "id": "API-RCC-S02-CC",
           "name": "仅父任务执行人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:43.167232+09:00",
           "recording_count": 0,
@@ -19009,7 +19009,7 @@
         {
           "id": "API-RCC-S02-SAVE",
           "name": "仅父任务执行人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:43.937594+09:00",
           "recording_count": 0,
@@ -19021,7 +19021,7 @@
         {
           "id": "API-RCC-S03-CC",
           "name": "仅父任务观察者列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:45.247110+09:00",
           "recording_count": 0,
@@ -19033,7 +19033,7 @@
         {
           "id": "API-RCC-S03-SAVE",
           "name": "仅父任务观察者可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:47.423487+09:00",
           "recording_count": 0,
@@ -19045,7 +19045,7 @@
         {
           "id": "API-RCC-S04-CC",
           "name": "仅祖父任务观察者列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:54.698210+09:00",
           "recording_count": 0,
@@ -19057,7 +19057,7 @@
         {
           "id": "API-RCC-S04-SAVE",
           "name": "仅祖父任务观察者可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:56.386007+09:00",
           "recording_count": 0,
@@ -19069,7 +19069,7 @@
         {
           "id": "API-RCC-S05-CC",
           "name": "仅子任务观察者看项目父任务不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:16.254428+09:00",
           "recording_count": 0,
@@ -19093,7 +19093,7 @@
         {
           "id": "API-RCC-S06-CC",
           "name": "项目兄弟任务观察者不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:16.806239+09:00",
           "recording_count": 0,
@@ -19117,7 +19117,7 @@
         {
           "id": "API-RCC-S07-CC",
           "name": "普通任务子观察者看根任务列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:15.886877+09:00",
           "recording_count": 0,
@@ -19129,7 +19129,7 @@
         {
           "id": "API-RCC-S07-SAVE",
           "name": "普通任务子观察者看根任务可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:17.175617+09:00",
           "recording_count": 0,
@@ -19141,7 +19141,7 @@
         {
           "id": "API-RCC-S08-CC",
           "name": "普通任务子观察者看兄弟任务列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:30.383038+09:00",
           "recording_count": 0,
@@ -19153,7 +19153,7 @@
         {
           "id": "API-RCC-S08-SAVE",
           "name": "普通任务子观察者看兄弟任务可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:31.153915+09:00",
           "recording_count": 0,
@@ -19165,7 +19165,7 @@
         {
           "id": "API-RCC-S09-CC",
           "name": "仅子任务执行人看项目父任务不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:29.145306+09:00",
           "recording_count": 0,
@@ -19189,7 +19189,7 @@
         {
           "id": "API-RCC-S10-CC",
           "name": "仅子任务创建人看项目兄弟任务不列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:14:06.018918+09:00",
           "recording_count": 0,
@@ -19237,7 +19237,7 @@
         {
           "id": "API-RCC-S12-CC",
           "name": "子任务本级执行人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:41.383290+09:00",
           "recording_count": 0,
@@ -19249,7 +19249,7 @@
         {
           "id": "API-RCC-S12-SAVE",
           "name": "子任务本级执行人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:41.568212+09:00",
           "recording_count": 0,
@@ -19261,7 +19261,7 @@
         {
           "id": "API-RCC-S13-CC",
           "name": "子任务本级观察者列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:42.116113+09:00",
           "recording_count": 0,
@@ -19273,7 +19273,7 @@
         {
           "id": "API-RCC-S13-SAVE",
           "name": "子任务本级观察者可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:43.292531+09:00",
           "recording_count": 0,
@@ -19285,7 +19285,7 @@
         {
           "id": "API-RCC-S14-CC",
           "name": "仅祖父任务创建人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:56.797846+09:00",
           "recording_count": 0,
@@ -19297,7 +19297,7 @@
         {
           "id": "API-RCC-S14-SAVE",
           "name": "仅祖父任务创建人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:58.851631+09:00",
           "recording_count": 0,
@@ -19309,7 +19309,7 @@
         {
           "id": "API-RCC-S15-CC",
           "name": "仅祖父任务执行人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:51:58.290235+09:00",
           "recording_count": 0,
@@ -19321,7 +19321,7 @@
         {
           "id": "API-RCC-S15-SAVE",
           "name": "仅祖父任务执行人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:52:06.241590+09:00",
           "recording_count": 0,
@@ -19333,7 +19333,7 @@
         {
           "id": "API-RCC-S16-CC",
           "name": "群子任务来源群管理员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:52:07.243858+09:00",
           "recording_count": 0,
@@ -19345,7 +19345,7 @@
         {
           "id": "API-RCC-S16-SAVE",
           "name": "群子任务来源群管理员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:52:08.022685+09:00",
           "recording_count": 0,
@@ -19357,7 +19357,7 @@
         {
           "id": "API-RCC-S17-CC",
           "name": "群子任务来源群主列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:52:09.557827+09:00",
           "recording_count": 0,
@@ -19369,7 +19369,7 @@
         {
           "id": "API-RCC-S17-SAVE",
           "name": "群子任务来源群主可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:52:11.680276+09:00",
           "recording_count": 0,
@@ -19381,7 +19381,7 @@
         {
           "id": "API-RCC-S18-CC",
           "name": "项目子任务的项目管理员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:50.682812+09:00",
           "recording_count": 0,
@@ -19393,7 +19393,7 @@
         {
           "id": "API-RCC-S18-SAVE",
           "name": "项目子任务的项目管理员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:50.130854+09:00",
           "recording_count": 0,
@@ -19405,7 +19405,7 @@
         {
           "id": "API-RCC-S19-CC",
           "name": "项目子任务的项目创建人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:51.794372+09:00",
           "recording_count": 0,
@@ -19417,7 +19417,7 @@
         {
           "id": "API-RCC-S19-SAVE",
           "name": "项目子任务的项目创建人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:52.672083+09:00",
           "recording_count": 0,
@@ -19429,7 +19429,7 @@
         {
           "id": "API-RCC-S20-CC",
           "name": "项目子任务的项目执行负责人列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:55.194698+09:00",
           "recording_count": 0,
@@ -19441,7 +19441,7 @@
         {
           "id": "API-RCC-S20-SAVE",
           "name": "项目子任务的项目执行负责人可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:48:57.296291+09:00",
           "recording_count": 0,
@@ -19453,7 +19453,7 @@
         {
           "id": "API-RCC-H01-CC",
           "name": "关闭虚线授权的直属虚线上级不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:42.706434+09:00",
           "recording_count": 0,
@@ -19477,7 +19477,7 @@
         {
           "id": "API-RCC-H02-CC",
           "name": "任务创建人的直属实线上级列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:43.752889+09:00",
           "recording_count": 0,
@@ -19489,7 +19489,7 @@
         {
           "id": "API-RCC-H02-SAVE",
           "name": "任务创建人的直属实线上级可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:46.342819+09:00",
           "recording_count": 0,
@@ -19501,7 +19501,7 @@
         {
           "id": "API-RCC-H03-CC",
           "name": "任务执行人的直属实线上级列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:50.676113+09:00",
           "recording_count": 0,
@@ -19513,7 +19513,7 @@
         {
           "id": "API-RCC-H03-SAVE",
           "name": "任务执行人的直属实线上级可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:51.228538+09:00",
           "recording_count": 0,
@@ -19525,7 +19525,7 @@
         {
           "id": "API-RCC-H04-CC",
           "name": "任务观察者的上级不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:51.046295+09:00",
           "recording_count": 0,
@@ -19549,7 +19549,7 @@
         {
           "id": "API-RCC-H05-CC",
           "name": "直属下级看上级任务不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:50:53.008365+09:00",
           "recording_count": 0,
@@ -19645,9 +19645,9 @@
         {
           "id": "API-RCC-X01-CC",
           "name": "对操作者不可见的任务编辑者不列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-23T15:10:53.670443+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -19657,9 +19657,9 @@
         {
           "id": "API-RCC-X01-SAVE",
           "name": "对操作者不可见的任务编辑者不能加入抄送",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-23T15:11:01.145594+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -19669,9 +19669,9 @@
         {
           "id": "API-RCC-X02-CC",
           "name": "对操作者不可见的只读成员不列入抄送候选",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-23T15:11:09.659129+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -19681,9 +19681,9 @@
         {
           "id": "API-RCC-X02-SAVE",
           "name": "对操作者不可见的只读成员不能加入抄送",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-23T15:11:16.995579+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -19705,7 +19705,7 @@
         {
           "id": "API-RCC-T01-SAVE",
           "name": "部门项目高管可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:11:11.575064+09:00",
           "recording_count": 0,
@@ -19717,7 +19717,7 @@
         {
           "id": "API-RCC-T02-CC",
           "name": "部门负责人兼项目管理员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:02:01.998231+09:00",
           "recording_count": 0,
@@ -19729,7 +19729,7 @@
         {
           "id": "API-RCC-T02-SAVE",
           "name": "部门负责人兼项目管理员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:11:17.467535+09:00",
           "recording_count": 0,
@@ -19741,7 +19741,7 @@
         {
           "id": "API-RCC-T03-CC",
           "name": "部门空间成员列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:02:04.978095+09:00",
           "recording_count": 0,
@@ -19753,7 +19753,7 @@
         {
           "id": "API-RCC-T03-SAVE",
           "name": "部门空间成员可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:11:22.359112+09:00",
           "recording_count": 0,
@@ -19777,7 +19777,7 @@
         {
           "id": "API-RCC-T05-SAVE",
           "name": "直属上级可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:11:28.509671+09:00",
           "recording_count": 0,
@@ -19801,7 +19801,7 @@
         {
           "id": "API-RCC-T06-SAVE",
           "name": "多级实线上级可以加入抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:11:33.462212+09:00",
           "recording_count": 0,
@@ -19837,7 +19837,7 @@
         {
           "id": "API-RCC-T10-CC",
           "name": "其他部门负责人不列入抄送候选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T13:02:16.240301+09:00",
           "recording_count": 0,
@@ -20029,7 +20029,7 @@
         {
           "id": "API-RCC-F09",
           "name": "清空抄送不影响已有进度",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:43:23.992413+09:00",
           "recording_count": 0,
@@ -20077,9 +20077,9 @@
         {
           "id": "API-RCC-F13",
           "name": "保存前丙变为不可见人员",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-23T15:11:23.664108+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -20089,7 +20089,7 @@
         {
           "id": "API-RCC-F14",
           "name": "抄送编号无效时不误选",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:43:24.925059+09:00",
           "recording_count": 0,
@@ -20113,7 +20113,7 @@
         {
           "id": "API-RCC-F17",
           "name": "新增抄送不重置本期",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:43:30.343753+09:00",
           "recording_count": 0,
@@ -20161,7 +20161,7 @@
         {
           "id": "API-RCC-F21",
           "name": "要求更新全部时丙不能代替乙",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:43:40.672008+09:00",
           "recording_count": 0,
@@ -20197,7 +20197,7 @@
         {
           "id": "API-RCC-F26",
           "name": "只读抄送人不能直接转为提醒对象",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:54:26.939569+09:00",
           "recording_count": 0,
@@ -20221,7 +20221,7 @@
         {
           "id": "API-RCC-F28",
           "name": "保存前失去编辑权不能成为提醒对象",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:54:27.122433+09:00",
           "recording_count": 0,
@@ -20269,7 +20269,7 @@
         {
           "id": "API-RCC-F33",
           "name": "只读抄送人不能删除整条配置",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:54:36.691622+09:00",
           "recording_count": 0,
@@ -20317,7 +20317,7 @@
         {
           "id": "API-RCC-F37",
           "name": "已具备编辑权的抄送人可以删除",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:43:52.487911+09:00",
           "recording_count": 0,
@@ -20353,7 +20353,7 @@
         {
           "id": "API-RCC-A03",
           "name": "同步给某人不增加更新对象",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:40:55.239496+09:00",
           "recording_count": 0,
@@ -20425,9 +20425,9 @@
         {
           "id": "API-RCC-A09",
           "name": "人员不可见时不能抄送",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-23T15:11:34.301940+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -20485,7 +20485,7 @@
         {
           "id": "API-RCC-A14",
           "name": "只写抄送没有对象时不自动创建",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:43:53.672381+09:00",
           "recording_count": 0,
@@ -20533,7 +20533,7 @@
         {
           "id": "API-RCC-A18",
           "name": "智能设置只读观察者可被抄送",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:54:49.146364+09:00",
           "recording_count": 0,
@@ -20617,7 +20617,7 @@
         {
           "id": "API-RCC-L05",
           "name": "非抄送人不能借任务可见权读抄送列表",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:54:59.904193+09:00",
           "recording_count": 0,
@@ -20689,7 +20689,7 @@
         {
           "id": "API-RCC-L11",
           "name": "三种任务标签能同时出现",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-23T12:55:11.305732+09:00",
           "recording_count": 0,
@@ -21105,16 +21105,15 @@
         "report_series": "space-task:test:api",
         "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/api/",
         "scope": "提醒抄送人 API 执行进度（239 条）",
-        "status": "211 条进入业务步骤，195 条待复核，12 条准备受阻，16 条未执行，12 条通过，3 条服务异常待核，1 条失败",
+        "status": "217 条进入业务步骤，110 条通过，14 条失败，93 条待复核，12 条准备受阻，10 条未执行",
         "counts": {
-          "待复核": 195,
+          "通过": 110,
+          "失败": 14,
+          "待复核": 93,
           "准备受阻": 12,
-          "未执行": 16,
-          "通过": 12,
-          "服务异常待核": 3,
-          "失败": 1
+          "未执行": 10
         },
-        "executed": 211,
+        "executed": 217,
         "historical": 1518,
         "case_ids": [
           "API-RCC-P01-CC",
