@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:17:12.662916+09:00",
+  "generated_at": "2026-12-23T12:40:34+08:00",
   "ui_platform": "all",
   "execution_scope": "TEST 提醒抄送人 Mac 需求专项。保留 API、iOS 和其他 Mac 历史结果。",
   "panels": {
@@ -18579,7 +18579,7 @@
           "name": "仅关注过任务的人不能加入抄送",
           "status": "skipped",
           "report_client": "service",
-          "executed_at": null,
+          "executed_at": "2026-12-23T13:39:47.231637+09:00",
           "recording_count": 0,
           "screenshot_count": 0,
           "source_screenshot_count": 0,
@@ -21105,16 +21105,16 @@
         "report_series": "space-task:test:api",
         "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/api/",
         "scope": "提醒抄送人 API 执行进度（239 条）",
-        "status": "210 条进入业务步骤，194 条待复核，12 条准备受阻，17 条未执行，12 条通过，3 条服务异常待核，1 条失败",
+        "status": "211 条进入业务步骤，195 条待复核，12 条准备受阻，16 条未执行，12 条通过，3 条服务异常待核，1 条失败",
         "counts": {
-          "待复核": 194,
+          "待复核": 195,
           "准备受阻": 12,
-          "未执行": 17,
+          "未执行": 16,
           "通过": 12,
           "服务异常待核": 3,
           "失败": 1
         },
-        "executed": 210,
+        "executed": 211,
         "historical": 1518,
         "case_ids": [
           "API-RCC-P01-CC",
