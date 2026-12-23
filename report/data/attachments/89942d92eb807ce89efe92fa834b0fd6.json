@@ -1,0 +1,1 @@
+{"preparation":"阻塞","fixture":"两企业均有可见项目","cleanup":"首版只读，保护全部既有数据","actual_request":"not_started","complete_result":false,"verification":"未执行","reason":"本轮限自动化测试公司，缺少双企业独立授权与跨企业数据。","status":"未执行","entry":"项目或任务候选列表（按实际调用核对）","expected":"仅当前企业可选项目。不改变已读或权限，不含无权数据。","steps":"1. 留存同账号无筛选基线和独立对照。2. 查询给他人建任务的项目候选。3. 收齐分页，对比唯一 ID 集合、总数和权限，复查基线。"}

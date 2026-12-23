@@ -1,0 +1,1 @@
+{"preparation":"阻塞","fixture":"同一测试账号加入甲乙且都有汇报","cleanup":"首版只读，保护全部既有数据","actual_request":"not_started","complete_result":false,"verification":"未执行","reason":"本轮限自动化测试公司，缺少双企业独立授权与跨企业数据。","status":"未执行","entry":"POST /reports/list","expected":"两次均只出现当前企业记录。不改变已读或权限，不含无权数据。","steps":"1. 留存同账号无筛选基线和独立对照。2. 以甲乙各自认证上下文查询。3. 收齐分页，对比唯一 ID 集合、总数和权限，复查基线。"}

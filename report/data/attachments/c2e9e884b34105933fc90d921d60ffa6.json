@@ -1,0 +1,1 @@
+{"preparation":"阻塞","fixture":"可见 A，隐藏 H 有独有提交","cleanup":"首版只读，保护全部既有数据","actual_request":"not_started","complete_result":false,"verification":"未执行","reason":"未找到可见范围受限且有对应汇报的账号，未修改企业权限。","status":"未执行","entry":"POST /reports/list","expected":"拒绝越界条件或只按 A 返回，不泄露 H。不改变已读或权限，不含无权数据。","steps":"1. 留存同账号无筛选基线和独立对照。2. 传 A 和 H。3. 收齐分页，对比唯一 ID 集合、总数和权限，复查基线。"}

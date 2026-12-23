@@ -1,0 +1,1 @@
+{"preparation":"阻塞","fixture":"离职前在 A 提交且查看者保留接收权","cleanup":"首版只读，保护全部既有数据","actual_request":"not_started","complete_result":false,"verification":"未执行","reason":"本批接收汇报均来自在职测试账号，未操作离职。","status":"未执行","entry":"POST /reports/list","expected":"包含离职前的汇报。不改变已读或权限，不含无权数据。","steps":"1. 留存同账号无筛选基线和独立对照。2. 选 A。3. 收齐分页，对比唯一 ID 集合、总数和权限，复查基线。"}

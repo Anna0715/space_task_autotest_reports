@@ -1,0 +1,1 @@
+{"preparation":"阻塞","fixture":"可见子节点，父节点无权限","cleanup":"首版只读，保护全部既有数据","actual_request":"not_started","complete_result":false,"verification":"未执行","reason":"没有仅可见子部门并隐藏父级的账号。","status":"未执行","entry":"GET /api/oa/v1/collabbff/directory","expected":"只返回获准节点，无隐藏父级名称。不改变已读或权限，不含无权数据。","steps":"1. 留存同账号无筛选基线和独立对照。2. 读取树和路径信息。3. 收齐分页，对比唯一 ID 集合、总数和权限，复查基线。"}

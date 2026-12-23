@@ -1,0 +1,1 @@
+{"preparation":"阻塞","fixture":"两家企业都有未读","cleanup":"首版只读，保护全部既有数据","actual_request":"not_started","complete_result":false,"verification":"未执行","reason":"本轮限自动化测试公司，缺少双企业独立授权与跨企业数据。","status":"未执行","entry":"POST /reports/read/stats","expected":"与各自全部未读数相同，不跨企业求和。不改变已读或权限，不含无权数据。","steps":"1. 留存同账号无筛选基线和独立对照。2. 分别取当前企业未读统计。3. 收齐分页，对比唯一 ID 集合、总数和权限，复查基线。"}
