@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T12:51:08.812017+09:00",
+  "generated_at": "2026-12-24T13:16:22.129961+09:00",
   "ui_platform": "all",
   "execution_scope": "TEST 任务提醒周期支持多选及每月倒数日期。API 148 条，Mac 19 条。iOS 沿用历史。",
   "panels": {
     "api": {
       "counts": {
-        "passed": 1759,
-        "skipped": 241,
-        "failed": 33
+        "passed": 1761,
+        "skipped": 238,
+        "failed": 34
       },
       "cases": [
         {
@@ -23581,7 +23581,7 @@
         {
           "id": "API-MDP-N12",
           "name": "移除一人并新增一人，通知各归其主",
-          "status": "skipped",
+          "status": "failed",
           "report_client": "service",
           "executed_at": "2026-12-24T12:13:57.125003+09:00",
           "recording_count": 0,
@@ -24337,7 +24337,7 @@
         {
           "id": "API-MDP-A28-1",
           "name": "智能设置，缺更新项不自动补评论",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-24T11:28:28.794158+09:00",
           "recording_count": 0,
@@ -24349,7 +24349,7 @@
         {
           "id": "API-MDP-A28-2",
           "name": "保存描述，缺更新项不自动补评论",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "service",
           "executed_at": "2026-12-24T11:28:19.990051+09:00",
           "recording_count": 0,
@@ -24417,14 +24417,13 @@
         "report_series": "space-task:test:api",
         "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/api/",
         "scope": "任务提醒周期支持多选及每月倒数日期 · api",
-        "status": "74 条 TEST 通过，70 条隔离验证通过，1 条失败，3 条待复核。",
+        "status": "76 条 TEST 通过，70 条隔离验证通过。TEST 和源码隔离各有 1 条失败。",
         "counts": {
-          "通过": 144,
-          "失败": 1,
-          "待复核": 3
+          "通过": 146,
+          "失败": 2
         },
         "executed": 148,
-        "complete": 145,
+        "complete": 148,
         "historical": 1832,
         "case_ids": [
           "API-MDP-V01",
@@ -24576,13 +24575,13 @@
           "API-MDP-A30-1",
           "API-MDP-A30-2"
         ],
-        "member_source_report": "review-16378cafa626c14df42ed524"
+        "member_source_report": "review-8c15b4666a505599d8178fa4"
       }
     },
     "ui": {
       "counts": {
-        "passed": 671,
-        "skipped": 209,
+        "passed": 677,
+        "skipped": 203,
         "failed": 15
       },
       "cases": [
@@ -35185,14 +35184,14 @@
         {
           "id": "UI-MDP-MAC-U12",
           "name": "周期太长时能看清完整原选项",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": "2026-12-24T12:31:34.267000+09:00",
+          "executed_at": "2026-12-24T13:13:41.843000+09:00",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
           "step_definition_count": 1,
-          "actual_step_count": 22
+          "actual_step_count": 25
         },
         {
           "id": "UI-MDP-MAC-U13",
@@ -35257,62 +35256,62 @@
         {
           "id": "UI-MDP-MAC-U18",
           "name": "提前卡、逾期卡及红点分别正确",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": "2026-12-24T12:32:50.354000+09:00",
+          "executed_at": "2026-12-24T13:14:09.227000+09:00",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
           "step_definition_count": 1,
-          "actual_step_count": 14
+          "actual_step_count": 24
         },
         {
           "id": "UI-MDP-MAC-U19",
           "name": "安排人和抄送人能分清多人结果",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
           "executed_at": "2026-12-24T12:29:19.560000+09:00",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 6,
+          "source_screenshot_count": 6,
           "step_definition_count": 1,
           "actual_step_count": 13
         },
         {
           "id": "UI-MDP-MAC-U20",
           "name": "事项到点后能从卡片打开正确任务",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": "2026-12-24T12:33:01.494000+09:00",
+          "executed_at": "2026-12-24T13:10:27.143000+09:00",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 5,
+          "source_screenshot_count": 5,
           "step_definition_count": 1,
-          "actual_step_count": 9
+          "actual_step_count": 11
         },
         {
           "id": "UI-MDP-MAC-U21",
           "name": "配置修改和取消后旧卡不误导",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
           "executed_at": "2026-12-24T12:30:54.784000+09:00",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
           "step_definition_count": 1,
           "actual_step_count": 7
         },
         {
           "id": "UI-MDP-MAC-U22",
           "name": "离线后两次重连，消息只显示一行且能打开",
-          "status": "skipped",
+          "status": "passed",
           "report_client": "mac",
-          "executed_at": "2026-12-24T12:28:57.840000+09:00",
+          "executed_at": "2026-12-24T13:10:11.156000+09:00",
           "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
+          "screenshot_count": 5,
+          "source_screenshot_count": 5,
           "step_definition_count": 1,
-          "actual_step_count": 10
+          "actual_step_count": 13
         },
         {
           "id": "UI-MDP-MAC-U23",
@@ -35339,14 +35338,13 @@
             "report_series": "space-task:test:mac",
             "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/mac/",
             "scope": "任务提醒周期支持多选及每月倒数日期 · mac",
-            "status": "10 条 TEST 通过，1 条 Mock 展示通过，2 条失败，6 条 Mock 部分验证，待复核。",
+            "status": "10 条 TEST 通过，7 条含 Mock 的页面验证通过，2 条失败。",
             "counts": {
-              "通过": 11,
-              "失败": 2,
-              "待复核": 6
+              "通过": 17,
+              "失败": 2
             },
             "executed": 19,
-            "complete": 13,
+            "complete": 19,
             "historical": 683,
             "case_ids": [
               "UI-MDP-MAC-U02",
@@ -35369,7 +35367,7 @@
               "UI-MDP-MAC-U22",
               "UI-MDP-MAC-U23"
             ],
-            "member_source_report": "review-0eac302d7ce0fd800b1f2259"
+            "member_source_report": "review-1f5657ae76e1046871180ebf"
           }
         }
       }
@@ -59122,6 +59120,18 @@
       "type": "image/jpeg"
     },
     {
+      "file": "8f30ffc08fc1c852d7b2a6b0-attachment.jpg",
+      "sha256": "6857080a47621aa2698c279b7a4688c7012986002a2b04e09f44e5dab08da3d0",
+      "bytes": 158915,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "54a7e7147b2431e8f4eb7d37-attachment.jpg",
+      "sha256": "9395818256c8a83023461547e5b74c0c44e5968b3bbb79f050f4e576e12a782d",
+      "bytes": 191630,
+      "type": "image/jpeg"
+    },
+    {
       "file": "953dcfb4bf7c65072cc1cb75-attachment.jpg",
       "sha256": "15dd9c57d5ddae83a92df71b7e8feb7a4f419ca5b15b6a8f2eeaebdb6a5bca2a",
       "bytes": 177636,
@@ -59191,6 +59201,162 @@
       "file": "55dfef2ac226eaa4efafdbe7-attachment.jpg",
       "sha256": "ea030324dc7a5e535675cd7346866900483b4399a6dcc0cd077f5c83b8f3e542",
       "bytes": 158283,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "5ba49b647654f5e8f978fdc4-attachment.jpg",
+      "sha256": "3340618de17a93319652e8345cc16dbbfe34f2c017482f7e6e30fa2322f5a90b",
+      "bytes": 180485,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "e1e37f2f83d38a2aa5011069-attachment.jpg",
+      "sha256": "e4876e702a2f1d7dd7f609fc190c826e64d5f0773fdb94d503b93908728d3f59",
+      "bytes": 174966,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "e18c9ed8eb416f9ec1e4f0c9-attachment.jpg",
+      "sha256": "42ab5fe486ab1cc4658a66bf601787b0cab1de9cfe2ba98a86f48a225e8f9896",
+      "bytes": 174799,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "b0c3cac09b34e787b9548ef8-attachment.jpg",
+      "sha256": "d76d8dc6fe0493a65cec91d1c34a76638d12dbceb9d0575b3448528d6e995182",
+      "bytes": 347229,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "810b13ba7e6fcece42456ba5-attachment.jpg",
+      "sha256": "b589b66f14d7f01ec72e10d4d82bc9a48bbfe558097ff49b04d234beb9b94406",
+      "bytes": 404657,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "49f2cea9f88de46acdd6b22a-attachment.jpg",
+      "sha256": "b589b66f14d7f01ec72e10d4d82bc9a48bbfe558097ff49b04d234beb9b94406",
+      "bytes": 404657,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "82342161d5be49eaf274b06d-attachment.jpg",
+      "sha256": "4ef64c6501a9a437abfc5e42d6640374a4cf3bcd81c60e55ed5fd77061584466",
+      "bytes": 192151,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "4fe6c66a30e3d068d40d00ce-attachment.jpg",
+      "sha256": "b54a153f1ddae54a0cd7ea4f5b40230e2ed5db3feed4a6bb9ef43c7ffebc436d",
+      "bytes": 126415,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "24d12c35d81b967a37a7e2c6-attachment.jpg",
+      "sha256": "b54a153f1ddae54a0cd7ea4f5b40230e2ed5db3feed4a6bb9ef43c7ffebc436d",
+      "bytes": 126415,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "e5fe947839eff2b1ad9ef008-attachment.jpg",
+      "sha256": "3f5bfbb16c6c2db8f511badbd80648016c6c50d7298ee7d6bac6e3a92e857537",
+      "bytes": 216138,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "7c3d05582df12a17422f1478-attachment.jpg",
+      "sha256": "b54a153f1ddae54a0cd7ea4f5b40230e2ed5db3feed4a6bb9ef43c7ffebc436d",
+      "bytes": 126415,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "eb9346c43598a36f132ad0dd-attachment.jpg",
+      "sha256": "b54a153f1ddae54a0cd7ea4f5b40230e2ed5db3feed4a6bb9ef43c7ffebc436d",
+      "bytes": 126415,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "acb41516fcdbc8415f24ee84-attachment.jpg",
+      "sha256": "0ae095eb200c0e0ad9c732689179d0038c8a9116629ab880be18cdc7bb83d547",
+      "bytes": 173066,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "7c99bdaf218aa5850689398b-attachment.jpg",
+      "sha256": "6422a2f7bc9e7a0ee5c6e86210f8eb44234b45d40241026d97f3b1e99750671b",
+      "bytes": 176190,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "0578230022df3c89b09a66cf-attachment.jpg",
+      "sha256": "2a2131010a6420c4439885bbe35400f3532747c4b881a2883c9d25510381040a",
+      "bytes": 343140,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "7ed4e5c14e95f9cc3cb64445-attachment.jpg",
+      "sha256": "b589b66f14d7f01ec72e10d4d82bc9a48bbfe558097ff49b04d234beb9b94406",
+      "bytes": 404657,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "eb875aea77650cfac5fee75d-attachment.jpg",
+      "sha256": "b589b66f14d7f01ec72e10d4d82bc9a48bbfe558097ff49b04d234beb9b94406",
+      "bytes": 404657,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "46222170168ab15c328bfe81-attachment.jpg",
+      "sha256": "b6923bab73cf816d7672eb55642d7de9d4322f2d7abb1faf9929fa86932a8131",
+      "bytes": 192684,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "c123a2da6e2f57b84a05861d-attachment.jpg",
+      "sha256": "beacf9b9f8930477e3cdc73b1825c2453317ad1ed30c3eb620d71217ac4a23ab",
+      "bytes": 170011,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "7e7f2c607b390d20ee7545ca-attachment.jpg",
+      "sha256": "beacf9b9f8930477e3cdc73b1825c2453317ad1ed30c3eb620d71217ac4a23ab",
+      "bytes": 170011,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "537501f05e8143c7f5e8e691-attachment.jpg",
+      "sha256": "f4d9c6e8379d8062ccb644e7f5324e5cd59b364a830a3b4742cd95b82bc1247d",
+      "bytes": 167816,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "3517280905b256fb4f247283-attachment.jpg",
+      "sha256": "08e57793e57996564658fb99fa5763a2508f78dcd0d8ede932275da659549fd7",
+      "bytes": 181137,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "137c1e7b43ccd399e6f6236e-attachment.jpg",
+      "sha256": "8cf223e09a0fff3b1055ffeaed77e92f27baf7e8b0fd8ab72927c749bfcf83a9",
+      "bytes": 178690,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "16820ed3a5bf19ac5c14db03-attachment.jpg",
+      "sha256": "8cf223e09a0fff3b1055ffeaed77e92f27baf7e8b0fd8ab72927c749bfcf83a9",
+      "bytes": 178690,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "270a344d15cd653cca2dd047-attachment.jpg",
+      "sha256": "2790c19296425e94bfb616c2b151da2efac3c455d8221283075896075183e724",
+      "bytes": 172954,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "8c06df9bba1c6a8cd6e76ab5-attachment.jpg",
+      "sha256": "3690c21ff3475005f987dbbd170342d6e182246a8d0129f5b559094b0b438d1a",
+      "bytes": 175183,
       "type": "image/jpeg"
     },
     {

@@ -1,0 +1,1 @@
+{"sha":"d3e3732542eeabfb0fa80f6b79f48f084cc6632f","setup":"使用本批隔离时钟及 multi_test.go 测试夹具，保留东京时区。","command":"MDP_OUT=$(mktemp -d) go test -json -count=1 ./cmd/internal/logic -run '^TestMDPN$/^N12$'","check":"检查 N12.json 的收件人 u_a。应收到移除通知，实际只有创建通知。"}
