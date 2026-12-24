@@ -1,0 +1,2 @@
+# 按原请求体、请求 ID 和当次身份重建。原始请求头未留存，请设置 AUTH_HEADER。
+curl -X POST 'https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders' -H 'Content-Type: application/json' -H "$AUTH_HEADER" -H 'user-id: ouvux8j5rzezjd' -H 'tenant-id: T1120BFPA' -H 'request-id: 570f8368-4824-4cc2-a843-8d48cf86d858' --data-raw '{"taskId": "task_vegoefmtburk", "source": 1, "reminders": [{"targetUserIds": ["ouvux80vw1hunq"], "itemKeys": ["comment"], "completeMode": 2, "repeatMode": 4, "startDate": "2028-01-01", "time": "18:00", "monthDayFromEnd": [1, 3]}]}'
