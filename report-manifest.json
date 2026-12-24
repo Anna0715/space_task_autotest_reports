@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T13:51:57.562251+09:00",
+  "generated_at": "2026-12-24T15:02:31.401502+09:00",
   "ui_platform": "all",
-  "execution_scope": "仅 API-MDP-N12 实测即时通知。其余 API、Mac 及 iOS 沿用历史。",
+  "execution_scope": "TEST 评论更新。Mac 编辑保存 2 条失败，API 轻量检查 1 条阻塞。",
   "panels": {
     "api": {
       "counts": {
         "passed": 1761,
-        "skipped": 238,
+        "skipped": 239,
         "failed": 34
       },
       "cases": [
@@ -24405,6 +24405,18 @@
           "source_screenshot_count": 0,
           "step_definition_count": 1,
           "actual_step_count": 0
+        },
+        {
+          "id": "API-CEDIT-R06",
+          "name": "评论没变时轻量检查提示无更新",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
         }
       ],
       "report_identity": {
@@ -24413,28 +24425,28 @@
         "display_title": "空间任务需求测试报告"
       },
       "batch": {
-        "batch_id": "mdp-n12-live-20261224-01a2a5d6",
+        "batch_id": "comment-retest-20261224-01a2a2a9",
         "report_series": "space-task:test:api",
         "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/api/",
-        "scope": "任务提醒周期支持多选及每月倒数日期 · N12 即时通知 TEST 复测",
-        "status": "本次复测 1 条，已复现移除通知缺失。其余沿用历史。",
+        "scope": "项目和任务的评论支持编辑 · api",
+        "status": "评论轻量检查 1 条阻塞。",
         "counts": {
-          "失败": 1
+          "阻塞": 1
         },
-        "executed": 1,
-        "complete": 1,
-        "historical": 1979,
+        "executed": 0,
+        "complete": 0,
+        "historical": 1980,
         "case_ids": [
-          "API-MDP-N12"
+          "API-CEDIT-R06"
         ],
-        "member_source_report": "review-67b4beaf09aeb4875e570429"
+        "member_source_report": "review-bd49f9c6b5f55ba260d6290e"
       }
     },
     "ui": {
       "counts": {
         "passed": 677,
         "skipped": 203,
-        "failed": 15
+        "failed": 17
       },
       "cases": [
         {
@@ -35176,6 +35188,30 @@
           "source_screenshot_count": 3,
           "step_definition_count": 1,
           "actual_step_count": 25
+        },
+        {
+          "id": "UI-CEDIT-MAC-R17",
+          "name": "编辑期间别人发了评论，保存后两条评论按当前顺序显示",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T14:35:18.801000+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 8
+        },
+        {
+          "id": "UI-CEDIT-MAC-R18",
+          "name": "多页评论中编辑旧评论并收到新评论，顺序和数量正确",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T14:36:55.363000+09:00",
+          "recording_count": 2,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 8
         }
       ],
       "clients": {
@@ -35186,40 +35222,22 @@
             "display_title": "空间任务需求测试报告"
           },
           "batch": {
-            "batch_id": "mdp-20261224-01a2a5d6",
+            "batch_id": "comment-retest-20261224-01a2a2a9",
             "report_series": "space-task:test:mac",
             "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/mac/",
-            "scope": "任务提醒周期支持多选及每月倒数日期 · mac",
-            "status": "10 条 TEST 通过，7 条含 Mock 的页面验证通过，2 条失败。",
+            "scope": "项目和任务的评论支持编辑 · mac",
+            "status": "编辑保存后漏显示新评论，2 条失败。",
             "counts": {
-              "通过": 17,
               "失败": 2
             },
-            "executed": 19,
-            "complete": 19,
-            "historical": 683,
+            "executed": 2,
+            "complete": 2,
+            "historical": 702,
             "case_ids": [
-              "UI-MDP-MAC-U02",
-              "UI-MDP-MAC-U03",
-              "UI-MDP-MAC-U05",
-              "UI-MDP-MAC-U08",
-              "UI-MDP-MAC-U09",
-              "UI-MDP-MAC-U10",
-              "UI-MDP-MAC-U11",
-              "UI-MDP-MAC-U12",
-              "UI-MDP-MAC-U13",
-              "UI-MDP-MAC-U14",
-              "UI-MDP-MAC-U15",
-              "UI-MDP-MAC-U16",
-              "UI-MDP-MAC-U17",
-              "UI-MDP-MAC-U18",
-              "UI-MDP-MAC-U19",
-              "UI-MDP-MAC-U20",
-              "UI-MDP-MAC-U21",
-              "UI-MDP-MAC-U22",
-              "UI-MDP-MAC-U23"
+              "UI-CEDIT-MAC-R17",
+              "UI-CEDIT-MAC-R18"
             ],
-            "member_source_report": "review-1f5657ae76e1046871180ebf"
+            "member_source_report": "review-23a673a6596a1f93cb6573ae"
           }
         }
       }
@@ -59234,6 +59252,78 @@
       "sha256": "b5ff33f7ea78c49f00152269b11a4f75c837f49adb4395c36b07ea4e6ed13014",
       "bytes": 759,
       "type": "text/plain"
+    },
+    {
+      "file": "129d2488f9080517f77d1d26-attachment.jpg",
+      "sha256": "eadbf5f268a85182724d3b49bcdad850304bfc62d27bfbc5e5166939beb49883",
+      "bytes": 110694,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "3589594c3f2b1c1dedbf6dbf-attachment.jpg",
+      "sha256": "d3f527007307ed7dcdd966572fa9b603b25c6416bb82fbb1659f062b82d10494",
+      "bytes": 117822,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "b2479b15dd7f4748571559bb-attachment.jpg",
+      "sha256": "10b1ff2774779001e5a0b349386f5b07ee5d07e9c267effbbede5b2537db4ba3",
+      "bytes": 110885,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "2b99bde7a963014aa56390f7-attachment.jpg",
+      "sha256": "488b4ec19bbb4b85389dca170e85af89a36e0b5775081e7939e5260155b42d96",
+      "bytes": 118397,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "4e056d5325ad956888c17e8c-attachment.mp4",
+      "sha256": "e81b82a14124a13775169ac9fc7e07dd87f1544d67ea6cd3735b9a498b1928f0",
+      "bytes": 785112,
+      "type": "video/mp4"
+    },
+    {
+      "file": "51de6093c8fe43ea5ce08eeb-attachment.mp4",
+      "sha256": "edf2bfc1a77f8676908ac39986c564d208bb3701263915cd3ce1021f98e7eaf9",
+      "bytes": 949184,
+      "type": "video/mp4"
+    },
+    {
+      "file": "9f63e226576f6c4eff93b2ef-attachment.jpg",
+      "sha256": "070968185d8796252392a00b0e557d3baf743e1616841a01d969eb8d44a2a9af",
+      "bytes": 162867,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "cde1e6d91978fa85d56ea08d-attachment.jpg",
+      "sha256": "57bd6170f9757945f089584eabd92c5eb9a52a2b29779a7566f951e6e8bfbe78",
+      "bytes": 128232,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "616fc10c6f68fa31b12894fa-attachment.jpg",
+      "sha256": "5bd69b3dda8964983297f68baa1ea33c1dd41e1c603367c98306439186339ed2",
+      "bytes": 163548,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "d47fc68e8740bcd7a5949fc8-attachment.jpg",
+      "sha256": "2c31de100812590f2363936fc6818efe0176c2b91160d1de524d7484dc894cf6",
+      "bytes": 148804,
+      "type": "image/jpeg"
+    },
+    {
+      "file": "40ab0485c8c4cb0da2182eef-attachment.mp4",
+      "sha256": "4b10a4d857fcbfbd95b95859833b9314af6fac0bf340f9d36ff71095304b1a4c",
+      "bytes": 2781753,
+      "type": "video/mp4"
+    },
+    {
+      "file": "77dcae41829df17aa4f6af64-attachment.mp4",
+      "sha256": "5977eb4e2063c0128c0fa1302c2ac56af42aef926ac3a8f3787ba77c90377c61",
+      "bytes": 2966969,
+      "type": "video/mp4"
     }
   ],
   "strict_new_ui_contract": true,
