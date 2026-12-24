@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T15:02:31.401502+09:00",
+  "generated_at": "2026-12-24T21:01:20.225514+09:00",
   "ui_platform": "all",
-  "execution_scope": "TEST 评论更新。Mac 编辑保存 2 条失败，API 轻量检查 1 条阻塞。",
+  "execution_scope": "TEST Mac 提醒显示及历史分页专项",
   "panels": {
     "api": {
       "counts": {
@@ -24444,9 +24444,9 @@
     },
     "ui": {
       "counts": {
-        "passed": 677,
-        "skipped": 203,
-        "failed": 17
+        "passed": 679,
+        "skipped": 197,
+        "failed": 25
       },
       "cases": [
         {
@@ -33510,18 +33510,6 @@
           "actual_step_count": 0
         },
         {
-          "id": "UI-UR11-P18",
-          "name": "翻完多页历史仍只有选中人的记录",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": null,
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 0
-        },
-        {
           "id": "UI-UR11-P19",
           "name": "小窗口仍能查看个人历史",
           "status": "skipped",
@@ -34362,18 +34350,6 @@
           "actual_step_count": 5
         },
         {
-          "id": "UI-RCC-MAC-C05",
-          "name": "仅改抄送不丢进度",
-          "status": "passed",
-          "report_client": "mac",
-          "executed_at": "2026-12-23T12:35:10.146000+09:00",
-          "recording_count": 0,
-          "screenshot_count": 2,
-          "source_screenshot_count": 2,
-          "step_definition_count": 1,
-          "actual_step_count": 3
-        },
-        {
           "id": "UI-RCC-MAC-C06",
           "name": "必填或权限异常后可继续操作",
           "status": "skipped",
@@ -34396,18 +34372,6 @@
           "source_screenshot_count": 2,
           "step_definition_count": 1,
           "actual_step_count": 3
-        },
-        {
-          "id": "UI-RCC-MAC-C08",
-          "name": "智能设置直接创建并显示抄送目的",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": "2026-12-23T13:08:05.930000+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 11
         },
         {
           "id": "UI-RCC-MAC-C09",
@@ -34446,18 +34410,6 @@
           "actual_step_count": 3
         },
         {
-          "id": "UI-RCC-MAC-C12",
-          "name": "不同视角展示相应的抄送文案",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": "2026-12-23T12:44:15.467000+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 2
-        },
-        {
           "id": "UI-RCC-MAC-C13",
           "name": "三个页签独立显示对应数据",
           "status": "passed",
@@ -34466,18 +34418,6 @@
           "recording_count": 0,
           "screenshot_count": 3,
           "source_screenshot_count": 3,
-          "step_definition_count": 1,
-          "actual_step_count": 2
-        },
-        {
-          "id": "UI-RCC-MAC-C14",
-          "name": "同一任务的每名对象单独展示",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": "2026-12-23T12:43:45.591000+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
           "step_definition_count": 1,
           "actual_step_count": 2
         },
@@ -34612,42 +34552,6 @@
           "source_screenshot_count": 0,
           "step_definition_count": 1,
           "actual_step_count": 1
-        },
-        {
-          "id": "UI-RCC-MAC-C26",
-          "name": "从编辑变为只读后仍能看提醒",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": "2026-12-23T12:50:58.384000+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 1
-        },
-        {
-          "id": "UI-RCC-MAC-C28",
-          "name": "窄屏长文案也能读全",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": "2026-12-23T12:41:39.071000+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 1
-        },
-        {
-          "id": "UI-RCC-MAC-C29",
-          "name": "两端修改后姓名和标签同步",
-          "status": "skipped",
-          "report_client": "mac",
-          "executed_at": "2026-12-23T13:02:26.914000+09:00",
-          "recording_count": 0,
-          "screenshot_count": 0,
-          "source_screenshot_count": 0,
-          "step_definition_count": 1,
-          "actual_step_count": 6
         },
         {
           "id": "UI-RCC-MAC-C30",
@@ -35212,6 +35116,150 @@
           "source_screenshot_count": 4,
           "step_definition_count": 1,
           "actual_step_count": 8
+        },
+        {
+          "id": "UI-UR11-P18",
+          "name": "翻完多页历史仍只有选中人的记录",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:47:22.854000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-RCC-MAC-C05",
+          "name": "清空抄送人后，原抄送行应消失且进度保留",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:41:49.042000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-RCC-MAC-C08",
+          "name": "智能设置写明抄送目的后，应将姓名单列并保留目的",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:42:07.367000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 4
+        },
+        {
+          "id": "UI-RCC-MAC-C12",
+          "name": "切换提醒视角后，应按身份显示或隐藏抄送人",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:38:53.268000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 4,
+          "source_screenshot_count": 4,
+          "step_definition_count": 1,
+          "actual_step_count": 4
+        },
+        {
+          "id": "UI-RCC-MAC-C14",
+          "name": "抄送人查看多人提醒时，每行应先显示安排人再显示安排要求",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:38:28.695000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-RCC-MAC-C26",
+          "name": "抄送人失去编辑权后，应仍能查看安排人和个人历史",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:38:36.317000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-RCC-MAC-C28",
+          "name": "窄屏查看长姓名时，应能读全安排要求和抄送名单",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:38:47.710000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 3
+        },
+        {
+          "id": "UI-RCC-MAC-C29",
+          "name": "跨端替换抄送人后，应只显示最新姓名",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:41:59.841000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 1,
+          "source_screenshot_count": 1,
+          "step_definition_count": 1,
+          "actual_step_count": 1
+        },
+        {
+          "id": "UI-RCC-MAC-C38",
+          "name": "智能设置未写目的时，应单列抄送姓名且不补写目的",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:42:19.098000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 5,
+          "source_screenshot_count": 5,
+          "step_definition_count": 1,
+          "actual_step_count": 5
+        },
+        {
+          "id": "UI-RCC-MAC-C39",
+          "name": "同一任务由两人安排提醒时，抄送人应看到各自的安排人",
+          "status": "passed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:38:03.406000+09:00",
+          "recording_count": 0,
+          "screenshot_count": 2,
+          "source_screenshot_count": 2,
+          "step_definition_count": 1,
+          "actual_step_count": 2
+        },
+        {
+          "id": "UI-RCC-MAC-C40",
+          "name": "手动只选一名抄送人时，应单列姓名且不增加正文内容",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:38:56.547000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 3
+        },
+        {
+          "id": "UI-RCC-MAC-C41",
+          "name": "智能设置抄送多人时，应在同一行列出全部抄送姓名",
+          "status": "failed",
+          "report_client": "mac",
+          "executed_at": "2026-12-24T20:39:01.546000+09:00",
+          "recording_count": 1,
+          "screenshot_count": 3,
+          "source_screenshot_count": 3,
+          "step_definition_count": 1,
+          "actual_step_count": 3
         }
       ],
       "clients": {
@@ -35222,22 +35270,34 @@
             "display_title": "空间任务需求测试报告"
           },
           "batch": {
-            "batch_id": "comment-retest-20261224-01a2a2a9",
+            "batch_id": "verify-20261224-01a2a7cb",
             "report_series": "space-task:test:mac",
             "target_report_url": "https://anna0715.github.io/space_task_autotest_reports/mac/",
-            "scope": "项目和任务的评论支持编辑 · mac",
-            "status": "编辑保存后漏显示新评论，2 条失败。",
+            "scope": "TEST Mac 提醒显示及历史分页专项",
+            "status": "显示专项 3 条通过，8 条仍缺抄送姓名，1 条历史样本不足。",
             "counts": {
-              "失败": 2
+              "通过": 3,
+              "失败": 8,
+              "未验证": 1
             },
-            "executed": 2,
-            "complete": 2,
-            "historical": 702,
+            "executed": 12,
+            "complete": 11,
+            "historical": 696,
             "case_ids": [
-              "UI-CEDIT-MAC-R17",
-              "UI-CEDIT-MAC-R18"
+              "UI-UR11-P18",
+              "UI-RCC-MAC-C05",
+              "UI-RCC-MAC-C08",
+              "UI-RCC-MAC-C12",
+              "UI-RCC-MAC-C14",
+              "UI-RCC-MAC-C26",
+              "UI-RCC-MAC-C28",
+              "UI-RCC-MAC-C29",
+              "UI-RCC-MAC-C38",
+              "UI-RCC-MAC-C39",
+              "UI-RCC-MAC-C40",
+              "UI-RCC-MAC-C41"
             ],
-            "member_source_report": "review-23a673a6596a1f93cb6573ae"
+            "member_source_report": "review-da6242b2ec550f2ea099b242"
           }
         }
       }
@@ -58468,18 +58528,6 @@
       "type": "image/jpeg"
     },
     {
-      "file": "52f23a458b71c0ec53b06b2c-attachment.jpg",
-      "sha256": "6a2dd9b98b3b2d56858a60f612792035f4c7351ee801456f0ed5960cf6651967",
-      "bytes": 202354,
-      "type": "image/jpeg"
-    },
-    {
-      "file": "98a413927ef3f7d6d5f6138e-attachment.jpg",
-      "sha256": "ca45d5dc7f0130eb294221248cfe87c0e20841d36f98997c03e13187ef9efd32",
-      "bytes": 190499,
-      "type": "image/jpeg"
-    },
-    {
       "file": "e3aa8452f8a5faf7e9be4a1f-attachment.jpg",
       "sha256": "f17a77891e1b71f2540ea87c374a31e6f2681ea4105beeff75fc67b2d23774ee",
       "bytes": 204819,
@@ -59323,6 +59371,234 @@
       "file": "77dcae41829df17aa4f6af64-attachment.mp4",
       "sha256": "5977eb4e2063c0128c0fa1302c2ac56af42aef926ac3a8f3787ba77c90377c61",
       "bytes": 2966969,
+      "type": "video/mp4"
+    },
+    {
+      "file": "7f9b3800af995345cf8388f5-attachment.png",
+      "sha256": "080cf2fd43d033b8ba38becb0a5efc968ac1f7e51a06a528b9ed92f0e4ea886a",
+      "bytes": 571997,
+      "type": "image/png"
+    },
+    {
+      "file": "9287cc492b0a530a07961467-attachment.png",
+      "sha256": "0b7211a09969b93359068bd3010f5545c5ace663b565d5667989b73dc8f42e2c",
+      "bytes": 716280,
+      "type": "image/png"
+    },
+    {
+      "file": "c0e8da0361f90ccc2047a793-attachment.png",
+      "sha256": "c4140b50d82bceade207d96090b0fada09c3a2d180e3111ad21e5cc51b0a934e",
+      "bytes": 664487,
+      "type": "image/png"
+    },
+    {
+      "file": "8690c951236a59e1fd022959-attachment.png",
+      "sha256": "8763f0ebf5b1330e79c4b3f8fd592a07da62706b850f4e2bcc5b11f22a2a5e6a",
+      "bytes": 568713,
+      "type": "image/png"
+    },
+    {
+      "file": "569907a2835482fb99da9c1f-attachment.png",
+      "sha256": "8e691c08be0e3381e02d8c404e6c697b5adabe138fc7a36aae321910adb150d3",
+      "bytes": 567494,
+      "type": "image/png"
+    },
+    {
+      "file": "479601e0618877d68f517c70-attachment.mp4",
+      "sha256": "c4cf97a967470c3d2d4c7facebf4de0aef8dce5dc8d2be25ab16fd6dd88ef5fd",
+      "bytes": 289151,
+      "type": "video/mp4"
+    },
+    {
+      "file": "ef42b53ba6dc33b38d3448c4-attachment.png",
+      "sha256": "448263a7e4ae509d513688d06572e508e8c83196015f1f86d7e7661f17d64e1a",
+      "bytes": 715371,
+      "type": "image/png"
+    },
+    {
+      "file": "00626293e6e7a7a4a3ccc73f-attachment.png",
+      "sha256": "6156460b4acb7d899bcc8e206056d589298a9f48a19d1f3d2305e36d71e834b6",
+      "bytes": 659258,
+      "type": "image/png"
+    },
+    {
+      "file": "0d426fda4856eff992a758e0-attachment.png",
+      "sha256": "a1892ce0ba36835201eb831355bd091e9b559e0a0c68dd4bb0420cb57735e1e5",
+      "bytes": 829525,
+      "type": "image/png"
+    },
+    {
+      "file": "594aa8095265d4405c9173a3-attachment.png",
+      "sha256": "67253d6057b3b13152249cec74aacd1e7d6ba9d147a9fe1d8c5bdcde9c6f0a4f",
+      "bytes": 883970,
+      "type": "image/png"
+    },
+    {
+      "file": "9dd927c976c7f6a32bcb967f-attachment.mp4",
+      "sha256": "1f7818a11d5536964ecec28320553715b2e0d4890f94fd5b4abac60f8399ca43",
+      "bytes": 1001602,
+      "type": "video/mp4"
+    },
+    {
+      "file": "ea63e30d342151b2fbed3df4-attachment.png",
+      "sha256": "326e183b81a1ee30e2c639ff663417c15babc4703f59bc5c8c9b7772d816d076",
+      "bytes": 986607,
+      "type": "image/png"
+    },
+    {
+      "file": "b13ee95fae4c481ad1e11f8a-attachment.png",
+      "sha256": "36450af5e25f3948b212ae87636e66674efe8f74515a67c11dc19979e89abd90",
+      "bytes": 976869,
+      "type": "image/png"
+    },
+    {
+      "file": "f15c077d384c1fff7f15c1fc-attachment.mp4",
+      "sha256": "7db47bb7fe4b0749c602f5cc585e2ec080a0d3112b60a35709e057c7fc2deb6b",
+      "bytes": 508091,
+      "type": "video/mp4"
+    },
+    {
+      "file": "22643af9cd3bcbcd906a25a8-attachment.png",
+      "sha256": "f73f9642fad668f8b074ce1634f26ffb7b362679749a51e459f5c4317845e293",
+      "bytes": 986570,
+      "type": "image/png"
+    },
+    {
+      "file": "c342e21d16ad685553bcb94a-attachment.png",
+      "sha256": "9ffd7d27ef64e58d0277b2cc9cede19df5b2eb8bbf10772f0981442a49c9465f",
+      "bytes": 976225,
+      "type": "image/png"
+    },
+    {
+      "file": "ad6e63c5e933b1eabd8fdaee-attachment.mp4",
+      "sha256": "940fecbc70087b64c461570f8ee7919aac1933549473d988896e0a2d1fd5906a",
+      "bytes": 508617,
+      "type": "video/mp4"
+    },
+    {
+      "file": "22bebe32dcfb98732c75a865-attachment.png",
+      "sha256": "79478f73ba248c5fc07de541b6dbd46962dc325bb5aee38edfe5a0ce64970c73",
+      "bytes": 215037,
+      "type": "image/png"
+    },
+    {
+      "file": "13f416ed14a778a8d1208e01-attachment.png",
+      "sha256": "e90eb26f1fba7b5f7a0bdb34519b5d0c01614ff2ac7b6e2474ae0cb2b2f345fd",
+      "bytes": 210786,
+      "type": "image/png"
+    },
+    {
+      "file": "80ff8dd3d02af3f219f328c7-attachment.png",
+      "sha256": "8e6e3025f78f70bdf1201ea55c211a1e7d8c8591c1750683ab2bb70dc0e24f42",
+      "bytes": 239149,
+      "type": "image/png"
+    },
+    {
+      "file": "672d10dbdd3eb675863035b6-attachment.mp4",
+      "sha256": "c9db46b9ee1d649f14abb66861c734767ad5f8b35bf58cedd0a4e8f1f6b0d202",
+      "bytes": 787093,
+      "type": "video/mp4"
+    },
+    {
+      "file": "c5b43f8391f2f10c7c9a9107-attachment.png",
+      "sha256": "be89ee73cc91f42d421992e821da1591b542ca76eb52fd8c65ebcbfe1e6bf2d1",
+      "bytes": 572837,
+      "type": "image/png"
+    },
+    {
+      "file": "0348953650ead867e01e75ce-attachment.png",
+      "sha256": "0bd495b2c48d7b68a1c2ec2a39ce26b15eff51cc8fbc7d13887a15101cd6ecc4",
+      "bytes": 703358,
+      "type": "image/png"
+    },
+    {
+      "file": "0a2ba66d4778b6229fcea668-attachment.png",
+      "sha256": "d83246e63ba146924b182db564ccc36585a5ab345fbaa22819ed43e99689be0e",
+      "bytes": 655915,
+      "type": "image/png"
+    },
+    {
+      "file": "b55167d338e94016e807cda7-attachment.png",
+      "sha256": "199ff3fc96c65bd890059ac28d625bfc2890c232c3dc51c25d5dba83772511bc",
+      "bytes": 566410,
+      "type": "image/png"
+    },
+    {
+      "file": "52a81eaac6073b6e5b18a4ca-attachment.png",
+      "sha256": "7369d7df5d77c00b4e5a86aede779ad86b8cfb16b6e6062e2b65488574c1f9ad",
+      "bytes": 567175,
+      "type": "image/png"
+    },
+    {
+      "file": "94a0f1d3b5d86ee434b73d42-attachment.png",
+      "sha256": "2bc8ef3d19eec2a0138fdf32d46662dca143b7811d031d9f592f4d73f6a45f4c",
+      "bytes": 567308,
+      "type": "image/png"
+    },
+    {
+      "file": "c259f6390aca806b72ad27db-attachment.mp4",
+      "sha256": "64d04d3a85cb9922a920c4c6c405c5e7463ee2de57c091f5c0fb4ec94fdf1c16",
+      "bytes": 283092,
+      "type": "video/mp4"
+    },
+    {
+      "file": "5fc5063b7338f4b422f6c0b9-attachment.png",
+      "sha256": "ec2e4a5fc699aad3d4d1a3dda09f6d2b804243560d3bdd107867fd0080570901",
+      "bytes": 983101,
+      "type": "image/png"
+    },
+    {
+      "file": "fa5d15f3307dd894aa931224-attachment.png",
+      "sha256": "80d6138387195a2d1244468496a5961fef3edeba6202d4e665f5973ba80f9d35",
+      "bytes": 982700,
+      "type": "image/png"
+    },
+    {
+      "file": "e98ca36250f2facbdf5035b8-attachment.png",
+      "sha256": "4979cea1b6cc6075a56d40658ba89cd1e7e875243dbc351c3585e65bfcb01998",
+      "bytes": 703028,
+      "type": "image/png"
+    },
+    {
+      "file": "84158979a18e64d5a5e18602-attachment.png",
+      "sha256": "babebb085612f9fcd3d7dac155bd6fba8efe85cc4b86bb98edb34462052046fc",
+      "bytes": 655380,
+      "type": "image/png"
+    },
+    {
+      "file": "3fbdd32f1f7a6e92f700d7b1-attachment.png",
+      "sha256": "8694cb842c414533e5501710600ae983c9de6cc7f46998c02a4a9ac00d3142d2",
+      "bytes": 829999,
+      "type": "image/png"
+    },
+    {
+      "file": "9cf6af1a95353204834f2730-attachment.mp4",
+      "sha256": "82bcae7a173575c404380152379b39c04645de1af822543ccfd77db4dfe01964",
+      "bytes": 581041,
+      "type": "video/mp4"
+    },
+    {
+      "file": "c4b96eae5248d7d888f09f87-attachment.png",
+      "sha256": "d96e22d020d61227d264e4d0eaab2ff447ab486377eb099c031567cc0c807c45",
+      "bytes": 702971,
+      "type": "image/png"
+    },
+    {
+      "file": "689e7174b2baeb8da08fb22c-attachment.png",
+      "sha256": "4d3753b624cc90a20a0b4a68ab435fce22520a789602966d872532a42dd8a386",
+      "bytes": 656296,
+      "type": "image/png"
+    },
+    {
+      "file": "c3b0274e5fdd409c26406f48-attachment.png",
+      "sha256": "e389f0771bdac4c5df9e5fbe394be653b561746290fede33d587c8c1a20b465d",
+      "bytes": 829755,
+      "type": "image/png"
+    },
+    {
+      "file": "231cfc64adbeb6ccf19d6972-attachment.mp4",
+      "sha256": "055e2fb42c054cca723d7e6f57e8f1052e6a30111c7c77098571e4742dd8877f",
+      "bytes": 585167,
       "type": "video/mp4"
     }
   ],
